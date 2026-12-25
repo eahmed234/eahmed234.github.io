@@ -4003,3 +4003,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.110.01 — the *gharīb* glosses «البيض الرقاق», the verses print «الخفاف»; reading taken: swords
 - 2026-12-25 · verify · S6.106.07 — «ابن عتبة» printed for the one who named Asʿad b. Ḥarām, against «ابن عقبة» at the end of the same *tanbīh*; reading taken: Ibn ʿUqbah
 - 2026-12-25 · verify · S6.104.12 — «وهو يقول: قطني قطني» does not name who was saying it; reading taken: no speaker named
+
+## Sariyyat Dhāt Aṭlāḥ
+- 2026-12-25 · rewrite · S6.143.05 — «يمكن النهار» is evidently «يكمن», and «فرآه صيدهم فأخذهم بعلة أصحاب» is garbled; reading taken: Kaʿb marched by night, was seen (by whom not said), and they came on horses

@@ -102,7 +102,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ghazwat Dhāt al-Riqāʿ]] (disputed: 4 AH, 5 AH or after Khaybar[^s5.180]) — an expedition on which he met a gathering of Ghaṭafān without fighting and led the Prayer of Fear[^bukh4127]
 - [[Sariyyat al-Mayfaʿah]] (Ramaḍān 7 AH[^s6.133]) — Ghālib b. ʿAbdillāh al-Laythī's expedition against Banū ʿUwāl and Banū ʿAbd b. Thaʿlabah[^s6.133]
 - [[ʿUmrat al-Qaḍāʾ]] (Dhū al-Qaʿdah 7 AH[^s5.189]) — the ʿumrah made under the terms of al-Ḥudaybiyah, with a stay of three days in Makkah[^s5.189][^bukh4251]
-- [[Sariyyat Dhāt Aṭlāḥ]] — entry in preparation
+- [[Sariyyat Dhāt Aṭlāḥ]] (Rabīʿ al-Awwal 8 AH[^s6.143]) — Kaʿb b. ʿUmayr's ﵁ expedition of fifteen men to Dhāt Aṭlāḥ in the land of al-Shām[^s6.143]
 - [[Ghazwat Muʾtah]] (Jumādā al-Ūlā 8 AH[^s6.144]) — the expedition to al-Balqāʾ[^s6.144], on which Zayd, Jaʿfar and Ibn Rawāḥah ﵃ were killed in command one after another[^bukh4262]
 - [[Sariyyat Dhāt al-Salāsil]] (Jumādā al-Ākhirah 8 AH, on the majority view[^s6.172]) — ʿAmr b. al-ʿĀṣ's ﵁ expedition against a gathering of Quḍāʿah[^s6.167]
 - [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)]] (Rajab 8 AH according to most; disputed[^s6.176][^s6.179]) — Abū ʿUbaydah's ﵁ expedition to the coast, whose men ate beaten leaves until the sea cast up a huge creature[^bukh4361]
@@ -750,6 +750,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s6.133]: *Subul al-Hudā*, 6:133.
 [^s5.189]: *Subul al-Hudā*, 5:189.
 [^bukh4251]: *Ṣaḥīḥ al-Bukhārī*, no. 4251.
+[^s6.143]: *Subul al-Hudā*, 6:143.
 [^s6.144]: *Subul al-Hudā*, 6:144.
 [^bukh4262]: *Ṣaḥīḥ al-Bukhārī*, no. 4262.
 [^s6.172]: *Subul al-Hudā*, 6:172.
