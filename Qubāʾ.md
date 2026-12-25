@@ -53,7 +53,7 @@ The mosque founded on piety was established during the Prophet's ﷺ stay among 
 
 Al-Shamūs bint al-Nuʿmān ﵂ saw the Prophet ﷺ carrying stones himself as he founded the mosque, refusing to let another take his load.[^s3.268] [[ʿAbdullāh b. Rawāḥah]] ﵁ recited verses in praise of those who tend mosques as they built, and the Prophet ﷺ repeated the rhyme words after him.[^s3.268] When the people of Qubāʾ asked him to build them a mosque, he had one of his Companions mount the she-camel; it did not rise for Abū Bakr or ʿUmar, but when ʿAlī set his foot in the stirrup she sprang up with him, and the Prophet ﷺ told them to slacken her rein and build along her circuit.[^s3.268]
 
-The Prophet ﷺ is reported to have set the qiblah in its present place, saying that [[Jibrīl]] was directing him to the Kaʿbah, and it used to be said that no mosque had a truer qiblah. It is also established that he faced [[Bayt al-Maqdis]] until that was abrogated; one explanation offered is that Jibrīl may have directed him to the Kaʿbah so that he could take from it the direction of Bayt al-Maqdis opposite.[^s3.268] It is also said that the early Muhājirūn and the [[al-Anṣār|Anṣār]] at Qubāʾ had already built a mosque, in which he led them in prayer towards Bayt al-Maqdis when he came. It is judged to be the first mosque in which he prayed openly in congregation with his Companions, though other mosques had been built before it.[^s3.267]
+The Prophet ﷺ is reported to have set the qiblah in its present place, saying that [[Jibrīl]] was directing him to the Kaʿbah, and it used to be said that no mosque had a truer qiblah. It is also established that he faced [[Bayt al-Maqdis]] until that was abrogated; one explanation offered is that Jibrīl may have directed him to the Kaʿbah so that he could take from it the direction of Bayt al-Maqdis opposite.[^s3.268] It is also said that the early Muhājirūn and the [[al-Anṣār|Anṣār]] at Qubāʾ had already built a mosque to pray in, namely this one, and that when he came to Qubāʾ he led them in it in prayer towards Bayt al-Maqdis. This mosque is judged to be the first in which he prayed openly in congregation with his Companions, though other mosques had been built before it.[^s3.267]
 
 In this mosque Sālim led the first Muhājirūn and the Companions of the Prophet ﷺ in prayer, among them [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]], Abū Salamah, Zayd and ʿĀmir b. Rabīʿah ﵃.[^bukh7175]
 
@@ -75,7 +75,7 @@ The hypocrites built [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]] in imitatio
 
 ## Visiting the mosque
 
-The Prophet ﷺ used to come to the mosque of Qubāʾ every Saturday, walking or riding, and [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ did the same.[^bukh1193][^musl1399] He would pray two rakʿahs in it.[^musl1399] Ibn ʿUmar disliked to leave the mosque, once he had entered it, before praying there.[^bukh1191] Coming to the mosque of Qubāʾ and praying in it equals an *ʿumrah*.[^s3.321]
+The Prophet ﷺ used to come to the mosque of Qubāʾ every Saturday, walking or riding, and [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ did the same.[^bukh1193][^musl1399] The Prophet ﷺ would pray two rakʿahs in it.[^musl1399] Ibn ʿUmar disliked to leave the mosque, once he had entered it, before praying there.[^bukh1191] Coming to the mosque of Qubāʾ and praying in it equals an *ʿumrah*.[^s3.321]
 
 Abū ʿUmar b. ʿAbd al-Barr held that these visits do not conflict with the saying "Mounts are not driven", which the scholars understand of one who has vowed to pray in one of the three mosques: he must go to them and not to others, while there is no harm in going to Qubāʾ.[^s12.353][^s12.354]
 
@@ -113,7 +113,7 @@ Which mosque the Qurʾān means by the one founded on piety from the first day i
 [^s3.224]: *Subul al-Hudā*, 3:224, from Ibn Isḥāq.
 [^s3.266]: *Subul al-Hudā*, 3:266.
 [^s3.267]: *Subul al-Hudā*, 3:267.
-[^s3.268]: *Subul al-Hudā*, 3:268, from Ibn Shabbah and al-Ṭabarānī.
+[^s3.268]: *Subul al-Hudā*, 3:268, from Ibn Shabbah and al-Ṭabarānī; the remarks on his facing Bayt al-Maqdis, with the explanation of Jibrīl's direction, are al-Sayyid's.
 [^s3.269]: *Subul al-Hudā*, 3:269.
 [^s3.271]: *Subul al-Hudā*, 3:271.
 [^s3.321]: *Subul al-Hudā*, 3:321.
