@@ -92,7 +92,7 @@ The Prophet ﷺ said that when the call to prayer is given, Satan turns his back
 
 A report from ʿUmar says that whoever sees *ghūls* taking shapes should give the adhān, and another that [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁ said they had been ordered to do so.[^s3.353] The *ghūls* were a kind of jinn that the Arabs claimed appeared to travellers and led them astray. It is said that the Prophet's ﷺ denial of the *ghūl* rejects that claim, not the creature's existence.[^s3.362]
 
-It is also reported that a Jewish merchant, or in another version a Christian, used to curse the caller as a liar, and that a spark from a flame a slave girl brought into the house set off a fire; in the Christian's version the house burned down with him and his family.[^s3.353]
+It is also reported that a Jewish merchant, or in another version a Christian, used to curse the caller as a liar, and that a spark from a flame a slave girl brought into the house burned the merchant, or the house; in the Christian's version the house burned down with him and his family.[^s3.353]
 
 ## Its meaning
 
