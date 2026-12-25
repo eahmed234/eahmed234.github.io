@@ -13,7 +13,7 @@ tags:
   - trial
   - 5-ah
   - unverified
-date_hijri: "Shawwāl 5 AH according to Ibn Isḥāq; Dhū al-Qaʿdah according to al-Wāqidī and Ibn Saʿd; a minority date it to the year 4"
+date_hijri: "Shawwāl according to Ibn Isḥāq, Dhū al-Qaʿdah according to al-Wāqidī and Ibn Saʿd; the majority date it to 5 AH, a minority to the year 4"
 duration: "Reports differ: about fifteen days (al-Wāqidī's preferred view), twenty days, twenty-four nights, or close to a month"
 location: "The trench on the northern side of [[al-Madīnah al-Munawwarah]], with [[Jabal Salʿ]] behind the Muslim camp"
 commanders_muslim:
@@ -36,7 +36,7 @@ commanders_enemy:
   - "Ṭalḥah b. Khuwaylid al-Asadī (Asad)"
 forces_muslim: "3,000 — the sound report; the figure of 700 is called an error"
 forces_enemy: "10,000: Quraysh 4,000 with 300 horses and 1,500 camels; Sulaym 700; Fazārah 1,000; Ashjaʿ 400; Murrah 400; with Asad"
-casualties_muslim: "Eight according to Ibn Isḥāq and al-Wāqidī, six of them named, among them [[Saʿd b. Muʿādh]] ﵁; al-Dimyāṭī names three more"
+casualties_muslim: "Eight are counted; Ibn Isḥāq and al-Wāqidī name six, among them [[Saʿd b. Muʿādh]] ﵁; al-Dimyāṭī names three more"
 casualties_enemy: "Three: ʿAmr b. ʿAbd Wudd, Nawfal b. ʿAbdillāh al-Makhzūmī and ʿUthmān b. Munabbih"
 quranic_references:
   - "[[Sūrat al-Aḥzāb]] (33:9–25)"
@@ -110,17 +110,17 @@ He also sent the two chiefs, [[Saʿd b. Muʿādh]] and Saʿd b. ʿUbādah, with 
 
 Qurayẓah meant to raid Madīnah by night. The Prophet ﷺ sent Salamah b. Aslam ﵁ with two hundred men and Zayd b. Ḥārithah with three hundred to guard it, calling out the *takbīr*. Banū Ḥārithah said that their houses were exposed, and he gave them leave to go home; but when Saʿd b. Muʿādh objected that they did this in every hardship, he turned them back.[^s4.375]
 
-The Prophet's ﷺ wives were in the fort of Fāriʿ with his aunt [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ and [[Ḥassān b. Thābit]] ﵁. Ten Jews shot at it, and one of them came up to the gate, while the men at the trench could not leave their places. Ṣafiyyah told Ḥassān to go down and kill him. By Allāh, he said, he was not the man for that. She took a post, went down and killed the man herself, and threw his head to the others, and they scattered. The Prophet ﷺ gave her a share, as he gave the men.[^s4.371][^s4.372]
+The Prophet's ﷺ aunt [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ was in the fort of Fāriʿ with [[Ḥassān b. Thābit]] ﵁, and by one account the Prophet's ﷺ wives were there too. Ten Jews shot at it, and one of them came up to the gate, while the men at the trench could not leave their places. Ṣafiyyah told Ḥassān to go down and kill him. By Allāh, he said, he was not the man for that. She took a post, went down and killed the man herself, and threw his head to the others, and they scattered. The Prophet ﷺ gave her a share, as he gave the men.[^s4.371][^s4.372]
 
 ## The offer to Ghaṭafān
 
 After the breach the Prophet ﷺ sent for ʿUyaynah and al-Ḥārith b. ʿAwf, and asked whether they would take their men home for a third of the dates of Madīnah. They wanted half, but settled for the third. [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ had been given the sheet to write on when [[Usayd b. Ḥuḍayr]] ﵁ came up. If this was a command from heaven, he said, let the Prophet ﷺ carry it out; if not, they would give them nothing but the sword.[^s4.376]
 
-The Prophet ﷺ consulted the two Saʿds, and they said the same. "I saw that the Arabs had shot at you from a single bow," he told them, "and I wanted to break their strength."[^s4.376][^s4.377] When they had all been idolaters, said Saʿd b. Muʿādh, these people had never hoped to eat one date of Madīnah except as guests or by buying it. "Now that Allāh has honoured us with Islam, guided us to it and given us might through you and through it, are we to give them our wealth? By Allāh, we will give them nothing but the sword, until Allāh judges between us and them." The Prophet ﷺ left it to him, and Saʿd took the sheet and wiped out the writing.[^s4.377]
+The Prophet ﷺ consulted the two Saʿds. If it was a command from heaven, they said, he should carry it out; if he had not been commanded but wished it himself, he should carry it out, and they would hear and obey; but if it was only an opinion, these people would have nothing from them but the sword. "I saw that the Arabs had shot at you from a single bow," he told them, "and I wanted to break their strength."[^s4.376][^s4.377] When they had all been idolaters, said Saʿd b. Muʿādh, these people had never hoped to eat one date of Madīnah except as guests or by buying it. "Now that Allāh has honoured us with Islam, guided us to it and given us might through you and through it, are we to give them our wealth? By Allāh, we will give them nothing but the sword, until Allāh judges between us and them." The Prophet ﷺ left it to him, and Saʿd took the sheet and wiped out the writing.[^s4.377]
 
 ## Nights at the trench
 
-On the bitter nights the Prophet ﷺ himself watched a gap in the trench, until [[Saʿd b. Abī Waqqāṣ]] ﵁ came and he gave it to him to guard.[^s4.375] [[ʿAbbād b. Bishr]] ﵁, who hardly ever left his tent, drove off horsemen under Abū Sufyān with stones and arrows.[^s4.375][^s4.376] Two Muslim patrols fought each other in the dark until they called out the watchword. "Your wounds are in the way of Allāh," he told them, "and whoever of you was killed is a martyr."[^s4.381]
+On the bitter nights the Prophet ﷺ himself watched a gap in the trench, until [[Saʿd b. Abī Waqqāṣ]] ﵁ came and he gave it to him to guard.[^s4.375] [[ʿAbbād b. Bishr]] ﵁, who more than any other Companion kept to the Prophet's ﷺ tent, always guarding it, drove off horsemen under Abū Sufyān with stones and arrows.[^s4.375][^s4.376] Two Muslim patrols fought each other in the dark until they called out the watchword. "Your wounds are in the way of Allāh," he told them, "and whoever of you was killed is a martyr."[^s4.381]
 
 A young man newly married used to ask leave at midday to go home. "Take your weapons," the Prophet ﷺ told him, "for I fear Qurayẓah for you." He found his wife standing between the doors, and in his jealousy raised his spear at her. "Go in," she said, "and see what brought me out." A great snake lay on the bed. He ran it through, it thrashed over him, and no one knew which of the two died first. There were jinn in Madīnah who had become Muslims, said the Prophet ﷺ, and whoever saw such a creature should give it three days' warning before killing it.[^musl2236]
 
@@ -134,7 +134,7 @@ The leaders of the confederates rode out together and found a narrow place that 
 
 ʿAlī reminded ʿAmr that he used to grant any man one of three requests, and called him to Islam. "Put that aside, nephew." Then let him go home. The women of Quraysh would never tell of such a thing, said ʿAmr. The third was combat. ʿAmr asked who he was. "ʿAlī b. Abī Ṭālib." "Nephew, you have uncles older than you. I would hate to shed your blood." "But I, by Allāh," said ʿAlī, "would not hate to shed yours."[^s4.378]
 
-ʿAmr dismounted in anger, hamstrung his horse and came at him. His sword split ʿAlī's leather shield and wounded his head. ʿAlī struck him on the shoulder, and he fell in a cloud of dust. The Prophet ﷺ heard the *takbīr* and knew that ʿAlī had killed him.[^s4.378] No Arab had a better coat of mail than ʿAmr's, but ʿAlī was ashamed to uncover him, and left it.[^s4.379]
+ʿAmr dismounted in anger, hamstrung his horse and came at him. His sword split ʿAlī's leather shield and wounded his head, though it is also said that ʿAlī was never wounded. ʿAlī struck him on the shoulder, and he fell in a cloud of dust. The Prophet ﷺ heard the *takbīr* and knew that ʿAlī had killed him.[^s4.378] No Arab had a better coat of mail than ʿAmr's, but ʿAlī was ashamed to uncover him, and left it.[^s4.379]
 
 The others fled back, and ʿIkrimah threw away his spear. Al-Zubayr cut Nawfal in two, through the saddle to the horse's back. When people praised the sword he said, "By Allāh, it is not the sword, it is the forearm." The polytheists offered ten thousand for ʿAmr's body. "It is yours," said the Prophet ﷺ. "We do not eat the price of the dead."[^s4.379]
 
@@ -207,7 +207,7 @@ The Prophet ﷺ named the middle prayer that day as ʿAṣr.[^musl627][^musl628]
 
 **The date.** [[Ibn Isḥāq]] puts the battle in Shawwāl, [[al-Wāqidī]] and [[Ibn Saʿd]] in Dhū al-Qaʿdah. The majority hold that it was in the year 5, which [[al-Dhahabī]] calls certain and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] the reliable view. [[al-Zuhrī|Al-Zuhrī]] and Mālik put it in the year 4. [[al-Bukhārī|Al-Bukhārī]] inclined to this, since Ibn ʿUmar was fourteen at Uḥud and fifteen at the trench.[^s4.396] The answer is that he may have just entered his fourteenth year at the one and completed his fifteenth at the other. Al-Bayhaqī traces the disagreement to some who counted the years from the Muḥarram after the [[al-Hijrah ilā al-Madīnah|Hijrah]], against the majority.[^s4.396][^s4.397]
 
-**The length of the siege.** Al-Wāqidī held fifteen days to be the best established, and Ibn Saʿd and al-Nawawī adopt it. Ibn Isḥāq has twenty-odd nights, close to a month; Jābir, twenty days; Saʿīd b. al-Musayyab, twenty-four nights or some ten.[^s4.397]
+**The length of the siege.** Al-Wāqidī held fifteen days to be the best established, and Ibn Saʿd and al-Nawawī adopt it. Ibn Isḥāq has twenty-odd nights, close to a month; Jābir, twenty days; Saʿīd b. al-Musayyab, twenty-four nights, or in another report from him more than ten.[^s4.397]
 
 **The numbers.** Three thousand is the sound and well-known figure for the Muslims, and seven hundred is called an error.[^s4.371][^s4.399] Jābir's thousand were those who ate, not all who were at the trench.[^s4.399]
 
@@ -247,7 +247,7 @@ The Prophet ﷺ named the middle prayer that day as ʿAṣr.[^musl627][^musl628]
 [^s4.387]: *Subul al-Hudā*, 4:387.
 [^s4.388]: *Subul al-Hudā*, 4:388.
 [^s4.389]: *Subul al-Hudā*, 4:389; the rearguard from Ibn Saʿd.
-[^s4.390]: *Subul al-Hudā*, 4:390; the count of eight from Ibn Isḥāq and Muḥammad b. ʿUmar; the letter from Muḥammad b. ʿUmar.
+[^s4.390]: *Subul al-Hudā*, 4:390; the six names from Ibn Isḥāq and Muḥammad b. ʿUmar; the letter from Muḥammad b. ʿUmar.
 [^s4.391]: *Subul al-Hudā*, 4:391.
 [^s4.392]: *Subul al-Hudā*, 4:392.
 [^s4.393]: *Subul al-Hudā*, 4:393.
