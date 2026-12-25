@@ -3552,3 +3552,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAmr b. Umayyah al-Ḍamrī
 - 2026-12-24 · ledger · I4.496.06–.11 — not clear where Ibn Saʿd's words end after «قال ابن سعد»; reading taken: only .04 and .05 are attributed to him, the rest stand as the entry's own statements
 - 2026-12-24 · ledger · I4.496.10 — «رجال العرب جزأة ونجدة», perhaps for «جرأة»; reading taken: the doubtful word is left out ("one of the men of the Arabs for gallantry")
+- 2026-12-24 · ledger · S6.123.14 — «حريس الله إلى أبي سفيان» is garbled; reading taken: «الله» is left out, and the words are read as ʿAmr's report of being sent to Abū Sufyān
+- 2026-12-24 · ledger · S6.123.15–.18 — not clear where Ibn Isḥāq's words end; reading taken: only .15 is attributed to him, the rest stand as the chapter's narrative
+- 2026-12-24 · ledger · S6.124.14 — the subject of «فلما حاذى الخشبة» is unnamed and «وخرجا» is dual; reading taken: "he", no name added in the entry
+- 2026-12-24 · ledger · S6.124.18 — «وأحمد بن عمرو», likely «وأحمد عن عمرو»; reading taken: kept as printed
