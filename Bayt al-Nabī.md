@@ -55,7 +55,7 @@ He came to the house of [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, saw a curtain
 
 ## His time at home
 
-ʿAlī described how, on retiring to his house, he divided his time into three parts: one for Allāh, one for his family and one for himself. His own part he then shared with the people, admitting those of merit according to their standing in religion, attending to their needs, and asking those present to convey to him the needs of those who could not.[^s9.381] [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂ said that he never left her house without raising his eyes to the sky and seeking refuge in Allāh from going astray or being led astray, and from doing wrong or being wronged.[^s9.382] When a man peered into one of the apartments, he went towards him with an arrowhead, stealing up to stab him.[^s9.382]
+ʿAlī described how, on retiring to his house, he divided his time into three parts: one for Allāh, one for his family and one for himself. His own part he then shared with the people, giving those of merit preference in being admitted, apportioning it according to their standing in religion, attending to their needs, and asking those present to convey to him the needs of those who could not.[^s9.381] [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂ said that he never left her house without raising his eyes to the sky and seeking refuge in Allāh from going astray or being led astray, and from doing wrong or being wronged.[^s9.382] Anas ﵁ said that when a man peered into one of the apartments, the Prophet ﷺ went towards him with an arrowhead, stealing up to stab him.[^s9.382]
 
 After the dawn prayer he sat in his place of prayer with the people around him until sunrise, then visited his wives one by one, greeting them and praying for them.[^s9.60] After the afternoon prayer (*ʿaṣr*) he also went round them and drew near to them.[^musl1474] ʿĀʾishah said that hardly a day passed without his visiting all of them, coming close to each without intercourse, until he reached the one whose day it was and spent the night with her.[^s9.65] He loved sweet things and honey,[^musl1474] and it was very hard on him that a smell should be found on him.[^musl1474]
 
@@ -63,7 +63,7 @@ After the dawn prayer he sat in his place of prayer with the people around him u
 
 ### Division of time
 
-Anas said that with nine wives, he came back to the first only on the ninth night. They would gather every night in the house where he was staying. Once, in ʿĀʾishah's house, he stretched out his hand to [[Zaynab bint Jaḥsh|Zaynab]] ﵂ as she came in; ʿĀʾishah pointed out that it was Zaynab, and he drew back. The two quarrelled until their voices rose, and Abū Bakr, passing as the prayer was called, told him to come out and throw dust in their mouths; after the prayer he rebuked ʿĀʾishah sharply.[^musl1462][^s9.66]
+Anas said that with nine wives, he came back to the first only on the ninth night. They would gather every night in the house where he was staying. Once, in ʿĀʾishah's house, he stretched out his hand to [[Zaynab bint Jaḥsh|Zaynab]] ﵂ as she came in; ʿĀʾishah pointed out that it was Zaynab, and he drew back. The two quarrelled until their voices rose, and Abū Bakr, passing as the prayer was called, told him to come out and throw dust in their mouths; after the prayer Abū Bakr rebuked ʿĀʾishah sharply.[^musl1462][^s9.66]
 
 ʿĀʾishah said that he preferred none of them over another in the time he stayed with them,[^s9.65] and that he would say: "O Allāh, this is my division in what I control, so do not blame me for what You control and I do not", meaning the heart.[^s9.65] Before a journey he drew lots among them and took the one whose lot came out.[^bukh2688] When she had grown old, Sawdah gave her day and night to ʿĀʾishah, seeking by that his good pleasure,[^bukh2688][^musl1463] so that ʿĀʾishah had two days.[^musl1463] When he married Umm Salamah he stayed three nights with her and offered her seven, on condition that his other wives would then have seven as well; she chose three.[^musl1460]
 
@@ -73,21 +73,23 @@ In his final illness he kept asking where he would be the next day, wishing for 
 
 ʿĀʾishah put the dower he gave his wives at twelve *ūqiyahs* and a half (*nashsh*), that is, five hundred dirhams.[^musl1426] ʿUmar likewise knew of no wife or daughter of his given more than twelve *ūqiyahs*.[^s9.48] Other reports give goods worth forty dirhams for ʿĀʾishah and household goods worth ten for Umm Salamah.[^s9.48] He freed [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ and married her, making her freedom her dower.[^bukh5169]
 
-His feast for Zaynab was the greatest he gave for any wife: a sheep,[^bukh5168] with which the people ate their fill of bread and meat.[^musl1428] About three hundred attended, eating in circles of ten; some stayed talking until they became a burden to him, and he was too shy to tell them so. The verse of the *ḥijāb* was then revealed.[^musl1428] For Ṣafiyyah, on the way back from [[Ghazwat Khaybar|Khaybar]], there was neither bread nor meat: leather mats were spread and dates, dried curd and clarified butter put on them.[^bukh4213] For one wife the feast was two *mudds* of barley,[^bukh5172] and for Umm Salamah dates and clarified butter.[^s9.55] At ʿĀʾishah's unveiling as a bride he drank from a large bowl of milk and handed it to her.[^s9.55][^s9.56]
+His feast for Zaynab was the greatest he gave for any wife: a sheep,[^bukh5168] with which the people ate their fill of bread and meat.[^musl1428] Anas also told of *ḥays* that his mother Umm Sulaym made and sent for the marriage, to which about three hundred came, eating in circles of ten; some stayed talking until they became a burden to him, and he was too shy to tell them so. The verse of the *ḥijāb* was then revealed.[^musl1428] For Ṣafiyyah, on the way back from [[Ghazwat Khaybar|Khaybar]], there was neither bread nor meat: leather mats were spread and dates, dried curd and clarified butter put on them.[^bukh4213] For one wife the feast was two *mudds* of barley,[^bukh5172] and for Umm Salamah dates and clarified butter.[^s9.55] At ʿĀʾishah's unveiling as a bride he sat beside her with a large bowl of milk and handed it to her; she lowered her head shyly, then drank a little.[^s9.55][^s9.56]
 
 ### Good character with them
 
-ʿĀʾishah said that among his family he was the best of people in character: not obscene, not clamorous in the markets, and not repaying evil with evil, but forgiving and pardoning.[^s9.70] On a feast day two girls of the [[al-Anṣār|Anṣār]] were singing in her presence when Abū Bakr objected to "the pipes of Satan" in the Messenger's house; the Prophet ﷺ told him to leave them, since every people has a festival and this was theirs.[^bukh952] He stood her behind him, her cheek against his, to watch some Sūdān playing with shields and spears until she had tired.[^s9.69]
+ʿĀʾishah said that among his family he was the best of people in character: not obscene, not clamorous in the markets, and not repaying evil with evil, but forgiving and pardoning.[^s9.69][^s9.70] On a feast day two girls of the [[al-Anṣār|Anṣār]] were singing in her presence when Abū Bakr objected to "the pipes of Satan" in the Messenger's house; the Prophet ﷺ answered: "Abū Bakr, every people has a festival, and this is our festival."[^bukh952] He stood her behind him, her cheek against his, to watch some Sūdān playing with shields and spears until she had tired.[^s9.69]
 
-When Umm Salamah sent him food in a dish while he was in ʿĀʾishah's house, ʿĀʾishah struck the servant's hand and the dish broke. He gathered the pieces and the food, saying twice, "Your mother was jealous", and sent ʿĀʾishah's dish to Umm Salamah in its place.[^s9.69] In a similar account of ʿĀʾishah's own, the food was sent by Ṣafiyyah.[^s9.70] Once ʿĀʾishah and Sawdah smeared each other's faces with a broth while he laughed and encouraged Sawdah to retaliate.[^s9.70] When ʿĀʾishah, jealous at his moving her light baggage to Ṣafiyyah's slower camel, questioned whether he was the Messenger of Allāh, he smiled; when Abū Bakr slapped her for it, he restrained him and said that a jealous woman does not see the bottom of the valley from its top.[^s9.71] When Ṣafiyyah wept after her camel knelt during a pilgrimage, he wiped away her tears, though he rebuked her when the weeping went on.[^s9.67]
+When Umm Salamah sent him food in a dish while he was in ʿĀʾishah's house, ʿĀʾishah struck the servant's hand and the dish broke. He gathered the pieces and the food, saying twice, "Your mother was jealous", and sent ʿĀʾishah's dish to Umm Salamah in its place.[^s9.69] In a similar account of ʿĀʾishah's own, the food was sent by Ṣafiyyah.[^s9.70] Once ʿĀʾishah and Sawdah smeared each other's faces with a broth while he laughed and encouraged Sawdah to retaliate.[^s9.70] When ʿĀʾishah, jealous at his moving her light baggage to Ṣafiyyah's slower camel, questioned whether he was the Messenger of Allāh, he smiled; when she went on to ask why, then, he had not been just, Abū Bakr slapped her, and he restrained him and said that a jealous woman does not see the bottom of the valley from its top.[^s9.71] When Ṣafiyyah wept after her camel knelt during a pilgrimage, he wiped away her tears, though he rebuked her when the weeping went on.[^s9.67]
 
 ## Estrangements and divorce
 
 ### The honey
 
-According to one account from ʿĀʾishah, he used to stay with Zaynab and drink honey, and ʿĀʾishah and Ḥafṣah agreed to tell him that they found on him the smell of *maghāfīr*. He said he had drunk honey with Zaynab and would not do so again, and [[Sūrat al-Taḥrīm|al-Taḥrīm]] 66:1 was revealed.[^musl1474] Another account from her places the honey with Ḥafṣah, given by a woman of Ḥafṣah's people, and has ʿĀʾishah, Sawdah and Ṣafiyyah act together.[^musl1474]
+According to one account from ʿĀʾishah, he used to stay with Zaynab and drink honey, and ʿĀʾishah and Ḥafṣah agreed to tell him that they found on him the smell of *maghāfīr*. He said he had drunk honey with Zaynab and would not do so again, and [[Sūrat al-Taḥrīm|al-Taḥrīm]] 66:1 was revealed.[^musl1474] Another account from her places the honey with Ḥafṣah, to whom a woman of her people had given it, and has ʿĀʾishah, Sawdah and Ṣafiyyah act together.[^musl1474]
 
-A long report from ʿUmar also places the honey with Ḥafṣah, and gives another occasion for the verse. He lay with his slave-woman [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂ in Ḥafṣah's house; when Ḥafṣah objected, he declared Māriyah forbidden to him and asked Ḥafṣah to tell no one. She told ʿĀʾishah, and 66:1 was revealed.[^s9.60][^s9.61]
+A long report from ʿUmar also places the honey with Ḥafṣah, and gives another occasion for the verse. The Prophet ﷺ lay with his slave-woman [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂ in Ḥafṣah's house; when Ḥafṣah objected, he declared Māriyah forbidden to him and asked Ḥafṣah to tell no one. She told ʿĀʾishah, and 66:1 was revealed.[^s9.60][^s9.61]
+
+Al-Qāḍī judged the account that places the honey with Zaynab the sounder, holding that the names had been transposed in the other. He also held that the verse was revealed over the honey and not over Māriyah, whose story is not in the two *Ṣaḥīḥ*s and has come through no sound chain.[^musl1474b]
 
 ### The month apart
 
@@ -97,7 +99,7 @@ On a journey, in one report the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], Ṣ
 
 ### Divorce
 
-He divorced Ḥafṣah and took her back;[^s9.59] in one report [[Jibrīl]] told him to do so out of mercy for ʿUmar.[^s9.59] A report with a weak chain says that he divorced Sawdah once and took her back after she offered her share of his time to any wife he wished, hoping to be raised as his wife on the Day of Resurrection.[^s9.59] He never pronounced *ẓihār*, and the claim that he did is judged a grave error.[^s9.62]
+He divorced Ḥafṣah and took her back;[^s9.59] in one report [[Jibrīl]] brought him Allāh's command to take her back, and he did so out of mercy for ʿUmar.[^s9.59] A report with a weak chain says that he divorced Sawdah once and took her back after she offered her share of his time to any wife he wished, hoping to be raised as his wife on the Day of Resurrection.[^s9.59] He never pronounced *ẓihār*, and the claim that he did is judged a grave error.[^s9.62]
 
 ## Guests and invitations
 
@@ -142,6 +144,7 @@ Several authorities, among them Ibn al-Qayyim and al-Zarkashī, say that the wor
 [^musl1462b]: *Ṣaḥīḥ Muslim*, no. 1462, editor's note (taḥqīq).
 [^musl1463]: *Ṣaḥīḥ Muslim*, no. 1463.
 [^musl1474]: *Ṣaḥīḥ Muslim*, no. 1474.
+[^musl1474b]: *Ṣaḥīḥ Muslim*, no. 1474, editor's note (taḥqīq).
 [^s3.348]: *Subul al-Hudā*, 3:348.
 [^s3.349]: *Subul al-Hudā*, 3:349.
 [^s3.350]: *Subul al-Hudā*, 3:350.

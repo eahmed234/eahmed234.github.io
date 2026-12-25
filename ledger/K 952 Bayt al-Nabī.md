@@ -201,7 +201,7 @@ They used to gather every night in the house of the one to whom he was coming.
 He was in ʿĀʾishah's house; Zaynab came and he stretched out his hand to her; (ʿĀʾishah) said: "This is Zaynab", and the Prophet ﷺ drew back his hand. The two exchanged words until their voices rose.
 
 ### M1462.04 · matn · via
-> فمر أبو بكر على ذلك. فسمع أصواتهما. فقال: اخرج، يا رسول الله! إلى الصلاة. واحث في أفواهن التراب
+> وأقيمت الصلاة. فمر أبو بكر على ذلك. فسمع أصواتهما. فقال: اخرج، يا رسول الله! إلى الصلاة. واحث في أفواهن التراب
 The prayer was called; Abū Bakr passed by, heard their voices and said: "Come out to the prayer, Messenger of Allāh, and throw dust in their mouths."
 
 ### M1462.05 · matn · via
@@ -252,6 +252,18 @@ It was hard on the Messenger of Allāh ﷺ that a smell should be found on him.
 ### M1474.07 · matn · via
 > فلما دخل على حفصة قالت: يا رسول الله! ألا أسقيك منه؟ قال: &quot;لا حاجة لي به&quot;. قالت تقول سودة: سبحان الله! والله! لقد حرمناه
 (same report) When he came in to Ḥafṣah she said: "Shall I not give you a drink of it?" He said he had no need of it; Sawdah said: "We have deprived him of it."
+
+### M1474.08 · matn · via
+> وسأقول ذلك له. وقوليه أنت يا صفية
+(same report) ʿĀʾishah, having told Sawdah what to say: "And I will say that to him; and you say it, Ṣafiyyah."
+
+### M1474.09 · taḥqīq · verdict
+> كما أن الصحيح في سبب نزول الآية إنها في قصة العسل، لا في قصة مارية، المروى في غير الصحيحين. ولم تأتي قصة مارية من طريق صحيح
+Editor's note, quoting al-Qāḍī: the sound view on the occasion of the verse is that it concerns the honey, not the story of Māriyah, which is narrated outside the two *Ṣaḥīḥ*s; the story of Māriyah has not come through a sound chain.
+
+### M1474.10 · taḥqīq · verdict
+> وقد انقلبت الأسماء على الراوي في الرواية الأخرى
+Editor's note, quoting al-Qāḍī (who holds the report naming Zaynab sounder): the names were transposed by the narrator in the other report.
 
 ### M2443.01 · matn · via
 > إن كان رسول الله صلى الله عليه وآله وسلم ليتفقد يقول &quot;أين أنا اليوم؟ أين أنا غدا؟ &quot;
