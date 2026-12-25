@@ -56,7 +56,7 @@ Scholars differ over changing the *ḥajj* into an *ʿumrah* in this way. Mālik
 ## Disputed points
 Reports differ on whether the Prophet ﷺ walked or rode between al-Ṣafā and al-Marwah in the Farewell Pilgrimage;[^s8.465] they are set out in the note on [[al-Ṣafā]].
 
-[[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ said, in a report recorded by Aḥmad, "I shortened the hair of the Messenger of Allāh ﷺ at al-Marwah." The version in [[al-Bukhārī]] does not mention al-Marwah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the mention of al-Marwah shows that this was during an *ʿumrah*, since in the Farewell Pilgrimage the Prophet ﷺ shaved his head at [[Minā]].[^i6.120] In another report Muʿāwiyah said that he took from the ends of the Prophet's ﷺ hair after the circling of the House and of al-Ṣafā and al-Marwah, in the days of the ten; Qays b. Saʿd, one of its narrators, said that people used to reject this from Muʿāwiyah.[^s8.457]
+[[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ told [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] that he had shortened the hair of the Messenger of Allāh ﷺ at al-Marwah.[^musl1246] Aḥmad also recorded the report with the mention of al-Marwah. The version in [[al-Bukhārī]] does not mention al-Marwah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that the mention of al-Marwah shows that this was during an *ʿumrah*, since in the Farewell Pilgrimage the Prophet ﷺ shaved his head at [[Minā]].[^i6.120] In another report Muʿāwiyah said that he took from the ends of the Prophet's ﷺ hair after the circling of the House and of al-Ṣafā and al-Marwah, in the days of the ten; Qays b. Saʿd, one of its narrators, said that people used to reject this from Muʿāwiyah.[^s8.457]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*
@@ -67,6 +67,7 @@ Reports differ on whether the Prophet ﷺ walked or rode between al-Ṣafā and 
 [^bukh1643]: *Ṣaḥīḥ al-Bukhārī*, no. 1643.
 [^musl1218]: *Ṣaḥīḥ Muslim*, no. 1218.
 [^musl1277b]: *Ṣaḥīḥ Muslim*, no. 1277, editor's note (taḥqīq).
+[^musl1246]: *Ṣaḥīḥ Muslim*, no. 1246.
 [^s1.149]: *Subul al-Hudā*, 1:149, from Ibn ʿAbbās.
 [^s1.150]: *Subul al-Hudā*, 1:150, from Ibn ʿAbbās, Abū Jahm and, in al-Ṭabarānī, ʿAlī.
 [^s1.158]: *Subul al-Hudā*, 1:158, from Abū Jahm.
