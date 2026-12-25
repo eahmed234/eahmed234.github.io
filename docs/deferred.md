@@ -3581,3 +3581,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.325.03 — a report of the ring on the left little finger is attached to ʿAlī's report of the right; reading taken: its narrator unnamed
 - 2026-12-24 · ledger · S7.329.03 — the speaker of «وقال» and the sentence after it on the narrators from al-Zuhrī are unclear; reading taken: as printed, a note names no speaker
 - 2026-12-24 · ledger · S7.329.08 — the note's `primary_source` ends at 7:329, but further chapters on his ring (silver, engraving, the ring of iron, its loss) follow from 7:330; reading taken: not ledgered, the chapter marked DONE at 7:329
+
+## Libās al-Nabī
+- 2026-12-24 · rewrite · S7.324.07 — two years of ʿUthmān's rule before the ring was lost, against six in reports on 7:331 and 7:334 (not ledgered); reading taken: "In this account, after two years"
+- 2026-12-24 · rewrite · S7.306.02 — the report of the khamīṣah drawn over his face in the final illness is garbled in print; reading taken: left out
+- 2026-12-24 · rewrite · alias "The Prophet's Ring" — names one part of the note's subject rather than the note; reading taken: kept as a search alias
