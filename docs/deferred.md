@@ -3901,3 +3901,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Umm Sulaym bint Milḥān
 - 2026-12-25 · ledger · S10.208.11 — the page does not show whether the closing remark on the boy is still the narrator's; reading taken: stated as the page's, no speaker named
 - 2026-12-25 · rewrite · I8.410.04 / K1301.01 — ten reciters among ʿAbdullāh's children, against nine children of «لهما» (the couple) who had recited; reading taken: each stated as its page has it, not reconciled
+
+## Hiraql
+- 2026-12-25 · rewrite · S11.352.04 — Khalīfah's «سنة خمس» for Diḥyah's mission in the truce, though S 11:344 dates al-Ḥudaybiyah to year 6; reading taken: year 5, as printed
+- 2026-12-25 · rewrite · I6.424.07, B8.537.01 — whether the Hishām sent to Hiraql is al-Umawī or al-Sahmī; reading taken: "Hishām b. al-ʿĀṣ al-Umawī", not linked to the Sahmī's note

@@ -454,7 +454,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿUyaynah b. Ḥiṣn]] — chief of Fazārah who fought the Muslims at al-Khandaq[^s4.364] and later accepted Islam[^i4.639]
 - [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ — entry in preparation
 - [[al-Aqraʿ b. Ḥābis]] ﵁ — of Banū Tamīm, among those whose hearts were to be won over
-- [[Hiraql]] — entry in preparation
+- [[Hiraql]] — ruler of the Romans to whom the Prophet ﷺ wrote, calling him to Islam
 
 ### A Successor
 - [[Abū Salamah b. ʿAbd al-Raḥmān]] — senior Successor[^i8.235] who was appointed judge of Madīnah in 49 AH[^b11.180]
