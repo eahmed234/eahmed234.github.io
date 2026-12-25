@@ -8,6 +8,7 @@ nisbah:
   - al-Anṣārī
   - al-Bayāḍī
 lineage: "Zayd b. al-Dathinah b. Muʿāwiyah b. ʿUbayd b. ʿĀmir b. Bayāḍah"
+clan: "Banū Bayāḍah"
 death_place: "[[al-Tanʿīm]]"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
@@ -20,28 +21,30 @@ tags:
   - badri
   - raji
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:500, no. 2905); [[Subul al-Hudā war-Rashād]] (6:39–43; 11:431); Ṣaḥīḥ al-Bukhārī, nos. 3045, 3989, 4086"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:500, no. 2905); [[Subul al-Hudā war-Rashād]] (6:39–42; 11:431); Ṣaḥīḥ al-Bukhārī, nos. 3045, 3989, 4086"
 ---
 
 # Zayd b. al-Dathinah (زيد بن الدثنة)
 
 *The captive of al-Rajīʿ who would not have a thorn hurt the Prophet ﷺ while he himself sat among his family*
 
-**Zayd b. al-Dathinah** ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was taken captive, sold in [[Makkah al-Mukarramah|Makkah]] and put to death by [[Quraysh]].[^bukh4086][^i2.500] Before he was killed he told [[Abū Sufyān b. Ḥarb|Abū Sufyān]] that he would not wish even a thorn to hurt Muḥammad ﷺ while he himself sat among his family.[^s6.42]
+**Zayd b. al-Dathinah** ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who went on the [[Sariyyat al-Rajīʿ|expedition of al-Rajīʿ]], was taken captive, sold in [[Makkah al-Mukarramah|Makkah]] and put to death by [[Quraysh]].[^bukh4086][^i2.500][^s6.39] Before he was killed he told [[Abū Sufyān b. Ḥarb|Abū Sufyān]] that he would not wish even a thorn to hurt Muḥammad ﷺ while he himself sat among his family.[^s6.42]
 
 ## Lineage and campaigns
 
-He was Zayd b. al-Dathinah b. Muʿāwiyah b. ʿUbayd b. ʿĀmir b. Bayāḍah al-Anṣārī al-Bayāḍī, and he was present at [[Ghazwat Badr al-Kubrā|Badr]] and [[Ghazwat Uḥud|Uḥud]].[^i2.500]
+He was Zayd b. al-Dathinah b. Muʿāwiyah b. ʿUbayd b. ʿĀmir b. Bayāḍah al-Anṣārī al-Bayāḍī, and he was present at [[Ghazwat Badr al-Kubrā|Badr]] and [[Ghazwat Uḥud|Uḥud]].[^i2.500] His clan was the Banū Bayāḍah b. ʿAmr b. Zurayq.[^s6.39]
 
 ## The expedition of al-Rajīʿ
 
-The [[Sariyyat al-Rajīʿ|expedition of al-Rajīʿ]] took place in Ṣafar of year 3, and Zayd was one of its men.[^s6.39] In the report of [[Ibn Isḥāq]], a party of ʿAḍal and al-Qārah came to the Prophet ﷺ after Uḥud, saying that there was Islam among them and asking for Companions to instruct them in the religion, and he sent Khubayb b. ʿAdī and Zayd b. al-Dathinah with them.[^i2.500] According to another report, the Prophet ﷺ sent ten men as spies under [[ʿĀṣim b. Thābit]].[^bukh3989]
+The expedition of al-Rajīʿ took place in Ṣafar of year 3, and Zayd was one of its men.[^s6.39] In the report of [[Ibn Isḥāq]], a party of ʿAḍal and al-Qārah came to the Prophet ﷺ after Uḥud, saying that there was Islam among them and asking for Companions to instruct them in the religion, and he sent [[Khubayb b. ʿAdī]] and Zayd b. al-Dathinah with them.[^i2.500] According to another report, the Prophet ﷺ sent ten men as spies under [[ʿĀṣim b. Thābit]].[^bukh3989]
 
-Between [[ʿUsfān]] and Makkah the party was pursued by [[Banū Liḥyān]] of [[Banū Hudhayl|Hudhayl]]. ʿĀṣim refused to come down under an unbeliever's protection and was killed with arrows, among seven men. [[Khubayb b. ʿAdī|Khubayb]], Zayd and a third man remained; they were given a covenant and pledge and came down, and once their captors had them in their power they untied their bowstrings and bound them. The third man called this the first betrayal, refused to go with them and was killed.[^bukh4086] The Prophet ﷺ told his Companions their news on the day they were struck.[^bukh3989]
+Between [[ʿUsfān]] and Makkah the party was pursued by [[Banū Liḥyān]] of [[Banū Hudhayl|Hudhayl]]. ʿĀṣim refused to come down under an unbeliever's protection and was killed with arrows, among seven men. Khubayb, Zayd and a third man remained; they were given a covenant and pledge and came down, and once their captors had them in their power they untied their bowstrings and bound them. The third man called this the first betrayal, refused to go with them and was killed.[^bukh4086] The Prophet ﷺ told his Companions their news on the day they were struck.[^bukh3989]
 
 ## Captivity
 
-Khubayb and Zayd were taken to Makkah and sold there, after the battle of Badr.[^bukh3989][^bukh3045] [[Ṣafwān b. Umayyah]] bought Zayd in order to kill him in retaliation for his father, [[Umayyah b. Khalaf]]. He held him among some people of [[Banū Jumaḥ]] or, it is also said, with his slave Nisṭās.[^s6.42] The captives had been brought in during Dhū al-Qaʿdah, a sacred month, and were held until the sacred months were over.[^s6.41]
+Khubayb and Zayd were taken to Makkah and sold there, after the battle of Badr.[^bukh3989][^bukh3045] According to [[Ibn Hishām]], they were sold for two captives of Hudhayl who were in Makkah. According to Muḥammad b. ʿUmar, one of the two was sold for a *mithqāl* of gold, or, it is said, for fifty *farīḍah*s, and the other for fifty *farīḍah*s, and it is said that men of Quraysh shared in the purchase.[^s6.41]
+
+[[Ṣafwān b. Umayyah]] bought Zayd in order to kill him in retaliation for his father, [[Umayyah b. Khalaf]]. He held him among some people of [[Banū Jumaḥ]] or, it is also said, with his slave Nisṭās.[^s6.42] Khubayb and Zayd had been brought in during Dhū al-Qaʿdah, a sacred month, and were held until the sacred months were over.[^s6.41]
 
 ## Death
 
@@ -51,7 +54,7 @@ According to Ibn ʿUqbah, Zayd and Khubayb were killed on the same day, and on t
 
 ## Differences in the reports
 
-On the capture, Ibn Isḥāq has it that Zayd, Khubayb and ʿAbdullāh b. Ṭāriq softened, desired life and gave themselves up,[^s6.41] whereas in the Ṣaḥīḥ the three came down on a covenant and pledge.[^bukh4086] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] also places Zayd in the expedition of [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]] and has the polytheists take him captive there, though he goes on to cite Ibn Isḥāq's report of Zayd's dispatch with Khubayb, and refers to the story as told in the Ṣaḥīḥ.[^i2.500]
+On the capture, Ibn Isḥāq has it that Zayd, Khubayb and ʿAbdullāh b. Ṭāriq softened, desired life and gave themselves up,[^s6.41] whereas in the Ṣaḥīḥ the three came down on a covenant and pledge.[^bukh4086] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] also places Zayd in the expedition of [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]] and has the polytheists take him captive there.[^i2.500]
 
 ## References
 

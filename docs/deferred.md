@@ -4596,3 +4596,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Zayd b. al-Dathinah
 - 2026-12-25 · rewrite · I2.500.03 — *al-Iṣābah* has him captured in the expedition of Biʾr Maʿūnah, though the same entry goes on to Ibn Isḥāq's report that *Subul* and al-Bukhārī tell as al-Rajīʿ; reading taken: al-Rajīʿ in the narrative, the other noted under differences
+- 2026-12-25 · verify · S6.41.21 — the page puts the expedition in Ṣafar (6:39) but has the two brought into Makkah in Dhū al-Qaʿdah, without comment, and it is open whether that sentence is still Muḥammad b. ʿUmar's; reading taken: the month stated as printed, no speaker named, no death year given
