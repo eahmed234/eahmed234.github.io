@@ -2,7 +2,7 @@
 
 - pages read: K 18, 3893, 6873; M 367, 1709 (the last two printed with their editor's notes).
 - taḥqīq: the editor's note on «إني لمن النقباء» at M 1709. The other editor's notes on M 367 and M 1709 are lexical and are left out.
-- feeds: al-Nuqabāʾ
+- feeds: al-Nuqabāʾ, Saʿd b. Khaythamah
 - skipped: the isnāds; the pledge wording of K 18 (the report does not say there that it was the pledge of al-ʿAqabah); the other narrations of M 1709, which do not mention the nuqabāʾ; in M 367 all but the remark on Usayd.
 - unsettled: none.
 - added at verification: *al-Iṣābah* 3:46–47, the death of Saʿd b. Khaythamah (section at the end).
