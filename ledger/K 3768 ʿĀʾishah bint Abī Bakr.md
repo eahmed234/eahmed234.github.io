@@ -421,6 +421,10 @@ In Muslim, Anas b. Mālik heard the Messenger of Allah ﷺ say: "The excellence 
 > أن النبي صلى الله عليه وآله وسلم قال لها … إن جبريل يقرأ عليك السلام … قالت: فقلت: وعليه السلام ورحمة الله
 In Muslim: the Prophet ﷺ said to her: "Jibrīl sends you greetings of peace." She said: "And upon him be peace and the mercy of Allah."
 
+### M2770.13 · matn · plain
+> ولا دخل بيتي قط إلا وأنا حاضر. ولا غبت في سفر إلا غاب معي
+(Same address as M2770.05, of the man accused:) He never entered my house unless I was present, and I was never absent on a journey without his being absent with me.
+
 ### M2770.01 · matn · plain
 > فبرأها الله مما قالوا
 In Muslim's report of the slander: Allah declared her innocent of what they said.
