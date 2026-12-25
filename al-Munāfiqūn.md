@@ -15,7 +15,7 @@ lineage: Men of al-Aws and al-Khazraj, among others
 chieftains:
   - "[[ʿAbdullāh b. Ubayy b. Salūl]]"
 notable_members:
-  - al-Julās b. Suwayd (repented)
+  - al-Julās b. Suwayd
   - Nabtal b. al-Ḥārith
   - Mirbaʿ b. Qayẓī
   - al-Jadd b. Qays
@@ -38,7 +38,7 @@ Ibn Ubayy had been the chief of Madīnah, and his people had been stringing bead
 
 Besides Ibn Ubayy, the hypocrites included:
 
-- al-Julās b. Suwayd b. al-Ṣāmit. When the Qurʾān spoke of the hypocrites, he said that if this man was truthful, "we are worse than donkeys". ʿUmayr b. Saʿd, a boy in his care, reported it, and al-Julās swore that he had not said it. When al-Tawbah 74 came down he admitted it and repented,[^s3.416][^s3.417] and his repentance was good.[^s3.417] Another report holds that the verse came down over words of Ibn Ubayy on the campaign of al-Muraysīʿ.[^s3.417]
+- al-Julās b. Suwayd b. al-Ṣāmit. When the Qurʾān spoke of the hypocrites, he said that if this man was truthful, "we are worse than donkeys". ʿUmayr b. Saʿd, a boy in his care, reported it, and al-Julās swore that he had not said it. When al-Tawbah 74 came down he admitted it and repented,[^s3.416][^s3.417] and his repentance was good.[^s3.417] Another report holds that the verse came down over words of Ibn Ubayy on the campaign of al-Muraysīʿ.[^s3.417] Al-Julās is also named among the men who plotted against the Prophet ﷺ at the pass on the return from Tabūk, twelve men who are reported to have died as hypocrites.[^s5.467][^s5.468][^s10.262]
 - Nabtal b. al-Ḥārith, who sat with the Prophet ﷺ and carried his talk to the hypocrites. He told them that Muḥammad was "only an ear" who believed whatever he was told, and al-Tawbah 61 came down.[^s3.417][^s3.418]
 - Mirbaʿ b. Qayẓī, a blind man who tried to forbid the Prophet ﷺ to cross his garden on the way to [[Ghazwat Uḥud|Uḥud]]. When people rushed to kill him, the Prophet ﷺ told them to leave him, for he was blind of heart as well as of sight.[^s3.418]
 - Abū ʿĀmir ʿAbd ʿAmr b. Ṣayfī, called al-Fāsiq, of the Aws, the father of Ḥanẓalah, whom the angels washed. He had been known as "the monk" in the Jāhiliyyah.[^s3.419] He went to [[Makkah al-Mukarramah|Makkah]] with fifty men of the hypocrites and urged Quraysh to war.[^s4.183] After the Conquest he went to [[al-Ṭāʾif]], and when its people accepted Islam he went to al-Shām, where he died an outcast.[^s3.420]
