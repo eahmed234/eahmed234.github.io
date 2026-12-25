@@ -148,7 +148,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ḥajjat Abī Bakr al-Ṣiddīq]] (9 AH[^s12.74]) — the pilgrimage led by Abū Bakr ﵁, at which Sūrat Barāʾah was announced[^bukh369]
 - [[Sariyyat Dhī al-Khalaṣah]] — entry in preparation
 - [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman]] (the second in Ramaḍān[^s6.238]) — ʿAlī's ﵁ two missions to Yemen, on which Hamdān and then Madhḥij accepted Islam[^s6.235][^s6.238]
-- [[Baʿth Abī Mūsā wa-Muʿādh ilā al-Yaman]] — entry in preparation
+- [[Baʿth Abī Mūsā wa-Muʿādh ilā al-Yaman]] — Abū Mūsā and Muʿādh sent to al-Yaman before the Farewell Pilgrimage
 - [[Ḥajjat al-Wadāʿ]] (10 AH[^musl1218]) — the Farewell Pilgrimage, the only ḥajj the Prophet ﷺ performed after the Hijrah[^musl1218]
 - [[Sariyyat Usāmah b. Zayd]] (ordered in late Ṣafar 11 AH[^s6.248]) — Usāmah's ﵁ expedition to Ubnā, ordered by the Prophet ﷺ and sent on by Abū Bakr ﵁[^s6.248][^i1.202]
 - [[Wafāt al-Nabī]] (a Monday in Rabīʿ al-Awwal, the twelfth according to most[^s12.305]) — the Prophet's ﷺ death at the age of sixty-three[^musl2349], in the house of ʿĀʾishah ﵂[^s12.261]
