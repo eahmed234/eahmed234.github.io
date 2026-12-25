@@ -756,3 +756,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2026-12-25 01:53	al-Isrāʾ wal-Miʿrāj	1	190	0	3	3	0	0	fixed
 2026-12-25 03:04	ʿArḍ al-Nabī ʿalā al-Qabāʾil	1	135	0	0	-	-	-	clean
 2026-12-25 03:05	al-Sābiqūn al-Awwalūn	1	105	0	0	-	-	-	clean
+2026-12-25 03:07	Islām ʿUmar b. al-Khaṭṭāb	1	125	1	1	2	0	0	fixed, re-audit
+2026-12-25 03:09	Islām ʿUmar b. al-Khaṭṭāb	2	112	0	0	-	-	-	passed

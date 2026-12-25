@@ -3949,3 +3949,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S2.456.05 — «فدعانا فاستجبنا له» (we answered him) is followed by the people refusing; possibly a slip for «فما استجبنا»; reading taken: the note says he came to them and does not say they answered
 - 2026-12-25 · verify · S2.453.12 — «هانئ وابن قبيصة» (2:453) is Hāniʾ b. Qabīṣah on 2:454, and «عزر الناس» is unclear; reading taken: the note has Hāniʾ b. Qabīṣah and omits the phrase
 - 2026-12-25 · verify · S2.454.11 — «أتستحبون الله تعالى وتقدسونه» is likely «أتسبحون»; reading taken: the note says only "sanctify Him"
+## Islām ʿUmar b. al-Khaṭṭāb
+- 2026-12-25 · rewrite · S2.371.07 — the print calls ʿUmar's brother-in-law Saʿīd b. Zayd b. «عمر», elsewhere b. ʿAmr; reading taken: "Saʿīd b. Zayd", no grandfather given
