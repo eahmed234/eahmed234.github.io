@@ -2,7 +2,7 @@
 
 - pages read: K 4380, 4381 in full (5:171–172).
 - taḥqīq: none.
-- feeds: Wafd Najrān
+- feeds: Wafd Najrān, Najrān
 - skipped: the isnāds.
 - unsettled: none.
 
