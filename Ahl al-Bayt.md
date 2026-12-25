@@ -48,9 +48,9 @@ He also foretold that after him the people of his house would see others preferr
 
 ### Love and hatred of them
 
-Al-ʿAbbās ﵁ complained to the Prophet ﷺ that men of [[Quraysh]] broke off their talk when they saw his family. The Prophet ﷺ grew angry and swore that faith would not enter a man's heart until he loved them for Allāh's sake and for their kinship with him.[^s11.3][^s11.4] In a report which al-Tirmidhī graded *ḥasan*, he said: "Love Allāh for the blessings with which He nourishes you, love me for the love of Allāh, and love the people of my house for love of me."[^s11.8] Al-Ḥākim and Ibn Ḥibbān graded sound his oath that no one hates the people of the house but Allāh makes him enter the Fire.[^s11.8] A report with a very weak chain has him say that the first to come to him at the Pool will be the people of his house and those of his community who love him.[^s11.8] It is also reported that only a [[al-Munāfiqūn|hypocrite]] hates them.[^s11.8] Other reports, one without a chain, condemn those who hurt, wrong, fight or revile them.[^s11.9]
+Al-ʿAbbās ﵁ complained to the Prophet ﷺ that men of [[Quraysh]] broke off their talk when they saw his family. The Prophet ﷺ grew angry and swore that faith would not enter a man's heart until he loved them for Allāh's sake and for their kinship with him.[^s11.3][^s11.4] In a report which al-Tirmidhī graded *ḥasan*, but which Ibn al-Jawzī listed among defective reports in *al-ʿIlal*, the Prophet ﷺ said: "Love Allāh for the blessings with which He nourishes you, love me for the love of Allāh, and love the people of my house for love of me."[^s11.8] Al-Ḥākim and Ibn Ḥibbān graded sound his oath that no one hates the people of the house but Allāh makes him enter the Fire.[^s11.8] A report with a very weak chain has him say that the first to come to him at the Pool will be the people of his house and those of his community who love him.[^s11.8] It is also reported that only a [[al-Munāfiqūn|hypocrite]] hates them.[^s11.8] Other reports, one without a chain, condemn those who hurt, wrong, fight or revile them.[^s11.9]
 
-A legal caution concerns anyone who curses [[Banū Hāshim]], or the forefathers of a man known to descend from the Prophet ﷺ, with nothing to show that the Prophet himself is excluded, even if the one who curses Banū Hāshim says that he meant the wrongdoers among them. A Mālikī judge ordered an amir executed for cursing the forefathers of a judge who had told him that he was a descendant of al-Ḥusayn, a case [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] recorded under the year 842.[^s11.9][^s11.10]
+A legal caution concerns anyone who curses [[Banū Hāshim]], or speaks foully of the forefathers, offspring or children of a man known to descend from the Prophet ﷺ, with nothing to show that the Prophet himself is excluded, even if the one who curses Banū Hāshim says that he meant the wrongdoers among them. A Mālikī judge ordered an amir executed for cursing the forefathers of a judge who had told him that he was a descendant of al-Ḥusayn, a case [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] recorded under the year 842.[^s11.9][^s11.10]
 
 ### Kinship and intercession
 
@@ -62,7 +62,7 @@ For Banū ʿAbd al-Muṭṭalib he asked Allāh to make them generous, brave and
 
 Kaʿb b. ʿUjrah related that the Companions asked how to invoke blessing upon the people of the house. The Prophet ﷺ taught them: "O Allāh, bless Muḥammad and the family (*āl*) of Muḥammad as You blessed Ibrāhīm and the family of Ibrāhīm; You are Praiseworthy, Glorious," followed by the like prayer for *barakah*.[^bukh3370] In the report of Abū Ḥumayd al-Sāʿidī the blessing is asked for "Muḥammad and his wives and his offspring".[^bukh3369][^musl407]
 
-Abū Masʿūd al-Badrī ﵁ is reported to have related that a prayer without blessing upon the Prophet ﷺ and the people of his house is not accepted. It is also transmitted as Abū Masʿūd's own saying.[^s11.10] Al-Dāraquṭnī judged it to be a saying of Abū Jaʿfar b. Muḥammad b. ʿAlī b. al-Ḥusayn.[^s11.11]
+Abū Masʿūd al-Badrī ﵁ is reported to have related that a prayer without blessing upon the Prophet ﷺ and the people of his house is not accepted. It is also transmitted as Abū Masʿūd's own saying.[^s11.10] Al-Dāraquṭnī judged it to be a saying of Abū Jaʿfar.[^s11.11]
 
 ## After the Prophet ﷺ
 
@@ -72,9 +72,9 @@ The early Muslims are reported to have honoured them. It is related that [[ʿUma
 
 ## Who is counted among them
 
-Zayd b. Arqam was asked whether the Prophet's wives were of the people of his house. In one report he answered that they were, but that the people of his house are those to whom *ṣadaqah* was forbidden after him. In another he answered "No, by Allāh", since a woman may be divorced and return to her people. The people of his house, he said, are his stock and his paternal kin, who were forbidden *ṣadaqah* after him.[^musl2408]
+Zayd b. Arqam was asked whether the Prophet's wives were of the people of his house. In one report he answered that they were, but that the people of his house are those to whom *ṣadaqah* was forbidden after him. In another he answered "No, by Allāh", since a woman may be divorced and return to her people. The people of his house, he said, are his stock and his paternal kin, who were forbidden *ṣadaqah* after him.[^musl2408] [[Saʿd b. Abī Waqqāṣ]] ﵁ related that when the verse "Say: Come, let us call our sons and your sons" (Āl ʿImrān 61) came down, the Prophet ﷺ called ʿAlī, Fāṭimah, al-Ḥasan and al-Ḥusayn and said: "O Allāh, these are my family."[^musl2404]
 
-The reports of the cloak also differ in what Umm Salamah was told. In several she was told "You are upon good", in one with the words "of the wives of the Prophet".[^s11.13] In another report he put al-Ḥasan and al-Ḥusayn at one side and Fāṭimah in his lap and invoked mercy and blessing upon the people of the house. When Umm Salamah wept that he had singled them out and left her and her daughter, he said: "You are of the people of the house."[^s11.190] Wāthilah b. al-Asqaʿ asked whether he was of the people of the house and was told: "You are of my family."[^s11.13] The household named in explanation of the verse goes back to [[Khadījah bint Khuwaylid|Khadījah]] ﵂: al-Ḥasan and al-Ḥusayn are sons of Fāṭimah, her daughter, and ʿAlī grew up in her house as a child and later married her daughter.[^s11.160]
+The reports of the cloak also differ in what Umm Salamah was told. In several she was told "You are upon good", in one with the words "of the wives of the Prophet".[^s11.13] In another report, with al-Ḥasan, al-Ḥusayn and Fāṭimah by him, he invoked mercy and blessing upon the people of the house. When Umm Salamah wept that he had singled them out and left her and her daughter, he said: "You are of the people of the house."[^s11.190] Wāthilah b. al-Asqaʿ asked whether he was of the people of the house and was told: "You are of my family."[^s11.13] The household named in explanation of the verse of purification goes back to [[Khadījah bint Khuwaylid|Khadījah]] ﵂: al-Ḥasan and al-Ḥusayn are sons of Fāṭimah, her daughter, and ʿAlī grew up in her house as a child and later married her daughter.[^s11.160]
 
 When the [[al-Muhājirūn|Muhājirūn]] and the Anṣār each claimed [[Salmān al-Fārisī]] ﵁ as theirs, the Prophet ﷺ said: "Salmān is of the people of the house."[^s4.365] [[Abū Mūsā al-Ashʿarī]] and his brother, arriving from al-Yaman, for a time supposed [[ʿAbdullāh b. Masʿūd]] ﵁ to be a man of the Prophet's household, because he and his mother so often went in to him.[^bukh3763]
 
@@ -90,6 +90,7 @@ When the [[al-Muhājirūn|Muhājirūn]] and the Anṣār each claimed [[Salmān 
 [^bukh3713]: *Ṣaḥīḥ al-Bukhārī*, no. 3713.
 [^bukh3763]: *Ṣaḥīḥ al-Bukhārī*, no. 3763.
 [^musl407]: *Ṣaḥīḥ Muslim*, no. 407.
+[^musl2404]: *Ṣaḥīḥ Muslim*, no. 2404.
 [^musl2408]: *Ṣaḥīḥ Muslim*, no. 2408.
 [^musl2424]: *Ṣaḥīḥ Muslim*, no. 2424.
 [^s4.365]: *Subul al-Hudā*, 4:365.

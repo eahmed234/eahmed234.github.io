@@ -32,6 +32,10 @@ Abū Ḥumayd al-Sāʿidī reported that they said, "Messenger of Allāh, how ar
 > قولوا اللهم صل على محمد وأزواجه وذريته كما صليت على آل إبراهيم وبارك على محمد وأزواجه وذريته كما باركت على آل إبراهيم إنك حميد مجيد
 He said: "Say: O Allāh, bless Muḥammad and his wives and his offspring as You blessed the family of Ibrāhīm, and send Your *barakah* upon Muḥammad and his wives and his offspring as You sent it upon the family of Ibrāhīm; You are Praiseworthy, Glorious."
 
+### M2404.01 · matn · via
+> ولما نزلت هذه الآية: فقل تعالوا ندع أبناءنا وأبنائكم [٣/ آل عمران/٦١] دعا رسول الله صلى الله عليه وآله وسلم عليا وفاطمة وحسنا وحسينا فقال &quot;اللهم! هؤلاء أهلي&quot;
+Saʿd b. Abī Waqqāṣ: when this verse came down, "Say: Come, let us call our sons and your sons" (Āl ʿImrān 61), the Messenger of Allāh ﷺ called ʿAlī, Fāṭimah, Ḥasan and Ḥusayn and said: "O Allāh, these are my family."
+
 ### M406.01 · matn · via
 > لقيني كعب بن عجرة فقال: ألا أهدي لك هدية؟ خرج علينا رسول الله صلى الله عليه وآله وسلم. فقلنا: قد عرفنا كيف نسلم عليك. فكيف نصلي عليك؟
 In Muslim's report Kaʿb b. ʿUjrah said that the Messenger of Allāh ﷺ came out to them and they said, "We have learned how to greet you with peace; how then are we to invoke blessing upon you?"
