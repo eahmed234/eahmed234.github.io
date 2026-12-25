@@ -2,7 +2,7 @@
 
 - pages read: K 3141, 3958, 3992, 4026, 4890 (the numbers of the Ṣaḥīḥayn pass that tell the subject; the others are listed in `review/Badr.sahihayn.md`)
 - taḥqīq: none
-- feeds: Badr
+- feeds: Badr, Muʿādh b. ʿAfrāʾ
 - skipped: isnāds; in 4890 the reason Ḥāṭib gave for his letter and the verse said to have come down about him.
 - unsettled: none
 

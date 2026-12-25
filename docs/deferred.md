@@ -4340,3 +4340,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I4.26.05 — al-Dāraquṭnī's «عبد الله بن أبي»; reading taken: the note gives the verdict as on a ḥadīth transmitted from the subject of the entry
 - 2026-12-25 · verify · S3.239.23 — «فبعث ابنة عبد الله»; reading taken: the note says Abū Bakr sent ʿAbdullāh, who carried the money to the cave
 - 2026-12-25 · fix · I 4:26 (I4.26.06) — «قد أوردته» follows al-Dāraquṭnī's remark and may mean the ḥadīth he mentions or al-Baghawī's; reading taken: the sentence on *al-Khiṣāl al-mukaffirah* stands after al-Dāraquṭnī's verdict, in the page's order, with "it"
+## Muʿādh b. ʿAfrāʾ
+- 2026-12-25 · ledger · I6.110.07 — the isnād remark reads «على علي بن نصر», a name the entry does not otherwise have (possibly a misprint); reading taken: as printed
+- 2026-12-25 · ledger · I6.111.01 — «فقلت: سمعت رسول الله» gives the report of the prohibition to the man of Quraysh, and words seem to have dropped out; reading taken: as printed, the speaker not settled
