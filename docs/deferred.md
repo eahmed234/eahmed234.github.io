@@ -4186,3 +4186,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · S 4:252 — ledger has no entry for Ibn Masʿūd's «سألنا عن ذلك رسول الله» (this settles who answered in M1887.02, which Muslim's print does not name); reading taken: they asked the Prophet ﷺ, footnoted to Muslim 1887 and 4:252
 - 2026-12-25 · fix · S 4:223 — the note's ledgers have no entry for Ubayy b. Kaʿb's sixty-four Anṣār and six Muhājirūn; reading taken: given as a report beside Anas's seventy
 - 2026-12-25 · fix · I 6:46 — Mukhayrīq's third clan is printed «القطيون»; reading taken: Banū al-Qiṭyawn, as printed
+
+## Misṭaḥ b. Uthāthah
+- 2026-12-25 · rewrite · I6.74.13 (6:74) — after saying his mother accepted Islam, the page prints «وأسلم أبوها قديما» (her father, Abū Ruhm, accepted Islam early), possibly a slip; reading taken: only the mother's Islam is stated
+- 2026-12-25 · verify · I 8:472–473 (no. 12253) — the page's passage on «رائطة بنت صخر» can be read as naming Umm Misṭaḥ or her mother, and it prints Abū Ruhm (Anīs) as «ابن عبد المطلب» where K 4141 has «ابن المطلب»; reading taken: her name given only as "Salmā, or Rayṭah" (it is said), her father as K 4141, no name for her mother or father added

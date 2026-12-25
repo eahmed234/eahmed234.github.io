@@ -358,7 +358,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Asmāʾ bint ʿUmays]] ﵂ — emigrant by ship, told by the Prophet ﷺ that the people of the ship had two emigrations[^musl2503]
 - [[Muḥraz b. Naḍlah]] ﵁ — horseman present at Badr and killed pursuing the raiders at Dhū Qarad[^i5.582]
 - [[ʿUbaydah b. al-Ḥārith]] ﵁ — Muṭṭalibī[^i4.352] who duelled at Badr and died of his wound[^i4.353]
-- [[Misṭaḥ b. Uthāthah]] ﵁ — entry in preparation
+- [[Misṭaḥ b. Uthāthah]] ﵁ — present at Badr; maintained by Abū Bakr ﵁
 - [[Abū Sinān b. Miḥṣan]] ﵁ — brother of ʿUkkāshah who died during the siege of Banū Qurayẓah[^i7.163]
 - [[Sinān b. Abī Sinān al-Asadī]] ﵁ — nephew of ʿUkkāshah ﵁ who fought at Badr[^i3.156]
 - [[Abū Baṣīr (ʿUtbah b. Asīd)]] ﵁ — Companion returned to Quraysh after al-Ḥudaybiyah, who escaped and intercepted their caravans[^bukh2731]
