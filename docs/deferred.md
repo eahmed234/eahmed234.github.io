@@ -4651,3 +4651,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū ʿĀmir al-Rāhib
 - 2026-12-25 · ledger · S5.472.02 — the syntax of «وقال بعضهم: أن رجالا من بني عمرو بن عوف وكان أبو عامر … منهم» is broken; reading taken: "Some said" (qīla), Abū ʿĀmir was of Banū ʿAmr b. ʿAwf
 - 2026-12-25 · ledger · I8.204.02 — the print has «حنظلة بن عامر», the footnote «بن أبي عامر» from one manuscript; reading taken: "Ḥanẓalah b. (Abī) ʿĀmir al-Rāhib"
+
+## ʿAbdullāh b. Saʿd b. Abī Sarḥ
+- 2026-12-25 · ledger · I4.94.05 — «أمها» (her mother) is printed where manuscript أ has «اسمها» (her name); reading taken: as printed, her mother was Muhābah bt. Jābir
+- 2026-12-25 · ledger · I4.95.06 — «من حديث عفان» where manuscript أ has «عثمان بن عفان»; reading taken: ʿAffān, as printed
+- 2026-12-25 · ledger · I4.95.09 — the page does not mark where Ibn Yūnus's words end; reading taken: the death at ʿAsqalān in 36 is stated with no speaker named, beside the other views
+- 2026-12-25 · ledger · I4.95.13 — «وحرفه» after "one ḥadīth" is unclear; reading taken: not rendered
+- 2026-12-25 · ledger · I4.96.01 — the conquest of Ifrīqiyah is dated «سنة ثمان», which does not fit the surrounding dates; reading taken: as printed in the ledger, and the note should not use this year
+- 2026-12-25 · ledger · B10.225.51 — ʿUthmān's brother «لأمه» (through their mother), where I4.94.03 has «من الرضاعة» (by suckling); reading taken: brother by suckling, with the other reported as another statement
+- 2026-12-25 · ledger · B10.650.51 — death under the year 37, beside 36, 57 and 59 in I4.95–96; reading taken: all kept as differing statements, no year tag
+- 2026-12-25 · verify · I4.94.04 — «أمة أشعرية» is printed where «أمه» (his mother) is expected; reading taken: his mother was an Ashʿarī woman
+- 2026-12-25 · verify · B10.649.52, B10.226.52 — al-Andalus is credited to ʿAbdullāh in his obituary, but 10:226 has ʿUthmān send two other commanders there; reading taken: both stated, the first as "counted among his deeds"
+- 2026-12-25 · fix · B 10:225, B10.225.51 — the print does not mark where al-Wāqidī's and Abū Maʿshar's words end, before or after «وكان أخا عثمان لأمه»; reading taken: the kinship through the mother is stated with no speaker named
