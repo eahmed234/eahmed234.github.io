@@ -17,7 +17,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (7:269–329); Ṣaḥīḥ al-B
 
 *The clothing, sandals and ring of the Messenger of Allāh ﷺ*
 
-The reports on the dress of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ show a man in a short shirt with sleeves to the wrist or the fingers, a lower wrap (*izār*) reaching about mid-shin and an upper mantle, with a turban or a cap.[^s7.294][^s7.303][^s7.304][^musl1358][^s7.284] The garment he most liked to wear was the striped Yemeni cloth called *ḥibarah*.[^s7.301] He entered [[Makkah al-Mukarramah|Makkah]] on the day of [[Fatḥ Makkah|its conquest]] in a black turban.[^musl1358] He wore a silver ring engraved "Muḥammad is the Messenger of Allāh".[^s7.324]
+The reports on the dress of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ show a man in a short shirt with sleeves to the wrist or the fingers, a lower wrap (*izār*) reaching about mid-shin and an upper mantle, with a turban or a cap.[^s7.294][^s7.303][^s7.304][^musl1358][^s7.284] The garment he most liked to wear was the *ḥibarah*, explained as a striped Yemeni cloth or as a green garment.[^s7.301] He entered [[Makkah al-Mukarramah|Makkah]] on the day of [[Fatḥ Makkah|its conquest]] in a black turban.[^musl1358] He wore a silver ring engraved "Muḥammad is the Messenger of Allāh".[^s7.324]
 
 ## Manner of dressing
 
@@ -37,7 +37,7 @@ His shirt was sometimes left unfastened. Qurrah b. Iyās ﵁, pledging allegianc
 
 His mantle (*ridāʾ*) is given as four cubits long and two cubits and a span wide, and as square.[^s7.307] Al-Wāqidī gave it as six cubits by three, and the *izār* as four cubits and two spans by a cubit and a span, both worn on Fridays and the two ʿĪds; Ibn Ḥajar preferred these figures to those of Ibn Buraydah, who gave the mantle the measure stated here for the *izār*.[^s7.307] Anas saw on him a Najrānī mantle with a thick border.[^s7.304] When Jarīr b. ʿAbdullāh ﵁ came in and no one made room, he threw Jarīr his mantle, and Jarīr kissed it.[^s7.304]
 
-He wore a *shamlah*, a cloak draped over the body, and once led the prayer in one too small to drape, knotted at the nape of his neck, with nothing else on.[^s7.306][^s7.307] A woman brought him a *burdah* she had woven herself; he took it, being in need of it, and came out wearing it as his *izār*, whereupon a man asked him for it.[^s7.305] He once wore a black *burdah*, and ʿĀʾishah remarked how fine it looked against his whiteness; when he sweated and smelt the wool in it he threw it off, for he loved a pleasant scent.[^s7.305][^s7.309] He prayed once in a *khamīṣah*, a bordered garment, given by Abū Jahm b. Ḥudhayfah, and then sent it back because its patterns had distracted him, asking for Abū Jahm's plain cloak instead.[^s7.306][^s7.305] In the same way he exchanged a woollen *namirah* with a red thread in it for a Companion's, although his own was the better.[^s7.310]
+He wore a *shamlah*, a cloak draped over the body, and once led the prayer in one too small to drape, knotted at the nape of his neck, with nothing else on.[^s7.306][^s7.307] A woman brought him a *burdah* she had woven herself; he took it, being in need of it, and came out wearing it as his *izār*, whereupon a man asked him for it.[^s7.305] He once wore a black *burdah*, and ʿĀʾishah remarked how fine it looked against his whiteness; when he sweated and smelt the wool in it he threw it off, for he loved a pleasant scent.[^s7.305][^s7.309] He prayed once in a *khamīṣah*, a bordered garment, given by Abū Jahm b. Ḥudhayfah, and then sent it back because its patterns had distracted him, asking for Abū Jahm's *anbijāniyyah* instead.[^s7.306][^s7.305] In the same way he exchanged a woollen *namirah* with a red thread in it for a Companion's, although his own was the better.[^s7.310][^s7.311]
 
 ʿĀʾishah showed a thick Yemeni *izār* and a patched or felted cloak and swore that he died in them.[^s7.304][^s7.310]
 
@@ -47,7 +47,7 @@ On journeys he wore a Syrian or Byzantine jubbah with narrow sleeves. [[al-Mugh�
 
 Several fine coats were given to him. When Ukaydir of Dūmah sent a silk jubbah woven with gold and people marvelled at it, he said that the kerchiefs of [[Saʿd b. Muʿādh]] ﵁ in Paradise were finer.[^s7.298] In one report he took off a jubbah of fine silk and said that whoever wears silk in this world will not wear it in the hereafter.[^s7.299] He wore a silk coat (*qabāʾ*) slit at the back and prayed in it, then pulled it off violently and said: "This is not fitting for the God-fearing."[^s7.302] In another report he soon took off a brocade coat that had been given to him, saying that [[Jibrīl]] ﵇ had forbidden it to him, and sent it to ʿUmar to sell, not to wear.[^s7.302] He had worn it before silk was forbidden and took it off when it was forbidden.[^s7.302] He also shared out coats, keeping one back for Makhramah, the father of al-Miswar.[^s7.302]
 
-A *ḥullah* is a suit of two garments, an *izār* and a mantle, or a single garment with a lining.[^s7.301] Al-Barāʾ ﵁ saw him in a red one and said he had never seen anything finer than him.[^s7.300] Ibn al-Qayyim held that such a suit was not pure red but two Yemeni cloths woven with red and black stripes.[^s7.301] He is said to have bought a suit for twenty-seven she-camels, or in another report twenty-nine.[^s7.300] When [[Ḥakīm b. Ḥizām]] ﵁ offered him the suit of Dhū Yazan during the truce with [[Quraysh]], he refused the gift of a polytheist, and later had it bought for him and wore it.[^s7.300]
+A *ḥullah* is a suit of two garments, an *izār* and a mantle, or a single garment with a lining.[^s7.301] Al-Barāʾ ﵁ saw him in a red one and said he had never seen anything finer than him.[^s7.300] Ibn al-Qayyim held that such a suit was not pure red but two Yemeni cloths woven with red and black stripes.[^s7.301] He is said to have bought a suit for twenty-seven she-camels (in one wording, twenty-seven *ūqiyyah*), or in another report twenty-nine she-camels.[^s7.300] When [[Ḥakīm b. Ḥizām]] ﵁ offered him the suit of Dhū Yazan during the truce with [[Quraysh]], he refused the gift of a polytheist, and later had it bought for him and wore it.[^s7.300]
 
 He died while a woollen garment ordered by him was still on the loom: he had given a bedouin who asked for it the striped suit of black wool with two white tassels that he had been admiring.[^s7.310]
 
@@ -65,7 +65,7 @@ A report graded sound by [[al-Bukhārī]] tells of a dream in which Allāh place
 
 The turban was neither so large as to burden him nor so small as to leave the head unprotected.[^s7.276] Al-Suyūṭī said that no ḥadīth establishes its length, and estimated about ten cubits or a little more; Ibn al-Ḥājj put it at about seven.[^s7.276]
 
-He put a turban on [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ before sending him out on an expedition, let about four fingers hang and told him that this was more Arab and more handsome.[^s7.275] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that the Prophet ﷺ put a turban on him on the day of Ghadīr Khumm and let it hang behind.[^s7.275] In the illness of which he died he had a yellow band tied round his head.[^s7.272]
+He put a turban on [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ before sending him out on an expedition, let about four fingers, or nearly a span, hang and told him that this was more Arab and more handsome.[^s7.275] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that the Prophet ﷺ put a turban on him on the day of Ghadīr Khumm and let it hang behind.[^s7.275] In the illness of which he died he had a yellow band tied round his head.[^s7.272]
 
 ## Cap
 
@@ -95,11 +95,11 @@ His sandals had two thongs.[^s7.317] Anas showed two hairless sandals with two t
 
 He took a ring when he wished to write to foreign rulers and was told that they would not accept a letter without a seal.[^s7.323] He first had a gold ring, which he wore for three days with the bezel turned towards his palm. When people made gold rings for themselves, he took it off on the pulpit and swore never to wear it again.[^s7.324] He then took a silver ring engraved "Muḥammad is the Messenger of Allāh",[^s7.324] and forbade anyone to copy the engraving.[^s7.328] Its bezel was an Abyssinian stone in one report and of the same silver in another.[^s7.328] The reports that he turned it towards the palm are the sounder and more numerous, though turning it towards the back of the hand is also reported.[^s7.328] He put it off when entering the privy.[^s7.329]
 
-A report with a weak narrator has him say that he was commanded to take the ring and sandals.[^s7.323] The ring passed to Abū Bakr, to ʿUmar and to ʿUthmān. In this account, after two years of ʿUthmān's rule it fell into a well from a man of the [[al-Anṣār|Anṣār]] entrusted with sealing and was not found, and ʿUthmān had a copy made.[^s7.324]
+A report with a weak narrator has him say that he was commanded to take the ring and sandals.[^s7.323] The ring passed to Abū Bakr, to ʿUmar and to ʿUthmān, and fell from ʿUthmān into the well of Arīs.[^bukh5866][^musl2091] Anas said that ʿUthmān, sitting at that well, took the ring out and was toying with it when it fell, and that three days of draining the well did not recover it.[^bukh5879] In another report it fell into the well from Muʿayqīb.[^musl2091] In a further account, after two years of ʿUthmān's rule it fell into a well from a man of the [[al-Anṣār|Anṣār]] entrusted with sealing and was not found, and ʿUthmān had a copy made.[^s7.324]
 
 ## Points of disagreement about the ring
 
-Nine Companions are named as reporting that he wore the ring on his right hand, while Anas, Ibn ʿUmar and Abū Saʿīd are also cited for the left.[^s7.325][^s7.326] Al-Baghawī concluded that he moved it from the right to the left, relying on a report that Ibn Ḥajar considered weak. Al-Bayhaqī suggested that the gold ring was worn on the right and the silver one on the left. Abū Zurʿah said that the matter was not established but that the reports of the right hand were more.[^s7.326] The sounder view among the Shāfiʿīs is the right hand, and al-Nawawī and others transmitted agreement that either is permitted.[^s7.326][^s7.327]
+Nine Companions are named as reporting that he wore the ring on his right hand, while Anas, Ibn ʿUmar and Abū Saʿīd are also cited for the left.[^s7.325][^s7.326] Al-Baghawī concluded that he moved it from the right to the left, relying on a report that Ibn Ḥajar considered weak. Al-Bayhaqī suggested that the gold ring was worn on the right and the silver one on the left. Asked about the differing reports, Abū Zurʿah said: "This is not established, but the right hand is more."[^s7.326] The sounder view among the Shāfiʿīs is the right hand, and al-Nawawī and others transmitted agreement that either is permitted.[^s7.326][^s7.327]
 
 A report from Anas says that the ring he threw away after one day, followed by the people, was of silver. One narrator, Ibn Lahīʿah, said "gold" without support, and Abū al-Ḥasan b. al-Ḍaḥḥāk held the version of the majority to be correct.[^s7.329] Scholars have also differed on wearing rings at all: many permitted it and some disliked it.[^s7.323]
 
@@ -110,9 +110,12 @@ A report from Anas says that the ring he threw away after one day, followed by t
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
 
 [^bukh4419]: *Ṣaḥīḥ al-Bukhārī*, no. 4419.
+[^bukh5866]: *Ṣaḥīḥ al-Bukhārī*, no. 5866.
+[^bukh5879]: *Ṣaḥīḥ al-Bukhārī*, no. 5879.
 [^musl1358]: *Ṣaḥīḥ Muslim*, no. 1358.
 [^musl1359]: *Ṣaḥīḥ Muslim*, no. 1359.
 [^musl1359b]: *Ṣaḥīḥ Muslim*, no. 1359, editor's note (taḥqīq).
+[^musl2091]: *Ṣaḥīḥ Muslim*, no. 2091.
 [^s7.269]: *Subul al-Hudā*, 7:269.
 [^s7.270]: *Subul al-Hudā*, 7:270.
 [^s7.271]: *Subul al-Hudā*, 7:271.

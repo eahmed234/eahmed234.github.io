@@ -3587,3 +3587,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S7.306.02 — the report of the khamīṣah drawn over his face in the final illness is garbled in print; reading taken: left out
 - 2026-12-24 · rewrite · alias "The Prophet's Ring" — names one part of the note's subject rather than the note; reading taken: kept as a search alias
 - 2026-12-24 · verify · S7.301.04 — al-Nawawī is printed as saying «جميع العلماء» permitted safflower dye, beside «وقال جماعة» that it is mildly disliked (perhaps «جمهور»); reading taken: "all", as printed, with the group beside it
+- 2026-12-24 · fix · S7.326.11 — «لا يثبت هذا، ولكن يمينه أكثر»: «هذا» may be the report that he moved the ring from right to left, or the matter asked about; reading taken: Abū Zurʿah's words quoted as they stand, "this is not established", without saying what "this" is

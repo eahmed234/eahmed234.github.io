@@ -1,6 +1,6 @@
 # Libās al-Nabī — the Ṣaḥīḥayn: K 4419, M 1358, M 1359
 
-- pages read: K 4419; M 1358, 1359 (with the editor's note on 1359). K 3 and K 5 were also printed; neither is about his clothing.
+- pages read: K 4419, 5866, 5879; M 1358, 1359 (with the editor's note on 1359), 2091. K 3 and K 5 were also printed; neither is about his clothing.
 - taḥqīq: the editor's note on the wording «طرفيها» at M 1359 is recorded (M1359.03).
 - feeds: Libās al-Nabī
 - skipped: the isnāds; the heading of the next chapter printed after M 1359.
@@ -35,3 +35,21 @@ Jābir b. ʿAbdillāh, in another chain: the Prophet ﷺ entered on the day of t
 ### M1359.03 · taḥqīq · khilāf
 > هكذا هو في جميع نسخ بلادنا وغيرها: طرفيها بالتثنية. وكذا هو في الجمع بين الصحيحين للحميدي. وذكر القاضي عياض أن الصواب المعروف طرفها بالإفراد. وإن بعضهم رواه طرفيها بالتثنية
 The editor's note: "its two ends" (dual) is how it stands in all the copies of our lands and others, and so in al-Ḥumaydī's *al-Jamʿ bayn al-Ṣaḥīḥayn*; al-Qāḍī ʿIyāḍ mentioned that the correct, known wording is "its end" (singular), and that some narrated it "its two ends" (dual).
+
+## The loss of the ring (added after the blind audit: K 5866, 5879; M 2091)
+
+### K5866.01 · matn · plain
+> فلبس الخاتم بعد النبي صلى الله عليه وآله وسلم أبو بكر، ثم عمر، ثم عثمان، حتى وقع من عثمان في بئر أريس
+Ibn ʿUmar: the ring was worn after the Prophet ﷺ by Abū Bakr, then ʿUmar, then ʿUthmān, until it fell from ʿUthmān into the well of Arīs.
+
+### K5879.01 · matn · plain
+> فلما كان عثمان جلس على بئر أريس، قال: فأخرج الخاتم فجعل يعبث به فسقط، قال: فاختلفنا ثلاثة أيام مع عثمان، فننزح البئر فلم نجده
+Anas: in ʿUthmān's time, he sat at the well of Arīs, took out the ring and began toying with it, and it fell; we went to and fro for three days with ʿUthmān, draining the well, and did not find it.
+
+### M2091.01 · matn · plain
+> ثم كان في يد عثمان. حتى وقع منه في بئر أريس
+Ibn ʿUmar: then it was on ʿUthmān's hand, until it fell from him into the well of Arīs.
+
+### M2091.02 · matn · plain
+> وهو الذي سقط، من معيقيب، في بئر أريس
+Ibn ʿUmar, in another wording: it is the one that fell, from Muʿayqīb, into the well of Arīs.
