@@ -4102,3 +4102,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S11.16.14 — who made the ʿaqīqah and engaged the wet-nurses (Salmā or Khadījah) is not clear; reading taken: stated in the passive, no one named
 - 2026-12-25 · rewrite · S11.16.23 — the print of al-Zubayr b. Bakkār's words («وفيما رواه عن الطبراني عنه برجال ثقات») is garbled; reading taken: his view stated, nothing said of the chain
 - 2026-12-25 · verify · S11.16.01 — «هاجرن معه» (the daughters emigrated with him) against S3.276.01 (Fāṭimah and Umm Kulthūm brought after him); reading taken: they "emigrated", without "with him"
+## Shuhadāʾ Uḥud
+- 2026-12-25 · ledger · M1887.02 — the print does not say whom Ibn Masʿūd and others asked about Āl ʿImrān 169, or who answered; reading taken: "he said", no speaker named
