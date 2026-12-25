@@ -84,7 +84,7 @@ Had they gone on into Makkah there might have been bloodshed. But Allāh knew th
 
 The people soon used up the water, and complained to the Prophet ﷺ of thirst. He pulled an arrow from his quiver and told them to put it in the hollow, and it went on welling up for them until they had drunk their fill and left it.[^bukh2731] [[al-Barāʾ b. ʿĀzib|Al-Barāʾ]] ﵁ tells how fourteen hundred of them drained the well of al-Ḥudaybiyah to the last drop. The Prophet ﷺ sat on its edge, made his ablution from a vessel, rinsed his mouth, prayed, and poured the water in, and after a little it gave them and their mounts as much as they wished.[^bukh4150] In one report he did both things.[^s5.73]
 
-On another occasion the people had no water but what was in a small leather vessel in front of the Prophet ﷺ. He put his hand in it, and water gushed from between his fingers like springs. "Had we been a hundred thousand," said [[Jābir b. ʿAbdillāh|Jābir]] ﵁, "it would have been enough for us. We were fifteen hundred."[^bukh4152][^s5.73]
+On the day of al-Ḥudaybiyah the people were thirsty and had no water but what was in a small leather vessel in front of the Prophet ﷺ. He put his hand in it, and water gushed from between his fingers like springs. "Had we been a hundred thousand," said [[Jābir b. ʿAbdillāh|Jābir]] ﵁, "it would have been enough for us. We were fifteen hundred."[^bukh4152][^s5.73]
 
 One night it rained. After the dawn prayer the Prophet ﷺ told them what their Lord had said. Whoever says, "We were given rain by the mercy of Allāh, by the provision of Allāh and by the bounty of Allāh," believes in Him and disbelieves in the star; whoever says, "by such-and-such a star," believes in the star and disbelieves in Him.[^bukh4147] There too he saw lice falling on the face of Kaʿb b. ʿUjrah ﵁ and told him to shave his head, though he was in *iḥrām*. Allāh sent down the verse of the ransom (al-Baqarah 2:196): three days' fasting, food for six poor people, or the sacrifice of a sheep.[^bukh4159][^bukh4191][^s5.35]
 
@@ -202,7 +202,7 @@ Then believing women came to him, and Allāh sent down: "You who believe, when b
 
 ## Abū Baṣīr and the men on the coast
 
-When the Prophet ﷺ was back in Madīnah, [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁ came to him as a Muslim, and Quraysh sent two men to claim him under the agreement.[^bukh2731] He was of Thaqīf, an ally of [[Banū Zuhrah]]. The Prophet ﷺ handed him over. Treachery was not right for them in their religion, he told him, and Allāh would make for him relief and a way out.[^bukh2731][^s5.61]
+When the Prophet ﷺ was back in Madīnah, [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁ came to him as a Muslim, and Quraysh sent two men to claim him under the agreement.[^bukh2731] He is called a man of Quraysh,[^bukh2731] and also a man of Thaqīf, an ally of [[Banū Zuhrah]].[^s5.61] The Prophet ﷺ handed him over. Treachery was not right for them in their religion, he told him, and Allāh would make for him relief and a way out.[^bukh2731][^s5.61]
 
 At Dhū al-Ḥulayfah, where they stopped to eat, Abū Baṣīr praised the sword of one of the men, asked to look at it, and struck him dead with it. The other ran all the way back to the mosque. Then Abū Baṣīr came in and said, "Prophet of Allāh, Allāh has fulfilled your obligation. You sent me back to them, and then Allāh saved me from them." The Prophet ﷺ said:[^bukh2731]
 
