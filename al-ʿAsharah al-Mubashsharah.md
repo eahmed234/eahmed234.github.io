@@ -37,7 +37,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (11:237–250)"
 
 Saʿīd also related the testimony in the great mosque of al-Kūfah. He named eight and then "the follower of the believers"; when a man adjured him to say who that was, he answered that it was himself, "and the Messenger of Allāh ﷺ".[^s11.240]
 
-In another report from Saʿīd, Abū Bakr told the Prophet ﷺ that he wished he could see a man of the people of Paradise. The Prophet ﷺ answered that he was one, and when Abū Bakr said that he already knew this, named himself, Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, al-Zubayr, ʿAbd al-Raḥmān and Saʿd as of its people, adding that he could name the tenth if he wished.[^s11.240]
+In another report from Saʿīd, Abū Bakr told the Prophet ﷺ that he wished he could see a man of the people of Paradise. The Prophet ﷺ answered that he was one, and when Abū Bakr said that he already knew this, named himself, Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, al-Zubayr, ʿAbd al-Raḥmān and Saʿd as of its people.[^s11.240] The report goes on: "If I wished to name the tenth, I would name him"; pressed to do so, the speaker answered: "Me."[^s11.240]
 
 ## Lineages
 
@@ -47,11 +47,11 @@ Each of the ten shares an ancestor with the Prophet ﷺ.
 | --- | --- | --- |
 | Abū Bakr | [[Murrah b. Kaʿb]][^s11.238] | Umm al-Khayr Salmā bt. Ṣakhr[^i4.145] |
 | ʿUmar | [[Kaʿb b. Luʾayy]][^s11.238] | Ḥantamah bt. Hāshim b. al-Mughīrah; also reported as bt. Hishām, Abū Jahl's sister[^i4.484] |
-| ʿUthmān | ʿAbd Shams b. ʿAbd Manāf[^s11.238] | Arwā bt. Kurayz[^i4.377] |
+| ʿUthmān | ʿAbd Manāf[^s11.238] | Arwā bt. Kurayz[^i4.377] |
 | ʿAlī | [[ʿAbd al-Muṭṭalib]] b. Hāshim[^s11.238] | Fāṭimah bt. Asad b. Hāshim[^s11.238] |
 | Ṭalḥah | Murrah b. Kaʿb[^s11.238] | al-Ṣaʿbah bt. al-Ḥaḍramī[^i3.430] |
 | al-Zubayr | [[Quṣayy b. Kilāb]][^s11.239] | [[Ṣafiyyah bint ʿAbd al-Muṭṭalib\|Ṣafiyyah bt. ʿAbd al-Muṭṭalib]], the Prophet's ﷺ paternal aunt[^s11.239] |
-| Saʿd | [[ʿAbd Manāf b. Quṣayy]][^s11.239] | Ḥamnah bt. Sufyān b. Umayyah[^i3.62] |
+| Saʿd | ʿAbd Manāf[^s11.239] | Ḥamnah bt. Sufyān b. Umayyah[^i3.62] |
 | Saʿīd | Kaʿb b. Luʾayy[^s11.239] | Fāṭimah bt. Baʿjah al-Khuzāʿiyyah[^s11.239] |
 | ʿAbd al-Raḥmān | [[Kilāb b. Murrah]][^s11.239] | named as Ṣafiyyah, al-Ṣafāʾ or al-Shifāʾ[^i4.290] |
 | Abū ʿUbaydah | [[Fihr b. Mālik]][^s11.239] | Umaymah bt. Ghanm[^i3.475] |
@@ -66,7 +66,7 @@ Each of the ten shares an ancestor with the Prophet ﷺ.
 
 When the Prophet ﷺ went up [[Jabal Uḥud|Uḥud]] with Abū Bakr, ʿUmar and ʿUthmān and the mountain shook, he said: "Stand firm, Uḥud, for on you are only a prophet, a *ṣiddīq* and two martyrs."[^bukh3675] On [[Ḥirāʾ]], when the rock moved, he was with Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah and al-Zubayr, and said: "Be still; there is on you only a prophet, a *ṣiddīq* or a martyr." Another report adds Saʿd among those on the mountain.[^musl2417]
 
-In a report from [[Anas b. Mālik|Anas]] that al-Tirmidhī graded *ḥasan ṣaḥīḥ*, the Prophet ﷺ named Abū Bakr the most compassionate of his community, ʿUmar the sternest in Allāh's religion, ʿUthmān the truest in modesty, ʿAlī the best judge and [[Zayd b. Thābit]] the most learned in inheritance shares.[^s11.241] Of the four caliphs it is reported that love of them is joined only in a believer's heart.[^s11.242] Abū Bakr and ʿUmar are called "the masters of the middle-aged men of Paradise, first and last, except the prophets and messengers",[^s11.244] and in a narration that al-Tirmidhī graded *ḥasan* the Prophet ﷺ said: "Follow the two after me, Abū Bakr and ʿUmar."[^s11.245] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] said that in the Prophet's ﷺ time they used to say "Abū Bakr, ʿUmar and ʿUthmān", meaning in the caliphate; the report is in the *Ṣaḥīḥ* without the words "in the caliphate".[^s11.248] ʿAlī related that the Prophet ﷺ, asked whom to make commander after him, described Abū Bakr as trustworthy, ʿUmar as strong and trustworthy, and ʿAlī as guiding and rightly guided, though he added of ʿAlī that he did not see them doing so.[^s11.250]
+In a report related from [[Anas b. Mālik|Anas]] and other Companions, which al-Tirmidhī graded *ḥasan ṣaḥīḥ* in Anas's narration, the Prophet ﷺ named Abū Bakr the most compassionate of his community, ʿUmar the sternest in Allāh's religion, ʿUthmān the truest in modesty and [[Zayd b. Thābit]] the most learned in inheritance shares; one of its wordings has ʿAlī as the best judge.[^s11.241] Of the four caliphs it is reported that love of them is joined only in a believer's heart.[^s11.242] Abū Bakr and ʿUmar are called "the masters of the middle-aged men of Paradise, first and last, except the prophets and messengers",[^s11.244] and in a narration that al-Tirmidhī graded *ḥasan* the Prophet ﷺ said: "Follow the two after me, Abū Bakr and ʿUmar."[^s11.245] [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] said that in the Prophet's ﷺ time they used to say "Abū Bakr, ʿUmar and ʿUthmān", meaning in the caliphate; the report is in the *Ṣaḥīḥ* without the words "in the caliphate".[^s11.248] ʿAlī related that the Prophet ﷺ, asked whom to make commander after him, described Abū Bakr as trustworthy, ʿUmar as strong and trustworthy, and ʿAlī as guiding and rightly guided, though he added of ʿAlī that he did not see them doing so.[^s11.250]
 
 ## Differences over the ten
 

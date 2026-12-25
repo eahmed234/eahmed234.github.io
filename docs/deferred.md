@@ -4101,3 +4101,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S11.239.04, I3.62.03 — *Subul* prints Saʿd's mother «حمزة», *al-Iṣābah* «حمنة»; reading taken: Ḥamnah
 - 2026-12-25 · verify · S11.238.07 — the page has Abū Bakr's line meet the Prophet's ﷺ both at Kaʿb b. Luʾayy and at Murrah; reading taken: Murrah
 - 2026-12-25 · verify · S11.238.12, I3.430.08 — *Subul* calls Ṭalḥah's mother al-Ṣaʿbah «بنت أخت العلاء», *al-Iṣābah* the sister of al-ʿAlāʾ b. al-Ḥaḍramī; reading taken: al-Ṣaʿbah bt. al-Ḥaḍramī
+- 2026-12-25 · fix · S11.240.06 (11:240) — «ولو شئت أن أسمي العاشر… قال: أنا» is printed inside the Prophet's ﷺ words, but he is already counted and the answer is «أنا»; reading taken: the report "goes on", no speaker named
+- 2026-12-25 · fix · S11.238.09 (11:238) — «في عبد شمس بن عبد مناف بن عبد مناف» is garbled and ʿAbd Shams is not in the Prophet's ﷺ line (11:237); reading taken: ʿUthmān's line meets at ʿAbd Manāf
+- 2026-12-25 · fix · S11.239.03 (11:239) — Saʿd's line is said to meet the Prophet's ﷺ at ʿAbd Manāf, but the only ʿAbd Manāf printed in it is b. Zuhrah, outside the Prophet's ﷺ line; reading taken: "ʿAbd Manāf" as printed, not identified or linked
