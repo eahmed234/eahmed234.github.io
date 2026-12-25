@@ -4204,3 +4204,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S11.419.11 — «عمرو بن عمرو الجذامي» where 11:421 has Farwah b. ʿAmr; reading taken: as printed
 - 2026-12-25 · ledger · S11.420.03 — «صاحب بلغة», evidently «بغلة»; reading taken: the mule
 - 2026-12-25 · ledger · S11.420.07 — which donkey was grey and died at the Farewell Pilgrimage; reading taken: left open
+- 2026-12-25 · rewrite · S7.408.06 / S11.421.10 — al-Qaṣwāʾ's herd and price (Banū al-Ḥarīsh, four hundred; Banū Qushayr, eight hundred for two); reading taken: both, as a difference
+- 2026-12-25 · rewrite · M1365.03 — who «ندرت» refers to beside the Prophet ﷺ; reading taken: Ṣafiyyah, the woman the report is about
