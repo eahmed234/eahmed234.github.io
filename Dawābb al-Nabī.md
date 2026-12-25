@@ -63,7 +63,7 @@ At [[Ghazwat Tabūk|Tabūk]] the envoy of Ibn al-ʿAlmāʾ, lord of Aylah, broug
 
 **Fiḍḍah** was given by Farwah b. ʿAmr al-Judhāmī, and the Prophet ﷺ gave her to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^s7.403] Further mules are said to have come from Kisrā, from the lord of [[Dūmat al-Jandal]] and from the Negus,[^s11.420] and one was called Ḥimārah Shāmiyyah; another report says that Yūḥannā b. Ruʾbah gave a white mule.[^s7.405] The lord of Dūmat al-Jandal sent his mule with a robe of fine silk; when the Companions marvelled at the robe, the Prophet ﷺ said that the kerchiefs of [[Saʿd b. Muʿādh]] in Paradise were finer.[^s7.405]
 
-ʿUqbah b. ʿĀmir ﵁ had charge of his mule and led it on journeys. He related that one night, as he was leading the Prophet ﷺ on his mount, the Prophet ﷺ dismounted and told him to ride it. ʿUqbah demurred several times, until he feared that he would be disobeying him, and rode.[^s11.420] It was while riding a mule on a journey that he taught [[Abū Mūsā al-Ashʿarī]] the phrase from the treasures of Paradise, "There is no might and no power except through Allāh."[^s7.404]
+ʿUqbah b. ʿĀmir ﵁ had charge of his mule and led it on journeys. He related that one night, as he was leading the Prophet ﷺ on his riding camel, the Prophet ﷺ dismounted and told him to ride it. ʿUqbah demurred several times, until he feared that he would be disobeying him, and rode.[^s11.420] It was while riding a mule on a journey that he taught [[Abū Mūsā al-Ashʿarī]] the phrase from the treasures of Paradise, "There is no might and no power except through Allāh."[^s7.404]
 
 ## His donkeys
 
@@ -87,7 +87,7 @@ At al-Ghābah he had twenty milch camels by which his household lived, two skins
 
 ## Sheep and goats
 
-He praised sheep as a blessing[^s7.411] and told [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]] ﵂ to keep them, "for they come and go with good." When owners of camels and of sheep boasted before him, he said that boastfulness and conceit are found among the people of camels, and calm and dignity among the people of sheep. He also said that Mūsā was sent while herding sheep for his family, and that he himself was sent while herding sheep for his family at Jiyād.[^s7.411]
+He praised sheep as a blessing[^s7.385] and told [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]] ﵂ to keep them, "for they come and go with good." When owners of camels and of sheep boasted before him, he said that boastfulness and conceit are found among the people of camels, and calm and dignity among the people of sheep. He also said that Mūsā was sent while herding sheep for his family, and that he himself was sent while herding sheep for his family at Jiyād.[^s7.411]
 
 He had a hundred sheep and did not wish the number to rise: whenever a lamb was born, a sheep was slaughtered in its place.[^s7.412] His milch animals among them are numbered at ten, with names such as ʿAjwah, Zamzam, Suqyā, Barakah, Warsah, Iṭlāl, Iṭrāf, Qamrah and Ghawthah.[^s7.412] [[Umm Ayman]] ﵂ herded his milch goats. His milch animals grazed at Uḥud and returned each evening to whichever house he was staying in. When a ewe called Qamar died and he was told that her hide was carrion, he said, "Tanning it purifies it."[^s7.413]
 
@@ -109,7 +109,7 @@ Other reports describe an immense rooster. In one from ʿĀʾishah ﵂, with a g
 
 **Givers of horses.** Al-Laḥīf is said to have been given by Rabīʿah b. Abī al-Barāʾ, whom the Prophet ﷺ repaid with camels,[^s7.398] or by Farwah b. ʿAmr.[^s11.418] Al-Ẓarib is also said to have come from Ibn Abī Barāʾ.[^s7.398]
 
-**Duldul.** The well-known view is that al-Muqawqis gave her; al-Zuhrī named Farwah b. ʿAmr.[^s7.403] Al-Zuhrī also said that the Prophet ﷺ was on her in the fighting at [[Ḥunayn]].[^s11.421] It has been said that the scholars of ḥadīth agree that the mule was male, and that a man killed it with an arrow; Ibn al-Ṣalāḥ, asked about this, answered that it was female.[^s11.419]
+**Duldul.** The well-known view is that al-Muqawqis gave her; al-Zuhrī named Farwah b. ʿAmr.[^s7.403] Al-Zuhrī also said that the Prophet ﷺ was on her in the fighting at [[Ḥunayn]].[^s11.421] Ibn al-Ṣalāḥ, asked whether the mule was female or male, answered that it was female. It has also been said that the scholars of ḥadīth agree that it was male, and that a man killed it with an arrow.[^s11.419]
 
 **The mule at Ḥunayn.** [[Ibn Saʿd]] and others say that it was Duldul. This is doubtful, as Duldul came from al-Muqawqis; al-Quṭb suggests that he may have ridden both mules that day, and otherwise the report of the *Ṣaḥīḥ* is sounder. Some reports in Muslim have "Farwah b. Nuʿāmah", but Nufāthah is correct.[^s5.349]
 
@@ -166,7 +166,7 @@ Other reports describe an immense rooster. In one from ʿĀʾishah ﵂, with a g
 [^s7.408]: *Subul al-Hudā*, 7:408, from Ibn Saʿd.
 [^s7.409]: *Subul al-Hudā*, 7:409, from Ibn Saʿd, Ibn Isḥāq and others.
 [^s7.410]: *Subul al-Hudā*, 7:410.
-[^s7.411]: *Subul al-Hudā*, 7:411, from Abū Yaʿlā, Aḥmad, al-Bazzār and others.
+[^s7.411]: *Subul al-Hudā*, 7:411, from Aḥmad, al-Bazzār and others.
 [^s7.412]: *Subul al-Hudā*, 7:412, from Aḥmad, Abū Dāwūd, Ibn Saʿd and others.
 [^s7.413]: *Subul al-Hudā*, 7:413, from Ibn Saʿd.
 [^s7.414]: *Subul al-Hudā*, 7:414, from Aḥmad, Abū Dāwūd, al-Bukhārī, Muslim and others.
