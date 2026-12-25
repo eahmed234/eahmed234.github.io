@@ -15,9 +15,10 @@ lineage: "Diḥyah b. Khalīfah b. Farwah b. Faḍālah b. Zayd b. Imriʾ al-Qay
 role: "The Prophet's ﷺ envoy to Caesar"
 battles:
   - "[[Ghazwat al-Khandaq]]"
+  - "[[Ghazwat Khaybar]]"
   - "[[Ghazwat al-Yarmūk]]"
 death: "In the caliphate of Muʿāwiyah"
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:321–323, no. 2395); [[Subul al-Hudā war-Rashād]] (6:88–89; 11:352–356); Ṣaḥīḥ al-Bukhārī, nos. 371, 2940, 3634, 4553; Ṣaḥīḥ Muslim, nos. 167, 1365, 1773"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:321–323, no. 2395; 8:121, 200); [[Subul al-Hudā war-Rashād]] (6:88–89; 11:352–356); Ṣaḥīḥ al-Bukhārī, nos. 371, 2940, 3634, 4553; Ṣaḥīḥ Muslim, nos. 167, 1365, 1773"
 ---
 
 # Diḥyah b. Khalīfah al-Kalbī (دحية بن خليفة الكلبي)
@@ -28,15 +29,17 @@ Diḥyah b. Khalīfah al-Kalbī ﵁ was a well-known Companion of [[Banū Kalb|K
 
 ## Lineage and appearance
 
-He was Diḥyah b. Khalīfah b. Farwah b. Faḍālah b. Zayd b. Imriʾ al-Qays b. al-Khazj b. ʿĀmir b. Bakr b. ʿĀmir al-Akbar b. ʿAwf al-Kalbī.[^i2.321] He was among the most handsome of people.[^s11.352] According to one report, when he came to [[al-Madīnah al-Munawwarah|Madīnah]] every young woman went out to look at him;[^i2.322] another has this on his arrivals from al-Shām.[^s11.352]
+He was Diḥyah b. Khalīfah b. Farwah b. Faḍālah b. Zayd b. Imriʾ al-Qays b. al-Khazj b. ʿĀmir b. Bakr b. ʿĀmir al-Akbar b. ʿAwf al-Kalbī.[^i2.321] He was among the most handsome of people.[^s11.352] According to one report, when he came to [[al-Madīnah al-Munawwarah|Madīnah]] every young woman went out to look at him;[^i2.322] another has it that every woman did so when he came from al-Shām.[^s11.352]
+
+His sister Khirnaq bint Khalīfah was the mother of Khawlah bint al-Hudhayl al-Taghlibiyyah. It is related that the Prophet ﷺ married Khawlah and that she died on the way while being brought to him from al-Shām, and that he then married her maternal aunt Sharāf, Diḥyah's sister, who also died on the way to him.[^i8.121] It is also said that he married Sharāf and did not consummate the marriage.[^i8.200]
 
 ## Islam and campaigns
 
-He was not at [[Ghazwat Badr al-Kubrā|Badr]]. His first battle was [[Ghazwat al-Khandaq|al-Khandaq]], or, it is said, [[Ghazwat Uḥud|Uḥud]].[^i2.321] He is also described as an early Muslim who was present with the Prophet ﷺ at all the engagements after Badr.[^s11.352] A report that he accepted Islam only in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ is unacceptable (*munkar*); Ibn ʿAsākir rejected it because of a narrator in its chain.[^i2.322]
+He was not at [[Ghazwat Badr al-Kubrā|Badr]]. His first battle was [[Ghazwat al-Khandaq|al-Khandaq]], or, it is said, [[Ghazwat Uḥud|Uḥud]].[^i2.321] He accepted Islam early, and it is also held that he was present with the Prophet ﷺ at all the engagements after Badr.[^s11.352] A report that he accepted Islam only in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ is unacceptable (*munkar*); Ibn ʿAsākir rejected it because of a narrator in its chain.[^i2.322]
 
 According to Mujāhid, the Prophet ﷺ once sent him out as an expedition on his own.[^i2.323] He witnessed a document that the Prophet ﷺ had written for the clans of Kalb and their allies.[^s2.101]
 
-At [[Ghazwat Khaybar|Khaybar]], when the captives had been gathered, Diḥyah asked for a slave girl and was told to take one. He took [[Ṣafiyyah bint Ḥuyayy]] ﵂. A man then told the Prophet ﷺ that she, a chief lady of [[Banū Qurayẓah|Qurayẓah]] and [[Banū al-Naḍīr|al-Naḍīr]], was fit only for him. The Prophet ﷺ told Diḥyah to take another from among the captives, and he freed Ṣafiyyah and married her.[^bukh371] In another report he bought her from Diḥyah for seven captives.[^musl1365]
+At [[Ghazwat Khaybar|Khaybar]], when the captives had been gathered, Diḥyah asked for a slave girl and was told to take one. He took [[Ṣafiyyah bint Ḥuyayy]] ﵂. A man then told the Prophet ﷺ that she, a chief lady of [[Banū Qurayẓah|Qurayẓah]] and [[Banū al-Naḍīr|al-Naḍīr]], was fit only for him. The Prophet ﷺ told Diḥyah to take another from among the captives, and he freed Ṣafiyyah and married her.[^bukh371] In another report he bought her from Diḥyah for seven head.[^musl1365]
 
 ## Envoy to Caesar
 
@@ -46,7 +49,7 @@ In a report from Diḥyah himself, Heraclius sent for him secretly the next day 
 
 According to Khalīfah, the mission was in year five, during the truce; [[al-Wāqidī]] says that Diḥyah met Caesar at Ḥimṣ in year seven.[^s11.352] The meeting at Ḥimṣ is also put at the start of year seven or the end of year six.[^i2.322]
 
-On his way back from Caesar, who had given him a gift and clothed him, Diḥyah was set upon by al-Hunayd b. ʿAwṣ and his son, of a branch of Judhām, who took everything he had and left him only a worn-out garment. Men of Banū al-Ḍubayb who had accepted Islam fought the two and recovered his goods. Diḥyah came to the Prophet ﷺ and asked him for the blood of al-Hunayd and his son, and the Prophet ﷺ sent [[Zayd b. Ḥārithah]] ﵁ with five hundred men, and Diḥyah with him, on the [[Sariyyat Ḥismā|expedition to Ḥismā]].[^s6.88] The expedition is dated to Jumādā al-Ākhirah of year six,[^s6.88] but it is also held that it was without doubt after al-Ḥudaybiyah.[^s6.89]
+On his way back from Caesar, who had given him a gift and clothed him, Diḥyah was set upon by al-Hunayd b. ʿAwṣ (or b. ʿĀriḍ) and his son, of a branch of Judhām, who took everything he had and left him only a worn-out garment. Men of Banū al-Ḍubayb who had accepted Islam fought the two and recovered his goods. Diḥyah came to the Prophet ﷺ and asked him for the blood of al-Hunayd and his son, and the Prophet ﷺ sent [[Zayd b. Ḥārithah]] ﵁ with five hundred men, and Diḥyah with him, on the [[Sariyyat Ḥismā|expedition to Ḥismā]].[^s6.88] The expedition is dated to Jumādā al-Ākhirah of year six,[^s6.88] but it is also held that it was without doubt after al-Ḥudaybiyah.[^s6.89]
 
 ### A second mission
 
@@ -60,7 +63,7 @@ The Prophet ﷺ said that of those he had seen, the nearest in likeness to Jibr�
 
 ## Gifts and narrations
 
-Diḥyah gave the Prophet ﷺ two leather socks, which he wore until they were worn through,[^s7.317] and a *jubbah* from al-Shām.[^s7.297] When the Prophet ﷺ was given some Coptic cloths, he gave Diḥyah one of them.[^i2.322] Diḥyah once asked whether he should breed a donkey with a mare to get him a mule to ride, and the Prophet ﷺ answered that only those who do not know do that.[^i2.323]
+Diḥyah gave the Prophet ﷺ two leather socks, which he wore until they were worn through,[^s7.317] and a *jubbah* from al-Shām.[^s7.297] When the Prophet ﷺ was given some Coptic cloths, he gave Diḥyah one of them.[^i2.322] Diḥyah once offered to breed a donkey with a mare for the Prophet ﷺ, to get him a mule to ride, and the Prophet ﷺ answered that only those who do not know do that.[^i2.323]
 
 Ibn al-Barqī counted two ḥadīths from him, though about six can be gathered.[^i2.322]
 
@@ -86,6 +89,8 @@ He fought at [[Ghazwat al-Yarmūk|al-Yarmūk]], in command of a squadron.[^i2.32
 [^i2.321]: *al-Iṣābah*, no. 2395 (2:321).
 [^i2.322]: *al-Iṣābah*, no. 2395 (2:322), citing al-Nasāʾī, Ibn Qutaybah, al-Tirmidhī, Abū Dāwūd and others.
 [^i2.323]: *al-Iṣābah*, no. 2395 (2:323), from Aḥmad and Ibn Saʿd.
+[^i8.121]: *al-Iṣābah*, no. 11136 (8:121), from Abū ʿUmar and ʿAlī b. Mujāhid.
+[^i8.200]: *al-Iṣābah*, no. 11375 (8:200).
 [^s2.101]: *Subul al-Hudā*, 2:101, from Ibn Saʿd.
 [^s5.329]: *Subul al-Hudā*, 5:329, from al-Wāqidī.
 [^s6.88]: *Subul al-Hudā*, 6:88, from Ibn Isḥāq, al-Wāqidī and others.
