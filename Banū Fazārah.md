@@ -35,7 +35,7 @@ Janafā, a water between [[Khaybar]] and [[Fadak]], was one of their waters,[^s5
 
 ## Chiefs
 
-ʿUyaynah's kunyah was Abū Mālik.[^i4.639] He took up the leadership after his father Ḥiṣn.[^i4.640] The Prophet ﷺ called him "the obeyed fool", meaning obeyed among his people; the report is *mursal* with trustworthy narrators.[^i4.639] He accepted Islam before [[Fatḥ Makkah|the Conquest of Makkah]] and was present at it, at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i4.639] He was one of those whose hearts were being won over,[^i4.639] and the Prophet ﷺ gave him a hundred camels from the spoils of [[Ḥunayn]].[^musl1060] Others of the tribe named in the delegation of the year 9 were Khārijah b. Ḥiṣn and ʿUyaynah's nephew al-Ḥurr b. Qays b. Ḥiṣn.[^s6.394][^s6.395]
+ʿUyaynah's kunyah was Abū Mālik.[^i4.639] He took up the leadership after his father Ḥiṣn.[^i4.640] The Prophet ﷺ called him "the obeyed fool", meaning obeyed among his people; the report is *mursal* with trustworthy narrators, and al-Ṭabarānī also narrates it with a connected chain from Jarīr.[^i4.639] He accepted Islam before [[Fatḥ Makkah|the Conquest of Makkah]] and was present at it, at [[Ghazwat Ḥunayn|Ḥunayn]] and at [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]].[^i4.639] He was one of those whose hearts were being won over,[^i4.639] and the Prophet ﷺ gave him a hundred camels from the spoils of [[Ḥunayn]].[^musl1060] Others of the tribe named in the delegation of the year 9 were Khārijah b. Ḥiṣn and ʿUyaynah's nephew al-Ḥurr b. Qays b. Ḥiṣn.[^s6.394][^s6.395]
 
 ## Before the Hijrah
 
@@ -75,7 +75,7 @@ A man of Banū Fazārah came to the Prophet ﷺ saying that his wife had borne a
 
 ## After the Prophet ﷺ
 
-Umm Qirfah's remaining sons were killed with [[Ṭulayḥah b. Khuwaylid|Ṭulayḥah]] in the apostasy.[^s6.99] ʿUyaynah apostatised in the time of Abū Bakr, and later returned to Islam.[^i4.639]
+Umm Qirfah's remaining sons were killed with [[Ṭulayḥah b. Khuwaylid|Ṭulayḥah]] in the apostasy.[^s6.99] When the Prophet ﷺ died, ʿUyaynah rose to support Ṭulayḥah, apostatised and told his people to follow him, and Banū Fazārah agreed.[^b9.453] In the battle with Khālid, ʿUyaynah told them to withdraw and fled, and the people fled from Ṭulayḥah; when Khālid had defeated them, Ṭulayḥah fled with his wife to al-Shām.[^b9.453] ʿUyaynah, who apostatised in the time of Abū Bakr, later returned to Islam.[^i4.639]
 
 ## Disputed points
 
@@ -89,6 +89,7 @@ A report with a worthless chain that the men of [[Sariyyat al-ʿUraniyyīn|ʿUkl
 - *Ṣaḥīḥ Muslim*
 - *Subul al-Hudā war-Rashād*
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
+- *al-Bidāyah wa-l-Nihāyah*
 
 [^s2.451]: *Subul al-Hudā*, 2:451, from Ibn Isḥāq.
 [^s2.453]: *Subul al-Hudā*, 2:453, from al-Wāqidī.
@@ -121,6 +122,7 @@ A report with a worthless chain that the men of [[Sariyyat al-ʿUraniyyīn|ʿUkl
 [^i4.639]: *al-Iṣābah*, no. 6166 (4:639).
 [^i4.640]: *al-Iṣābah*, no. 6166 (4:640).
 [^i6.472]: *al-Iṣābah*, 6:472; from Ibn al-Kalbī.
+[^b9.453]: *al-Bidāyah wa-l-Nihāyah*, 9:453.
 [^bukh3041]: *Ṣaḥīḥ al-Bukhārī*, no. 3041.
 [^musl1060]: *Ṣaḥīḥ Muslim*, no. 1060.
 [^musl1500]: *Ṣaḥīḥ Muslim*, no. 1500.
