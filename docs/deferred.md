@@ -3348,3 +3348,37 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.28.12 — the gloss prints «القين … هو الجراد», evidently a misprint; reading taken: gloss not to be used
 - 2026-12-24 · rewrite · S11.27.09 — Ibn ʿAbd al-Barr's consensus is on praying over children «إذا استشهدوا», an odd qualifier (perhaps «استهلوا»); reading taken: "agree on praying over children", neither qualifier stated
 - 2026-12-24 · verify · S11.28.03 — «والمثبت أولى» follows the broken sentence of the third party and may be its words or al-Ṣāliḥī's; reading taken: "it is also argued", no speaker named
+
+## Ṣifat al-Nabī
+- 2026-12-24 · ledger · S2.12.09 — «أبي يزيد الفارسي» here, «يزيد الفارسي» at 2:11; whose sentence and which «الرواية الثانية» are not plain; reading taken: the name as printed, the narration "brown inclining to whiteness" called an error, the second narration not identified
+- 2026-12-24 · ledger · S2.15.14 — a description of the hair is given under «علي بن حجر رضي الله تعالى عنه», apparently not a Companion's name; reading taken: as printed, a note is not to name the speaker
+- 2026-12-24 · ledger · S2.16.08 — «كأنه حبل الرمال», while the gharīb (2:19) explains «حبك»; reading taken: the ripples of the sands, the print noted
+- 2026-12-24 · ledger · S2.18.01 — «فوق الجمعة» is a misprint for «الجمة»; reading taken: jummah
+- 2026-12-24 · ledger · S2.23.10 — «أبحر العينين», with no gloss; reading taken: the word left as "abḥar", no meaning given
+- 2026-12-24 · ledger · S2.31.02 — ʿUmayrah's father is printed «سمعود», «مسعود» in the editors' note; reading taken: ʿUmayrah bint Masʿūd, the print noted
+- 2026-12-24 · ledger · S2.32.04 — «أفل الثنيتين», evidently «أفلج»; reading taken: a gap between the two front teeth
+- 2026-12-24 · ledger · S2.34.12 — «وقال. أيضا» names no speaker before «كثير شعر الرأس واللحية»; reading taken: no speaker named
+- 2026-12-24 · ledger · S2.47.02 — «التنوخي رسول الله هرقل»; reading taken: al-Tanūkhī, the messenger of Heraclius
+- 2026-12-24 · ledger · S2.47.08 — «عباد بن عمر» here, «عباد بن عمرو» at 2:48; reading taken: each as printed
+- 2026-12-24 · ledger · S2.50.06 — referent of «وصححه في الغرر» not plain; reading taken: the view al-Ḥāfiẓ prefers, to be said cautiously
+- 2026-12-24 · ledger · S2.56.04 — «يعني أن يظنه غير خارج», evidently «بطنه»; reading taken: the belly does not stick out
+- 2026-12-24 · ledger · S2.56.07 — the gharīb prints «الثلجة», the report «ثجلة»; reading taken: the gloss "big of belly" belongs to the report's word
+- 2026-12-24 · ledger · S2.56.09 — the gharīb prints «الصقلة», the report «صعلة»; reading taken: each as printed
+- 2026-12-24 · ledger · S2.80.04 — headword «خصمان» against «خمصان»; reading taken: khumṣān
+- 2026-12-24 · ledger · S2.80.06 — gharīb «مسيح القدمين» against «فسيح القدمين» in Hind's report (2:78); reading taken: each as printed, the gloss "smooth" belonging to masīḥ
+- 2026-12-24 · ledger · S2.81.04 — «الكفين» listed among the large joints, perhaps «الكتفين»; reading taken: a note is not to name that joint
+- 2026-12-24 · ledger · S2.86.01 — «السرى», glossed as small stinging pustules; reading taken: a skin eruption, the word as printed
+- 2026-12-24 · ledger · S2.90.02 — «فالتفت إلي رجل إلى جنبي فقلت»; reading taken: Abū Hurayrah turned to the man, a note is better not to say who turned
+- 2026-12-24 · ledger · S2.115.10 — «من كان عبد الحسن», apparently a misprint; reading taken: the words left untranslated, a note is not to use this clause
+- 2026-12-24 · ledger · S2.115.14 — «وأم الحسن، السيدة فاطمة الزهراء أمهما»; reading taken: Fāṭimah, mother of al-Ḥasan and al-Ḥusayn, is listed among those who resembled him
+- 2026-12-24 · ledger · S2.116.05 — what «بذلك» refers to in the nickname of ʿAbdullāh b. al-Ḥārith; reading taken: "nicknamed so", no nickname supplied
+- 2026-12-24 · ledger · S2.116.09 — «السائب بن يزيد» as al-Shāfiʿī's forefather, but «السائب بن عبيد الله» in the report that follows (and «السائب بن يزيد» again in the verses); reading taken: each name as printed, the two not identified
+- 2026-12-24 · ledger · S2.117.09 — «يشبهه في الخلق ولا يشبهه في الخلق», unvocalised; reading taken: like him in character, not in form, as the author's use of the report requires
+- 2026-12-24 · ledger · S2.117.12 — «أن ينظر … لبسوا في نظمه», apparently «ينظم … ليسوا»; reading taken: "look at the names", "not in his verses"
+- 2026-12-24 · ledger · S2.118.03 — the verse has «ابن أبي طلحة عبد الله», the prose «عبيد الله بن أبي طلحة الخولاني» (S2.117.02); reading taken: the prose form in a note
+- 2026-12-24 · ledger · S2.118.01 — the verse has «علي بن علي بن نجاد», the prose «علي بن نجاد» (S2.116.13); reading taken: the prose form in a note
+- 2026-12-24 · ledger · K5908.01 — the chain reads «عن أنس بن مالك أو عن رجل، عن أبي هريرة»; reading taken: the doubt kept as printed
+- 2026-12-24 · ledger · K5911.01 — «عن أنس أو جابر بن عبد الله»; reading taken: both names kept with "or"
+- 2026-12-24 · ledger · M2339.04 — Simāk explains «أشكل العين» as a long eye-slit, the editor quotes al-Qāḍī that this is a mistake and *shuklah* is redness in the white; reading taken: both recorded, the correction cited as taḥqīq
+- 2026-12-24 · rewrite · S2.115.05–06 — *Subul* prints al-Ḥasan and al-Ḥusayn in the two reports of Anas in a way that does not match K3752; reading taken: the note follows al-Bukhārī (nos. 3752, 3748) and does not give al-Ḥāfiẓ's reconciliation by date
+- 2026-12-24 · fix · M 2341 (narration 103) — ledger has no entry for «واختضب عمر بالحناء بحتا»; reading taken: the note gives both narrations, henna and *katam*, and ʿUmar with henna alone
