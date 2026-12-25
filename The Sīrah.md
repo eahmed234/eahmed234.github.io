@@ -300,7 +300,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Mustahziʾūn]] — entry in preparation
 - [[Ahl Badr]] — Companions present with the Prophet ﷺ at the battle of Badr[^bukh3956]
 - [[Shuhadāʾ Uḥud]] — entry in preparation
-- [[al-ʿAsharah al-Mubashsharah]] — entry in preparation
+- [[al-ʿAsharah al-Mubashsharah]] — ten Companions to whom the Prophet ﷺ testified Paradise[^s11.237]
 - [[Ahl al-Ṣuffah]] — poor Muslims[^bukh602] who lodged in a shaded place in the Prophet's ﷺ mosque[^s6.120]
 - [[Kuttāb al-Nabī]] — entry in preparation
 - [[Qurrāʾ al-Ṣaḥābah]] — entry in preparation
@@ -1327,3 +1327,4 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i8.409]: *al-Iṣābah*, no. 12077 (8:409), from Ibn Saʿd and Aḥmad among others.
 [^i1.252]: *al-Iṣābah*, no. 231 (1:252), his coming and campaigns from Ibn Isḥāq.
 [^bukh2940]: *Ṣaḥīḥ al-Bukhārī*, no. 2940.
+[^s11.237]: *Subul al-Hudā*, 11:237.

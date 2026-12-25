@@ -4097,3 +4097,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S11.239.03, S11.239.06 — the lineages of Saʿd and ʿAbd al-Raḥmān b. ʿAwf are partly garbled; reading taken: only the clear words
 - 2026-12-25 · ledger · S11.239.08, S11.240.01, S11.240.07, S11.240.08 — lists of the ten differ (with the Prophet ﷺ and without Abū ʿUbaydah; with Ibn Masʿūd and without Abū ʿUbaydah; nine names without al-Zubayr; an opening lost); reading taken: each list as printed
 - 2026-12-25 · ledger · S11.240.06, S11.241.08, S11.248.07 — garbled wordings («عرضت عليك لتسمينه»; reports run together; «فاستهلها … بقوة الخلافة»); reading taken: only the clear words
+- 2026-12-25 · rewrite · S11.239.06, I4.290.04 — *Subul* names ʿAbd al-Raḥmān b. ʿAwf's mother «الشناء», *al-Iṣābah* Ṣafiyyah, al-Ṣafāʾ or al-Shifāʾ; reading taken: the *Iṣābah* forms only
+- 2026-12-25 · rewrite · S11.239.04, I3.62.03 — *Subul* prints Saʿd's mother «حمزة», *al-Iṣābah* «حمنة»; reading taken: Ḥamnah
