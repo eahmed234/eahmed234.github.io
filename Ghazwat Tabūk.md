@@ -166,7 +166,7 @@ He also said: "Among my companions are twelve hypocrites, eight of whom will not
 
 When Madīnah came in sight he said, "This is Ṭābah, and this is [[Jabal Uḥud|Uḥud]], a mountain that loves us and that we love."[^bukh4422][^musl1392] "There are people in Madīnah," he told them, "who were with you on every march you made and in every valley you crossed. Their excuse held them back."[^bukh4423] The boys went out to Thaniyyat al-Wadāʿ to meet him, al-Sāʾib b. Yazīd ﵁ among them.[^bukh4427] It is also reported that the women and children sang, "The full moon has risen over us from Thaniyyāt al-Wadāʿ."[^s5.469] Some Muslims began to sell their weapons, saying that jihād was over. He forbade it: "A band of my community will go on striving for the truth until the Dajjāl comes out."[^s5.470]
 
-As he was leaving for Tabūk, a group had asked him to pray in a mosque they had built, and he had put them off until his return. Abū ʿĀmir, "the Transgressor", had told them to stock it with men and weapons, for he was going to bring an army from Caesar to drive him out.[^s5.470][^s5.471] At Dhū Awān, an hour from Madīnah, came down the words: "And those who took a mosque for harm and unbelief" (9:107).[^s5.471] He sent [[Mālik b. al-Dukhshum]], [[Maʿn b. ʿAdī]] and ʿĀṣim b. ʿAdī ﵃, who burned it and levelled it with the ground.[^s5.472] The story is told in [[Hadam Masjid al-Ḍirār]].
+As he was leaving for Tabūk, a group had asked him to pray in a mosque they had built, and he had put them off until his return. Abū ʿĀmir, "the Transgressor", had told them to stock it with what strength and weapons they could, for he was going to bring an army from Caesar to drive him out.[^s5.470][^s5.471] At Dhū Awān, an hour from Madīnah, came down the words: "And those who took a mosque for harm and unbelief" (9:107).[^s5.471] He sent [[Mālik b. al-Dukhshum]], [[Maʿn b. ʿAdī]] and ʿĀṣim b. ʿAdī ﵃, who burned it and levelled it with the ground.[^s5.472] The story is told in [[Hadam Masjid al-Ḍirār]].
 
 ## The three who were left behind
 
@@ -191,7 +191,7 @@ In the market a Nabatean from al-Shām gave him a letter from the king of Ghass�
 
 ### The good news
 
-Their forgiveness was sent down in the last third of the night, when the Prophet ﷺ was with [[Umm Salamah]] ﵂, who had spoken up for Kaʿb. He announced it after the dawn prayer.[^bukh4677] Kaʿb was sitting on the roof of one of his houses when a voice shouted from the top of [[Jabal Salʿ|Salʿ]], "Kaʿb b. Mālik, rejoice!" He fell down in prostration. A rider was galloping towards him, but the voice was faster than the horse. He gave the man who had called his only two garments, borrowed two others, and went to the Prophet ﷺ through crowds who wished him joy. In the mosque Ṭalḥah came running to shake his hand, the only one of [[al-Muhājirūn|the Muhājirūn]] to get up, and Kaʿb never forgot it. The Prophet's ﷺ face was shining with joy. He said:[^bukh4418]
+Their forgiveness was sent down in the last third of the night, when the Prophet ﷺ was with [[Umm Salamah]] ﵂, who was well disposed to Kaʿb and concerned about his affair. The Prophet ﷺ announced it after the dawn prayer.[^bukh4677] Kaʿb was sitting on the roof of one of his houses when a voice shouted from the top of [[Jabal Salʿ|Salʿ]], "Kaʿb b. Mālik, rejoice!" He fell down in prostration. A rider was galloping towards him, but the voice was faster than the horse. He gave the man who had called his only two garments, borrowed two others, and went to the Prophet ﷺ through crowds who wished him joy. In the mosque Ṭalḥah came running to shake his hand, the only one of [[al-Muhājirūn|the Muhājirūn]] to get up, and Kaʿb never forgot it. The Prophet's ﷺ face was shining with joy. He said:[^bukh4418]
 
 > «أبشر بخير يوم مر عليك منذ ولدتك أمك»
 > *"Rejoice in the best day that has come to you since your mother bore you!"*[^bukh4418]
@@ -214,7 +214,7 @@ Besides the verses already quoted, al-Tawbah says of those who hung back that th
 
 **The call to arms.** The blame on the three was heavy, in Ibn Ḥajar's view, because each man is bound to go when the imām calls out the whole army. Ibn Baṭṭāl and [[al-Suhaylī]] held that jihād is a duty some may do for all, but that it bound each of [[al-Anṣār|the Anṣār]] because of their pledge.[^s5.480]
 
-**ʿAlī's rank.** The words about Hārūn establish a merit of ʿAlī, and are no proof that he was to succeed the Prophet ﷺ. They were said when he was left in Madīnah for this campaign, and Hārūn died before Mūsā.[^musl2404n]
+**ʿAlī's rank.** The words about Hārūn establish a merit of ʿAlī, and are no proof that he was to succeed the Prophet ﷺ. They were said when he was left in Madīnah for this campaign, and Hārūn died before Mūsā, as is well known among those who relate reports and stories.[^musl2404n]
 
 ## Date, numbers and disputed points
 

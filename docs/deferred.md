@@ -336,6 +336,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · ledger · S5.485.04 — «ذود … ما بين الستة إلى التسعة»; reading taken: as printed
 - 2026-12-08 · rewrite · S5.442.04 — «أبو عمرو» beside Ibn Diḥyah, not literally covered by the glossary ruling; reading taken: "which is said to be the best established", no speaker named
 - 2026-12-08 · rewrite · S5.438.12–20 — grouping of the seven weepers' names by "those who agreed" is garbled in the print; reading taken: names listed with the authorities the page attaches to each, grouping not asserted
+- 2026-12-25 · fix · K 4677 — ledger has no entry for «وكانت أم سلمة محسنة في شأني، معنية في أمري»; reading taken: the note says Umm Salamah was well disposed to Kaʿb and concerned about his affair
+- 2026-12-25 · fix · M 2404 (taḥqīq) — ledger has no entry for Hārūn's death before Mūsā; reading taken: the note keeps "as is well known among those who relate reports and stories"
 - 2026-12-08 · rewrite · M1392.03–04 and S5.447.10–13 — the wind and the man carried to Ṭayyiʾ are placed at Tabūk by Muslim and at al-Ḥijr by *Subul*; reading taken: each placed as its own page places it
 - 2026-12-08 · rewrite · S5.461.16–462.01 — subject of «فقال: يا رسول الله إن للروم جموعا كثيرة» not named after ʿUmar's words; reading taken: "it was then said", no speaker named
 - 2026-12-08 · rewrite · S5.460.13 / S5.461.10 — the ruler of Aylah is «يحنة بن رؤبة» in *Subul* and «ابن العلماء» in Muslim; reading taken: both names given, not identified as one man
