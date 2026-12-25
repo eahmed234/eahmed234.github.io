@@ -55,9 +55,9 @@ In some reports she was already ʿUbādah's wife when the Prophet ﷺ had the dr
 
 According to one report of Anas, she was thrown when the returning army had alighted in al-Shām.[^bukh2799] Ibn al-Athīr says that she was buried in Cyprus,[^i8.376] and most writers of *sīrah* and reports held that she and her husband sailed to Cyprus, where she fell, died and was buried.[^musl1912b] On their reading, "in the time of Muʿāwiyah" means the time of his campaign by sea, not of his caliphate.[^musl1912b]
 
-Ibn al-Athīr dates the campaign to 27 AH,[^i8.376] and Ibn Zabr likewise places her death in Cyprus in that year.[^b9.217] Ibn Jarīr, following [[al-Wāqidī]], places the conquest of Cyprus in 28 AH, and she died in that campaign.[^b10.228] Ibn al-Jawzī entered her death under a much later year. [[Ibn Kathīr]] holds that the correct view, and the only one the scholars mention, is that she died in 27 AH, in the caliphate of ʿUthmān, and that her grave is in Cyprus.[^b11.309][^b11.310]
+Ibn al-Athīr dates the campaign to 27 AH,[^i8.376] and Ibn Zabr likewise places her death in Cyprus in that year.[^b9.217] Ibn Jarīr, following [[al-Wāqidī]], places the conquest of Cyprus in 28 AH, and she died in that campaign.[^b10.228] Ibn al-Jawzī entered her death under 56 AH.[^b11.305][^b11.309] [[Ibn Kathīr]] holds that the correct view, and the only one the scholars mention, is that she died in 27 AH, in the caliphate of ʿUthmān, and that her grave is in Cyprus.[^b11.309][^b11.310]
 
-As to the daughter of Qaraẓah, Abū ʿUmar says that Muʿāwiyah's wife Fākhitah bint Qaraẓah went with him, while a report from Ibn Lahīʿah names his wife on the campaign as Kanūd bint Qaraẓah. Ibn Ḥajar suggests that Fākhitah was perhaps nicknamed Kanūd; he also writes that she was her sister, Muʿāwiyah having married one after the other.[^i8.376]
+As to the daughter of Qaraẓah, Abū ʿUmar says that Muʿāwiyah's wife Fākhitah bint Qaraẓah went with him, while a report from Ibn Lahīʿah names his wife on the campaign as Kanūd bint Qaraẓah. Ibn Ḥajar is tentative about the two names: perhaps Fākhitah was nicknamed Kanūd, or the two were sisters whom Muʿāwiyah married one after the other; some writers of reports state this firmly.[^i8.376]
 
 ## References
 
@@ -82,5 +82,6 @@ As to the daughter of Qaraẓah, Abū ʿUmar says that Muʿāwiyah's wife Fākhi
 [^i8.409]: *al-Iṣābah*, no. 12077 (8:409).
 [^b9.217]: *al-Bidāyah wa-l-Nihāyah*, 9:217.
 [^b10.228]: *al-Bidāyah wa-l-Nihāyah*, 10:228.
+[^b11.305]: *al-Bidāyah wa-l-Nihāyah*, 11:305.
 [^b11.309]: *al-Bidāyah wa-l-Nihāyah*, 11:309.
 [^b11.310]: *al-Bidāyah wa-l-Nihāyah*, 11:310.
