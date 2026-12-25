@@ -40,7 +40,7 @@ He was ʿUmayr b. Wahb b. Khalaf b. Wahb b. Ḥudhāfah b. Jumaḥ al-Qurashī a
 
 Before Quraysh set out, ʿUmayr was among those who cast lots with arrows before Hubal, together with [[Umayyah b. Khalaf]], [[ʿUtbah b. Rabīʿah|ʿUtbah]] and others. The arrow forbidding them to go came out, and they resolved to stay until [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] stirred them.[^s4.21]
 
-At Badr, Quraysh sent him to estimate the number of Muḥammad's companions. He rode round the camp and reported three hundred men, a little more[^s4.31] or fewer. He then searched far into the valley for an ambush or reinforcements and saw none. He warned Quraysh that these were men with no defence and no refuge but their swords, that none of them would be killed before killing a man of Quraysh, and that if they killed as many as their own number there would be no good in life afterwards.[^s4.32] He also came and skirmished with the Muslims, who held firm.[^s4.34]
+At Badr, Quraysh sent him to estimate the number of Muḥammad's companions. He rode round the camp and reported three hundred men, a little more[^s4.31] or fewer. He then searched far into the valley for an ambush or reinforcements and saw none. He warned Quraysh that these were men with no defence and no refuge but their swords, that he did not think any of them would be killed before killing a man of Quraysh, and that if they killed as many as their own number there would be no good in life afterwards.[^s4.32] He also came and skirmished with the Muslims, who held firm.[^s4.34]
 
 ## The pact with Ṣafwān
 
