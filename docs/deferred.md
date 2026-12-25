@@ -3959,3 +3959,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S 11:380 — chapter ten is headed «الحصين بن عمير», the text has «الحصين بن نمير»; reading taken: "al-Ḥuṣayn b. Numayr"
 - 2026-12-25 · rewrite · S 11:375 — the four caliphs are not named on the page; reading taken: "the four caliphs" without names (ʿAlī appears from K 2698)
 - 2026-12-25 · fix · S 11:389 — ledger has no entry for the second view of where Ibn Khaṭal was killed («وقيل: بين المقام وزمزم»); reading taken: the note gives the coverings of the Kaʿbah, then "it is also said" between the Maqām and Zamzam
+
+## Yawm Buʿāth
+- 2026-12-25 · ledger · S3.192.06 — «ثم هزم حضير فرجعوا … فمات منهزما» reads oddly for the turn to al-Aws's victory and may be misprinted; reading taken: as printed (al-Khazraj had the victory at first, Ḥuḍayr was put to flight, they came back and al-Aws won; Ḥuḍayr was wounded that day and died)
+- 2026-12-25 · ledger · S3.192.09 — the print does not show whether the sentence on the slain chiefs continues Abū al-Faraj al-Umawī or is the author's own; reading taken: stated with no speaker named
+- 2026-12-25 · rewrite · B10.101.01 — *al-Bidāyah* 10:101 puts Buʿāth six years before the hijrah, against five on *Subul* 3:192; reading taken: the six-year date is left out (a pre-hijrah date is not cited from *al-Bidāyah*)
+- 2026-12-25 · verify · S3.193.02 — «وصوب ابن الأثير الأول … وصوب غيره الثالث» names the readings only by their order; reading taken: counted in the page's list, so "the first" is the majority's «جرحوا» and "the third" Ibn Abī Ṣufrah's
