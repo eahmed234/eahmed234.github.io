@@ -69,7 +69,7 @@ Al-Ḥārith b. ʿUmayr al-Azdī was sent to the ruler of the Romans, or, it is 
 
 The Prophet ﷺ had said that when Kisrā perished there would be no Kisrā after him, and when Qayṣar perished no Qayṣar after him, and had sworn that their treasures would be spent in the way of Allāh.[^s10.82]
 
-When Heraclius at Ḥimṣ heard what [[Sariyyat Usāmah b. Zayd|Usāmah's expedition]] had done, he sent a guard force to al-Balqāʾ.[^s6.250] During the conquest of al-Shām he sent Jarajah b. Tūdharā against [[Yazīd b. Abī Sufyān]] ﵁.[^b9.547] In the year 15, by Ibn Isḥāq's account, or 16 by Sayf's, he withdrew with his armies from al-Shām to the land of the Romans.[^b9.650] On the way he looked back towards [[Bayt al-Maqdis]] and said, "Peace be upon you, Syria, a peace after which there is no meeting." He went on to Constantinople, and his rule was settled there.[^b9.651] [[Ibn Isḥāq]] places the conquest of Qaysāriyyah, Heraclius's flight and the conquest of Egypt in the year 20; Sayf b. ʿUmar dates the two conquests to the year 16, and Abū Maʿshar, Khalīfah and Ibn al-Kalbī date the conquest of Qaysāriyyah to the year 19.[^b10.85] Heraclius died in the year 20 and was succeeded by his son Qusṭanṭīn.[^b10.89][^b10.101]
+When Heraclius at Ḥimṣ heard what [[Sariyyat Usāmah b. Zayd|Usāmah's expedition]] had done, he sent a guard force to al-Balqāʾ.[^s6.250] During the conquest of al-Shām he sent Jarajah b. Tūdharā against [[Yazīd b. Abī Sufyān]] ﵁.[^b9.547] In the year 15, by Ibn Isḥāq's account, or 16 by Sayf's, he withdrew with his armies from al-Shām to the land of the Romans.[^b9.648][^b9.650] On the way he looked back towards [[Bayt al-Maqdis]] and said, "Peace be upon you, Syria, a peace after which there is no meeting." He went on to Constantinople, and his rule was settled there.[^b9.651] [[Ibn Isḥāq]] places the conquest of Qaysāriyyah, Heraclius's flight and the conquest of Egypt in the year 20; Sayf b. ʿUmar dates the two conquests to the year 16, and Abū Maʿshar, Khalīfah and Ibn al-Kalbī date the conquest of Qaysāriyyah to the year 19.[^b10.85] Heraclius died in the year 20 and was succeeded by his son Qusṭanṭīn.[^b10.89][^b10.101]
 
 Hishām b. al-ʿĀṣ al-Umawī related that he and a man of Quraysh were sent to Hiraql to call him to Islam. In another place a similar story is told of [[Hishām b. al-ʿĀṣ|Hishām b. al-ʿĀṣ al-Sahmī]] ﵁ instead of him.[^i6.424]
 
@@ -120,6 +120,7 @@ The author of *al-Manhal* takes the reports to show that Diḥyah was sent to hi
 [^i5.496]: *al-Iṣābah*, 5:496, from Ibn ʿAbd al-Barr.
 [^i6.424]: *al-Iṣābah*, 6:424, from al-Bayhaqī.
 [^b9.547]: *al-Bidāyah*, 9:547.
+[^b9.648]: *al-Bidāyah*, 9:648.
 [^b9.650]: *al-Bidāyah*, 9:650, from al-Ṭabarī.
 [^b9.651]: *al-Bidāyah*, 9:651.
 [^b10.85]: *al-Bidāyah*, 10:85.
