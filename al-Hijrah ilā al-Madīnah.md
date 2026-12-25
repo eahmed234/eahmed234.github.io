@@ -55,7 +55,7 @@ Abū Salamah b. ʿAbd al-Asad ﵁ had gone earlier still, a year before the pled
 
 ʿĀmir b. Rabīʿah ﵁ came next with his wife Laylā bint Abī Ḥathmah ﵂, who is said to have been the first woman to reach Madīnah in a camel-litter. All of Banū Jaḥsh left with their women, and [[Abū Sufyān b. Ḥarb|Abū Sufyān]] seized their house. When [[ʿAbdullāh b. Jaḥsh]] ﵁ told the Prophet ﷺ of it, he said, "Are you not content, ʿAbdullāh, that Allāh should give you for it a better house in Paradise?"[^s3.225]
 
-Everyone left in secret, ʿAlī said, except ʿUmar. He went armed to the Kaʿbah, where the chiefs of Quraysh were sitting in circles, went round the House and prayed. "Whoever wants his mother to lose him, his children to be orphans or his wife to be a widow," he told each circle, "let him meet me behind this valley."[^s3.225]
+ʿAlī said that he knew of none of the Muhājirūn who emigrated except in secret, save ʿUmar. He went armed to the Kaʿbah, where the chiefs of Quraysh were sitting in circles, went round the House and prayed. "Whoever wants his mother to lose him, his children to be orphans or his wife to be a widow," he told each circle, "let him meet me behind this valley."[^s3.225]
 
 ʿUmar had agreed to meet [[ʿAyyāsh b. Abī Rabīʿah]] and [[Hishām b. al-ʿĀṣ]] ﵄ on the way. Hishām was held back, and gave way under trial. [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] and [[al-Ḥārith b. Hishām]], who later became a Muslim, came to Madīnah for ʿAyyāsh, their brother by his mother. She had vowed, they said, not to comb her hair or shelter from the sun until she saw him. He went with them in spite of ʿUmar's warning, and on the road they bound him.[^s3.226]
 
@@ -126,7 +126,7 @@ As he drew near them the mare stumbled and threw him. He cast lots with his divi
 
 Abū Bakr told it from the other side. When he said that they had been caught, the Prophet ﷺ answered, "Do not grieve; Allāh is with us." He prayed against Surāqah, and the mare sank to her belly in hard ground. Surāqah promised to turn the pursuit back if they prayed for him. The Prophet ﷺ prayed, and he was freed.[^bukh3615][^musl2009] They took nothing of the food and goods he offered. "Keep our affair hidden," was all the Prophet ﷺ asked. Surāqah wanted a letter of safety, and at his order ʿĀmir b. Fuhayrah wrote it on a piece of leather.[^bukh3906] He turned back everyone he met. "He kept his word to us," said Abū Bakr.[^bukh3615]
 
-After the [[Fatḥ Makkah|conquest of Makkah]], when the Prophet ﷺ had finished with [[Ghazwat Ḥunayn|Ḥunayn]] and [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], he brought the letter to him at al-Jiʿrānah. "A day of good faith and kindness," said the Prophet ﷺ, "bring him near," and Surāqah became a Muslim.[^s3.248][^s3.249] The Prophet ﷺ asked him once, "How will it be with you when you wear the bracelets of Kisrā?" When they were brought to ʿUmar, he called Surāqah and put them on him.[^i3.35]
+After the [[Fatḥ Makkah|conquest of Makkah]], when the Prophet ﷺ had finished with [[Ghazwat Ḥunayn|Ḥunayn]] and [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], Surāqah brought the letter to him at al-Jiʿrānah. "A day of good faith and kindness," said the Prophet ﷺ, "bring him near," and Surāqah became a Muslim.[^s3.248][^s3.249] His acceptance of Islam is also dated to the day of the Conquest.[^i3.35] The Prophet ﷺ asked him once, "How will it be with you when you wear the bracelets of Kisrā?" When they were brought to ʿUmar, he called Surāqah and put them on him.[^i3.35]
 
 ## Drawing near to Madīnah
 
@@ -136,7 +136,7 @@ After the [[Fatḥ Makkah|conquest of Makkah]], when the Prophet ﷺ had finishe
 
 The Muslims of Madīnah had heard that he had left Makkah. Every morning they went out to the Ḥarrah, the tract of black lava, and waited for him until the noon heat drove them home. One day they had just gone back when a Jewish man, up on one of the forts, saw the Prophet ﷺ and his companions in their white clothes. He could not keep himself from shouting at the top of his voice, "O Arabs, here is your good fortune that you have been waiting for!" The Muslims ran for their weapons and met the Prophet ﷺ on the open ground of the Ḥarrah. He turned with them to the right, and dismounted among Banū ʿAmr b. ʿAwf, on a Monday in Rabīʿ al-Awwal.[^bukh3906][^s3.229]
 
-Abū Bakr stood to receive the people, and the Prophet ﷺ sat in silence. Those of the [[al-Anṣār|Anṣār]] who had never seen him greeted Abū Bakr, until the sun fell on the Prophet ﷺ and Abū Bakr shaded him with his cloak. Then they knew him.[^bukh3906] He stayed in the house of Kulthūm b. al-Hidm, and sat with the people in the house of Saʿd b. Khaythamah ﵁, who had no family and with whom the unmarried emigrants lodged.[^s3.266] ʿAlī stayed in Makkah for some days, three as some say, to return the goods, and then followed him to Qubāʾ.[^s3.267]
+Abū Bakr stood to receive the people, and the Prophet ﷺ sat in silence. Those of the [[al-Anṣār|Anṣār]] who had never seen him greeted Abū Bakr, until the sun fell on the Prophet ﷺ and Abū Bakr shaded him with his cloak. Then they knew him.[^bukh3906] He stayed in the house of Kulthūm b. al-Hidm.[^s3.266] Some say that he used to sit with the people in the house of Saʿd b. Khaythamah ﵁, who had no family and with whom the unmarried emigrants lodged.[^s3.266] ʿAlī stayed in Makkah for some days, three as some say, to return the goods, and then followed him to Qubāʾ.[^s3.267]
 
 The Prophet ﷺ founded the mosque there, *"the mosque founded on piety"*, and prayed in it.[^bukh3906] In a report whose men are trustworthy, al-Shamūs bint al-Nuʿmān ﵂ saw him carry its stones until they bent him. When one of the Companions asked to take his stone from him he said, "No, take another like it."[^s3.268] It was the first mosque in which he prayed openly with his Companions in congregation, though others had been built before it.[^s3.267] He stayed among Banū ʿAmr b. ʿAwf for fourteen nights.[^bukh3932][^musl524]
 
@@ -150,7 +150,7 @@ He sent for the chiefs of [[Banū al-Najjār]], who came with their swords slung
 > «وجب الشكر علينا ... ما دعا لله داع»
 > *"The full moon has risen over us, from the passes of al-Wadāʿ. We must give thanks, as long as anyone calls upon Allāh."*[^s3.271]
 
-It was a Friday, and the time for prayer came upon him among Banū Sālim b. ʿAwf, in the valley of Rānūnāʾ. He prayed there, the first Friday prayer that he led in Madīnah, and a hundred people are said to have prayed with him.[^s3.271][^s3.272] In his first sermon in Madīnah he said, "Whoever can guard his face from the Fire, even with half a date, let him do it; and whoever does not find that, then with a good word."[^s3.331]
+It was a Friday, and the time for prayer came upon him among Banū Sālim b. ʿAwf, in the valley of Rānūnāʾ. He prayed there, the first Friday prayer that he led in Madīnah, and a hundred people are said to have prayed with him.[^s3.271][^s3.272] It is also said that he used to pray the Friday prayer in the mosque of Qubāʾ.[^s3.272] In his first sermon in Madīnah he said, "Whoever can guard his face from the Fire, even with half a date, let him do it; and whoever does not find that, then with a good word."[^s3.331]
 
 Every clan of the Anṣār that he passed asked him to stay with them. Among them were [[ʿUtbān b. Mālik]] and [[ʿUbādah b. al-Ṣāmit]] of Banū Sālim, [[Saʿd b. ʿUbādah]], [[al-Mundhir b. ʿAmr]] and [[Abū Dujānah]] of [[Banū Sāʿidah]], and [[Saʿd b. al-Rabīʿ]], [[ʿAbdullāh b. Rawāḥah]] and [[Bashīr b. Saʿd]] ﵃. He blessed them, and said of his camel, "Let her go her way, for she is commanded."[^s3.272][^s3.273] He had thought of staying with [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]], then the chief of [[al-Khazraj]], who told him to go to those who had invited him.[^s3.272] "I will stay with Banū al-Najjār," he said, "the mother's kin of [[ʿAbd al-Muṭṭalib]], to honour them by it."[^musl2009]
 
@@ -243,7 +243,7 @@ The Prophet ﷺ said, "Were it not for the Hijrah, I would have been a man of th
 [^s4.64]: *Subul al-Hudā*, 4:64.
 [^s5.469]: *Subul al-Hudā*, 5:469; from Ibn ʿĀʾishah, related by al-Bayhaqī.
 [^s12.37]: *Subul al-Hudā*, 12:37; from al-Shaʿbī, related by Abū Nuʿaym al-Faḍl b. Dukayn.
-[^i3.35]: *al-Iṣābah*, no. 3122 (3:35–36); from al-Ḥasan.
+[^i3.35]: *al-Iṣābah*, no. 3122 (3:35–36); the bracelets of Kisrā from al-Ḥasan.
 [^i4.5]: *al-Iṣābah*, no. 4544 (4:5).
 [^i5.436]: *al-Iṣābah*, no. 7412 (5:435–436).
 [^bukh692]: *Ṣaḥīḥ al-Bukhārī*, no. 692.
