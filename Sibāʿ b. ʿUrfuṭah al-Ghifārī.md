@@ -30,7 +30,7 @@ When the Prophet ﷺ set out on the [[Ghazwat Dūmat al-Jandal|campaign of Dūma
 
 Sibāʿ was also in charge of Madīnah during the march to [[Khaybar]].[^s5.115] [[Abū Hurayrah]] ﵁ arrived in the city at that time,[^i3.24] with a group of eighty households, and they prayed the dawn prayer behind Sibāʿ. He recited [[Sūrat Maryam]] in the first *rakʿah* and "Woe to the defrauders" (Sūrat al-Muṭaffifīn) in the last.[^s5.136]
 
-Sibāʿ then gave them provisions and mounts, and they travelled to Khaybar. By the time they arrived the Prophet ﷺ had taken al-Naṭāh and was besieging al-Katībah.[^s5.137]
+Sibāʿ then gave them provisions and mounts, and they travelled to Khaybar. By the time they arrived the Prophet ﷺ had taken al-Naṭāh and was besieging al-Katībah.[^s5.137] In another report they reached the Prophet ﷺ after he had conquered Khaybar, and he spoke to the Muslims, after which they were given a share in their portions.[^s5.137]
 
 ## Disputed appointments
 
