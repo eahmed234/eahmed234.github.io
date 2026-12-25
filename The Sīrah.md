@@ -309,7 +309,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Khadam al-Nabī]] — entry in preparation
 - [[al-Nuqabāʾ]] — twelve men of the Anṣār chosen at al-ʿAqabah to be over their people[^s3.204]
 - [[al-Thalāthah alladhīna Khullifū]]
-- [[al-Bakkāʾūn]] — entry in preparation
+- [[al-Bakkāʾūn]] — the weepers, poor Companions who could not be given mounts for Tabūk
 - [[al-Munāfiqūn]] — the hypocrites of Madīnah, who made a show of Islam and concealed unbelief[^s3.416]
 - [[al-Muʾallafah Qulūbuhum]] — entry in preparation
 

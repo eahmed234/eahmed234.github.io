@@ -4100,3 +4100,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.128.12 — «ورجح … الذهلي الرواية السابقة ويريد وقوع التصريح فيها» does not construe (probably «ويؤيده»); reading taken: al-Dhuhlī preferred the earlier report, and the explicit "O Abān, sit down" is mentioned without saying who adduces it
 ## al-Bakkāʾūn
 - 2026-12-25 · ledger · K4415.01, K6718.01 — no report of Abū Mūsā calls him or the Ashʿarīs the weepers or cites Q 9:92, though *Subul* 5:440 prints it within the account of the weepers; reading taken: the reports are told as the Ashʿarīs' own request, and they are not called weepers or counted among them
+- 2026-12-25 · rewrite · S5.439.02 — «إني لأجد الرهط الذين ذكر الله تعالى» (Ibn Mughaffal) does not clearly say whether he counts himself among the group; reading taken: the report is left out of the note
