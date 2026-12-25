@@ -2,7 +2,7 @@
 
 - pages read: K 516, K 3110, K 3729, M 543, M 939, M 2449.
 - taḥqīq: the editor's gloss naming the son-in-law is in `K 3767 Fāṭimah al-Zahrāʾ.md`; none taken here.
-- feeds: Zaynab bint Rasūlillāh
+- feeds: Zaynab bint Rasūlillāh, Abū al-ʿĀṣ b. al-Rabīʿ
 - skipped: chains; repeated wordings.
 - unsettled: none.
 

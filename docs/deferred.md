@@ -4024,3 +4024,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.111.40 / S6.112.31 — «مؤخرة الرجل» is printed (possibly «الرحل», the saddle); reading taken: the clause is left out, only the thigh and leg are stated
 - 2026-12-25 · rewrite · S6.112.01 — the page does not say in words that Usayr died; reading taken: the note says he fell, and that his companions but one were killed
 - 2026-12-25 · verify · I4.73.05 / S 6:111–112 — *al-Iṣābah* (from Ibn Saʿd) has Ibn Rawāḥah kill Usayr, while *Subul* has Ibn Unays strike him down; reading taken: Usayr stated as killed, the *Iṣābah* report added as "in another report"
+## Abū al-ʿĀṣ b. al-Rabīʿ
+- 2026-12-25 · ledger · I7.208.13 — «الذي بدا فيه الجوار» and the subject of «فأتى به» are unclear (report of Ṣāliḥ b. Kaysān); reading taken: the note does not tell the capture from this report
+- 2026-12-25 · rewrite · I7.208.02 — which «الروايتين» Ibn Ḥajar says can be reconciled; reading taken: "the two accounts", after al-Shaʿbī's and Ibn Isḥāq's
+- 2026-12-25 · rewrite · I8.152.12 — «وكانت وفاته بعدها بقليل» does not name whose death, and Abū al-ʿĀṣ is dated to year 12, Zaynab's to year 8; reading taken: left out
+- 2026-12-25 · rewrite · S4.71.21 — whether Zaynab's money ransomed ʿAmr b. al-Rabīʿ too, or ʿAmr brought it; reading taken: ʿAmr came to ransom Abū al-ʿĀṣ (al-Iṣābah 7:208)
+- 2026-12-25 · verify · S11.29 — the print has «أتوا العاص بن الربيع» where the context asks for Abū al-ʿĀṣ; reading taken: Abū al-ʿĀṣ
