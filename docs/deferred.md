@@ -4621,3 +4621,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I4.639.01 — the print has «عدي فزارة» in ʿUyaynah's nasab, with no «بن»; reading taken: "b. ʿAdī [b.] Fazārah", the supplied word bracketed
 - 2026-12-25 · verify · S6.99.14 — the print has the Prophet ﷺ killing Qirfah, with no occasion; reading taken: Qirfah is not mentioned, only "Umm Qirfah's remaining sons"
 - 2026-12-25 · verify · I4.197.02 — the manner of Umm Qirfah's death (tied between two camels), with no clear speaker; reading taken: left out, only "killed harshly" (S6.99.16) is stated
+
+## Abū ʿĀmir al-Rāhib
+- 2026-12-25 · ledger · S5.472.02 — the syntax of «وقال بعضهم: أن رجالا من بني عمرو بن عوف وكان أبو عامر … منهم» is broken; reading taken: "Some said" (qīla), Abū ʿĀmir was of Banū ʿAmr b. ʿAwf
+- 2026-12-25 · ledger · I8.204.02 — the print has «حنظلة بن عامر», the footnote «بن أبي عامر» from one manuscript; reading taken: "Ḥanẓalah b. (Abī) ʿĀmir al-Rāhib"
