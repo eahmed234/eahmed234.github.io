@@ -3491,3 +3491,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Umm al-Faḍl
 - 2026-12-24 · ledger · I8.450.06 — Asmāʾ and Salmā, daughters of ʿUmays, are called her sisters «من أبيهما», while I8.450.10 calls Asmāʾ her full sister; reading taken: the note calls them sisters without saying on which side
 - 2026-12-24 · ledger · S11.83.31 — Tammām is a son of al-ʿAbbās by a Greek woman, while I8.450.04 calls him Umm al-Faḍl's son; reading taken: both reported as a dispute, and the frontmatter's children list him with the other parentage beside him
+
+## Umm Hāniʾ bint Abī Ṭālib
+- 2026-12-24 · ledger · I8.485.10 — the print has «فقال لولدين بين يديها» where the words appear to be Umm Hāniʾ's; reading taken: kept as printed, with the appearance noted
+- 2026-12-24 · ledger · I8.486.03 — «إني مؤيمة», possibly a misprint; reading taken: a widow with children
+- 2026-12-24 · ledger · I8.486.07 — the sentence on her children by Hubayrah follows Abū ʿUmar's words without a new speaker; reading taken: plain, no speaker named
