@@ -4226,3 +4226,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I3.358.08 — «وكان ذلك سنة ثمان وخمسين» follows al-Qudāmī's story and verses; reading taken: it dates the episode of the Roman, not stated as the year of death
 ## Umm Kulthūm bint ʿUqbah
 - 2026-12-25 · ledger · I2.496.91 — Ibn al-Kalbī's report has Zayd divorce her, while Ibn Isḥāq (I8.463.51) has al-Zubayr marry her after Zayd was killed; reading taken: both given, as a dispute
+
+## ʿAqīl b. Abī Ṭālib
+- 2026-12-25 · verify · I4.439.15 — «ولعقيل حديث كامل» before «أخرج له النسائي وابن ماجة حديثا»: the sense of «كامل» is unclear; reading taken: "He narrated ḥadīth", «كامل» not rendered
+- 2026-12-25 · verify · I8.275.62 — «فوعداها، فلما حضر وجداهما مصطلحين» (possibly a slip); reading taken: only that Ibn ʿAbbās and Muʿāwiyah, sent with her, found the couple reconciled
