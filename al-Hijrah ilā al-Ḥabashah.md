@@ -164,7 +164,7 @@ Umm Khālid ﵂, the daughter of Khālid b. Saʿīd, was born in al-Ḥabashah a
 
 ## The death of al-Najāshī
 
-Al-Najāshī never came to the Prophet ﷺ.[^i1.347] On the day he died the Prophet ﷺ told the people of it.[^bukh1245] "A righteous man has died today," he said. "Rise and pray over your brother Aṣḥamah."[^bukh3877] He went out with them to the place of prayer, drew them up in rows and said four *takbīrs* over him.[^bukh1333][^musl951] ʿĀʾishah said that people used to speak of a light that was always to be seen over his grave.[^i1.348] Al-Zuhrī had always heard from the scholars that al-Qaṣaṣ 28:52–55 came down about al-Najāshī and his companions.[^s2.421]
+Al-Najāshī never came to the Prophet ﷺ.[^i1.347] On the day he died the Prophet ﷺ told the people of it.[^bukh1245] "A righteous man has died today," he said. "Rise and pray over your brother Aṣḥamah."[^bukh3877] He went out with them to the place of prayer, drew them up in rows and said four *takbīrs* over him.[^bukh1333][^musl951] ʿĀʾishah said that people used to speak of a light that was always to be seen over his grave.[^i1.348] Al-Zuhrī had always heard from the scholars that al-Qaṣaṣ 28:52–55 came down about al-Najāshī and his companions.[^s2.421] It is also said that these verses came down about a party of some twenty Christians who came to the Prophet ﷺ in Makkah.[^s2.421]
 
 ## The register of the second emigrants
 
@@ -194,13 +194,13 @@ The names were recorded so that these emigrants should be known, for they are am
 
 **Fihr:** [[Abū ʿUbaydah b. al-Jarrāḥ]]†; Suhayl b. Bayḍāʾ†; ʿAmr b. Abī Sarḥ†; ʿAmr b. al-Ḥārith b. Zuhayr†; ʿIyāḍ b. Zuhayr; ʿUthmān b. ʿAbd Ghanm; Saʿīd b. ʿAbd Qays and al-Ḥārith b. ʿAbd Qays.[^s2.398][^s2.399][^s2.400][^s2.401][^s2.403][^s2.404]
 
-**Others:** ʿĀmir b. Rabīʿah†; [[ʿAbdullāh b. Jaḥsh]]†; ʿUbaydullāh b. Jaḥsh, who became a Christian (*d.*); Qays b. ʿAbdillāh al-Asadī; [[ʿUtbah b. Ghazwān]]†; ʿAbdullāh b. Ghāfil and ʿUtbah b. Masʿūd, the brother of ʿAbdullāh, both of [[Banū Hudhayl|Hudhayl]]; [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]]; Muʿattib b. ʿAwf† of [[Banū Khuzāʿah|Khuzāʿah]]; Muʿayqīb of [[Daws]]; Maḥmiyah b. Jazʾ of Zubayd; [[Shuraḥbīl b. Ḥasanah]]; [[Abū Fukayhah]] Yasār; ʿAbdullāh b. ʿUrfuṭah; Ṭulayb b. ʿUmayr†; Rabīʿah b. Hilāl; [[ʿAmmār b. Yāsir]]† (?); Abū Mūsā al-Ashʿarī (?).[^s2.399][^s2.400][^s2.401][^s2.402][^s2.403][^s2.404][^s2.405][^s2.406][^s2.407]
+**Others:** ʿĀmir b. Rabīʿah†; [[ʿAbdullāh b. Jaḥsh]]†; ʿUbaydullāh b. Jaḥsh, who became a Christian (*d.*); Qays b. ʿAbdillāh al-Asadī; [[ʿUtbah b. Ghazwān]]†; ʿAbdullāh b. Masʿūd†, entered as ʿAbdullāh b. Ghāfil, and his brother ʿUtbah, both of [[Banū Hudhayl|Hudhayl]]; [[al-Miqdād b. ʿAmr|al-Miqdād b. al-Aswad]]; Muʿattib b. ʿAwf† of [[Banū Khuzāʿah|Khuzāʿah]]; Muʿayqīb of [[Daws]]; Maḥmiyah b. Jazʾ of Zubayd; [[Shuraḥbīl b. Ḥasanah]]; [[Abū Fukayhah]] Yasār; ʿAbdullāh b. ʿUrfuṭah; Ṭulayb b. ʿUmayr†; Rabīʿah b. Hilāl; [[ʿAmmār b. Yāsir]]† (?); Abū Mūsā al-Ashʿarī (?).[^s2.399][^s2.400][^s2.401][^s2.402][^s2.403][^s2.404][^s2.405][^s2.406][^s2.407][^i4.198]
 
 **The women:** Ruqayyah, the Prophet's ﷺ daughter; Umm Salamah†; Sawdah bint Zamʿah†; Asmāʾ bint ʿUmays; Sahlah† and Umm Kulthūm†, the daughters of Suhayl; Laylā bint Abī Ḥathmah†; Ḥasanah, the mother of Shuraḥbīl; Ramlah bint Abī ʿAwf; Rayṭah bint al-Ḥārith; ʿUmayrah, or ʿAmrah, bint Asʿad b. Waqdān; Fāṭimah bint Ṣafwān; Fāṭimah bint ʿAlqamah; Fāṭimah bint al-Mujallal; Khuzaymah bint Jahm; Humaynah, or Umaynah, bint Khalaf of Khuzāʿah; Barakah and Fukayhah, the daughters of Yasār; Ḥuraymilah bint ʿAbd al-Aswad of Khuzāʿah (*d.*); and Umm Ḥarmalah bint ʿAbd al-Aswad ﵅.[^s2.407][^s2.408][^s2.409]
 
-**Born there:** ʿAbdullāh, ʿAwn and Muḥammad, the sons of Jaʿfar and Asmāʾ, of whom [[ʿAbdullāh b. Jaʿfar|ʿAbdullāh]] was the first child born to the Muslims in al-Ḥabashah; Saʿīd and Amah, the children of Khālid b. Saʿīd; ʿAbdullāh b. al-Muṭṭalib, by Ramlah; Muḥammad b. Abī Ḥudhayfah, by Sahlah; Muḥammad and al-Ḥārith, the sons of Ḥāṭib, by Fāṭimah bint al-Mujallal; and Mūsā, ʿĀʾishah and Zaynab, the children of al-Ḥārith b. Khālid, by Rayṭah.[^s2.409][^s11.106] Muḥammad b. Ḥāṭib related that the Prophet ﷺ had said, "I have seen a land with palm trees, so go out," and that he himself was born at sea, in the ship that carried his father and Jaʿfar.[^s2.409]
+**Born there:** ʿAbdullāh, ʿAwn and Muḥammad, the sons of Jaʿfar and Asmāʾ, of whom [[ʿAbdullāh b. Jaʿfar|ʿAbdullāh]] was the first child born to the Muslims in al-Ḥabashah; Saʿīd and Amah, the children of Khālid b. Saʿīd; ʿAbdullāh b. al-Muṭṭalib, by Ramlah; Muḥammad b. Abī Ḥudhayfah, by Sahlah; Muḥammad and al-Ḥārith, the sons of Ḥāṭib, by Fāṭimah bint al-Mujallal; and Mūsā, ʿĀʾishah and Zaynab, the children of al-Ḥārith b. Khālid, by Rayṭah.[^s2.409][^s11.106] Al-Zuhrī said that al-Ḥārith b. Ḥāṭib was born in al-Ḥabashah, but there is also an indication that he was born before the emigration to it.[^s2.398] Muḥammad b. Ḥāṭib related that the Prophet ﷺ had said, "I have seen a land with palm trees, so go out," and that he himself was born at sea, in the ship that carried his father and Jaʿfar.[^s2.409]
 
-Abān b. Saʿīd is said to have become a Muslim only in the days of Khaybar,[^s2.397] and the sounder view with the writers on the Sīrah is that ʿAmmār did not go.[^s2.404] Abū Salamah, Salīṭ b. ʿAmr, Muṣʿab and Ḥāṭib b. ʿAmr are each also said to have been the first to emigrate.[^s2.398][^s2.400][^s2.402][^s2.405] Abū Ḥudhayfah b. ʿUtbah and Ibn Masʿūd are in Ibn Isḥāq's list of those who came back,[^s2.368] but have no entry in the register. Its editors add al-Muṭṭalib b. Azhar, ʿAbdullāh b. al-Ḥārith and Fāṭimah bint Ṣafwān to those who died in al-Ḥabashah.[^s2.401n][^s2.405n][^s2.408n]
+Abān b. Saʿīd is said to have become a Muslim only in the days of Khaybar,[^s2.397] and the sounder view with the writers on the Sīrah is that ʿAmmār did not go.[^s2.404] Abū Salamah, Salīṭ b. ʿAmr, Muṣʿab and Ḥāṭib b. ʿAmr are each also said to have been the first to emigrate.[^s2.398][^s2.400][^s2.402][^s2.405] Abū Ḥudhayfah b. ʿUtbah is in Ibn Isḥāq's list of those who came back,[^s2.368] but has no entry in the register. Its editors add al-Muṭṭalib b. Azhar, ʿAbdullāh b. al-Ḥārith and Fāṭimah bint Ṣafwān to those who died in al-Ḥabashah.[^s2.401n][^s2.405n][^s2.408n]
 
 ## Dates, numbers and disputed points
 
@@ -208,17 +208,17 @@ Abān b. Saʿīd is said to have become a Muslim only in the days of Khaybar,[^s
 
 **The first party.** Ibn Hishām was told that ʿUthmān b. Maẓʿūn led them, but al-Zuhrī said that they had no *amīr*. Ibn Masʿūd is counted with them, but Ibn Isḥāq was certain that he went only the second time, and Ibn Ḥajar held that sound.[^s2.364]
 
-**The *gharānīq*.** Three chains of the story meet the condition of the *Ṣaḥīḥ*. They are *mursal*, but support one another.[^s2.365] The explanation held to be the best is that Satan himself spoke the words in a pause of the recitation. Ibn al-ʿArabī approved it, since on this reading the Prophet ﷺ did not say them.[^s2.366n] The Muslims, [[Mūsā b. ʿUqbah]] said, had not heard them. In this account the old man with the dust is al-Walīd b. al-Mughīrah,[^s2.364] not Umayyah.[^bukh4863]
+**The *gharānīq*.** Al-Ṣāliḥī held that three chains of the story meet the condition of the *Ṣaḥīḥ*, and that, though *mursal*, they support one another.[^s2.365] The explanation held to be the best is that Satan himself spoke the words in a pause of the recitation. Ibn al-ʿArabī approved it, since on this reading the Prophet ﷺ did not say them.[^s2.366n] The Muslims, [[Mūsā b. ʿUqbah]] said, had not heard them. In the story of the *gharānīq* the old man with the dust is al-Walīd b. al-Mughīrah,[^s2.364] not Umayyah.[^bukh4863]
 
 **When they came back.** In Ibn Isḥāq's order the return to Makkah follows the going of the eighty and more, but Ibn ʿUqbah and others say that it was the first emigrants who returned.[^s2.368][^s2.369] Ibn ʿUqbah also keeps Ibn Masʿūd in al-Ḥabashah until the second return, though he was at Badr, four or five years before Jaʿfar's party came. *Zād al-Maʿād* allows for three returns, before the Hijrah, before Badr and in the year of Khaybar, and [[al-Ṣāliḥī]] calls this sound without doubt.[^s2.369]
 
 **Abū Mūsā.** Ibn Isḥāq lists him among the second emigrants, as does a report of Ibn Masʿūd with a *ḥasan* chain,[^s2.402] but in al-Bukhārī he himself says that he sailed from Yemen and was cast ashore.[^bukh3136] Ibn Ḥajar's answer is that he may have come first to Makkah, been sent with the others and gone home to Yemen, which faces al-Ḥabashah, and sailed from there later.[^s2.402]
 
-**One embassy or two.** Ibn Isḥāq gives ʿAbdullāh b. Abī Rabīʿah as ʿAmr's companion before Jaʿfar's speech. The view held to be sound is that this was ʿUmārah, and ʿAbdullāh went after Badr.[^s2.395]
+**One embassy or two.** Ibn Isḥāq gives ʿAbdullāh b. Abī Rabīʿah as ʿAmr's companion on the first embassy. The view held to be sound is that ʿAmr's companion then was ʿUmārah, and that ʿAbdullāh went with him after Badr.[^s2.395]
 
 **Jaʿfar's words on prayer and *zakāh*.** The prayer is the one before the five were made obligatory, and the *zakāh* is charity in general.[^s2.395]
 
-**Which Najāshī was written to.** One narration from [[Anas b. Mālik|Anas]] ﵁ adds that the Najāshī to whom the Prophet ﷺ wrote was not the one over whom he prayed.[^musl1774] [[al-Wāqidī|Al-Wāqidī]] and others held that he was the same man.[^s11.344]
+**Which Najāshī was written to.** One narration from [[Anas b. Mālik|Anas]] ﵁ adds that the Najāshī to whom the Prophet ﷺ wrote was not the one over whom he prayed.[^musl1774] [[al-Wāqidī|Al-Wāqidī]] and others held that he was the same man; *Zād al-Maʿād* rejects this.[^s11.344]
 
 **Two dates.** Umm Ḥabībah's marriage is put in the year 6 or the year 7. Most hold that it took place in al-Ḥabashah, and some in Madīnah after her return.[^musl2501n] Al-Ṭabarī and others put al-Najāshī's death in Rajab of the year 9, and others before the [[Fatḥ Makkah|conquest of Makkah]].[^i1.348]
 
@@ -241,7 +241,7 @@ Abān b. Saʿīd is said to have become a Muslim only in the days of Khaybar,[^s
 [^s2.390]: *Subul al-Hudā*, 2:390.
 [^s2.391]: *Subul al-Hudā*, 2:391.
 [^s2.392]: *Subul al-Hudā*, 2:392.
-[^s2.393]: *Subul al-Hudā*, 2:393; ʿUmārah's story from al-Ṭabarānī, with the men of the *Ṣaḥīḥ*, and others.
+[^s2.393]: *Subul al-Hudā*, 2:393; ʿUmārah's story from al-Ṭabarānī (from Abū Mūsā, with the men of the *Ṣaḥīḥ*) and from al-Ṭabarānī and Abū al-Faraj al-Umawī (from ʿAbd al-Raḥmān b. Abī Laylā), in Abū al-Faraj's wording.
 [^s2.394]: *Subul al-Hudā*, 2:394; the letter from Ibn Isḥāq, related by al-Bayhaqī.
 [^s2.395]: *Subul al-Hudā*, 2:395.
 [^s2.396]: *Subul al-Hudā*, 2:396.
@@ -275,6 +275,7 @@ Abān b. Saʿīd is said to have become a Muslim only in the days of Khaybar,[^s
 [^s11.365]: *Subul al-Hudā*, 11:365; from Ibn Saʿd.
 [^i1.347]: *al-Iṣābah*, no. 473 (1:347).
 [^i1.348]: *al-Iṣābah*, no. 473 (1:348).
+[^i4.198]: *al-Iṣābah*, no. 4970 (4:198).
 [^i8.28]: *al-Iṣābah*, no. 10840 (8:28).
 [^bukh1067]: *Ṣaḥīḥ al-Bukhārī*, no. 1067.
 [^bukh1245]: *Ṣaḥīḥ al-Bukhārī*, no. 1245.
