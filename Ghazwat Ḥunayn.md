@@ -106,7 +106,7 @@ In their fury the Muslims went on killing until it reached the children. When th
 
 One of the captives had done the Muslims great harm in the fighting, and a Companion had vowed to cut off his head. The man said that he had repented. The Prophet ﷺ held back from taking his pledge so that the vow could be kept, but the Companion only looked at him, waiting for the order, until he took it. "What of my vow?" the man asked, and why had the Prophet ﷺ not given him a sign? "It is not for a prophet to signal," he said.[^s5.332]
 
-There was also a man who had fought hard until he was badly wounded, and of whom the Prophet ﷺ said that he was of the people of the Fire. Some doubted it, until the pain drove him to kill himself with one of his own arrows. [[Bilāl b. Rabāḥ|Bilāl]] ﵁ was told to call out: "None shall enter Paradise but a believer, and Allāh supports this religion by the dissolute man."[^s5.333]
+There was also a man who had fought hard until he was badly wounded, and of whom the Prophet ﷺ said that he was of the people of the Fire. Some doubted it, until the pain drove him to kill himself with one of his own arrows. [[Bilāl b. Rabāḥ|Bilāl]] ﵁ was told to call out: "None shall enter Paradise but a believer, and Allāh supports this religion by the dissolute man."[^s5.333] Al-Bukhārī has the story at [[Ghazwat Khaybar|Khaybar]]; Muslim's text says Ḥunayn, and the *qāḍī* ʿIyāḍ held that Khaybar is right.[^bukh4203][^musl111n]
 
 Two men had gone out meaning him harm. Shaybah b. ʿUthmān, whose father Ḥamzah had killed and whose uncle ʿAlī had killed, came up behind him to strike, and a flame like lightning rose between them. The Prophet ﷺ turned, laid his hand on his chest and said, "O Allāh, take the devil away from him." Shaybah went forward and fought in front of him, wanting to shield him with his own body.[^s5.320][^s5.321] Al-Nuḍayr b. al-Ḥārith made for him with the same purpose, but white-faced men around the mule shouted him back, and his heart turned to Islam. The Prophet ﷺ met him later at al-Jiʿrānah and told him what he had intended.[^s5.321][^s5.322]
 
@@ -214,10 +214,12 @@ The scholars drew several rulings from these events. On Ṣafwān's armour, al-S
 [^s5.350]: *Subul al-Hudā*, 5:350.
 [^s5.351]: *Subul al-Hudā*, 5:351.
 [^s5.362]: *Subul al-Hudā*, 5:362 (glossary).
+[^bukh4203]: *Ṣaḥīḥ al-Bukhārī*, no. 4203.
 [^bukh4315]: *Ṣaḥīḥ al-Bukhārī*, no. 4315.
 [^bukh4317]: *Ṣaḥīḥ al-Bukhārī*, no. 4317.
 [^bukh4321]: *Ṣaḥīḥ al-Bukhārī*, no. 4321.
 [^bukh4323]: *Ṣaḥīḥ al-Bukhārī*, no. 4323.
+[^musl111n]: *Ṣaḥīḥ Muslim*, no. 111, editor's note (taḥqīq).
 [^musl1456]: *Ṣaḥīḥ Muslim*, no. 1456.
 [^musl1751]: *Ṣaḥīḥ Muslim*, no. 1751.
 [^musl1754]: *Ṣaḥīḥ Muslim*, no. 1754.

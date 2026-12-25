@@ -40,7 +40,7 @@ The Prophet ﷺ forbade the Muslims to speak to the three, and people shunned th
 
 ## The acceptance of their repentance
 
-The Prophet ﷺ announced Allāh's acceptance of their repentance when he prayed the dawn prayer, on the morning of the fiftieth night.[^bukh4418] The good news of his repentance was brought to Murārah by Salkān b. Salāmah or Salāmah b. Waqsh.[^s5.477]
+The Prophet ﷺ announced Allāh's acceptance of their repentance when he prayed the dawn prayer, on the morning of the fiftieth night.[^bukh4418] The good news of his repentance was brought to Murārah by Silkān b. Salāmah or Salāmah b. Waqsh.[^s5.477]
 
 The three are those meant by the words «وعلى الثلاثة الذين خلفوا», "and upon the three who were left behind" ([[Sūrat al-Tawbah]] 9:118). Kaʿb explained that this refers not to their staying behind from the expedition but to the deferring of their case, apart from those who had sworn to the Prophet ﷺ and had their excuses accepted.[^bukh4418] All three were of the Anṣār.[^i6.52]
 
