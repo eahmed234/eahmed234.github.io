@@ -4593,3 +4593,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S 5:320 / B11.602.01 — *Subul* (Shaybah's own account) has Ḥamzah kill his father at Uḥud; *al-Bidāyah* counts his father among those ʿAlī killed; reading taken: both, as "another report"
 - 2026-12-25 · verify · B11.603.02 — Ibn al-Jawzī's "this year" names no number; it stands in Ibn Kathīr's section for the year 61; reading taken: "in 61", beside 59
 - 2026-12-25 · fix · S 5:237 — ledger has no entry for «فجاء به فأجاله في حجره» (S5.237.07 stops before it); reading taken: "then he brought it"
+
+## Zayd b. al-Dathinah
+- 2026-12-25 · rewrite · I2.500.03 — *al-Iṣābah* has him captured in the expedition of Biʾr Maʿūnah, though the same entry goes on to Ibn Isḥāq's report that *Subul* and al-Bukhārī tell as al-Rajīʿ; reading taken: al-Rajīʿ in the narrative, the other noted under differences
