@@ -3573,3 +3573,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.312.11 — «عامر بن عمرو الذي»; reading taken: ʿĀmir b. ʿAmr
 - 2026-12-24 · ledger · S7.314.04 — «جبرة» for ḥibarah; reading taken: ḥibarah
 - 2026-12-24 · ledger · S7.315.08 — «العسير», explained on the page as saffron; reading taken: saffron
+- 2026-12-24 · ledger · S7.317.02 — the isnād remark on Diḥyah's report is garbled; reading taken: only the verdict that the remaining narrators are trustworthy
+- 2026-12-24 · ledger · S7.318.02 — the grader is printed «الحافظ ابن الحسن بن الهيثمي»; reading taken: al-Haythamī
+- 2026-12-24 · ledger · S7.320.08 — «عند قدومه», perhaps «قدمه»; reading taken: left in Arabic, not to be used in a note
+- 2026-12-24 · ledger · S7.320.10 — «النضر» as the transmitter; reading taken: kept as printed
+- 2026-12-24 · ledger · S7.322.03 — the gloss «ما يتوكأ عليه كالعصا» belongs to the noun mikhṣarah, not the sandal's mukhaṣṣarah; reading taken: not to be used to describe the sandal
+- 2026-12-24 · ledger · S7.325.03 — a report of the ring on the left little finger is attached to ʿAlī's report of the right; reading taken: its narrator unnamed
+- 2026-12-24 · ledger · S7.329.03 — the speaker of «وقال» and the sentence after it on the narrators from al-Zuhrī are unclear; reading taken: as printed, a note names no speaker
+- 2026-12-24 · ledger · S7.329.08 — the note's `primary_source` ends at 7:329, but further chapters on his ring (silver, engraving, the ring of iron, its loss) follow from 7:330; reading taken: not ledgered, the chapter marked DONE at 7:329
