@@ -49,7 +49,7 @@ The Prophet ﷺ sent [[Khālid b. al-Walīd]] ﵁ to Yemen, and afterwards sent 
 
 ## Differences between the accounts
 
-On the differing names of the man who first came to the Prophet ﷺ, Ibn Ḥajar reconciles the reports by holding that they all came.[^i5.559]
+The reports differ on whether the envoy of Hamdān was Mālik b. Namaṭ, Namaṭ b. Qays or Qays b. Mālik; Ibn Ḥajar reconciles them by holding that they all came.[^i5.559]
 
 The author of *Zād al-Maʿād* judges the report of ʿAlī's mission, which al-Bayhaqī transmits with a sound chain, to be more authentic than the account of the delegation that includes the order to fight Thaqīf. Hamdān, he argues, were in no position to fight Thaqīf or raid their herds, since Hamdān were in Yemen and Thaqīf in [[al-Ṭāʾif]].[^s6.427]
 
