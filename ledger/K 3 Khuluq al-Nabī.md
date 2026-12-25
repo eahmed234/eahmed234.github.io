@@ -76,6 +76,10 @@ Jubayr b. Muṭʿim: the Prophet ﷺ stopped and said: "Give me my cloak. If I h
 > علقت رسول الله صلى الله عليه وآله وسلم الأعراب يسألونه، حتى اضطروه إلى سمرة فخطفت رداءه
 Jubayr b. Muṭʿim, in another narration: it was the Bedouin who clung to the Messenger of Allāh ﷺ asking him.
 
+### M1776.01 · matn · plain
+> قال البراء: كنا، والله! إذا احمر البأس نتقي به. وإن الشجاع منا للذي يحاذي به. يعني النبي صلى الله عليه وآله وسلم.
+Al-Barāʾ: by Allāh, when the fighting raged we shielded ourselves with him, and the brave among us was the one who drew level with him, meaning the Prophet ﷺ.
+
 ## Good character, speech and gentleness
 
 ### K6035.01 · matn · plain

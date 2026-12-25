@@ -3380,6 +3380,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.49.04 — «محمد بن المنذر» (perhaps al-Munkadir); reading taken: as printed
 - 2026-12-24 · ledger · S7.50.03 — «الربيع بن عفراء … قال»; reading taken: name and masculine as printed
 - 2026-12-24 · ledger · S7.51.08 — «أبي عباس» (apparently Ibn ʿAbbās); reading taken: as printed
+- 2026-12-24 · verify · S7.46.10, S7.47.04 — at Ḥunayn al-Barāʾ has Abū Sufyān holding the mule's bridle, al-ʿAbbās has himself at the bridle and Abū Sufyān at the stirrup, and neither page reconciles them; reading taken: each account given under its narrator
 - 2026-12-24 · ledger · S7.53.12 — «إن كان إلا إعطاء سابغا» is unclear; reading taken: clause left out of the rendering
 - 2026-12-24 · ledger · S7.54.05 — «فخصها فلانا» does not occur in the reports before it; reading taken: the man who asked for the garment
 - 2026-12-24 · ledger · S7.59.01 — «حمران بن أعين», the editors' note says Ibn Abān; reading taken: matn as printed
