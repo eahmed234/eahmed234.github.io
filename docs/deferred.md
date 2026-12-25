@@ -3780,3 +3780,25 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S8.279.02, S8.284.04 — «ليل التمام» / «ليلة التمام» is not glossed on the page (longest night, full-moon night or the whole night); reading taken: "the night of *al-tamām*"
 - 2026-12-25 · verify · M763.05, S8.288.12 — the Muslim page as printed has «ركعتين» five times before the *witr*, *Subul* 8:288 quoting Muslim has it six times; reading taken: five, as on the Muslim page
 - 2026-12-25 · fix · M 763, S 8:288 — the same five/six difference in the pairs of rakʿahs, on the audit's finding; reading taken: no number of pairs given ("pairs of rakʿahs one after another, then the *witr*"), replacing the "five" above
+
+## Ṣawm al-Nabī
+- 2026-12-24 · ledger · S8.411.03 — «لما تحت وترضى» looks like a slip for «تحب»; reading taken: "what You love", and a note should not quote the word
+- 2026-12-24 · ledger · S8.412.04 — «ما صمنا … أكثر مما صمنا» can be read as a negation or a relative, with opposite senses; reading taken: no statement of which month length was more frequent
+- 2026-12-24 · ledger · S8.415.07 — «ثلاث ثمرات» may be «تمرات»; reading taken: "three fruits", as printed
+- 2026-12-24 · ledger · S8.415.08 — the sequence of «وجئته بقدح» is unclear; reading taken: as printed
+- 2026-12-24 · ledger · S8.417.01 — it is unclear which narrator says «دخلت»; reading taken: neither speaker named
+- 2026-12-24 · ledger · S8.418.06 — the words «بلال رده» are unclear; reading taken: left out of the English
+- 2026-12-24 · ledger · S8.423.06 — the print has «عن عمر» where the takhrīj gives Ibn ʿUmar; reading taken: ʿUmar is not named
+- 2026-12-24 · ledger · S8.428.04 — the words before the ʿAbd al-Razzāq chain («وقال:») have no clear speaker; reading taken: no speaker named
+- 2026-12-24 · ledger · S8.433.03 — who says «وما كان … يصوم شعبان» after Kathīr b. Murrah's report, and its sense, are unclear; reading taken: rendered literally, and a note should draw nothing from it
+- 2026-12-24 · ledger · S8.434.03 — «وروى ابن عمر» names no compiler; reading taken: as Ibn ʿUmar's narration only
+- 2026-12-24 · ledger · S8.436.13 — the print has «المرحم» for what is evidently «المحرم»; reading taken: al-Muḥarram
+- 2026-12-24 · ledger · S8.437.04 — the last clause of Ibn al-Qayyim's answer is awkward; reading taken: literal
+- 2026-12-24 · ledger · S8.437.07 — who says «قال» at the head of the sixth *tanbīh* is not named; reading taken: no speaker named
+- 2026-12-24 · ledger · S8.437.13 — which view «الأول» means is not spelled out; reading taken: that "all" is hyperbole for "most"
+- 2026-12-24 · ledger · S8.441.03 — the names «أبو بكر أحمد بن عمر وأبو عاصم» may be faulty, and «فصب عليه» names no one who poured; reading taken: names as printed, no one named
+- 2026-12-24 · ledger · S8.441.04 — a word seems missing before «ونام»; reading taken: none supplied
+- 2026-12-24 · ledger · M1156.01 — «إن صام معلوما سوى رمضان» has no word for "month"; reading taken: "no set one", the question naming a month
+- 2026-12-25 · rewrite · S8.412.04, S8.415.07 — unclear print; reading taken: the note leaves both reports out
+- 2026-12-25 · rewrite · S8.437.13 — which view «الأول» means; reading taken: the note says Ibn Ḥajar judged the last proposal forced and the first explanation correct
+- 2026-12-25 · fix · S 8:422 n. 2 — ledger has no entry for al-Būṣīrī's judgement that the chain of Faḍālah's report is broken (S8.422.01 of the Ibn Isḥāq ledger stops at the *ʿanʿanah*); reading taken: the note says the chain is judged broken, citing the note on the page
