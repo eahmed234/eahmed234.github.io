@@ -22,7 +22,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:36–38)"
 
 *The mission of ʿAbdullāh b. Unays against Sufyān b. Khālid of Hudhayl*
 
-The expedition of [[ʿAbdullāh b. Unays al-Juhanī|ʿAbdullāh b. Unays]] ﵁ was the mission on which the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent him to kill Sufyān b. Khālid b. Nubayḥ, who was gathering men to attack him. ʿAbdullāh went to him at ʿUranah, a place near [[ʿArafāt|ʿArafah]], posing as a sympathiser, killed him and brought his head to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.36][^s6.37] ʿAbdullāh was of Juhaynah and an ally of [[Banū Salimah]] of the [[al-Anṣār|Anṣār]].[^s6.36]
+The expedition of [[ʿAbdullāh b. Unays al-Juhanī|ʿAbdullāh b. Unays]] ﵁ was the mission on which the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent him to kill Sufyān b. Khālid b. Nubayḥ, who was gathering men to attack him. ʿAbdullāh went to him at ʿUranah, a place near [[ʿArafāt|ʿArafah]], posing as a sympathiser, killed him and brought his head to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.36][^s6.37] ʿAbdullāh was of Juhaynah and an ally of [[Banū Salimah]] of the [[al-Anṣār|Anṣār]].[^s6.36] One report has him set out from Madīnah in Muḥarram.[^s6.36w]
 
 ## Cause
 
@@ -30,11 +30,11 @@ Word reached the Prophet ﷺ that Sufyān, of the Liḥyān branch of [[Banū Hu
 
 ## The mission
 
-ʿAbdullāh asked for a description by which to know the man. The Prophet ﷺ gave him a sign: on seeing Sufyān he would be in awe of him and afraid, would feel a shudder, and would be reminded of Satan. ʿAbdullāh, who was not one to be awed by men, answered that he had never been afraid of anything, but the Prophet ﷺ repeated that this would be the sign. ʿAbdullāh then asked leave to speak as he needed. The Prophet ﷺ told him to say what seemed good to him, and to claim to be of [[Banū Khuzāʿah|Khuzāʿah]].[^s6.36]
+ʿAbdullāh asked for a description by which to know the man. The Prophet ﷺ gave him a sign: on seeing Sufyān he would be in awe of him and afraid, would feel a shudder, and would be reminded of Satan. ʿAbdullāh, who was not one to be awed by men, answered that he had never been afraid of anything, but the Prophet ﷺ repeated that this would be the sign. ʿAbdullāh then asked leave to speak. The Prophet ﷺ told him to say what seemed good to him, and to claim to be of [[Banū Khuzāʿah|Khuzāʿah]].[^s6.36]
 
-Taking only his sword, ʿAbdullāh set out, giving himself out as a man of Khuzāʿah. In the valley of ʿUranah he came upon Sufyān walking with the Aḥābīsh behind him.[^s6.36] These were clans of al-Qārah who had joined Banū Layth in their war against [[Quraysh]].[^s6.38] He felt the awe he had been told of, knew his man by it and said, "Allāh and His Messenger have spoken truly." The time of the afternoon prayer (*ʿaṣr*) had come, so he prayed as he walked, gesturing with his head.[^s6.36]
+Taking only his sword, ʿAbdullāh set out, giving himself out as a man of Khuzāʿah. In the valley of ʿUranah he came upon Sufyān walking with the Aḥābīsh behind him.[^s6.36] These were clans of al-Qārah who had joined Banū Layth in their war against [[Quraysh]].[^s6.38] He felt the awe he had been told of, knew his man by the description and said, "Allāh and His Messenger have spoken truly." The time of the afternoon prayer (*ʿaṣr*) had come, so he prayed as he walked, gesturing with his head.[^s6.36]
 
-Asked who he was, ʿAbdullāh said that he was a man of Khuzāʿah who had heard that Sufyān was gathering men against Muḥammad and had come to join him. Sufyān confirmed that he was. As they walked together ʿAbdullāh won him with his conversation, recited verse to him and spoke of the new religion that Muḥammad had brought, parting from the forefathers and calling their minds foolish. When Sufyān reached his tent, his companions dispersed to their dwellings around him, and he invited the "brother of Khuzāʿah" to sit with him. ʿAbdullāh waited until the people were quiet and asleep, then took him unawares.[^s6.36] In most reports, however, he said that he walked with Sufyān until he had his chance, then attacked him with the sword, killed him and took his head.[^s6.36][^s6.37]
+Asked who he was, ʿAbdullāh said that he was a man of Khuzāʿah who had heard that Sufyān was gathering men against Muḥammad and had come to join him. Sufyān confirmed that he was. As they walked together ʿAbdullāh won him with his conversation, recited verse to him and expressed wonder at the new religion that Muḥammad had introduced, saying that he had parted from the forefathers and called their minds foolish. When Sufyān reached his tent, his companions dispersed to their dwellings around him, and he invited the "brother of Khuzāʿah" to sit with him. ʿAbdullāh waited until the people were quiet and asleep, then took him unawares.[^s6.36] In most reports, however, he said that he walked with Sufyān until he had his chance, then attacked him with the sword, killed him and took his head.[^s6.36][^s6.37]
 
 ## Escape and return
 
@@ -56,7 +56,7 @@ Muḥibb al-Dīn al-Ṭabarī was unsure which ʿAbdullāh b. Unays had killed S
 
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
 
-[^s6.36]: *Subul al-Hudā*, 6:36; a combined account from ʿAbdullāh b. Unays, from al-Wāqidī's teachers and from Mūsā b. ʿUqbah. Abū Dāwūd's narration of it has a *ḥasan* chain.
+[^s6.36]: *Subul al-Hudā*, 6:36; a combined account from ʿAbdullāh b. Unays, al-Wāqidī's teachers, Mūsā b. ʿUqbah and ʿUrwah. Abū Dāwūd's narration has a *ḥasan* chain.
 [^s6.36w]: *Subul al-Hudā*, 6:36, from al-Wāqidī's teachers.
 [^s6.37]: *Subul al-Hudā*, 6:37.
 [^s6.37u]: *Subul al-Hudā*, 6:37, from Mūsā b. ʿUqbah.
