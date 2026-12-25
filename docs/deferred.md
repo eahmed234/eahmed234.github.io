@@ -3467,3 +3467,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Subul al-Hudā war-Rashād
 - 2026-12-24 · fix · S 3:4, 9:3 — ledger has no entry for the two chapter headings behind the corrected contents sentences; reading taken: the note cites 3:3 and 3:4 for the Night Journey and Ascension, and says the ninth volume begins with transactions
+
+## ʿAbdullāh b. ʿAmr b. al-ʿĀṣ
+- 2026-12-24 · ledger · I4.166.02 — «عمرو بن العاص» is listed among his transmitters, where manuscript أ has «أوس» (I4.166.03); reading taken: as printed in the ledger, to be left out of the note
