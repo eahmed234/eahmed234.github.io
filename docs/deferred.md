@@ -3945,3 +3945,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · M 1246 — ledger has no entry for Muʿāwiyah telling Ibn ʿAbbās that he shortened the Prophet's ﷺ hair at al-Marwah; reading taken: the note states it, cited to Muslim no. 1246
 ## Busr b. Sufyān al-Khuzāʿī, ʿAbdullāh b. al-Zibaʿrā
 - 2026-12-25 · links · I 1:425 — the page has the blood of al-Walīd b. al-Walīd b. al-Mughīrah claimed from Khuzāʿah, which may be a slip for his father al-Walīd b. al-Mughīrah; reading taken: the notes name him as the page does
+
+## Rusul al-Nabī
+- 2026-12-25 · rewrite · S11.352.04 — Khalīfah's date for Diḥyah's sending, "year five" in the truce, though the truce of al-Ḥudaybiyah is year six (S11.344.03); reading taken: "year five", as printed, reported as his
+- 2026-12-25 · rewrite · S11.371.10–11 — the chapter is headed Mālik b. ʿAbdillāh, and the matter under it names Mālik b. Murārah; reading taken: listed as Mālik b. ʿAbdillāh, not identified with Ibn Murārah
+- 2026-12-25 · rewrite · S11.359.16, S11.374.08 — Ṣudayy b. ʿAjlān heads both the chapter to Jabalah (no text) and the one to Bāhilah; reading taken: both named, no statement that they are one man or two
