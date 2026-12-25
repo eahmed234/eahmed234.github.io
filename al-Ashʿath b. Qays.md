@@ -37,9 +37,11 @@ He was al-Ashʿath b. Qays b. Maʿdīkarib b. Muʿāwiyah b. Jabalah b. ʿAdī b
 
 Al-Ashʿath came to the Prophet ﷺ in the [[Wafd Kindah|delegation of Kindah]] in 10 AH, among seventy riders.[^i1.239] Other reports give eighty riders,[^s6.276] or eighty or sixty.[^s6.402] They entered his [[al-Masjid al-Nabawī|mosque]] with their locks combed and kohl applied, wearing garments of striped Yemeni cloth bordered with silk. The Prophet ﷺ asked, "Have you not accepted Islam?" They said that they had, and he asked why there was silk on their necks, whereupon they tore it off and threw it away.[^s6.402]
 
-Al-Ashʿath then said, "O Messenger of Allāh, we are the sons of Ākil al-Murār, and you are a son of Ākil al-Murār." The Prophet ﷺ laughed and told him to claim that lineage with [[Rabīʿah b. al-Ḥārith]] ﵁ and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] ﵁. He said, "No; rather, we are the sons of [[al-Naḍr b. Kinānah]]. We do not impugn our mother, nor do we disown our father."[^s6.402] Al-Ashʿath himself related that the delegation regarded him as the best of them, and that he asked, "Are you not of us, O Messenger of Allāh?" and received the same answer. He used to say that any man brought to him for denying that a man of [[Quraysh]] was of al-Naḍr b. Kinānah would be flogged by him with the prescribed punishment (*ḥadd*).[^s6.402][^s6.403] In another account he asked his people, "Have you finished, people of Kindah?" and swore to give eighty lashes to any man he heard say it.[^s6.276] Al-ʿAlāʾī took al-Ashʿath's report as proof that Quraysh are the descendants of al-Naḍr.[^s1.281]
+Al-Ashʿath then said, "O Messenger of Allāh, we are the sons of Ākil al-Murār, and you are a son of Ākil al-Murār." The Prophet ﷺ laughed and told him to claim that lineage with [[Rabīʿah b. al-Ḥārith]] ﵁ and [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] ﵁. These two had been merchants who, when asked in the land of the Arabs who they were, used to say that they were sons of Ākil al-Murār, to strengthen and protect themselves. The Prophet ﷺ then said, "No; rather, we are the sons of [[al-Naḍr b. Kinānah]]. We do not impugn our mother, nor do we disown our father."[^s6.402] Al-Ashʿath himself related that the delegation regarded him as the best of them, and that he asked, "Are you not of us, O Messenger of Allāh?" and received the same answer. He used to say that any man brought to him for denying that a man of [[Quraysh]] was of al-Naḍr b. Kinānah would be flogged by him with the prescribed punishment (*ḥadd*).[^s6.402][^s6.403] In another account he asked his people, "Have you finished, people of Kindah?" and swore to give eighty lashes to any man he heard say it.[^s6.276] Al-ʿAlāʾī took al-Ashʿath's report as proof that Quraysh are the descendants of al-Naḍr.[^s1.281]
 
 The Prophet ﷺ also asked him whether he had any children. He answered that a boy had been born to him as he was setting out, and that he would have wished for the people to be fed to the full. The Prophet ﷺ said, "Do not say that, for in them is the delight of the eye, and a reward when they are taken," and then, "Truly they are a cause of cowardice and of miserliness."[^s6.403] The editors quote al-Haythamī on this report: one of its narrators, Mujālid b. Saʿīd, is weak, though he has been declared reliable.[^s6.403n]
+
+According to another report, the kings of Ḥaḍramawt, al-Ashʿath among them, came to the Prophet ﷺ and said that they had hidden something for him, and asked what it was. He said, "Glory be to Allāh! Only a soothsayer does this, and soothsaying is in the Fire." When they asked how they would then know that he was the Messenger of Allāh, he took a handful of pebbles and said, "This bears witness that I am the Messenger of Allāh." The pebbles glorified Allāh in his hand, and they testified that he was the Messenger of Allāh.[^s9.503]
 
 ## The verse on false oaths
 
@@ -67,7 +69,7 @@ Umm Farwah bore him Muḥammad, Isḥāq and others.[^i8.448] His daughter Jaʿd
 
 Al-Ashʿath fought at [[Ghazwat al-Yarmūk|al-Yarmūk]] in al-Shām and at al-Qādisiyyah and other battles in al-ʿIrāq, and settled in al-Kūfah.[^i1.240] At al-Qādisiyyah he was among a group, with [[al-Mughīrah b. Shuʿbah]] ﵁ and ʿAmr b. Maʿdīkarib, who called Rustam to Allāh.[^b9.620]
 
-When the pledge was given to ʿAlī, al-Ashʿath was over Azerbaijan.[^b10.424] At Ṣiffīn ʿAlī sent him with a party to reach the water, and the men of al-Shām held them back, which led to fighting.[^b10.497] According to al-Haytham b. ʿAdī, he was the first to propose [[Abū Mūsā al-Ashʿarī]] ﵁ as arbitrator, the people of al-Yaman following him, and he took the document of arbitration to [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^b10.554][^b10.557] He and [[ʿAbdullāh b. ʿAbbās]] ﵄ were among the witnesses to it from ʿAlī's army.[^b10.557] He then went about reading it to the people of both parties.[^b10.558] When he had read it to a gathering of [[Banū Tamīm]], ʿUrwah b. Udayyah rose against him, asking, "Do you make men judges in the religion of Allāh?" and struck the hindquarters of his mount with his sword, which angered al-Ashʿath and his people.[^b10.560]
+When the pledge was given to ʿAlī, al-Ashʿath was over Azerbaijan.[^b10.424] At Ṣiffīn ʿAlī sent him with a party to reach the water, and the men of al-Shām held them back, which led to fighting.[^b10.497] According to al-Haytham b. ʿAdī, he was the first to propose [[Abū Mūsā al-Ashʿarī]] ﵁ as arbitrator, the people of al-Yaman following him, and he took the document of arbitration to [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^b10.554][^b10.557] He and [[ʿAbdullāh b. ʿAbbās]] ﵄ were among the witnesses to it from ʿAlī's army.[^b10.557] He then went about reading it to the people of both parties.[^b10.558] When he passed by a gathering of [[Banū Tamīm]] and read it to them,[^b10.559] ʿUrwah b. Udayyah rose against him, asking, "Do you make men judges in the religion of Allāh?" and struck the hindquarters of his mount with his sword, which angered al-Ashʿath and his people.[^b10.560]
 
 ## Death
 
@@ -89,6 +91,7 @@ He died forty nights after ʿAlī was killed, and al-Ḥasan b. ʿAlī prayed ov
 [^s6.402]: *Subul al-Hudā*, 6:402, from Ibn Isḥāq, al-Zuhrī and *al-Musnad*.
 [^s6.403]: *Subul al-Hudā*, 6:403, from Aḥmad, Ibn Mājah and others.
 [^s6.403n]: *Subul al-Hudā*, 6:403 n. 1 (taḥqīq).
+[^s9.503]: *Subul al-Hudā*, 9:503, from Abū Nuʿaym and al-Ḥakīm al-Tirmidhī, from Ibn ʿAbbās.
 [^s11.64]: *Subul al-Hudā*, 11:64.
 [^s11.229]: *Subul al-Hudā*, 11:229, from Ibn Abī Khaythamah.
 [^bukh2356]: *Ṣaḥīḥ al-Bukhārī*, no. 2356.
@@ -104,4 +107,5 @@ He died forty nights after ʿAlī was killed, and al-Ḥasan b. ʿAlī prayed ov
 [^b10.554]: *al-Bidāyah*, 10:554, from al-Haytham b. ʿAdī.
 [^b10.557]: *al-Bidāyah*, 10:557, from al-Haytham b. ʿAdī and others.
 [^b10.558]: *al-Bidāyah*, 10:558.
+[^b10.559]: *al-Bidāyah*, 10:559.
 [^b10.560]: *al-Bidāyah*, 10:560.

@@ -4398,3 +4398,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Ashʿath b. Qays
 - 2026-12-25 · ledger · M1846.01 — the first wording does not name who said «اسمعوا وأطيعوا» after al-Ashʿath pulled Salamah (the second has the Messenger of Allāh ﷺ); reading taken: the entry stops at the pull, and the answer is given from the second wording (M1846.02)
+- 2026-12-25 · verify · I1.240.03 — the print has «استبقني لحريك», apparently a slip for «لحربك»; reading taken: "for your war"
