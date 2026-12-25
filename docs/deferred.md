@@ -3512,3 +3512,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.485.10 — the print has «فقال لولدين بين يديها» where the words appear to be Umm Hāniʾ's; reading taken: kept as printed, with the appearance noted
 - 2026-12-24 · ledger · I8.486.03 — «إني مؤيمة», possibly a misprint; reading taken: a widow with children
 - 2026-12-24 · ledger · I8.486.07 — the sentence on her children by Hubayrah follows Abū ʿUmar's words without a new speaker; reading taken: plain, no speaker named
+
+## al-Munāfiqūn
+- 2026-12-24 · rewrite · S10.262, S5.467, S5.472 — the lists of the men of the pass and of the builders of Masjid al-Ḍirār differ and include names otherwise borne by Companions; reading taken: the number twelve, no list of plotters, and only two builders named
