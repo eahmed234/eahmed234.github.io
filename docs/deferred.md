@@ -3573,3 +3573,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.500.05 — «كم تحب» answered «نعم»; reading taken: "whether he would like"
 - 2026-12-24 · ledger · S9.503.05 — «محمد بن يحيى الذهبي»; reading taken: as printed; a note should not name this narrator
 - 2026-12-24 · ledger · S9.508.07 — «كثير بن عبد الله بن عمر وابن عوف»; reading taken: Kathīr b. ʿAbdillāh from his father from his grandfather, no further nasab
+- 2026-12-24 · ledger · S9.510.02 — «أن لنا بعيرا فطم في حائط»; reading taken: the word left untranslated; a note should not say what the camel did
+- 2026-12-24 · ledger · S9.510.07 — «عبد الله بن حميد»; reading taken: as printed; a note should not name this narrator
+- 2026-12-24 · ledger · S9.513.02 — «الإمام أحمد أبو عبد الله محمد بن حامد الفقيه»; reading taken: as printed; a note should not name this narrator from 9:513
+- 2026-12-24 · ledger · S9.515.10 — «إذ حلب ناقتي فرجها»; reading taken: only that the she-camel then went ahead of the riding camels
+- 2026-12-24 · ledger · S9.516.04 — «يزجون» glossed «يسرقون»; reading taken: as printed; a note should not use the gloss
+- 2026-12-24 · ledger · S9.520.11 — «الخشفان» glossed «بعيران»; reading taken: "fawns" in the report, the gloss unused
+- 2026-12-24 · ledger · S9.521.07 — «طريق آخر ليس في السلمي»; reading taken: another route, without saying more
+- 2026-12-24 · ledger · S9.524.01 — «عصيمة» in the heading, «عصمة» in the report; reading taken: ʿIṣmah b. Mālik, as in the report
+- 2026-12-24 · ledger · S9.525.01 — «فاستلب أسود سالخ»; reading taken: a note should not say from the Ibn ʿAbbās report how the snake came out
