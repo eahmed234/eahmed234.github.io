@@ -477,7 +477,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū al-ʿĀṣ b. al-Rabīʿ]] ﵁ — entry in preparation
 - [[al-Ḥārith b. Hishām]] ﵁ — brother of Abū Jahl[^i1.697] who became Muslim on the day of the Conquest[^i1.698]
 - [[Ṣafwān b. Umayyah]] ﵁ — man of Quraysh[^i3.349] who lent the Prophet ﷺ arms for Ḥunayn while still a polytheist[^s5.312]
-- [[ʿUmayr b. Wahb]] ﵁ — entry in preparation
+- [[ʿUmayr b. Wahb]] ﵁ — went to Madīnah to kill the Prophet ﷺ and accepted Islam there
 - [[Ḥakīm b. Ḥizām]] ﵁ — chief of Quraysh, nephew of Khadījah ﵂[^i2.97], born inside the Kaʿbah[^musl1532]
 - [[ʿAbdullāh b. al-Zibaʿrā]] ﵁ — poet of Quraysh, harsh against the Muslims, who accepted Islam at the Conquest[^i4.76]
 - [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ]] ﵁ — Companion who wrote down ḥadīth[^bukh113] and was told by the Prophet ﷺ to lighten his worship[^i4.166]
