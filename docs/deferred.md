@@ -222,6 +222,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghazwat Ḥamrāʾ al-Asad
 
 - 2026-12-01 · fix · S 4:312 (S4.312 «وتواعدوا مع النبي … سوق بدر العام المقبل») — subject of «تواعدوا» is left implicit on the page (it follows «لما أراد أبو سفيان العود»); reading taken: passive, no party named ("An appointment was also made with the Prophet ﷺ for the market of Badr…").
+- 2026-12-25 · fix · S 4:309 (S4.309.04) — «قال ابن إسحاق وابن عمر»: the print reads «ابن عمر», which may be a slip for Muḥammad b. ʿUmar; reading taken: the footnote names Ibn Isḥāq only for Jābir's account.
 
 ## Mawlid al-Nabī
 
