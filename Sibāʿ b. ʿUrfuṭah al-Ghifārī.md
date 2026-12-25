@@ -20,7 +20,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:24
 
 *Deputy of the Prophet ﷺ over Madīnah*
 
-Sibāʿ b. ʿUrfuṭah [[Banū Ghifār|al-Ghifārī]] ﵁, also called al-Kinānī, was a Companion whom the Prophet ﷺ left in charge of [[al-Madīnah al-Munawwarah|Madīnah]], among other occasions while he was away at [[Ghazwat Khaybar|Khaybar]].[^i3.24]
+Sibāʿ b. ʿUrfuṭah [[Banū Ghifār|al-Ghifārī]] ﵁, also called al-Kinānī, was a Companion whom the Prophet ﷺ left in charge of [[al-Madīnah al-Munawwarah|Madīnah]], among other occasions while he was away at [[Ghazwat Khaybar|Khaybar]].[^i3.24][^i3.25]
 
 ## Dūmat al-Jandal
 
@@ -28,7 +28,7 @@ When the Prophet ﷺ set out on the [[Ghazwat Dūmat al-Jandal|campaign of Dūma
 
 ## Khaybar
 
-Sibāʿ was again in charge of Madīnah during the march to [[Khaybar]].[^s5.115] [[Abū Hurayrah]] ﵁ arrived in the city at that time,[^i3.24] with a group of eighty households, and they prayed the dawn prayer behind Sibāʿ. He recited [[Sūrat Maryam]] in the first *rakʿah* and "Woe to the defrauders" (Sūrat al-Muṭaffifīn) in the second.[^s5.136]
+Sibāʿ was also in charge of Madīnah during the march to [[Khaybar]].[^s5.115] [[Abū Hurayrah]] ﵁ arrived in the city at that time,[^i3.24] with a group of eighty households, and they prayed the dawn prayer behind Sibāʿ. He recited [[Sūrat Maryam]] in the first *rakʿah* and "Woe to the defrauders" (Sūrat al-Muṭaffifīn) in the last.[^s5.136]
 
 Sibāʿ then gave them provisions and mounts, and they travelled to Khaybar. By the time they arrived the Prophet ﷺ had taken al-Naṭāh and was besieging al-Katībah.[^s5.137]
 
@@ -38,7 +38,7 @@ For Khaybar, [[Ibn Hishām]] named [[Numaylah b. ʿAbdillāh al-Laythī]] as the
 
 For the [[Ghazwat Banī Sulaym|campaign against Banū Sulaym]], the deputy is given as either Sibāʿ or [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]].[^s4.172]
 
-For [[Ghazwat Tabūk|Tabūk]], it is reported that the Prophet ﷺ left [[Muḥammad b. Maslamah]] in charge of Madīnah, while al-Darāwardī mentioned that he left Sibāʿ; it is also said that it was Ibn Umm Maktūm, or [[ʿAlī b. Abī Ṭālib]] ﵁. Al-Wāqidī held Muḥammad b. Maslamah to be what is established, whereas Abū ʿAmr, followed by Ibn Diḥyah, held this of ʿAlī.[^s5.442]
+For [[Ghazwat Tabūk|Tabūk]], it is reported that the Prophet ﷺ left [[Muḥammad b. Maslamah]] in charge of Madīnah, while al-Darāwardī mentioned that he left Sibāʿ; it is also said that it was Ibn Umm Maktūm, or [[ʿAlī b. Abī Ṭālib]] ﵁. Al-Wāqidī held Muḥammad b. Maslamah to be what is established, whereas Abū ʿAmr, followed by Ibn Diḥyah, held this of ʿAlī. The appointment of ʿAlī is also related, with a sound chain, from [[Saʿd b. Abī Waqqāṣ]] ﵁.[^s5.442]
 
 At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], the Prophet ﷺ appointed [[Abū Dujānah]] over Madīnah; it is also said that he appointed Sibāʿ instead, a view Ibn Hishām mentioned.[^s8.450]
 
@@ -54,5 +54,5 @@ At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], the Prophet ﷺ appointed [[
 [^s5.115]: *Subul al-Hudā*, 5:115.
 [^s5.136]: *Subul al-Hudā*, 5:136, from Aḥmad, al-Bukhārī in *al-Tārīkh* and others.
 [^s5.137]: *Subul al-Hudā*, 5:137.
-[^s5.442]: *Subul al-Hudā*, 5:442.
+[^s5.442]: *Subul al-Hudā*, 5:442; the report from Saʿd from ʿAbd al-Razzāq in *al-Muṣannaf*.
 [^s8.450]: *Subul al-Hudā*, 8:450.
