@@ -4382,3 +4382,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S9.91.01–S9.92.01 — the report names only «عبد الله»; reading taken: not used in the note, which gives the *al-Iṣābah* account only
 - 2026-12-25 · rewrite · I4.85.05 — whose hair he was given; reading taken: the Prophet's ﷺ
 - 2026-12-25 · verify · S 11:387 — the chapter on the scribe «عبد الله بن زيد» (the document for Ḥadas of Lakhm) gives no lineage; reading taken: not used in the note, which gives only the Jurash document of B 8:346
+
+## al-ʿAbbās b. Mirdās
+- 2026-12-25 · verify · I3.513.48 — «أبو عبيدة» beside al-Khansāʾ is not identified on the page; reading taken: "Abū ʿUbaydah" as printed, not linked to Abū ʿUbaydah b. al-Jarrāḥ
+- 2026-12-25 · verify · S2.215.04, S6.346.06 — the Ḍamār account has him come to the Prophet ﷺ and accept Islam some time after al-Aḥzāb, *Subul* 6:346 has Sulaym, him among them, accept it on meeting the Prophet at Qudayd; reading taken: both given, neither preferred
