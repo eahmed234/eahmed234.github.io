@@ -13,7 +13,7 @@ tags:
   - ubaydah-b-al-harith
   - sad-b-abi-waqqas
   - unverified
-date_hijri: "Shawwāl of the first year (some place it in the second year, at al-Abwāʾ)"
+date_hijri: "Shawwāl of the first year (some place it in the second year)"
 location: "Aḥyāʾ, a water of Baṭn Rābigh"
 commanders_muslim:
   - "[[ʿUbaydah b. al-Ḥārith]] ﵁"
