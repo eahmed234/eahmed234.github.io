@@ -4,6 +4,10 @@
 - 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag
 - 2026-12-25 · rewrite · alias "The Lost Necklace" — no cited page gives it as a name of the verse or episode; reading taken: alias removed
 
+## Wafd Ṭayyiʾ
+- 2026-12-25 · rewrite · S2.210.01 — the editors give ʿAdī's arrival as Shaʿbān of year 7 against al-Māwardī's year 9 (6:378), perhaps a misprint; reading taken: both reported, no year tag
+- 2026-12-25 · rewrite · S6.359.05 — the sense of «بالأهدى» and the rest of the sentence is unclear; reading taken: only «this is the sign» is reported
+
 ## al-Naḍr b. al-Ḥārith
 - 2026-12-24 · ledger · I6.338.71 — entry 8732 (a Muslim of the Conquest) may be al-Nuḍayr printed as al-Naḍr, or another brother; reading taken: a namesake, with both sides of Ibn al-Athīr's objection
 - 2026-12-24 · ledger · S10.258.06 — «أسود» is unvocalised; reading taken: lions
@@ -4158,3 +4162,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · S11.240.06 (11:240) — «ولو شئت أن أسمي العاشر… قال: أنا» is printed inside the Prophet's ﷺ words, but he is already counted and the answer is «أنا»; reading taken: the report "goes on", no speaker named
 - 2026-12-25 · fix · S11.238.09 (11:238) — «في عبد شمس بن عبد مناف بن عبد مناف» is garbled and ʿAbd Shams is not in the Prophet's ﷺ line (11:237); reading taken: ʿUthmān's line meets at ʿAbd Manāf
 - 2026-12-25 · fix · S11.239.03 (11:239) — Saʿd's line is said to meet the Prophet's ﷺ at ʿAbd Manāf, but the only ʿAbd Manāf printed in it is b. Zuhrah, outside the Prophet's ﷺ line; reading taken: "ʿAbd Manāf" as printed, not identified or linked
+## Wafd Ṭayyiʾ
+- 2026-12-25 · ledger · S6.358.15 — the print has «علقمة بن غيلان», against «علقمة بن علاثة» in the Ṣaḥīḥayn; reading taken: kept as printed in the ledger, the fourth man to be named from K4351 / K3344 / M1064
+- 2026-12-25 · ledger · S6.358.12 — the speaker of «قال» before «في زاد المعاد، وفي العيون» is unclear; reading taken: no speaker named
+- 2026-12-25 · ledger · S6.359.05 — the sense of «ولو أرادك بالأهدى» is unclear; reading taken: left open, only the first clause to be used
+- 2026-12-25 · verify · I2.513.01 — Zayd's delegation is dated to year 9, but the note also reports years 7 and 10 for ʿAdī's coming; reading taken: year 9 stated for Zayd in the text, no year tag
