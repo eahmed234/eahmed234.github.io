@@ -59,6 +59,16 @@ class Arabic(unittest.TestCase):
         s = "<p>&quot;قال&quot; &amp; بدر<br/>مكة</p>"
         self.assertEqual(text_of(mark(s)), text_of(s))
 
+    def test_honorific_before_a_number_is_isolated(self):
+        iso = lambda s: site_arabic.isolate_honorifics(s)[0]
+        note = '<sup><a href="#fn">3</a></sup>'
+        self.assertEqual(iso(f"<p>of Allāh ﷺ.{note} It</p>"), f"<p>of Allāh <bdi>ﷺ</bdi>.{note} It</p>")
+        self.assertEqual(iso("<li><em>the Prophet ﷺ</em>, 4:192.</li>"),
+                         "<li><em>the Prophet <bdi>ﷺ</bdi></em>, 4:192.</li>")
+        for s in ("<p>the Prophet ﷺ said 3</p>", f"<p>ʿUmar ﵁.{note}</p>", "<p>him ﷺ</p><p>3</p>",
+                  "<title>ﷺ 3</title>", f"<p><bdi>ﷺ</bdi>.{note}</p>"):
+            self.assertEqual(iso(s), s)
+
 
 def item(slug):
     return f"<item><title>{slug}</title><link>https://example.org/{slug}</link></item>"

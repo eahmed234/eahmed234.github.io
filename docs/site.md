@@ -43,6 +43,11 @@ After `site_search.py`, `build.sh` runs:
   for screen readers. Only tags are added. `custom.scss` gives `span.nw-ar` the surrounding font, so inline
   words keep KILF Naskh's Latin line metrics. Where a phrase is split over elements or at an unpaired bracket
   the pieces get no `dir`, which would reorder the words.
+  A second pass puts `<bdi>` round an ﷺ that is followed by a footnote number: ﷺ is a right-to-left letter to
+  the browser (﵁ and the rest are not), and without isolation it pulled the full stop and the number to its left.
+- **Page descriptions** (search engines, link previews, the feed) — `patch-quartz.mjs`, section 7, makes Quartz's
+  description plugin take the lead paragraph instead of the page's text from the title on, leave out footnote
+  numbers, and not end a sentence at "b." or "no.". A first sentence under 80 characters takes the next one too.
 - **`site_publish.py`** (last) — fails the build if `public/` holds a file from the repository that is not
   meant to be public (scripts, settings, agent files, `docs/`, `ledger/` …). Quartz publishes whatever
   `ignorePatterns` does not name, so **a new file in the vault root that is not a note must be added there**.

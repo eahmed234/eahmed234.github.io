@@ -349,4 +349,58 @@ if (lazyPatched === 0) {
 }
 console.log(`Content index loads on first use (search script patched in ${lazyPatched} file(s)).`);
 
+// 7. Page descriptions (search engines, link previews, the feed). The plugin takes the page's text from the
+//    title on and ends a sentence at every ". ", so "Waraqah b. Nawfal" ended there, and footnote numbers ran
+//    into the words. Take the lead paragraph instead (the first that is not the italic line under the title),
+//    without footnote numbers, and do not end a sentence at an abbreviation.
+const descriptionFile = `${prefix}node_modules/@quartz-community/description/dist/index.js`;
+if (!fs.existsSync(descriptionFile)) {
+  console.error(`Description patch: ${descriptionFile} not found.`);
+  process.exit(1);
+}
+applyEdits(descriptionFile, "__nwLead", [
+  [
+    "// src/transformer.ts\n",
+    `function __nwText(node) {
+  if (node.type === "text") return node.value;
+  if (node.tagName === "sup" || !("children" in node)) return "";
+  return node.children.map(__nwText).join("");
+}
+function __nwLead(tree) {
+  for (const p of tree.children ?? []) {
+    if (p.tagName !== "p") continue;
+    const inside = p.children.filter((c) => c.tagName !== "sup" && !(c.type === "text" && !c.value.trim()));
+    const text = __nwText(p).replace(/\\s+/g, " ").trim();
+    if (text && !(inside.length === 1 && inside[0].tagName === "em")) return text;
+  }
+  return "";
+}
+function __nwSentences(text) {
+  const out = [];
+  let from = 0;
+  for (const m of text.matchAll(/[.!?]["”’)»]*\\s+/g)) {
+    const before = text.slice(from, m.index + 1);
+    if (/(^|[\\s(])(b|bt|c|d|ca|no|nos|vol|vols|p|pp|n|v|r|cf|ed)\\.$/i.test(before)) continue;
+    out.push(text.slice(from, m.index + m[0].length).trim());
+    from = m.index + m[0].length;
+  }
+  if (from < text.length) out.push(text.slice(from).trim());
+  return out;
+}
+
+// src/transformer.ts
+`,
+  ],
+  ["const desc = text;", "const lead = __nwLead(tree);\n            const desc = lead ? escapeHTML(lead) : text;"],
+  ['const sentences = desc.replace(/\\s+/g, " ").split(/\\.\\s/);', 'const sentences = __nwSentences(desc.replace(/\\s+/g, " "));'],
+  ['const currentSentence = sentence.endsWith(".") ? sentence : sentence + ".";', "const currentSentence = sentence;"],
+  // a first sentence like "Fadak was a village at Khaybar." says too little alone: take the next one too
+  ["nextLength <= opts.descriptionLength || sentenceIdx === 0", "nextLength <= opts.descriptionLength || finalDesc.length < 80"],
+  [
+    'finalDesc.slice(0, opts.maxDescriptionLength) + "..."',
+    'finalDesc.slice(0, opts.maxDescriptionLength).replace(/[\\s,;:—–-]+\\S*$/, "") + "…"',
+  ],
+], "Description");
+console.log("Page descriptions are taken from the lead paragraph.");
+
 console.log("Quartz node_modules patched successfully for clean ASCII slugs!");
