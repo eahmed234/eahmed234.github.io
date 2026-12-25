@@ -2397,6 +2397,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · B 12:223 — says she and al-Zubayr emigrated together, while I 4:79 (from al-Bukhārī) has al-Zubayr in al-Shām when the Prophet ﷺ emigrated; reading taken: the note says nothing of whether he travelled with her
 - 2026-12-24 · verify · S8.460.01 — whose side she sat at on the Farewell Pilgrimage is unclear across 8:459–460; reading taken: she was sitting "with" the Prophet ﷺ, Abū Bakr and ʿĀʾishah
 - 2026-12-24 · verify · B12.212.03 — her washing her son and burying him in Madīnah is reported with *qīla* on a page that first has al-Ḥajjāj bury him in the cemetery of the Jews; reading taken: "It is said"
+
+## ʿUyaynah b. Ḥiṣn
+- 2026-12-24 · verify · I4.639.01 — the lineage prints «عدي فزارة», apparently missing «بن»; reading taken: as printed
+- 2026-12-24 · verify · I4.639.07 — the man ʿUyaynah gave allegiance to in the apostasy is printed «طلحة», perhaps Ṭulayḥah; reading taken: Ṭalḥah, as printed, unlinked
+- 2026-12-24 · verify · S7.25.01 — a «روي» report names the man of "bad son of his clan" as «مخرق بن نوفل» (perhaps Makhramah b. Nawfal); reading taken: given in Arabic as printed, as a reported identification, unlinked
+- 2026-12-24 · verify · S6.212 — whether «إحدى عشرة امرأة وثلاثين صبيا» leaves the eleven men standing; reading taken: the second figure given without "besides"
+- 2026-12-24 · fix · I 4:639 (I4.639.04) — the print does not mark whether «ولم يصح له رواية» is still Ibn al-Sakan's speech; reading taken: given as Ibn al-Sakan's judgement
 - 2026-12-24 · fix · I 8:14 (I8.014.06) — Abū Nuʿaym's «وعاشت إلى أوائل سنة أربع وعشرين» would, if a misprint for seventy-four, put her death in a later year than B 12:224's 73; the print (24) cannot be reported as a rival; reading taken: the note keeps 73
 
 ## Rabīʿah b. al-Ḥārith
@@ -3512,3 +3519,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · I8.485.10 — the print has «فقال لولدين بين يديها» where the words appear to be Umm Hāniʾ's; reading taken: kept as printed, with the appearance noted
 - 2026-12-24 · ledger · I8.486.03 — «إني مؤيمة», possibly a misprint; reading taken: a widow with children
 - 2026-12-24 · ledger · I8.486.07 — the sentence on her children by Hubayrah follows Abū ʿUmar's words without a new speaker; reading taken: plain, no speaker named
+## ʿUyaynah b. Ḥiṣn
+- 2026-12-24 · ledger · I4.639.01 — the nasab prints «عدي فزارة», with no «بن» before Fazārah; reading taken: kept as printed, with the gap marked
+- 2026-12-24 · ledger · S10.67.02 — the narration prints «عيينة بن حصين», the heading «حصن»; reading taken: ʿUyaynah b. Ḥiṣn
+- 2026-12-24 · ledger · S10.67.05 — «لو حدث به حدث لتمسن العرب عز ومنعة» reads awkwardly and names no one for «به»; reading taken: "if something were to befall him, might and strength would surely come to the Arabs", the person left unnamed
+- 2026-12-24 · rewrite · I4.639.07 — ʿUyaynah is said to have inclined to «طلحة» and given allegiance, with nothing further to identify the man; reading taken: "Ṭalḥah" as printed, unlinked, the print noted in the footnote
