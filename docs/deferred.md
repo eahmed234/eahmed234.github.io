@@ -4179,3 +4179,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S11.398.53 — «ذكوان بن عبد قيس أبو أيوب» runs two names together for the guard at Ṣafiyyah; reading taken: that occasion left out
 - 2026-12-25 · rewrite · S11.413.51 — Salmā is printed «مولاة أبي رافع», against *al-Iṣābah* 8:187 which calls her his wife; reading taken: wife, after al-Iṣābah
 - 2026-12-25 · fix · S 11:398 — ʿĀʾishah's report of the wakeful night is given under «سعد بن أبي وقاص: بوادي القرى», while al-Bukhārī no. 2885 sets it at the coming to Madīnah; reading taken: al-Bukhārī's setting, with Wādī al-Qurā given as another placing of the guard that night
+## Shuhadāʾ Uḥud
+- 2026-12-25 · ledger · M1887.02 — the print does not say whom Ibn Masʿūd and others asked about Āl ʿImrān 169, or who answered; reading taken: "he said", no speaker named
+- 2026-12-25 · verify · S4.248.91 — the explanation that the later prayer was supplication follows a quotation from *al-Bidāyah* with no mark of where it ends; reading taken: the note gives it as the reconciliation, no speaker named
+- 2026-12-25 · fix · S 4:251 — the print has «قال لرسول الله» in Ibn ʿAbbās's report, apparently a slip for «قال رسول الله»; reading taken: Ibn ʿAbbās reports it from the Prophet ﷺ
+- 2026-12-25 · fix · S 4:252 — ledger has no entry for Ibn Masʿūd's «سألنا عن ذلك رسول الله» (this settles who answered in M1887.02, which Muslim's print does not name); reading taken: they asked the Prophet ﷺ, footnoted to Muslim 1887 and 4:252
+- 2026-12-25 · fix · S 4:223 — the note's ledgers have no entry for Ubayy b. Kaʿb's sixty-four Anṣār and six Muhājirūn; reading taken: given as a report beside Anas's seventy
+- 2026-12-25 · fix · I 6:46 — Mukhayrīq's third clan is printed «القطيون»; reading taken: Banū al-Qiṭyawn, as printed
