@@ -185,6 +185,10 @@ Abū Bakr passed by while that was going on, heard their voices and said, "Come 
 > ثم قال القاضي بعد هذا: الصواب أن شرب العسل كان عند زينب
 (Editors' note) al-Qāḍī said after that: the correct view is that the drinking of the honey was at Zaynab's.
 
+### M1474.06 · taḥqīq · verdict
+> كما أن الصحيح في سبب نزول الآية إنها في قصة العسل، لا في قصة مارية، المروى في غير الصحيحين. ولم تأتي قصة مارية من طريق صحيح
+(Editors' note, within al-Qāḍī's words) the sound view on the occasion of the verse is that it came down about the honey, not about the story of Māriyah, which is related outside the two *Ṣaḥīḥ*s; the story of Māriyah has not come by a sound route.
+
 ### M2770.01 · matn · plain
 > كان رسول الله صلى الله عليه وآله وسلم إذا أراد أن يخرج سفرا، أقرع بين نسائه
 (ʿĀʾishah) When the Messenger of Allāh ﷺ wished to go out on a journey he drew lots among his wives.

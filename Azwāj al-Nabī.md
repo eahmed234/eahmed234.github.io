@@ -73,19 +73,19 @@ At home he served himself, milking his ewe, sewing his garment and mending his s
 
 ## Withdrawal and the verse of the choice
 
-The wives asked him for more of the goods of this world and a larger maintenance, and hurt him with their jealousy of one another.[^s9.62] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and ʿUmar found him silent with his wives around him asking for maintenance, and each rebuked his own daughter, ʿĀʾishah and Ḥafṣah.[^s11.154] ʿUmar identified the two women addressed in al-Taḥrīm 4 as ʿĀʾishah and Ḥafṣah. The Prophet ﷺ kept apart from his wives for twenty-nine nights on account of a matter that Ḥafṣah had disclosed to ʿĀʾishah, having said that he would not go in to them for a month. It was rumoured that he had divorced them, but he told ʿUmar that he had not. When the twenty-nine nights had passed he went in to ʿĀʾishah first.[^bukh5191]
+The wives asked him for more of the goods of this world and a larger maintenance, and hurt him with their jealousy of one another.[^s9.62] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and ʿUmar found him sitting silent with his wives around him asking for maintenance. Abū Bakr rose and struck ʿĀʾishah on the neck, and ʿUmar did the same to Ḥafṣah, each asking whether they were asking the Messenger of Allāh ﷺ for what he did not have.[^s11.154] ʿUmar identified the two women addressed in al-Taḥrīm 4 as ʿĀʾishah and Ḥafṣah. The Prophet ﷺ kept apart from his wives for twenty-nine nights on account of a matter that Ḥafṣah had disclosed to ʿĀʾishah, having said that he would not go in to them for a month. It was rumoured that he had divorced them, but he told ʿUmar that he had not. When the twenty-nine nights had passed he went in to ʿĀʾishah first.[^bukh5191]
 
-Then came the verse of the choice (al-Aḥzāb 28). He began with ʿĀʾishah, who chose him, and all his wives answered as she had.[^bukh5191][^s11.147] ʿUmar had also gone in to them and told them to desist, or Allāh would give him better wives in exchange, and al-Taḥrīm 5 was revealed.[^s11.270]
+Then came the verse of the choice (al-Aḥzāb 28). He began with ʿĀʾishah, who chose him, and all his wives answered as she had.[^bukh5191][^s11.147] ʿUmar said that he went in to his wives and told them to desist, or Allāh would give him better wives in exchange, and al-Taḥrīm 5 was revealed.[^s11.270]
 
-He once divorced Ḥafṣah and then took her back.[^s9.59] He swore an *īlāʾ* (an oath to keep away from his wives) limited to a month, but never pronounced *ẓihār*.[^s9.62]
+He divorced Ḥafṣah and then took her back. A report with a weak chain has him also divorce Sawdah once and take her back at her request, she giving her share of his time to whichever of his wives he wished.[^s9.59] He swore an *īlāʾ* (an oath to keep away from his wives) limited to a month, but never pronounced *ẓihār*.[^s9.62]
 
 ## Their standing
 
 The wives are as mothers to the believers in the greatness of their sanctity and in the lasting prohibition of marrying them, but not in being looked at or being alone with men. Their daughters are not called sisters of the believers, nor their brothers and sisters uncles and aunts of the believers.[^s11.146] It is said that they are mothers of the men only, since ʿĀʾishah told a woman who called her "mother": "I am only the mother of your men."[^s11.146]
 
-ʿUmar asked the Prophet ﷺ to have the Mothers of the Believers screened, and the verse of the *ḥijāb* was sent down.[^bukh4790] When he took Ṣafiyyah, the Muslims said that if he veiled her she was one of the Mothers of the Believers, and if not, one whom his right hand possessed.[^bukh4213] Umm Salamah, ʿĀʾishah and Ḥafṣah are counted among the Qurʾān reciters of the Companions,[^s11.332] and al-Zuhrī rated ʿĀʾishah's knowledge above that of all the other Mothers of the Believers and all women.[^i8.233] The other wives would not let anyone come in to them on the strength of a suckling like that of Sālim, which they considered a dispensation for him alone.[^musl1454]
+ʿUmar asked the Prophet ﷺ to have the Mothers of the Believers screened, and the verse of the *ḥijāb* was sent down.[^bukh4790] When he took Ṣafiyyah, the Muslims said that if he veiled her she was one of the Mothers of the Believers, and if not, one whom his right hand possessed.[^bukh4213] Umm Salamah, ʿĀʾishah and Ḥafṣah are counted among the Qurʾān reciters of the Companions,[^s11.332] and al-Zuhrī rated ʿĀʾishah's knowledge above that of all the other Mothers of the Believers and all women.[^i8.233] The other wives would not let anyone come in to them on the strength of a suckling like that of [[Sālim Mawlā Abī Ḥudhayfah|Sālim]], which they considered a dispensation for him alone.[^musl1454]
 
-On their relative merit, al-Subkī held that after Khadījah, [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and ʿĀʾishah the others are close to one another, that Allāh alone knows the truth of it, and that Ḥafṣah very likely comes after ʿĀʾishah.[^s11.162]
+On their relative merit, al-Subkī held that after Khadījah, [[Fāṭimah al-Zahrāʾ|Fāṭimah]] and ʿĀʾishah the other wives, though the best women of the community after those three, are close to one another in merit, that Allāh alone knows the truth of it, and that Ḥafṣah very likely comes after ʿĀʾishah.[^s11.162]
 
 ## Their houses
 
@@ -93,11 +93,11 @@ Their houses were of mud brick, with apartments of palm branches plastered with 
 
 ## After his death
 
-The first of the wives to die after him was Zaynab bint Jaḥsh.[^s11.191] In his caliphate [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ allotted each of them twelve thousand, but gave Juwayriyah and Ṣafiyyah six thousand each because they had been taken captive.[^b8.210] In the last ḥajj he made he gave them leave to go, and sent [[ʿUthmān b. ʿAffān]] and ʿAbd al-Raḥmān with them.[^bukh1860] [[ʿAbd al-Raḥmān b. ʿAwf]] bequeathed them a garden that was sold for four hundred thousand.[^s11.319] When [[Saʿd b. Abī Waqqāṣ]] died they asked for his bier to be brought through the mosque so that they could pray over him.[^musl973]
+The first of the wives to die after him was Zaynab bint Jaḥsh.[^s11.145][^s11.191] In his caliphate [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ allotted each of them twelve thousand, but gave Juwayriyah and Ṣafiyyah six thousand each because they had been taken captive.[^b8.210] In another report he gave ʿĀʾishah two thousand more than the other wives, saying that she was the beloved of the Messenger of Allāh ﷺ.[^i8.234] In the last ḥajj he made he gave them leave to go, and sent [[ʿUthmān b. ʿAffān]] and ʿAbd al-Raḥmān with them.[^bukh1860] [[ʿAbd al-Raḥmān b. ʿAwf]] bequeathed them a garden that was sold for four hundred thousand.[^s11.319] When [[Saʿd b. Abī Waqqāṣ]] died they asked for his bier to be brought through the mosque so that they could pray over him.[^musl973]
 
 ## Other women
 
-Besides the eleven, there were women whom he married without consummating the marriage or asked for in marriage. He married Qutaylah bint Qays of Kindah, according to many reports, but she had not come to him when he died; a very weakly transmitted report denies the marriage.[^s11.229] He returned a woman of [[Banū Ghifār]], or of Banū Bayāḍah, after seeing whiteness on her flank.[^s9.45] He asked for [[Umm Hāniʾ bint Abī Ṭālib]] ﵂, who excused herself because of her young children.[^s11.236] He also had slave women, among them Māriyah the Copt and Rayḥānah.[^s11.219]
+Besides the eleven, there were women whom he married without consummating the marriage or asked for in marriage. His marriage to Qutaylah bint Qays of Kindah has come by many routes, but she had not come to him when he died. In another report he parted from her without having consummated the marriage, and a very weakly transmitted one denies that he married her.[^s11.229] He married a woman of [[Banū Ghifār]], or of Banū Bayāḍah, and sent her back on seeing whiteness on her flank.[^s9.45] He asked for [[Umm Hāniʾ bint Abī Ṭālib]] ﵂, who excused herself because of her young children.[^s11.236] He also had slave women, among them Māriyah the Copt and Rayḥānah.[^s11.219]
 
 ## Disputes
 
@@ -121,9 +121,9 @@ Besides the eleven, there were women whom he married without consummating the ma
 
 **Who had no turn.** He allotted turns to eight of the nine. A saying of ʿAṭāʾ in *Ṣaḥīḥ Muslim* makes Ṣafiyyah the one without a turn; this is judged a mistake in *Zād al-Maʿād*, the one being Sawdah, who had given hers to ʿĀʾishah. The mistake is explained by Ṣafiyyah's having once given ʿĀʾishah a single day so that she would reconcile him to her.[^s9.68] Jurists also differ whether the division was obligatory on him.[^s9.68]
 
-**The honey.** In one report he drank honey with Zaynab bint Jaḥsh, and ʿĀʾishah and Ḥafṣah agreed to tell him that he smelt of *maghāfīr* (a strong-smelling gum); he resolved not to drink it again, and al-Taḥrīm 1 came down. Another report places the honey with Ḥafṣah.[^musl1474] Al-Qāḍī ʿIyāḍ held that the correct view is that it was with Zaynab.[^musl1474e] In a further report al-Taḥrīm 1 was revealed after he declared Māriyah forbidden to himself to satisfy Ḥafṣah.[^s9.60][^s9.61]
+**The honey.** In one report he drank honey with Zaynab bint Jaḥsh, and ʿĀʾishah and Ḥafṣah agreed to tell him that he smelt of *maghāfīr* (a strong-smelling gum); he resolved not to drink it again, and al-Taḥrīm 1 came down. Another report places the honey with Ḥafṣah.[^musl1474] In a further report al-Taḥrīm 1 was revealed after he declared Māriyah forbidden to himself to satisfy Ḥafṣah.[^s9.60][^s9.61] Al-Qāḍī held that the correct view is that the honey was with Zaynab, and that the verse came down about the honey and not about Māriyah, whose story has not come by a sound route.[^musl1474e]
 
-**The last to die.** Maʿmar b. al-Muthannā names Umm Salamah as the last of them to die,[^s11.145] as does al-Haytham b. ʿAdī, who gives the year 62.[^s11.191] Al-Wāqidī held that Maymūnah, dying in the year 61, was the last;[^i8.324] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that Umm Salamah outlived the others.[^i8.407]
+**The last to die.** Maʿmar b. al-Muthannā names Umm Salamah as the last of them to die,[^s11.145] as does al-Haytham b. ʿAdī, who gives the year 62.[^s11.191] [[al-Wāqidī|Al-Wāqidī]] held that Maymūnah, dying in the year 61, was the last;[^i8.324] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] held that Umm Salamah outlived the others.[^i8.407]
 
 ## References
 
@@ -158,7 +158,7 @@ Besides the eleven, there were women whom he married without consummating the ma
 [^s9.45]: *Subul al-Hudā*, 9:45, from Saʿīd b. Manṣūr.
 [^s9.48]: *Subul al-Hudā*, 9:48, from Aḥmad, the four *Sunan* and al-Ṭabarānī, among others.
 [^s9.55]: *Subul al-Hudā*, 9:55, from al-Ṭabarānī with trustworthy narrators.
-[^s9.59]: *Subul al-Hudā*, 9:59, from Abū Dāwūd, al-Nasāʾī, Ibn Mājah and others.
+[^s9.59]: *Subul al-Hudā*, 9:59; Ḥafṣah's from Abū Dāwūd, al-Nasāʾī, Ibn Mājah and others, Sawdah's from al-Ṭabarānī.
 [^s9.60]: *Subul al-Hudā*, 9:60, from al-Ṭabarānī.
 [^s9.61]: *Subul al-Hudā*, 9:61.
 [^s9.62]: *Subul al-Hudā*, 9:62; the report of the camel from al-Ṭabarānī and Abū Dāwūd with a good chain.
@@ -185,6 +185,7 @@ Besides the eleven, there were women whom he married without consummating the ma
 [^s11.319]: *Subul al-Hudā*, 11:319, from al-Tirmidhī, who graded it *ḥasan*.
 [^s11.332]: *Subul al-Hudā*, 11:332, from Abū ʿUbayd.
 [^i8.233]: *al-Iṣābah*, no. 11461 (8:233).
+[^i8.234]: *al-Iṣābah*, no. 11461 (8:234).
 [^i8.324]: *al-Iṣābah*, no. 11783 (8:324), from Ibn Saʿd.
 [^i8.407]: *al-Iṣābah*, no. 12065 (8:407).
 [^b8.210]: *al-Bidāyah wa-l-Nihāyah*, 8:210, from al-Zuhrī.
