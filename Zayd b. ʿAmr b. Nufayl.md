@@ -27,15 +27,15 @@ Zayd b. ʿAmr b. Nufayl al-ʿAdawī was a man of [[Quraysh]] who, before revelat
 
 ## Lineage and family
 
-He was Zayd b. ʿAmr b. Nufayl b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbdillāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb b. Luʾayy.[^s11.317] His son Saʿīd was born to Fāṭimah bint Baʿjah b. Mulayḥ al-Khuzāʿiyyah.[^s11.239] His daughter ʿĀtikah was born to Umm Kurayz bint ʿAbdillāh b. ʿAmmār al-Ḥaḍramiyyah. ʿĀtikah ﵂ was among the women who emigrated, and [[ʿAbdullāh b. Abī Bakr]] al-Ṣiddīq married her.[^i8.227]
+He was Zayd b. ʿAmr b. Nufayl b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbdillāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb b. Luʾayy.[^s11.317] His son Saʿīd was born to Fāṭimah bint Baʿjah b. Mulayḥ al-Khuzāʿiyyah.[^s11.239] His daughter ʿĀtikah was born to Umm Kurayz bint ʿAbdillāh b. ʿAmmār b. Mālik al-Ḥaḍramiyyah. ʿĀtikah ﵂ was among the women who emigrated, and [[ʿAbdullāh b. Abī Bakr]] al-Ṣiddīq married her.[^i8.227]
 
 ## Leaving the religion of his people
 
-Quraysh held a yearly festival at one of their idols, which [[al-Wāqidī]] names as Buwānah. On it four men drew apart in private: Zayd, [[Waraqah b. Nawfal]], ʿUbaydullāh b. Jaḥsh and ʿUthmān b. al-Ḥuwayrith. They agreed to keep one another's secret, saying that their people had missed the religion of their father Ibrāhīm and were circling a stone that neither heard nor saw nor benefited. They then scattered into the lands seeking the *Ḥanīfiyyah*, the religion of Ibrāhīm.[^s2.181]
+Quraysh held a yearly festival at one of their idols, Buwānah. On it four men drew apart in private: Zayd, [[Waraqah b. Nawfal]], ʿUbaydullāh b. Jaḥsh and ʿUthmān b. al-Ḥuwayrith. They agreed to keep one another's secret, saying that their people had missed the religion of their father Ibrāhīm, and asking what a stone was that they should circle it, when it neither heard nor saw nor benefited. They then scattered into the lands seeking the *Ḥanīfiyyah*, the religion of Ibrāhīm.[^s2.181]
 
 Zayd entered neither Judaism nor Christianity. He left the religion of his people, kept away from the idols, carrion, blood and the animals slaughtered to idols, forbade the killing of infant girls buried alive, declared "I worship the Lord of Ibrāhīm", and openly told his people what was wrong with their ways.[^s2.182] He used to fault Quraysh for their slaughtered animals: "Allāh created the sheep, sent down water for it from the sky and made plants grow for it from the earth, and then you slaughter it in other than the name of Allāh!"[^bukh3826]
 
-[[Asmāʾ bint Abī Bakr]] ﵂ saw him leaning his back against the Kaʿbah and saying: "People of Quraysh, by Allāh, none of you is on the religion of Ibrāhīm but me."[^bukh3828] In another report she saw him as a very old man, who went on to say: "O Allāh, if I knew which way was most beloved to You, I would worship You by it, but I do not know it", and then prostrated on his mount.[^s2.182] He saved girls who were about to be buried alive: he would tell the father, "Do not kill her; I will bear her keep for you", and take her. When she had grown, he offered either to hand her back or to go on providing for her.[^bukh3828]
+[[Asmāʾ bint Abī Bakr]] ﵂ saw him leaning his back against the Kaʿbah and saying: "People of Quraysh, by Allāh, none of you is on the religion of Ibrāhīm but me."[^bukh3828] In another report she saw him as a very old man, and he would say: "O Allāh, if I knew which way was most beloved to You, I would worship You by it, but I do not know it", and then prostrate.[^s2.182] He saved girls who were about to be buried alive: he would tell the father, "Do not kill her; I will bear her keep for you", and take her. When she had grown, he offered either to hand her back or to go on providing for her.[^bukh3828]
 
 He composed several poems on the oneness of Allāh. One asks, "Am I to follow one Lord or a thousand, when affairs are divided?", declares that he has put away [[al-Lāt]] and al-ʿUzzā altogether, and says, "But I worship al-Raḥmān my Lord, that the forgiving Lord may forgive my sin."[^s2.184]
 
@@ -51,11 +51,11 @@ In another account his search took him to al-Mawṣil and through the whole of a
 
 Before revelation came to him, the Prophet ﷺ met Zayd at the lower part of Baldaḥ. The Prophet ﷺ presented to him a food bag with meat in it, and Zayd refused to eat of it, saying: "I do not eat of what you slaughter at your stone altars, and I eat only what the name of Allāh has been mentioned over."[^bukh5499][^bukh3826]
 
-[[Zayd b. Ḥārithah]] ﵁ related that he went out with the Messenger of Allāh ﷺ on a hot day in Makkah, riding behind him, and that they met Zayd b. ʿAmr, who told of his search for religion and his meetings with the Jew and the Christian.[^i2.508] According to one narration, the Prophet ﷺ was going to one of the stone altars, and Zayd met him in the upper part of Makkah.[^s7.379]
+[[Zayd b. Ḥārithah]] ﵁ related that he went out with the Messenger of Allāh ﷺ on a hot day in Makkah, riding behind him, and that they met Zayd b. ʿAmr, who told of his search for religion and his meetings with the Jew and the Christian.[^i2.508] It is narrated that the Prophet ﷺ was going to one of the stone altars, and Zayd met him in the upper part of Makkah.[^s7.379]
 
 ## The night of the Prophet's ﷺ birth
 
-According to a report from ʿUrwah b. al-Zubayr, Zayd was among a group of Quraysh who used to gather at an idol, and on the night of the Prophet's ﷺ birth they found it fallen on its face. It overturned again each time they set it up.[^s1.350] Asmāʾ reported that Zayd and Waraqah used to mention that they visited [[al-Najāshī (Aṣḥamah)|al-Najāshī]] after Abrahah's [[ʿĀm al-Fīl|return from Makkah]]. There Zayd told the king that on such a night he had gone out to [[Jabal Abū Qubays|Abū Qubays]] and seen a man with two green wings descend, look over Makkah and announce that Satan was humbled, the idols were void and al-Amīn was born.[^s1.351]
+According to a report from ʿUrwah b. al-Zubayr, Zayd was among a group of Quraysh who used to gather at an idol, and on the night of the Prophet's ﷺ birth they found it fallen on its face. They set it back, and twice more it overturned.[^s1.350] Asmāʾ reported that Zayd and Waraqah used to mention that they visited [[al-Najāshī (Aṣḥamah)|al-Najāshī]] after Abrahah's [[ʿĀm al-Fīl|return from Makkah]]. There Zayd told the king that on such a night he had gone out to [[Jabal Abū Qubays|Abū Qubays]] and seen a man with two green wings descend, look over Makkah and announce that Satan was humbled, the idols were void and al-Amīn was born.[^s1.351]
 
 ## Death
 
@@ -65,17 +65,17 @@ Zayd died five years before the mission, while Quraysh were building the Kaʿbah
 
 Saʿīd b. Zayd said that he and [[ʿUmar b. al-Khaṭṭāb]] ﵁ asked the Messenger of Allāh ﷺ about Zayd, and he said: "He will come at the Resurrection as a community by himself", in a report with a good chain.[^s2.184] In another report Saʿīd asked whether he should seek forgiveness for his father, and the Prophet ﷺ said: "Yes, for he will be raised on the Day of Resurrection as a community by himself."[^i2.509] [[Jābir b. ʿAbdillāh]] ﵁ reported that the Prophet ﷺ said of him: "That one will be gathered as a community by himself, between me and ʿĪsā b. Maryam", with a chain that [[Ibn Kathīr]] graded good and strong.[^s2.185]
 
-The Prophet ﷺ also said: "I saw him in Paradise trailing the skirts of his robes."[^i2.509] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ reported that he said: "I entered Paradise and found two great trees belonging to Zayd b. ʿAmr", with a chain that Ibn Kathīr graded good and strong.[^s2.184][^s2.185] Al-Suyūṭī counts him, with Quss b. Sāʿidah and Waraqah, among the *ḥunafāʾ* of the Jāhiliyyah, each of whom is judged in the ḥadīth to be a believer and testified to be in Paradise.[^s2.126]
+The Prophet ﷺ also said: "I saw him in Paradise trailing the skirts of his robes."[^i2.509] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ reported that he said: "I entered Paradise and found two great trees belonging to Zayd b. ʿAmr", with a chain that Ibn Kathīr graded good and strong.[^s2.184][^s2.185] Al-Shaykh al-Suyūṭī counts him, with Quss b. Sāʿidah and Waraqah, among the *ḥunafāʾ* of the Jāhiliyyah, each of whom is judged in the ḥadīth to be a believer and testified to be in Paradise.[^s2.126]
 
 ## Disputed points
 
 **Whether he counts as a Companion.** Al-Baghawī, Ibn Mandah and others listed him among the Companions. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] objects that he died five years before the mission, but allows that he may be counted if a Companion is one who saw the Prophet ﷺ believing in him, and if it is enough to have believed that he would be sent.[^i2.507]
 
-**His death.** Against his death before the mission, Muṣʿab al-Zubayrī transmitted from Hishām b. ʿUrwah that it had reached them that Zayd heard of the Prophet's ﷺ appearance and set out to him, and that the people of a place in al-Shām, printed as Mbqʿh, killed him.[^i2.509] At the end of the account of his search that Zayd b. Ḥārithah transmitted, too, he is told that a prophet has already been sent in his land.[^i2.508] A report with a good chain from Zayd b. Ḥārithah has him die before revelation came to the Prophet ﷺ.[^s2.184]
+**His death.** Against his death before the mission, Muṣʿab al-Zubayrī transmitted from Hishām b. ʿUrwah that it had reached them that Zayd heard of the Prophet's ﷺ appearance and set out to him, and that the people of a place in al-Shām killed him.[^i2.509] At the end of the account of his search that Zayd b. Ḥārithah transmitted, too, he is told that a prophet has already been sent in his land.[^i2.508] A report with a good chain from Zayd b. Ḥārithah has him die before revelation came to the Prophet ﷺ.[^s2.184]
 
 **Asking forgiveness for him.** The report that Saʿīd and ʿUmar asked the Prophet ﷺ whether to seek forgiveness for Zayd, and that he said yes, has a weak chain in al-Baghawī's version.[^i2.508]
 
-**His lineage.** His nasab is also printed as ʿAbd al-ʿUzzā b. ʿAbdillāh b. Qurṭ b. Rabāḥ b. Razāḥ, with the order of the names changed.[^s2.181]
+**His lineage.** His nasab is also given as ʿAbd al-ʿUzzā b. ʿAbdillāh b. Qurṭ b. Rabāḥ b. Razāḥ.[^s2.181]
 
 ## References
 
@@ -90,7 +90,7 @@ The Prophet ﷺ also said: "I saw him in Paradise trailing the skirts of his rob
 [^s1.350]: *Subul al-Hudā*, 1:350, from al-Kharāʾiṭī and Ibn ʿAsākir.
 [^s1.351]: *Subul al-Hudā*, 1:351, from al-Kharāʾiṭī.
 [^s2.126]: *Subul al-Hudā*, 2:126.
-[^s2.181]: *Subul al-Hudā*, 2:181, from Ibn Isḥāq and others.
+[^s2.181]: *Subul al-Hudā*, 2:181, from Ibn Isḥāq, al-Wāqidī and others.
 [^s2.182]: *Subul al-Hudā*, 2:182.
 [^s2.183]: *Subul al-Hudā*, 2:183.
 [^s2.184]: *Subul al-Hudā*, 2:184.
@@ -101,4 +101,4 @@ The Prophet ﷺ also said: "I saw him in Paradise trailing the skirts of his rob
 [^i2.507]: *al-Iṣābah*, no. 2930 (2:507).
 [^i2.508]: *al-Iṣābah*, no. 2930 (2:508).
 [^i2.509]: *al-Iṣābah*, no. 2930 (2:509), from al-Fākihī, al-Wāqidī, al-Ṭayālisī and others.
-[^i8.227]: *al-Iṣābah*, no. 11452 (8:227).
+[^i8.227]: *al-Iṣābah*, no. 11452 (8:227), with a report from Abū ʿUmar.

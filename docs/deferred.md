@@ -4236,3 +4236,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I2.509.07 — «سعيد بن مزيد», evidently Saʿīd b. Zayd; reading taken: the son, Saʿīd
 - 2026-12-25 · ledger · S2.182.05 — Subul prints «ثم قال لزيد» in al-Bukhārī's report; reading taken: al-Bukhārī no. 3826, the words are Zayd's
 - 2026-12-25 · ledger · K3826.01 — no. 3826 has the food bag brought to the Prophet ﷺ, no. 5499 has him present it to Zayd; reading taken: both wordings kept, each with its number
+- 2026-12-25 · verify · I2.508.03, S2.182.03 — «راحته» against «راحلته»; reading taken: the note says only that he would then prostrate
+- 2026-12-25 · verify · I2.509.02 — the garbled place name «مبقعة»; reading taken: the note says "a place in al-Shām" without naming it
+- 2026-12-25 · verify · I2.507.01 — Zayd as cousin of ʿUmar; reading taken: not stated in the note
