@@ -3406,3 +3406,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.89.04 — «ولا زمنا» is unclear; reading taken: "we had not moved"
 - 2026-12-24 · ledger · S7.89.06 — «الحافظ بن عبد الله البجلي» may be garbled; reading taken: name as printed
 - 2026-12-24 · ledger · S7.90.01 — «أبي عامر عبد الله»; reading taken: name as printed
+- 2026-12-24 · ledger · S7.92.11 — «لا تغني وكلته عني» is garbled; reading taken: left unrendered
+- 2026-12-24 · ledger · S7.93.01 — no Companion named after al-Tirmidhī; reading taken: none named
+- 2026-12-24 · ledger · S7.93.08 — «فيجر رجاله» is garbled; reading taken: only the narrators and Ṭalḥah
+- 2026-12-24 · ledger · S7.94.09 — ʿĀʾishah's opening words to Masrūq are garbled; reading taken: left unrendered
+- 2026-12-24 · ledger · S7.97.03 — ʿUmar's two sentences do not join; reading taken: as printed
+- 2026-12-24 · ledger · S7.99.04 — who speaks to whom in the *qidd* report; reading taken: as printed
+- 2026-12-24 · ledger · S7.102.09 — «قال أسامة: أنا أشد على حجر» is garbled; reading taken: left unrendered
+- 2026-12-24 · ledger · S7.104.04 — «حجر يدخل فيه» looks like a slip; reading taken: "a chamber"
+- 2026-12-24 · ledger · S7.105.05 — «عبد الله بن عتيق» with Abū Hurayrah; reading taken: name as printed
+- 2026-12-24 · ledger · S7.107.01 — «ابتهر … أي عسى», a likely misprint; reading taken: not to be used
+- 2026-12-24 · ledger · S7.110.01 — no collector named after «وروى»; reading taken: passive, none named
