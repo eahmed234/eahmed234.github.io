@@ -176,7 +176,7 @@ Umm al-Faḍl's report that the last prayer he led was *maghrib* and ʿĀʾishah
 [^s8.100]: *Subul al-Hudā*, 8:100.
 [^s8.101]: *Subul al-Hudā*, 8:101, from Aḥmad, Abū Dāwūd and al-Tirmidhī.
 [^s8.102]: *Subul al-Hudā*, 8:102, from al-Ṭabarānī.
-[^s8.103]: *Subul al-Hudā*, 8:103, from Abū Dāwūd and al-Ḥākim; the editors report one narrator in the chain as unknown (taḥqīq).
+[^s8.103]: *Subul al-Hudā*, 8:103, from Abū Dāwūd and al-Ḥākim, who graded it sound, al-Dhahabī agreeing; the editors report one narrator in the chain as unknown (taḥqīq).
 [^s8.104]: *Subul al-Hudā*, 8:104.
 [^s8.105]: *Subul al-Hudā*, 8:105, from al-Jawharī and others.
 [^s8.110]: *Subul al-Hudā*, 8:110, from Aḥmad, Abū Dāwūd, al-Dāraquṭnī and others.
