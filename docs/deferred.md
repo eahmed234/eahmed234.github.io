@@ -4074,3 +4074,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.362.11 — «حتى سقط فرسه ميتا», perhaps for «سقط عن فرسه»; reading taken: "his horse fell dead", as printed
 - 2026-12-25 · ledger · S6.362.12 — «شانين» is unexplained; reading taken: left untranslated
 - 2026-12-25 · ledger · K4091.05 — the print's «وهو رجل أعرج» would make Ḥarām lame, against the rest of the report; reading taken: a lame man went with him, Ḥarām not called lame
+- 2026-12-25 · rewrite · K4091 / S6.363.11 — al-Bukhārī tells of ʿĀmir's death within its report of the seventy riders, while the delegation is dated both after and before the Conquest; reading taken: the note reports each as printed and does not reconcile them
