@@ -4094,3 +4094,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.245.02 — the gloss on «كأنها جمل أجرب» reads «أبي معبد», which gives no sense; reading taken: the two words left unrendered and not to be used
 - 2026-12-25 · rewrite · S6.312.03–05 — al-Wāqidī dates Jarīr's coming to Ramaḍān 10 and the expedition after it; al-Ḥāfiẓ objects to that account on the date of Jarīr's Islam; reading taken: no year tag or date in the frontmatter, the date given as al-Wāqidī's with the objection
 - 2026-12-25 · rewrite · K7116, M2906 — whether the idol of Daws at Tabālah is the house of Khathʿam and Bajīlah is not said; reading taken: told in its own section as the same name, with no identification or distinction
+
+## al-Mustaḍʿafūn
+- 2026-12-25 · rewrite · M675.05, M675.07 — «قدموا» reads "they have come", the editor glosses it "they had died"; reading taken: matn translated as it stands, the gloss reported as taḥqīq
+- 2026-12-25 · rewrite · S2.359.10 — whose verdict «وهو الثبت» is, is not said; reading taken: "this is called the established view", no speaker
+- 2026-12-25 · rewrite · S2.361.04 — «حسان» is not further named, and the slave-girl's clan is printed two ways; reading taken: "Ḥassān", unlinked, and each report with its own clan name
