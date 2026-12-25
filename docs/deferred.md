@@ -4199,3 +4199,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I3.357.04 — the print has «كفن صفوان حلة», n. 3 records «كسا» in one manuscript; reading taken: Saʿd gave him a garment, with the variant stated in the footnote
 - 2026-12-25 · rewrite · I3.358.01 — the print has «ومال إلى تضعيف الحديث أبو سعيد»; reading taken: al-Bukhārī inclined to regard the report of Abū Saʿīd as weak
 - 2026-12-25 · rewrite · I3.358.08 — «وكان ذلك سنة ثمان وخمسين» follows al-Qudāmī's story and verses; reading taken: it dates the episode of the Roman, not stated as the year of death
+
+## ʿAttāb b. Asīd
+- 2026-12-25 · ledger · I4.356.04 — «إلى أن مات يوم مات» does not name whose death each verb means; reading taken: "until he died, on the day he died", nothing added
+- 2026-12-25 · ledger · I4.356.07 — unclear whether his age when appointed is still what al-Wāqidī and others said; reading taken: stated as the page's own, outside «قالوا»
+- 2026-12-25 · ledger · I4.356.10 — unclear whether the appointment after al-Ṭāʾif is quoted from ʿUmar b. Shabbah's book; reading taken: no source named for it
+- 2026-12-25 · ledger · I4.357.01 — «ومقتضاه» has no clear referent; reading taken: "its implication is that ʿAttāb lived after Abū Bakr", the "it" not identified
+- 2026-12-25 · ledger · I4.357.04 — the print has «رواة أبي عمر بن مهدي», perhaps for «رواية»; reading taken: "the narrators … of Abū ʿUmar b. Mahdī", as printed
