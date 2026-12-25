@@ -4313,3 +4313,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I2.509.02 — the garbled place name «مبقعة»; reading taken: the note says "a place in al-Shām" without naming it
 - 2026-12-25 · verify · I2.507.01 — Zayd as cousin of ʿUmar; reading taken: not stated in the note
 - 2026-12-25 · fix · S 2:181, S2.181.01 — the heading's nasab with «رباح» and without «رياح» before ʿAbdillāh looks like a fault of the print (gharīb 2:185 spells «رياح»); reading taken: not given as a rival lineage, the note has the nasab of 11:317 only
+
+## Ḥārithah b. al-Nuʿmān
+- 2026-12-25 · ledger · I1.707.11 — *al-Iṣābah* has him among «الثمانين» who stood firm at Ḥunayn, *Subul* 5:329 (S5.329.09) has «المائة الصابرة»; reading taken: each kept as printed
+- 2026-12-25 · ledger · I1.707.11 — «رزقهم ورزق أولادهم على الجنة» is odd as printed; reading taken: left in Arabic in the entry, no sense asserted for «على الجنة»
+- 2026-12-25 · ledger · I1.708.01 — one route names «الحارث بن النعمان»; reading taken: as printed, with Ibn Ḥajar's «كذا قال»
