@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (11:395–417); Ṣaḥīḥ al-
 
 *The guards, attendants, freedmen and servants of the Prophet ﷺ*
 
-The Prophet ﷺ was served by men and women of several kinds: guards, those who had charge of his expenses, seal, tooth-stick, sandals and baggage, those who led his mounts, herdsmen,[^s11.395][^s11.404] slaves and freedmen, and servants who were not his freedmen.[^s11.405] The freedmen were not all with him at one time.[^s11.405] Among them were [[Anas b. Mālik]], who served him for ten years,[^bukh6038] [[Bilāl b. Rabāḥ|Bilāl]], who had charge of his expenses, [[ʿAbdullāh b. Masʿūd]], who had charge of his tooth-stick and sandals, and [[Abū Rāfiʿ]], who had charge of his baggage.[^s11.400]
+The Prophet ﷺ was served by men and women of several kinds: guards, those who had charge of his expenses, seal, tooth-stick, sandals and baggage, those who led his mounts, herdsmen,[^s11.395][^s11.404] slaves and freedmen, and servants who were not his freedmen.[^s11.405] The freedmen were not all with him at one time.[^s11.405] Among those who served him were [[Anas b. Mālik]], who served him for ten years,[^bukh6038] [[Bilāl b. Rabāḥ|Bilāl]], who had charge of his expenses, [[ʿAbdullāh b. Masʿūd]], who had charge of his tooth-stick and sandals, and [[Abū Rāfiʿ]], who had charge of his baggage.[^s11.400]
 
 ## His treatment of those who served him
 
@@ -37,7 +37,7 @@ He once had two freedmen, an Abyssinian and a Copt, who abused each other, one c
 
 ## The guards
 
-After a wakeful spell, when he came to Madīnah, the Prophet ﷺ said, "Would that a righteous man of my Companions would guard me tonight." [[Saʿd b. Abī Waqqāṣ]] ﵁ arrived under arms to guard him, and the Prophet ﷺ slept.[^bukh2885] Saʿd also guarded him at Wādī al-Qurā.[^s11.398]
+After a wakeful spell, when he came to Madīnah, the Prophet ﷺ said, "Would that a righteous man of my Companions would guard me tonight." [[Saʿd b. Abī Waqqāṣ]] ﵁ arrived under arms to guard him, and the Prophet ﷺ slept.[^bukh2885] Saʿd's guard that night is also placed at Wādī al-Qurā.[^s11.398]
 
 Others who guarded him were:
 

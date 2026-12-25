@@ -4128,3 +4128,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Khadam al-Nabī
 - 2026-12-25 · ledger · S11.398.53 — «ذكوان بن عبد قيس أبو أيوب» runs two names together for the guard at Ṣafiyyah; reading taken: that occasion left out
 - 2026-12-25 · rewrite · S11.413.51 — Salmā is printed «مولاة أبي رافع», against *al-Iṣābah* 8:187 which calls her his wife; reading taken: wife, after al-Iṣābah
+- 2026-12-25 · fix · S 11:398 — ʿĀʾishah's report of the wakeful night is given under «سعد بن أبي وقاص: بوادي القرى», while al-Bukhārī no. 2885 sets it at the coming to Madīnah; reading taken: al-Bukhārī's setting, with Wādī al-Qurā given as another placing of the guard that night
