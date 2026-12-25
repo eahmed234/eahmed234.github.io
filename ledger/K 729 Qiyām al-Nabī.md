@@ -1,6 +1,6 @@
 # Qiyām al-Nabī — the reports of the two *Ṣaḥīḥ*s
 
-- pages read: K 729, 731, 1120, 1132, 1146, 2024, 4724, 4836, 6316, 6317, 7069, 7385, 7442, 7499; M 739, 741, 746, 763, 765, 769, 770, 775, 781, 1104, 1174, 1175, 2819 — each report in full.
+- pages read: K 729, 731, 996, 1120, 1132, 1146, 2024, 4724, 4836, 6316, 6317, 7069, 7385, 7442, 7499; M 739, 741, 745, 746, 763, 765, 769, 770, 775, 781, 1104, 1174, 1175, 2819 — each report in full.
 - taḥqīq: editor's notes in Muslim entered only where they explain the night prayer's wording or acts (M741, M746, M775, M1174).
 - feeds: Qiyām al-Nabī
 - skipped: isnāds; al-Bukhārī's Qurʾanic glosses and chapter headings following a report; in M746, M832-type matter not about the night prayer (Saʿd b. Hishām's intended expedition, the introductions to ʿĀʾishah, her word on the Prophet's ﷺ character); in M1104, the part on unbroken fasting.
@@ -372,3 +372,11 @@ Al-Mughīrah b. Shuʿbah: the Prophet ﷺ prayed until his feet swelled. It was 
 ### M2819.02 · matn · plain
 > قام النبي صلى الله عليه وآله وسلم حتى ورمت قدماه
 (Another narration:) the Prophet ﷺ stood until his feet swelled.
+
+### K996.01 · matn · plain
+> كل الليل أوتر رسول الله صلى الله عليه وآله وسلم، وانتهى وتره إلى السحر
+ʿĀʾishah: the Messenger of Allāh ﷺ made the *witr* in every part of the night, and his *witr* reached to the time before dawn (*saḥar*).
+
+### M745.01 · matn · plain
+> من كل الليل قد أوتر رسول الله صلى الله عليه وآله وسلم. من أول الليل وأوسطه وآخره. فانتهى وتره إلى السحر
+ʿĀʾishah: the Messenger of Allāh ﷺ had made the *witr* at every time of the night, its beginning, its middle and its end, and his *witr* reached to *saḥar*.

@@ -33,7 +33,7 @@ Allāh said: "And in part of the night, keep vigil with it, as an extra for you"
 
 According to ʿĀʾishah ﵂, Allāh made the night prayer obligatory at the beginning of Sūrat al-Muzzammil, and the Prophet ﷺ and his Companions performed it for a year. The close of the sūrah was held back for twelve months; when it came down with a lightening of the duty, the night prayer became voluntary.[^musl746]
 
-Asked when he rose, she said that it was when he heard the crower,[^bukh1132] that is, the cock.[^s8.277] [[Umm Salamah]] ﵂ described an alternation: he prayed, then slept as long as he had prayed, then prayed as long as he had slept, then slept again for as long as he had prayed, until morning.[^s8.274] In a report with a sound chain from al-Ḥajjāj b. Ghaziyyah ﵁, *tahajjud* (night prayer) is not rising and praying until morning but praying after sleep, then again after sleep, and that was the prayer of the Messenger of Allāh ﷺ.[^s8.276] ʿĀʾishah ﵂ said that Allāh would wake him in the night, and that he had finished his portion, or in another wording his *witr* (the odd-numbered prayer that closes the night), before the last part of the night came.[^s8.276]
+Asked when he rose, she said that it was when he heard the crower,[^bukh1132] that is, the cock.[^s8.277] [[Umm Salamah]] ﵂ described an alternation: he prayed, then slept as long as he had prayed, then prayed as long as he had slept, then slept again for as long as he had prayed, until morning.[^s8.274] In a report with a sound chain from al-Ḥajjāj b. Ghaziyyah ﵁, *tahajjud* (night prayer) is not rising and praying until morning but praying after sleep, then again after sleep, and that was the prayer of the Messenger of Allāh ﷺ.[^s8.276] ʿĀʾishah ﵂ said that Allāh would wake him in the night, and that he had finished his portion, or in another wording his *witr* (the odd-numbered prayer that closes the night), before the last part of the night came.[^s8.276] She also said that he made the *witr* in every part of the night, at its beginning, middle and end, and that his *witr* reached to the last part of the night.[^bukh996][^musl745]
 
 ## Rising from sleep
 
@@ -61,7 +61,7 @@ Umm Salamah ﵂, asked about his recitation, described it as distinct, letter by
 
 Ibn ʿAbbās ﵄ spent a night in the house of his maternal aunt [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂.[^musl763] In one report [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ had sent him there,[^musl763] and in one he wanted to see how the Prophet ﷺ prayed at night. The Prophet ﷺ talked with his wife for a while and then slept.[^musl763] Ibn ʿAbbās lay across the width of the cushion, and the Prophet ﷺ and his wife along its length. At about the middle of the night the Prophet ﷺ woke, wiped the sleep from his face with his hand, recited the last ten verses of Āl ʿImrān, made a thorough ablution from a hanging waterskin and stood to pray.[^musl763]
 
-Ibn ʿAbbās then made ablution and stood on his left, and the Prophet ﷺ took him by the ear and brought him round to his right.[^bukh6316] Ibn ʿAbbās said that he knew this was done only to put him at ease in the night.[^s8.292] The Prophet ﷺ prayed two rakʿahs five times over, then the *witr*, and lay down until the muezzin came, when he prayed two light rakʿahs and went out to the dawn prayer.[^musl763] In another narration the prayer came to thirteen rakʿahs; he then slept until he breathed audibly, and when [[Bilāl b. Rabāḥ|Bilāl]] ﵁ announced the prayer he prayed without making ablution.[^bukh6316] Sufyān said that this was particular to the Prophet ﷺ, whose eyes slept while his heart did not.[^musl763]
+Ibn ʿAbbās then made ablution and stood on his left, and the Prophet ﷺ took him by the ear and brought him round to his right.[^bukh6316] Ibn ʿAbbās said that he knew this was done only to put him at ease in the night.[^s8.292] The Prophet ﷺ prayed pairs of rakʿahs one after another, then the *witr*, and lay down until the muezzin came, when he prayed two light rakʿahs and went out to the dawn prayer.[^musl763] In another narration the prayer came to thirteen rakʿahs; he then slept until he breathed audibly, and when [[Bilāl b. Rabāḥ|Bilāl]] ﵁ announced the prayer he prayed without making ablution.[^bukh6316] Sufyān said that this was particular to the Prophet ﷺ, whose eyes slept while his heart did not.[^musl763]
 
 In this account his supplication included: "O Allāh, put light in my heart, light in my sight, light in my hearing, light on my right, light on my left, light above me, light below me, light before me, light behind me, and make light for me."[^bukh6316]
 
@@ -73,7 +73,7 @@ Saʿd b. Hishām was sent to her by Ibn ʿAbbās as the person who knew best abo
 
 Other reports from her and others give thirteen. In one of hers he made the *witr* with five of the thirteen, sitting only at the end of them;[^s8.294] in another he prayed thirteen and then two light rakʿahs at the call to the dawn prayer.[^s8.294] Zayd b. Khālid al-Juhanī ﵁ resolved to watch him one night: he prayed two light rakʿahs, then two very long ones, then pairs each shorter than the pair before, then the *witr*, thirteen in all.[^musl765] Ibn ʿAbbās and Ibn ʿUmar ﵄ also told al-Shaʿbī that it was thirteen.[^s8.293] The wordings of Ibn ʿAbbās's account of the night at Maymūnah's, however, give both thirteen and eleven.[^s8.293]
 
-Smaller and larger numbers are also reported: four, from [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁; six followed by three of *witr*, from Ibn ʿAbbās ﵄; eight, from Anas ﵁, in a report with a weak chain;[^s8.286][^s8.287] sixteen apart from the prescribed prayers, from [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ with trustworthy narrators; and seventeen, in a *mursal* report of Ṭāwūs.[^s8.294]
+Smaller and larger numbers are also reported: four, from [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁; six followed by three of *witr*, from Ibn ʿAbbās ﵄; eight, from ʿAlī ﵁ with trustworthy narrators and from Anas ﵁ in a report with a weak chain;[^s8.286][^s8.287] sixteen apart from the prescribed prayers, from [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ with trustworthy narrators; and seventeen, in a *mursal* report of Ṭāwūs.[^s8.294]
 
 ## A night on one verse
 
@@ -120,6 +120,8 @@ A report from Ibn ʿAbbās ﵄ says that the Prophet ﷺ prayed twenty rakʿahs 
 [^bukh1120]: *Ṣaḥīḥ al-Bukhārī*, no. 1120.
 [^bukh1132]: *Ṣaḥīḥ al-Bukhārī*, no. 1132.
 [^bukh1146]: *Ṣaḥīḥ al-Bukhārī*, no. 1146.
+[^bukh996]: *Ṣaḥīḥ al-Bukhārī*, no. 996.
+[^musl745]: *Ṣaḥīḥ Muslim*, no. 745.
 [^bukh4836]: *Ṣaḥīḥ al-Bukhārī*, no. 4836.
 [^bukh6316]: *Ṣaḥīḥ al-Bukhārī*, no. 6316.
 [^bukh7069]: *Ṣaḥīḥ al-Bukhārī*, no. 7069.
