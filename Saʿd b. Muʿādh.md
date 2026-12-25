@@ -34,7 +34,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 3:70�
 # Saʿd b. Muʿādh (سعد بن معاذ) ﵁
 *Abū ʿAmr al-Ashhalī, chief of al-Aws, at whose death the Throne shook*
 
-Saʿd b. Muʿādh ﵁ was the chief of [[al-Aws]] and a Companion of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ who was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i3.70] He gave the judgement on [[Banū Qurayẓah]] and died of a wound received at [[Ghazwat al-Khandaq|al-Khandaq]].[^bukh4122] The Prophet ﷺ said that the Throne shook at his death.[^bukh3803]
+Saʿd b. Muʿādh ﵁ was the chief of [[al-Aws]] and a Companion of the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ who was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]].[^i3.70] He gave the judgement on [[Banū Qurayẓah]] and died of a wound received at [[Ghazwat al-Khandaq|al-Khandaq]].[^bukh4122] The Prophet ﷺ said that the Throne shook at his death.[^bukh3803]
 
 ## Lineage and family
 He was Saʿd b. Muʿādh b. al-Nuʿmān b. Imriʾ al-Qays b. Zayd b. ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj b. al-Nabīt b. Mālik b. al-Aws al-Anṣārī al-Ashhalī, and his kunyah was Abū ʿAmr. His mother, Kabshah bint Rāfiʿ ﵂, was a Companion.[^i3.70] [[Asʿad b. Zurārah]] ﵁ was the son of his maternal aunt.[^s3.199] He had a brother, ʿAmr b. Muʿādh, for whose loss at [[Ghazwat Uḥud|Uḥud]] the Prophet ﷺ consoled their mother,[^s4.229] and a nephew, al-Ḥārith b. Aws b. Muʿādh, whom he sent with the party that agreed to kill [[Kaʿb b. al-Ashraf]].[^s6.26] His sons included ʿAmr[^i5.54] and ʿAlqamah, whom Ibn Fatḥūn counted among those who had seen the Prophet ﷺ, since Saʿd was martyred in the Prophet's lifetime.[^i5.52]

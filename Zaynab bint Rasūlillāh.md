@@ -17,6 +17,10 @@ father: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
 mother: "[[Khadījah bint Khuwaylid]]"
 lineage: "Zaynab bint Muḥammad b. ʿAbdullāh b. ʿAbd al-Muṭṭalib, al-Qurashiyyah al-Hāshimiyyah"
 spouses: "Abū al-ʿĀṣ b. al-Rabīʿ"
+siblings:
+  - "[[Ruqayyah bint Rasūlillāh|Ruqayyah]]"
+  - "[[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]]"
+  - "[[Fāṭimah al-Zahrāʾ|Fāṭimah]]"
 children:
   - "ʿAlī b. Abī al-ʿĀṣ"
   - "Umāmah bint Abī al-ʿĀṣ"
@@ -32,7 +36,7 @@ Zaynab ﵂ was the eldest daughter of the Prophet ﷺ.[^s11.29] She married her 
 
 ## Birth and lineage
 
-She was Zaynab bint Muḥammad b. ʿAbdullāh b. ʿAbd al-Muṭṭalib, al-Qurashiyyah al-Hāshimiyyah. She was born some time before the Prophet's ﷺ mission, it is said ten years, and was the first of his daughters to marry.[^i8.151] [[Ibn Isḥāq]] transmits that she was born in the thirtieth year from the Prophet's ﷺ birth, that she lived into Islam and emigrated, and that he loved her.[^s11.29]
+She was Zaynab bint Muḥammad b. ʿAbdullāh b. ʿAbd al-Muṭṭalib, al-Qurashiyyah al-Hāshimiyyah. She was born some time before the Prophet's ﷺ mission, it is said ten years, and was the first of his daughters to marry.[^i8.151] Her sisters were [[Ruqayyah bint Rasūlillāh|Ruqayyah]], [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] and [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵅.[^s11.16] [[Ibn Isḥāq]] transmits that she was born in the thirtieth year from the Prophet's ﷺ birth, that she lived into Islam and emigrated, and that he loved her.[^s11.29]
 
 ## Marriage
 
@@ -106,3 +110,4 @@ Al-Shaʿbī is reported, with a sound chain, to have said that Zaynab emigrated 
 [^s11.32]: *Subul al-Hudā*, 11:32.
 [^i8.151]: *al-Iṣābah*, no. 11223 (8:151).
 [^i8.152]: *al-Iṣābah*, no. 11223 (8:152).
+[^s11.16]: *Subul al-Hudā*, 11:16.

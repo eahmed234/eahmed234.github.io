@@ -42,7 +42,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:23
 
 *Abū Yaḥyā al-Ashhalī, naqīb of Banū ʿAbd al-Ashhal*
 
-Usayd b. Ḥuḍayr ﵁ was a chief of [[Banū ʿAbd al-Ashhal]] of [[al-Aws]] who accepted Islam at the hand of [[Muṣʿab b. ʿUmayr]] ﵁ and became one of the *naqībs* (leaders) of al-ʿAqabah.[^s3.198][^i1.234] He is known for the night on which angels drew near to hear him recite the Qurʾān.[^bukh5018]
+Usayd b. Ḥuḍayr ﵁ was a chief of [[Banū ʿAbd al-Ashhal]] of [[al-Aws]] who accepted Islam at the hand of [[Muṣʿab b. ʿUmayr]] ﵁ and became one of the *[[al-Nuqabāʾ|naqībs]]* (leaders) of al-ʿAqabah.[^s3.198][^i1.234] He is known for the night on which angels drew near to hear him recite the Qurʾān.[^bukh5018]
 
 ## Name and family
 

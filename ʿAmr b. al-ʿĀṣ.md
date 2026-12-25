@@ -19,8 +19,9 @@ kunya: Abū ʿAbdillāh, and Abū Muḥammad
 father: al-ʿĀṣ b. Wāʾil
 mother: al-Nābighah, of Banū ʿAnazah
 clan: "[[Banū Sahm]]"
+siblings: "[[Hishām b. al-ʿĀṣ]]"
 children:
-  - ʿAbdullāh
+  - "[[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ|ʿAbdullāh]]"
   - Muḥammad
 role:
   - Commander of the expedition of Dhāt al-Salāsil
@@ -41,9 +42,9 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 4:537
 **ʿAmr b. al-ʿĀṣ** ﵁ was a Companion of [[Quraysh]] who opposed [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ before accepting Islam, commanded the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] and governed ʿUmān for him.[^musl121][^i4.538][^i4.539] He later conquered Egypt and governed it.[^i4.540] He was counted among the shrewd, the brave and the men of judgment of the Arabs.[^b11.160]
 
 ## Name and family
-He was ʿAmr b. al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Sahm b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy al-Qurashī al-Sahmī, of the [[Banū Sahm]], with the kunyah Abū ʿAbdillāh, and also Abū Muḥammad.[^i4.537][^i4.538] His mother was al-Nābighah, of Banū ʿAnazah.[^i4.538]
+He was ʿAmr b. al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Sahm b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy al-Qurashī al-Sahmī, of the [[Banū Sahm]], with the kunyah Abū ʿAbdillāh, and also Abū Muḥammad.[^i4.537][^i4.538] His mother was al-Nābighah, of Banū ʿAnazah.[^i4.538] [[Hishām b. al-ʿĀṣ]] ﵁ was his brother, and the Prophet ﷺ is reported to have said: "The two sons of al-ʿĀṣ are believers, Hishām and ʿAmr."[^i6.423]
 
-His sons ʿAbdullāh and Muḥammad both transmitted from him.[^i4.539] ʿAbdullāh's mother was Rayṭah bint Munabbih b. al-Ḥajjāj al-Sahmiyyah, who is reported to have accepted Islam and pledged allegiance on the day of [[Fatḥ Makkah|the Conquest]].[^i8.148] After [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ died, ʿAmr married his widow Umm Kulthūm bint ʿUqbah, who lived with him a month and died.[^i8.462]
+His sons [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ|ʿAbdullāh]] and Muḥammad both transmitted from him.[^i4.539] ʿAbdullāh's mother was Rayṭah bint Munabbih b. al-Ḥajjāj al-Sahmiyyah, who is reported to have accepted Islam and pledged allegiance on the day of [[Fatḥ Makkah|the Conquest]].[^i8.148] After [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ died, ʿAmr married his widow Umm Kulthūm bint ʿUqbah, who lived with him a month and died.[^i8.462]
 
 He used to say that he remembered the night on which [[ʿUmar b. al-Khaṭṭāb]] ﵁ was born.[^i4.538] A man who saw him on the pulpit described him as short, with intensely black eyes (*adʿaj*) and a bright face (*ablaj*).[^i4.538][^i4.538n]
 
@@ -147,3 +148,4 @@ He died in Egypt,[^s11.365] and the sound view is that this was in 43 AH.[^i4.54
 [^b11.159]: *al-Bidāyah wa-l-Nihāyah*, 11:159, the sayings from al-Tirmidhī and others.
 [^b11.160]: *al-Bidāyah wa-l-Nihāyah*, 11:160.
 [^b11.161]: *al-Bidāyah wa-l-Nihāyah*, 11:161.
+[^i6.423]: *al-Iṣābah*, no. 8986 (6:423).

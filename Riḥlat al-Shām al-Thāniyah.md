@@ -25,7 +25,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:158–168)"
 
 *The second journey to Syria, on trade for Khadījah ﵂*
 
-The second journey to Syria was a trading expedition that [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ made at the age of twenty-five with the goods of [[Khadījah bint Khuwaylid]] ﵂, accompanied by her servant Maysarah.[^s2.158] His uncle [[Abū Ṭālib]] had urged him to seek the work because of hard times.[^s2.158] He traded at the market of Buṣrā and returned with a profit.[^s2.159] What Maysarah related of the journey, together with the signs Khadījah saw, led to her marriage to him.[^s2.164]
+The second journey to Syria was a trading expedition that [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ made at the age of twenty-five with the goods of [[Khadījah bint Khuwaylid]] ﵂, accompanied by her servant Maysarah.[^s2.158] His uncle [[Abū Ṭālib]] had urged him to seek the work because of hard times.[^s2.158] He traded at the market of Buṣrā and returned with a profit.[^s2.159] What Maysarah related of the journey, together with the signs Khadījah saw, led to her marriage to him.[^s2.164] The [[Riḥlat al-Shām al-Ūlā|first journey]] had been with Abū Ṭālib, when he was twelve years old.[^s2.140]
 
 ## Background
 
@@ -51,7 +51,7 @@ At Marr al-Ẓahrān, a valley between Makkah and [[al-Madīnah al-Munawwarah|Ma
 
 ## Waraqah b. Nawfal
 
-Khadījah told her paternal cousin Waraqah b. Nawfal b. Asad b. ʿAbd al-ʿUzzā, a Christian who had followed the scriptures, what Maysarah had related of the monk's words and of the two angels. Waraqah replied, in words to this effect, that Muḥammad was the prophet of this nation, that he had known an awaited prophet was to come to it, and that this was his time. He grew impatient at the delay and composed poems about it. In them he names "Ibn ʿAbdillāh, Aḥmad" as sent to all whom the valleys enclose, expects him to be raised up truthful as Hūd and Ṣāliḥ ﵉ were sent, says that he will rejoice if he lives to see it, and foretells that Muḥammad will lead a people and overcome in argument whoever disputes with him.[^s2.160][^s2.161]
+Khadījah told her paternal cousin [[Waraqah b. Nawfal|Waraqah b. Nawfal]] b. Asad b. ʿAbd al-ʿUzzā, a Christian who had followed the scriptures, what Maysarah had related of the monk's words and of the two angels. Waraqah replied, in words to this effect, that Muḥammad was the prophet of this nation, that he had known an awaited prophet was to come to it, and that this was his time. He grew impatient at the delay and composed poems about it. In them he names "Ibn ʿAbdillāh, Aḥmad" as sent to all whom the valleys enclose, expects him to be raised up truthful as Hūd and Ṣāliḥ ﵉ were sent, says that he will rejoice if he lives to see it, and foretells that Muḥammad will lead a people and overcome in argument whoever disputes with him.[^s2.160][^s2.161]
 
 ## Marriage to Khadījah
 
@@ -75,7 +75,7 @@ Ibn Isḥāq dates the marriage to two months and twenty-five days after his ret
 
 **The dowry.** [[Ibn Hishām]] gives twenty young she-camels. [[al-Balādhurī|Al-Balādhurī]] and al-Dimyāṭī give twelve *ūqiyyahs* and a *nashsh*, and al-Muḥibb al-Ṭabarī says that it was of gold.[^s2.165] An *ūqiyyah* is forty dirhams and a *nashsh* half of one, so that the whole dowry, reckoned in this way, was five hundred legal dirhams.[^s2.168]
 
-**Who married her to him.** Most scholars of *sīrah* say that it was her uncle ʿAmr b. Asad, and [[al-Suhaylī]] holds this sound because of what al-Ṭabarī narrated from [[Jubayr b. Muṭʿim]], [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵃.[^s2.165] They said that her father Khuwaylid had died before the Fijār, a view [[al-Wāqidī]] preferred, holding those who said otherwise to be wrong. ʿUmar b. Abī Bakr al-Muʾammalī calls ʿAmr's part agreed upon.[^s2.166] Al-Zuhrī, however, relates that Khuwaylid married her off while drunk; Khadījah put a fine garment and perfume on him, and when he sobered and was told of it he denied it, then accepted it. Ibn Isḥāq agreed with this, but at the end of his book named her brother ʿAmr b. Khuwaylid.[^s2.166]
+**Who married her to him.** Most scholars of *sīrah* say that it was her uncle ʿAmr b. Asad, and [[al-Suhaylī]] holds this sound because of what al-Ṭabarī narrated from [[Jubayr b. Muṭʿim]], [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵃.[^s2.165] They said that her father Khuwaylid had died before the [[Ḥarb al-Fijār|Fijār]], a view [[al-Wāqidī]] preferred, holding those who said otherwise to be wrong. ʿUmar b. Abī Bakr al-Muʾammalī calls ʿAmr's part agreed upon.[^s2.166] Al-Zuhrī, however, relates that Khuwaylid married her off while drunk; Khadījah put a fine garment and perfume on him, and when he sobered and was told of it he denied it, then accepted it. Ibn Isḥāq agreed with this, but at the end of his book named her brother ʿAmr b. Khuwaylid.[^s2.166]
 
 **Who guaranteed the dowry.** Yaʿqūb b. Sufyān mentions a Kufan report that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ guaranteed it, and calls it an error. The author of *al-Zahr* defended it with a report from Ibn Isḥāq in which ʿAlī says that his father sent him with the guarantee. Al-Ḥāfiẓ objected that at that time ʿAlī was either only just born or not yet born, on all the views about his age, and the author of *al-Ghurar* that he had not been born.[^s2.166] The sound view is that ʿAlī was eight when he accepted Islam, while others say ten;[^s2.166] on these two views the marriage was seven or five years before his birth.[^s2.167]
 
@@ -98,3 +98,4 @@ Ibn Isḥāq dates the marriage to two months and twenty-five days after his ret
 [^s2.166]: *Subul al-Hudā*, 2:166.
 [^s2.167]: *Subul al-Hudā*, 2:167.
 [^s2.168]: *Subul al-Hudā*, 2:168.
+[^s2.140]: *Subul al-Hudā*, 2:140.

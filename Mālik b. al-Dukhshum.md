@@ -23,7 +23,7 @@ primary_source: "*al-Iṣābah*, no. 7640 (5:534–535)"
 # Mālik b. al-Dukhshum (مالك بن الدخشم)
 *The man of Badr who captured Suhayl b. ʿAmr, and whom the Prophet ﷺ defended against the charge of hypocrisy*
 
-Mālik b. al-Dukhshum ﵁ was a Companion of [[al-Anṣār]] who fought at [[Ghazwat Badr al-Kubrā|Badr]] and took [[Suhayl b. ʿAmr]] captive there.[^i5.534] When some called him a [[al-Munāfiqūn|hypocrite]], the Prophet ﷺ answered that he had professed that there is no god but Allāh.[^bukh425] The Prophet ﷺ later sent him with others to burn the [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]].[^s5.472]
+Mālik b. al-Dukhshum ﵁ was a Companion of [[al-Anṣār]] who [[Ahl Badr|fought]] at [[Ghazwat Badr al-Kubrā|Badr]] and took [[Suhayl b. ʿAmr]] captive there.[^i5.534] When some called him a [[al-Munāfiqūn|hypocrite]], the Prophet ﷺ answered that he had professed that there is no god but Allāh.[^bukh425] The Prophet ﷺ later sent him with others to burn the [[Hadam Masjid al-Ḍirār|Masjid al-Ḍirār]].[^s5.472]
 
 ## Name and lineage
 

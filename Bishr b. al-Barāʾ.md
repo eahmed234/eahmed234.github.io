@@ -35,7 +35,7 @@ Bishr b. al-Barāʾ ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al
 His father was [[al-Barāʾ b. Maʿrūr]] b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanm b. Kaʿb b. Salimah ﵁, of al-Khazraj,[^i1.415] one of the *naqībs*, who died before the [[al-Hijrah ilā al-Madīnah|Hijrah]].[^i1.426] His mother was Khulaysah bint Qays b. Thābit al-Ashjaʿiyyah, of Banū Duhmān, who gave the pledge and transmitted ḥadīth.[^i8.107] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that his mother was Khulaydah.[^i8.364] His sister was Umm Bishr bint al-Barāʾ.[^i8.364]
 
 ## Al-ʿAqabah and the campaigns
-Bishr was among those who gave the pledge at the [[Bayʿat al-ʿAqabah al-Thāniyah|last pledge of al-ʿAqabah]],[^s3.213][^s3.215] which he witnessed with his father. He fought at [[Ghazwat Badr al-Kubrā|Badr]] and in what came after it.[^i1.426][^s4.93]
+Bishr was among those who gave the pledge at the [[Bayʿat al-ʿAqabah al-Thāniyah|last pledge of al-ʿAqabah]],[^s3.213][^s3.215] which he witnessed with his father. He [[Ahl Badr|fought]] at [[Ghazwat Badr al-Kubrā|Badr]] and in what came after it.[^i1.426][^s4.93]
 
 At [[Ghazwat Uḥud|Uḥud]], when drowsiness came over the Muslims, Abū al-Yasar Kaʿb b. ʿAmr saw Bishr's sword fall from his hand without his being aware of it, until he took it up again, by then notched.[^s4.204][^s4.205]
 

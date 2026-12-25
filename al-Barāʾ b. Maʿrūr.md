@@ -28,7 +28,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:41
 # al-Barāʾ b. Maʿrūr (البراء بن معرور) ﵁
 *Abū Bishr al-Salamī, chief of his people, one of the naqībs of al-ʿAqabah, and the first to face the Kaʿbah in prayer*
 
-Al-Barāʾ b. Maʿrūr ﵁ was one of the [[al-Anṣār|Anṣār]], a chief of his people and one of the *naqībs* (the leaders named at al-ʿAqabah). He faced the Kaʿbah in prayer before the Messenger of Allāh ﷺ did, and died before the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]].[^i1.415][^s3.202][^s8.372]
+Al-Barāʾ b. Maʿrūr ﵁ was one of the [[al-Anṣār|Anṣār]], a chief of his people and one of the *[[al-Nuqabāʾ|naqībs]]* (the leaders named at al-ʿAqabah). He faced the Kaʿbah in prayer before the Messenger of Allāh ﷺ did, and died before the Prophet ﷺ arrived in [[al-Madīnah al-Munawwarah|Madīnah]].[^i1.415][^s3.202][^s8.372]
 
 ## Lineage and family
 He was al-Barāʾ b. Maʿrūr b. Ṣakhr b. Khansāʾ b. Sinān b. ʿUbayd b. ʿAdī b. Ghanm b. Kaʿb b. Salimah b. Saʿd b. ʿAlī b. Asad b. Sāridah b. Tazīd b. Jusham b. [[al-Khazraj]] al-Anṣārī al-Khazrajī al-Salamī, Abū Bishr.[^i1.415] He is named as one of the two maternal uncles of [[Jābir b. ʿAbdillāh]] ﵄ who brought Jābir to witness al-ʿAqabah.[^bukh3890]

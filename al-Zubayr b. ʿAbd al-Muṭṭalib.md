@@ -17,7 +17,7 @@ kunya:
 father: "[[ʿAbd al-Muṭṭalib]]"
 mother: Fāṭimah bint ʿAmr b. ʿĀbid b. ʿImrān b. Makhzūm
 clan: "[[Banū Hāshim]]"
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 relation: Paternal uncle of the Prophet ﷺ
 role: Chief of Banū Hāshim and Banū al-Muṭṭalib in the War of al-Fijār; first to call to Ḥilf al-Fuḍūl
 children:

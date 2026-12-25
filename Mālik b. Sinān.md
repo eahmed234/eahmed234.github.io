@@ -15,7 +15,7 @@ tags:
   - martyr
   - unverified
 nisbah: al-Anṣārī al-Khudrī
-tribe: al-Khazraj
+tribe: "[[al-Khazraj]]"
 clan: Khudrah
 father: Sinān b. ʿUbayd
 children:

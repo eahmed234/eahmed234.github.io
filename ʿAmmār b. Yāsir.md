@@ -51,7 +51,7 @@ It is agreed that the words of the Qurʾān "except one who is compelled while h
 
 ## Emigration
 
-Whether ʿAmmār emigrated to [[Abyssinia|al-Ḥabashah]] is disputed. He emigrated to Madīnah.[^i4.473] Al-Barāʾ ﵁ named him among the early arrivals: after [[Muṣʿab b. ʿUmayr]] ﵁ and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ came ʿAmmār and Bilāl,[^bukh3924] and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ with twenty Companions, before the Prophet ﷺ himself.[^bukh3925] In a report of the pairing of Companions as brothers, ʿAmmār was paired with [[Ḥudhayfah b. al-Yamān]] ﵁; it is also said that he was paired with Thābit b. Qays b. al-Shammās, since Ḥudhayfah became a Muslim only at the time of [[Ghazwat Uḥud|Uḥud]].[^s3.365]
+Whether ʿAmmār emigrated to [[Abyssinia|al-Ḥabashah]] is disputed. He emigrated to Madīnah.[^i4.473] Al-Barāʾ ﵁ named him among the early arrivals: after [[Muṣʿab b. ʿUmayr]] ﵁ and [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ came ʿAmmār and Bilāl,[^bukh3924] and then [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ with twenty Companions, before the Prophet ﷺ himself.[^bukh3925] In a report of the pairing of Companions as brothers, ʿAmmār was paired with [[Ḥudhayfah b. al-Yamān]] ﵁; it is also said that he was paired with [[Thābit b. Qays|Thābit b. Qays]] b. al-Shammās, since Ḥudhayfah became a Muslim only at the time of [[Ghazwat Uḥud|Uḥud]].[^s3.365]
 
 When the Prophet ﷺ stopped at [[Qubāʾ]], ʿAmmār said that he must have a place to shade himself and pray in. He gathered stones and built the mosque of Qubāʾ, and was the first to build a mosque, in the sense of one for the Muslims at large, or for the Prophet ﷺ in Madīnah, though other mosques had been built.[^s3.267] It is said that he was also the first to set up a place of prayer in his house.[^b10.650]
 
@@ -63,7 +63,7 @@ While the building went on, ʿAmmār chanted lines he had heard from ʿAlī, not
 
 ## Campaigns
 
-ʿAmmār was present at Badr and at all the campaigns.[^i4.473][^s4.112] On the night before Badr the Prophet ﷺ sent him and Ibn Masʿūd to go round the enemy; they reported that the enemy were frightened and that rain was pouring on them.[^s4.30] According to a report with a broken chain, though its narrators are those of the *Ṣaḥīḥ*, he swore an oath on the day of Uḥud and the polytheists were routed.[^s10.243]
+ʿAmmār was [[Ahl Badr|present]] at Badr and at all the campaigns.[^i4.473][^s4.112] On the night before Badr the Prophet ﷺ sent him and Ibn Masʿūd to go round the enemy; they reported that the enemy were frightened and that rain was pouring on them.[^s4.30] According to a report with a broken chain, though its narrators are those of the *Ṣaḥīḥ*, he swore an oath on the day of Uḥud and the polytheists were routed.[^s10.243]
 
 After [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], Muʿāwiyah b. al-Mughīrah, who had been given safe-conduct on terms that made his life forfeit if he stayed beyond three days, stayed and hid. The Prophet ﷺ sent [[Zayd b. Ḥārithah]] ﵁ and ʿAmmār to where he was, and they killed him.[^s4.311][^s4.312] In the expedition against [[Ghazwat Banī al-Muṣṭaliq|Banū al-Muṣṭaliq]] the banner of the [[al-Muhājirūn|Muhājirūn]] was given to Abū Bakr, or, it is also said, to ʿAmmār.[^s4.345]
 

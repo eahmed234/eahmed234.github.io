@@ -38,6 +38,8 @@ The herdsmen became aware of the raiders, fled and scattered. The guide asked wh
 ## Spoils and return
 The Muslims drove off five hundred camels and two thousand sheep. ʿAlī set aside a milch camel called al-Ḥafidah, "the swift in pace", as the chosen share (*ṣafī*) of the Messenger of Allāh ﷺ, then took out the fifth and divided the rest of the spoils among his companions. He and those with him then arrived in [[al-Madīnah al-Munawwarah|al-Madīnah]].[^s6.97][^s6.98]
 
+The Jews of Fadak later made peace with the Prophet ﷺ, at the time of the [[Ghazwat Khaybar|campaign of Khaybar]], by the better-established account for half of their land.[^s5.138]
+
 ## Distance of Fadak
 The distance of Fadak from al-Madīnah is differently given. Al-Majd the lexicographer put it at two days; al-Qāḍī ʿIyāḍ also said two days, and it is said to be three.[^s6.97] [[Ibn Saʿd]] put it at six nights, which al-Sayyid thought correct. The author of *al-Nūr* thought this unlikely to be right, having asked one of the people of al-Madīnah, who told him that two days lie between them.[^s6.97]
 
@@ -46,3 +48,4 @@ The distance of Fadak from al-Madīnah is differently given. Al-Majd the lexicog
 
 [^s6.97]: *Subul al-Hudā*, 6:97; the report of the hundred men is from Muḥammad b. ʿUmar, from Yaʿqūb b. Zamʿah.
 [^s6.98]: *Subul al-Hudā*, 6:98.
+[^s5.138]: *Subul al-Hudā*, 5:138.

@@ -36,7 +36,7 @@ primary_source: "*al-Iṣābah*, no. 4802 (4:133–134), no. 10996 (8:70); *Subu
 He was ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. [[al-Khazraj]] al-Anṣārī al-Khazrajī. His father is known as Ibn Ubayy b. Salūl, Salūl being a woman of [[Banū Khuzāʿah|Khuzāʿah]]. His name had been al-Ḥubāb, from which his father took the kunyah Abū al-Ḥubāb, and the Prophet ﷺ named him ʿAbdullāh.[^i4.133] His full sister Jamīlah married [[Ḥanẓalah b. Abī ʿĀmir]] ﵁, who was killed at Uḥud.[^i8.70]
 
 ## Badr and Uḥud
-He is listed among those present at Badr.[^s4.109] Ibn Shihāb, ʿUrwah and others name him among them, while Ibn Ḥibbān says he was not there.[^i4.133]
+He is listed [[Ahl Badr|among those present]] at Badr.[^s4.109] Ibn Shihāb, ʿUrwah and others name him among them, while Ibn Ḥibbān says he was not there.[^i4.133]
 
 His front tooth was knocked out on the day of Uḥud, and the Messenger of Allāh ﷺ ordered him to have a tooth of gold made.[^s12.208] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ narrated from him that his front tooth was knocked out and that the Prophet ﷺ ordered him to take a nose (*anf*) of gold.[^i4.133][^i4.134] Another route says that it was his nose that was struck, without mentioning ʿĀʾishah; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges Ibn Mandah mistaken in saying that his nose was struck.[^i4.134]
 

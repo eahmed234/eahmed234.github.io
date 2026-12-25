@@ -27,7 +27,7 @@ primary_source: "*al-Iṣābah*, no. 7762 (5:582); *Ṣaḥīḥ Muslim*, no. 18
 # Muḥraz b. Naḍlah (محرز بن نضلة الأسدي)
 *Al-Akhram, horseman of the Messenger of Allāh ﷺ*
 
-**Muḥraz b. Naḍlah al-Asadī**, known as al-Akhram and called the horseman of the [[Muḥammad b. ʻAbdullah|Messenger of Allāh]] ﷺ, was a Companion who was present at [[Ghazwat Badr al-Kubrā|Badr]] and was killed pursuing the raiders on the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^i1.190][^i5.582][^musl1807]
+**Muḥraz b. Naḍlah al-Asadī**, known as al-Akhram and called the horseman of the [[Muḥammad b. ʻAbdullah|Messenger of Allāh]] ﷺ, was a Companion who was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and was killed pursuing the raiders on the [[Ghazwat Dhī Qarad|expedition of Dhū Qarad]].[^i1.190][^i5.582][^musl1807]
 
 ## Name and lineage
 

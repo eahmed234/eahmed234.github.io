@@ -34,7 +34,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (1:208–209, no. 
 # Asʿad b. Zurārah (أسعد بن زرارة)
 *Abū Umāmah, naqīb of Banū al-Najjār*
 
-Abū Umāmah Asʿad b. Zurārah ﵁ was one of the [[al-Anṣār|Anṣār]], early in Islam,[^i1.208] and the *naqīb* of [[Banū al-Najjār]] at al-ʿAqabah.[^s3.204] [[Muṣʿab b. ʿUmayr]] ﵁ lodged with him in [[al-Madīnah al-Munawwarah|Madīnah]],[^s3.197] and he is reported to have been the first to hold the Friday prayer there before the Prophet ﷺ arrived.[^s3.334] He died in the first year of the [[al-Hijrah ilā al-Madīnah|Hijrah]], while the Prophet's mosque was being built; Ibn al-Jawzī places his death in the second year.[^s12.52]
+Abū Umāmah Asʿad b. Zurārah ﵁ was one of the [[al-Anṣār|Anṣār]], early in Islam,[^i1.208] and the *[[al-Nuqabāʾ|naqīb]]* of [[Banū al-Najjār]] at al-ʿAqabah.[^s3.204] [[Muṣʿab b. ʿUmayr]] ﵁ lodged with him in [[al-Madīnah al-Munawwarah|Madīnah]],[^s3.197] and he is reported to have been the first to hold the Friday prayer there before the Prophet ﷺ arrived.[^s3.334] He died in the first year of the [[al-Hijrah ilā al-Madīnah|Hijrah]], while the Prophet's mosque was being built; Ibn al-Jawzī places his death in the second year.[^s12.52]
 
 ## Lineage
 

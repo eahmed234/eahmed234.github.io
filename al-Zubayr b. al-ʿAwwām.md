@@ -22,13 +22,13 @@ father: al-ʿAwwām b. Khuwaylid
 mother: "[[Ṣafiyyah bint ʿAbd al-Muṭṭalib]]"
 lineage: al-Zubayr b. al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy b. Kilāb
 tribe: "[[Quraysh]]"
-clan: Banū Asad
+clan: Banū Asad b. ʿAbd al-ʿUzzā
 spouses:
   - "[[Asmāʾ bint Abī Bakr]]"
   - Amah bint Khālid
   - ʿĀtikah bint Zayd
   - Umm Kulthūm bint ʿUqbah
-  - Tumāḍir
+  - "[[Tumāḍir bint al-Aṣbagh]]"
 children:
   - "[[ʿAbdullāh b. al-Zubayr]]"
   - ʿUrwah
@@ -68,7 +68,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (2:457–461, no. 
 
 *The ḥawārī of the Messenger of Allāh ﷺ*
 
-**al-Zubayr b. al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy b. Kilāb al-Qurashī al-Asadī**, Abū ʿAbdillāh, was the *ḥawārī* (disciple) of the Messenger of Allāh ﷺ and the son of his paternal aunt, one of the ten to whom paradise was witnessed and one of the six of the shūrā.[^i2.457] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and all the battles with the Messenger of Allāh ﷺ.[^s11.312] He was killed after he left the fighting on the day of [[Waqʿat al-Jamal|the Camel]] in 36 AH.[^s11.314]
+**al-Zubayr b. al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy b. Kilāb al-Qurashī al-Asadī**, Abū ʿAbdillāh, was the *ḥawārī* (disciple) of the Messenger of Allāh ﷺ and the son of his paternal aunt, one of the ten to whom paradise was witnessed and one of the six of the shūrā.[^i2.457] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and all the battles with the Messenger of Allāh ﷺ.[^s11.312] He was killed after he left the fighting on the day of [[Waqʿat al-Jamal|the Camel]] in 36 AH.[^s11.314]
 
 ## Family and appearance
 
@@ -134,7 +134,7 @@ He related little from the Messenger of Allāh ﷺ. Asked by his son why, he sai
 
 He traded and took a stipend.[^s11.312] He had a thousand slaves who paid him the *kharāj*, and he gave all of it in charity, taking none of it into his house.[^i2.460] ʿUthmān, al-Miqdād, Ibn Masʿūd, Ibn ʿAwf and others made him the executor of their wills; he guarded their wealth and spent on their children from his own money.[^i2.460][^b10.252]
 
-[[Asmāʾ bint Abī Bakr]] ﵂ said that when he married her he had no wealth, slave or anything else on earth but a water camel and his horse.[^bukh5224] She emigrated while carrying his son ʿAbdullāh, to whom she gave birth at [[Qubāʾ]].[^i8.13] By her his children were [[ʿAbdullāh b. al-Zubayr|ʿAbdullāh]] ﵁, ʿUrwah, al-Mundhir, ʿĀṣim, al-Muhājir, Khadījah al-Kubrā, Umm al-Ḥasan and ʿĀʾishah, and he had children by other wives.[^s11.312] Amah bint Khālid bore him Khālid and ʿAmr.[^i8.28] Umm Kulthūm bint ʿUqbah, whom he married after [[Zayd b. Ḥārithah|Zayd]] was killed, bore him Zaynab before he parted from her.[^i8.463] After the death of ʿAbd al-Raḥmān b. ʿAwf he married Tumāḍir, stayed seven days with her and soon divorced her.[^i8.56] He also married ʿĀtikah bint Zayd after [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁. She had made it a condition that he not beat her or keep her from praying in the Prophet's mosque, and he contrived to stop her going by lying in wait and striking her as she went out to the night prayer.[^i8.228]
+[[Asmāʾ bint Abī Bakr]] ﵂ said that when he married her he had no wealth, slave or anything else on earth but a water camel and his horse.[^bukh5224] She emigrated while carrying his son ʿAbdullāh, to whom she gave birth at [[Qubāʾ]].[^i8.13] By her his children were [[ʿAbdullāh b. al-Zubayr|ʿAbdullāh]] ﵁, ʿUrwah, al-Mundhir, ʿĀṣim, al-Muhājir, Khadījah al-Kubrā, Umm al-Ḥasan and ʿĀʾishah, and he had children by other wives.[^s11.312] Amah bint Khālid bore him Khālid and ʿAmr.[^i8.28] Umm Kulthūm bint ʿUqbah, whom he married after [[Zayd b. Ḥārithah|Zayd]] was killed, bore him Zaynab before he parted from her.[^i8.463] After the death of ʿAbd al-Raḥmān b. ʿAwf he married [[Tumāḍir bint al-Aṣbagh|Tumāḍir]], stayed seven days with her and soon divorced her.[^i8.56] He also married ʿĀtikah bint Zayd after [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁. She had made it a condition that he not beat her or keep her from praying in the Prophet's mosque, and he contrived to stop her going by lying in wait and striking her as she went out to the night prayer.[^i8.228]
 
 ## After the Prophet ﷺ
 

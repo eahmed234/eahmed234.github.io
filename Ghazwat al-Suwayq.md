@@ -29,7 +29,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 4, pp. 174–175)"
 # Ghazwat al-Suwayq (غزوة السويق)
 *The Expedition of the Barley Meal — Abū Sufyān's raid on the outskirts of Madīnah and the Prophet's ﷺ pursuit to Qarqarat al-Kudr*[^s4.174]
 
-Ghazwat al-Suwayq was the Prophet's ﷺ pursuit of [[Abū Sufyān b. Ḥarb]] and two hundred riders of [[Quraysh]], who had come to the outskirts of [[al-Madīnah al-Munawwarah|Madīnah]] to fulfil a vow of vengeance for [[Ghazwat Badr al-Kubrā|Badr]]. The Prophet ﷺ followed them as far as Qarqarat al-Kudr without overtaking them, and the expedition took its name from the sacks of *sawīq* (roasted, ground grain) that the fleeing Quraysh threw down along the way.[^s4.174]
+Ghazwat al-Suwayq was the Prophet's ﷺ pursuit of [[Abū Sufyān b. Ḥarb]] and two hundred riders of [[Quraysh]], who had come to the outskirts of [[al-Madīnah al-Munawwarah|Madīnah]] to fulfil a vow of vengeance for [[Ghazwat Badr al-Kubrā|Badr]]. The Prophet ﷺ followed them as far as [[Ghazwat Banī Sulaym|Qarqarat al-Kudr]] without overtaking them, and the expedition took its name from the sacks of *sawīq* (roasted, ground grain) that the fleeing Quraysh threw down along the way.[^s4.174]
 
 ## Abū Sufyān's vow
 
@@ -39,7 +39,7 @@ When the routed remnant of the polytheists returned to [[Makkah al-Mukarramah|Ma
 
 He took the Najd road and halted at the head of Qanāh, towards a mountain called Yatīb, at Madīnah, about a *barīd* away or so.[^s4.174] Qanāh is one of the valleys of Madīnah.[^s4.175]
 
-That night he went to [[Banū al-Naḍīr]] under cover of darkness. He came to Ḥuyayy b. Akhṭab and knocked at his door, but Ḥuyayy was afraid of him and refused to open.[^s4.174] He left and went to Sallām b. Mishkam, who was the chief of Banū al-Naḍīr at that time and the keeper of their treasure — the wealth they gathered against emergencies and whatever might befall them.[^s4.174][^s4.175] Abū Sufyān asked leave to enter and was admitted; Sallām gave him food and drink and told him of the people's private affairs and of the affairs of the Messenger of Allāh ﷺ.[^s4.174]
+That night he went to [[Banū al-Naḍīr]] under cover of darkness. He came to [[Ḥuyayy b. Akhṭab|Ḥuyayy b. Akhṭab]] and knocked at his door, but Ḥuyayy was afraid of him and refused to open.[^s4.174] He left and went to Sallām b. Mishkam, who was the chief of Banū al-Naḍīr at that time and the keeper of their treasure — the wealth they gathered against emergencies and whatever might befall them.[^s4.174][^s4.175] Abū Sufyān asked leave to enter and was admitted; Sallām gave him food and drink and told him of the people's private affairs and of the affairs of the Messenger of Allāh ﷺ.[^s4.174]
 
 ## The raid on al-ʿUrayḍ
 

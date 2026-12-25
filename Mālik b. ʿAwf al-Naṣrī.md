@@ -16,7 +16,7 @@ aliases:
   - Malik al-Nasri
   - Mālik b. ʿAbdillāh b. ʿAwf
 kunya: Abū ʿAlī
-tribe: Hawāzin
+tribe: "[[Banū Hawāzin|Hawāzin]]"
 clan: Banū Naṣr b. Muʿāwiyah
 battles:
   - "[[Ghazwat Ḥunayn]] (leader of the polytheists)"

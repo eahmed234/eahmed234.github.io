@@ -35,7 +35,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:72–75, no. 46
 # ʿAbdullāh b. Rawāḥah (عبد الله بن رواحة)
 *Poet of the Prophet ﷺ and third commander at Muʾtah*
 
-ʿAbdullāh b. Rawāḥah ﵁ was a Companion of the [[al-Anṣār|Anṣār]], a well-known poet and one of the chiefs (*nuqabāʾ*) of al-ʿAqabah.[^i4.72] He was one of the three poets who defended the Prophet ﷺ and satirised the unbelievers of [[Quraysh]].[^s11.396] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and the campaigns after it,[^i4.72] and was killed as the third commander of the army at [[Ghazwat Muʾtah|Muʾtah]].[^bukh4261][^bukh4262]
+ʿAbdullāh b. Rawāḥah ﵁ was a Companion of the [[al-Anṣār|Anṣār]], a well-known poet and one of the chiefs (*[[al-Nuqabāʾ|nuqabāʾ]]*) of al-ʿAqabah.[^i4.72] He was one of the three poets who defended the Prophet ﷺ and satirised the unbelievers of [[Quraysh]].[^s11.396] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and the campaigns after it,[^i4.72] and was killed as the third commander of the army at [[Ghazwat Muʾtah|Muʾtah]].[^bukh4261][^bukh4262]
 
 ## Lineage and family
 

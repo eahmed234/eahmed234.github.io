@@ -14,6 +14,9 @@ aliases:
   - Asma bint Umays
 tribe: Khathʿam
 mother: Khawlah (or Hind) bint ʿAwf
+siblings:
+  - "[[Umm al-Faḍl]]"
+  - "[[Maymūnah bint al-Ḥārith]]"
 spouses:
   - "[[Jaʿfar b. Abī Ṭālib]]"
   - "[[Abū Bakr al-Ṣiddīq]]"
@@ -38,7 +41,7 @@ Asmāʾ bint ʿUmays al-Khathʿamiyyah ﵂ was an early Muslim of [[Makkah al-Mu
 
 Her lineage is Asmāʾ bint ʿUmays b. Maʿd b. al-Ḥārith b. Taym b. Kaʿb b. Mālik b. Quḥāfah b. ʿĀmir b. Rabīʿah b. Ghānim b. Muʿāwiyah b. Zayd al-Khathʿamiyyah.[^i8.15] The name Maʿd is read like Saʿd.[^i8.14] Another reading, Maʿad, has been objected to, and it is also said that ʿUmays was the son of al-Nuʿmān b. Kaʿb.[^i8.15]
 
-Her mother was Khawlah bint ʿAwf b. Zuhayr; Abū ʿUmar gives the name as Hind.[^i8.15] Asmāʾ was sister, through one parent or both, to several women Companions, said to be nine, though other counts are given.[^i8.15] Among them were Maymūnah and Lubābah bint al-Ḥārith, the mother of [[ʿAbdullāh b. ʿAbbās]] ﵄.[^i8.15]
+Her mother was Khawlah bint ʿAwf b. Zuhayr; Abū ʿUmar gives the name as Hind.[^i8.15] Asmāʾ was sister, through one parent or both, to several women Companions, said to be nine, though other counts are given.[^i8.15] Among them were Maymūnah and [[Umm al-Faḍl|Lubābah bint al-Ḥārith]], the mother of [[ʿAbdullāh b. ʿAbbās]] ﵄.[^i8.15]
 
 ## Islam and emigration to al-Ḥabashah
 

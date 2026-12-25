@@ -24,6 +24,10 @@ death: "11 AH; six months after the Prophet ﷺ in the Ṣaḥīḥ, with other 
 death_hijri: 11
 burial: "al-Baqīʿ, or a corner in the house of ʿAqīl"
 spouse: "[[ʿAlī b. Abī Ṭālib]]"
+siblings:
+  - "[[Zaynab bint Rasūlillāh|Zaynab]]"
+  - "[[Ruqayyah bint Rasūlillāh|Ruqayyah]]"
+  - "[[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]]"
 children:
   - "[[al-Ḥasan b. ʿAlī]]"
   - "[[al-Ḥusayn b. ʿAlī]]"
@@ -51,7 +55,7 @@ She narrated from her father. Her two sons, ʿAlī, [[ʿĀʾishah bint Abī Bakr
 
 ## Birth
 
-Her sisters were Zaynab, Ruqayyah and Umm Kulthūm, all daughters of Khadījah.[^s11.16] According to Ibn Jurayj, from more than one informant, Fāṭimah was the youngest of the Prophet's ﷺ daughters and the dearest of them to him. Abū ʿUmar notes that there was disagreement over which was the youngest, and holds as most certain that the order of birth was Zaynab, Ruqayyah, Umm Kulthūm and then Fāṭimah.[^i8.263] The year of her birth is disputed.[^i8.263]
+Her sisters were [[Zaynab bint Rasūlillāh|Zaynab]], [[Ruqayyah bint Rasūlillāh|Ruqayyah]] and [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]], all daughters of Khadījah.[^s11.16] According to Ibn Jurayj, from more than one informant, Fāṭimah was the youngest of the Prophet's ﷺ daughters and the dearest of them to him. Abū ʿUmar notes that there was disagreement over which was the youngest, and holds as most certain that the order of birth was Zaynab, Ruqayyah, Umm Kulthūm and then Fāṭimah.[^i8.263] The year of her birth is disputed.[^i8.263]
 
 ## In Makkah and the emigration
 

@@ -26,7 +26,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (2:22
 # Khabbāb b. al-Aratt (خباب بن الأرت)
 *Abū ʿAbdullāh, an early Muslim tortured for his faith in Makkah*
 
-Khabbāb b. al-Aratt ﵁, Abū ʿAbdullāh, was a Companion of the Prophet ﷺ and one of the first to accept Islam. A smith in [[Makkah al-Mukarramah|Makkah]], he was severely tortured for making his Islam known. He was present at [[Ghazwat Badr al-Kubrā|Badr]] and the battles after it, and later settled in al-Kūfah, where he died.[^i2.221][^i2.222]
+Khabbāb b. al-Aratt ﵁, Abū ʿAbdullāh, was a Companion of the Prophet ﷺ and one of the first to accept Islam. A smith in [[Makkah al-Mukarramah|Makkah]], he was severely tortured for making his Islam known. He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and the battles after it, and later settled in al-Kūfah, where he died.[^i2.221][^i2.222]
 
 ## Lineage
 He was Khabbāb b. al-Aratt b. Jandalah b. Saʿd b. Khuzaymah b. Kaʿb b. Saʿd b. Zayd Manāt b. Tamīm al-Tamīmī; he is also said to have been of [[Banū Khuzāʿah|Khuzāʿah]].[^i2.221][^s2.308]

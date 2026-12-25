@@ -32,7 +32,7 @@ primary_source: "*al-Iṣābah*, no. 10522 (7:305)"
 
 *Ally of Ḥamzah and bearer of his banner, present at Badr*
 
-Abū Marthad Kannāz b. al-Ḥuṣayn al-Ghanawī ﵁ was a Companion and an ally (*ḥalīf*) of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, whose banner he carried on the [[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr|expedition to Sayf al-Baḥr]].[^s6.11] He was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i7.305]
+Abū Marthad Kannāz b. al-Ḥuṣayn al-Ghanawī ﵁ was a Companion and an ally (*ḥalīf*) of [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, whose banner he carried on the [[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr|expedition to Sayf al-Baḥr]].[^s6.11] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]].[^i7.305]
 
 ## Name and family
 

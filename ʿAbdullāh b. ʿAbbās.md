@@ -22,7 +22,11 @@ death: "68 AH (also said: 65 or 67)"
 death_place: "[[al-Ṭāʾif]]"
 clan: "[[Banū Hāshim]]"
 father: "[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]"
-mother: Umm al-Faḍl Lubābah bint al-Ḥārith al-Hilāliyyah
+mother: "[[Umm al-Faḍl]] Lubābah bint al-Ḥārith al-Hilāliyyah"
+siblings:
+  - "[[al-Faḍl b. al-ʿAbbās]]"
+  - "[[Qutham b. al-ʿAbbās]]"
+  - Others (the sons of al-ʿAbbās were ten)
 spouse: Zurʿah bint Misraḥ b. Maʿdīkarib
 relation: "Son of the Prophet's ﷺ paternal uncle"
 prophetic_praise: "«اللهم علمه الكتاب» (\"O Allāh, teach him the Book\")"
@@ -36,7 +40,7 @@ primary_source: "*al-Iṣābah*, 4:121–131 (no. 4799); *Subul al-Hudā*, 11:12
 
 ## Lineage and birth
 
-He was ʿAbdullāh b. al-ʿAbbās b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf al-Qurashī[^i4.121] al-Hāshimī, Abū al-ʿAbbās.[^i4.122] His father was [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁,[^i4.122] and his mother [[Umm al-Faḍl]] Lubābah bint al-Ḥārith al-Hilāliyyah ﵂.[^i4.122] [[Maymūnah bint al-Ḥārith]] ﵂, wife of the Prophet ﷺ, was his maternal aunt,[^bukh117] as was [[Asmāʾ bint ʿUmays]] ﵂.[^i8.15] The sons of al-ʿAbbās were ten: al-Faḍl, ʿAbdullāh, ʿUbaydullāh, Maʿbad, Qutham, ʿAbd al-Raḥmān, Kathīr, al-Ḥārith, ʿAwn and Tammām.[^b12.111]
+He was ʿAbdullāh b. al-ʿAbbās b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf al-Qurashī[^i4.121] al-Hāshimī, Abū al-ʿAbbās.[^i4.122] His father was [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁,[^i4.122] and his mother [[Umm al-Faḍl]] Lubābah bint al-Ḥārith al-Hilāliyyah ﵂.[^i4.122] [[Maymūnah bint al-Ḥārith]] ﵂, wife of the Prophet ﷺ, was his maternal aunt,[^bukh117] as was [[Asmāʾ bint ʿUmays]] ﵂.[^i8.15] The sons of al-ʿAbbās were ten: [[al-Faḍl b. al-ʿAbbās|al-Faḍl]], ʿAbdullāh, ʿUbaydullāh, Maʿbad, [[Qutham b. al-ʿAbbās|Qutham]], ʿAbd al-Raḥmān, Kathīr, al-Ḥārith, ʿAwn and Tammām.[^b12.111]
 
 He was born while [[Banū Hāshim]] were [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|besieged in the ravine]] (*al-shiʿb*), three years before the [[al-Hijrah ilā al-Madīnah|hijrah]]. It is also said that it was five, but the first view is better established.[^i4.122] According to a report from Umm al-Faḍl, the Prophet ﷺ told her while she was pregnant that she was carrying a boy. When she brought the child to him, he named him ʿAbdullāh and gave him some of his saliva as his first taste.[^s11.122] In one wording he called the child "the father of the caliphs".[^s11.122]
 

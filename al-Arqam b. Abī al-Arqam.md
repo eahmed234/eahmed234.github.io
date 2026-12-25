@@ -30,7 +30,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:19
 # al-Arqam b. Abī al-Arqam (الأرقم بن أبي الأرقم)
 *Early Companion, veteran of Badr, and owner of the house by al-Ṣafā where the Prophet ﷺ sat in early Islam*
 
-al-Arqam b. Abī al-Arqam ﵁ was one of the first Muslims. His house by [[al-Ṣafā]], [[Dār al-Arqam]], was where the Prophet ﷺ used to sit in Islam's early period,[^i1.197][^s2.319] and it was a refuge for the Muslims.[^b11.282] He was present at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and all the other campaigns.[^i1.198]
+al-Arqam b. Abī al-Arqam ﵁ was one of the first Muslims. His house by [[al-Ṣafā]], [[Dār al-Arqam]], was where the Prophet ﷺ used to sit in Islam's early period,[^i1.197][^s2.319] and it was a refuge for the Muslims.[^b11.282] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and all the other campaigns.[^i1.198]
 
 ## Name and family
 

@@ -41,7 +41,7 @@ His wife was ʿAmrah bint Rawāḥah ﵂, the sister of [[ʿAbdullāh b. Rawā�
 
 ## Islam and campaigns
 
-He was present at the second pledge of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]], at [[Ghazwat Badr al-Kubrā|Badr]] and in what came after it.[^b9.538] It is said that he was the first of the Anṣār to accept Islam.[^b9.538]
+He was [[Ahl Badr|present]] at the second pledge of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]], at [[Ghazwat Badr al-Kubrā|Badr]] and in what came after it.[^b9.538] It is said that he was the first of the Anṣār to accept Islam.[^b9.538]
 
 While the [[Ghazwat al-Khandaq|trench]] was being dug, Bashīr's daughter was sent by her mother with a bowl of dates, carried in the edge of her garment, to him and to her maternal uncle ʿAbdullāh b. Rawāḥah. The Messenger of Allāh ﷺ called her, took the dates in his palm, which they did not fill, and scattered them over a cloth.[^s4.369] He then had the people of the trench called to the morning meal. They ate, and the dates kept increasing until they left, still falling from the edges of the cloth.[^s4.370]
 

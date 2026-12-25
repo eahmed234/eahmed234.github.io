@@ -29,7 +29,7 @@ primary_source: "*al-Iṣābah*, 6:55–56 (no. 7895)"
 
 *A Companion who fought at Badr and was martyred in the expedition of al-Rajīʿ*
 
-Marthad b. Abī Marthad al-Ghanawī ﵁ was a Companion, as was his father, and both were present at [[Ghazwat Badr al-Kubrā|Badr]].[^i6.56] He used to carry captives,[^i6.56] and he was martyred in the [[Sariyyat al-Rajīʿ|expedition of al-Rajīʿ]] in Ṣafar, 3 AH,[^i6.56] a party that one account says he commanded.[^s6.40]
+Marthad b. Abī Marthad al-Ghanawī ﵁ was a Companion, as was his father, and both were [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]].[^i6.56] He used to carry captives,[^i6.56] and he was martyred in the [[Sariyyat al-Rajīʿ|expedition of al-Rajīʿ]] in Ṣafar, 3 AH,[^i6.56] a party that one account says he commanded.[^s6.40]
 
 ## Family
 

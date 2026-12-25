@@ -15,7 +15,7 @@ aliases:
   - Abu Umar
   - Abu Amir
 kunya: Abū ʿUmar or Abū ʿĀmir (disputed)
-tribe: al-Khazraj
+tribe: "[[al-Khazraj]]"
 guardian: "[[ʿAbdullāh b. Rawāḥah]]"
 battles:
   - "[[Ghazwat al-Khandaq]]"

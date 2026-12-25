@@ -51,7 +51,7 @@ Al-Ashʿath later apostatised with those of Kindah who did. He was captured and 
 
 The riders are given as eighty or sixty;[^s6.402] as eighty by [[Ibn Isḥāq]];[^s6.276] and as seventy by [[Ibn Saʿd]], who dates the visit to 10 AH.[^i1.239]
 
-The marriage to Qutaylah is also placed two months before the Prophet's ﷺ death, or during his final illness. A report from ʿUrwah that he did not marry her at all has a very weak chain, and [[al-Ṣāliḥī]] holds that the marriage is established by many routes that cannot be rejected.[^s11.229]
+The marriage to Qutaylah is also placed two months before the [[Wafāt al-Nabī|Prophet's ﷺ death]], or during his final illness. A report from ʿUrwah that he did not marry her at all has a very weak chain, and [[al-Ṣāliḥī]] holds that the marriage is established by many routes that cannot be rejected.[^s11.229]
 
 ## References
 

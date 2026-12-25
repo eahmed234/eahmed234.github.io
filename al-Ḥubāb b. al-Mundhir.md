@@ -27,7 +27,7 @@ primary_source: "*al-Iṣābah*, no. 1557 (2:9); *Ṣaḥīḥ al-Bukhārī*, no
 
 *The Anṣārī whose counsel the Prophet ﷺ took over the water at Badr*
 
-**Al-Ḥubāb b. al-Mundhir** ﵁ was a Companion of [[Banū Salimah]], of [[al-Khazraj]], who was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i2.9] He is known for advising the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ to move the army to the water nearest the enemy at Badr,[^s4.30] and for refusing, on the day of the [[Saqīfat Banī Sāʿidah|Saqīfah]], that the [[al-Anṣār|Anṣār]] be viziers to other commanders.[^bukh3668]
+**Al-Ḥubāb b. al-Mundhir** ﵁ was a Companion of [[Banū Salimah]], of [[al-Khazraj]], who was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]].[^i2.9] He is known for advising the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ to move the army to the water nearest the enemy at Badr,[^s4.30] and for refusing, on the day of the [[Saqīfat Banī Sāʿidah|Saqīfah]], that the [[al-Anṣār|Anṣār]] be viziers to other commanders.[^bukh3668]
 
 ## Name and lineage
 

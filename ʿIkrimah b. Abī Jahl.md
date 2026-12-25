@@ -16,8 +16,8 @@ aliases:
   - Ikrimah ibn Abi Jahl
   - al-Rākib al-Muhājir
 kunya: Abū ʿUthmān
-tribe: Quraysh
-clan: Banū Makhzūm
+tribe: "[[Quraysh]]"
+clan: "[[Banū Makhzūm]]"
 father: "[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl ʿAmr b. Hishām]]"
 spouse:
   - "[[Umm Ḥakīm bint al-Ḥārith]] ﵂"

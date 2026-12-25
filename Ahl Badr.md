@@ -42,7 +42,11 @@ Al-Barāʾ put the Muhājirūn at sixty and some and the Anṣār at two hundred
 
 [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ stayed with the Prophet ﷺ in the shelter built for him overlooking the battlefield, and [[Saʿd b. Muʿādh]] ﵁ stood at its door with his sword.[^s4.30] [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]], [[ʿAlī b. Abī Ṭālib|ʿAlī]] and [[ʿUbaydah b. al-Ḥārith]] ﵃ came out to duel against ʿUtbah and Shaybah, the sons of Rabīʿah, and [[al-Walīd b. ʿUtbah]]. [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ swore that the verse "These are two adversaries who disputed concerning their Lord" (22:19) came down about them.[^bukh3969] [[Muʿādh b. ʿAmr b. al-Jamūḥ]] and Muʿādh b. ʿAfrāʾ ﵄ struck down [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]].[^bukh3141] [[al-Miqdād b. ʿAmr]] ﵁, an ally of [[Banū Zuhrah]], was also among them.[^bukh4019]
 
-Some who did not reach the field were given a share with them. It is said that the Prophet ﷺ sent [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] and al-Ḥārith b. Ḥāṭib ﵄ back after they had set out, put Abū Lubābah in command of Madīnah, and assigned both their shares and their reward with the people of Badr.[^i7.290] [[al-Ḥārith b. al-Ṣimmah]] ﵁ suffered a break at [[al-Rawḥāʾ]]; he was sent back and given his share.[^i1.673] [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ stayed behind with his wife [[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, who was ill and died on the day the people of Badr reached Madīnah.[^s11.34] The Prophet ﷺ told him that he had the reward and the share of a man who had been present at Badr.[^bukh3130]
+Among the other Muhājirūn, with their allies and freedmen, were [[al-Arqam b. Abī al-Arqam]],[^s4.92] [[Bilāl b. Rabāḥ|Bilāl]],[^s4.93] [[Ḥāṭib b. Abī Baltaʿah]],[^s4.97] [[Khabbāb b. al-Aratt]],[^s4.98] [[Khunays b. Ḥudhāfah]],[^s4.99] [[al-Zubayr b. al-ʿAwwām|al-Zubayr]], [[Zayd b. Ḥārithah]], [[Zayd b. al-Khaṭṭāb]],[^s4.101] [[Sālim Mawlā Abī Ḥudhayfah|Sālim *mawlā* Abī Ḥudhayfah]],[^s4.102] [[Saʿd b. Abī Waqqāṣ]],[^s4.103] [[Sinān b. Abī Sinān al-Asadī|Sinān b. Abī Sinān]],[^s4.104] [[Ṣuhayb b. Sinān]], [[Shuqrān]],[^s4.105] [[ʿĀmir b. Fuhayrah]],[^s4.107] [[ʿAbdullāh b. Jaḥsh]], [[ʿAbdullāh b. Suhayl]],[^s4.108] [[ʿAbdullāh b. Masʿūd]],[^s4.109] [[ʿAbd al-Raḥmān b. ʿAwf]], [[ʿUtbah b. Ghazwān]],[^s4.110] [[ʿUthmān b. Maẓʿūn]],[^s4.111] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]], [[ʿAmmār b. Yāsir]], [[ʿUkkāshah b. Miḥṣan]],[^s4.112] [[Muḥraz b. Naḍlah]],[^s4.116] [[Marthad b. Abī Marthad al-Ghanawī|Marthad b. Abī Marthad]],[^s4.117] [[Muṣʿab b. ʿUmayr]],[^s4.118] [[Wāqid b. ʿAbdillāh]],[^s4.120] [[Abū Sinān b. Miḥṣan]],[^s4.121] [[Abū Ḥudhayfah b. ʿUtbah]],[^s4.122] [[Abū ʿUbaydah b. al-Jarrāḥ]],[^s4.123] and [[Abū Marthad al-Ghanawī]] ﵃.[^s4.124]
+
+Among the other Anṣār and their allies were [[Ubayy b. Kaʿb]],[^s4.91] [[Aws b. Khawlī]],[^s4.92] [[Bashīr b. Saʿd]], [[Bishr b. al-Barāʾ]],[^s4.93] [[Thābit b. Aqram]],[^s4.94] [[al-Ḥubāb b. al-Mundhir]],[^s4.97] [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]], [[Khubayb b. ʿAdī]], [[Khārijah b. Zayd]],[^s4.98] [[Zayd b. Khārijah]],[^i2.498] [[Khallād b. Suwayd]],[^s4.99] [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]],[^s4.101] [[Saʿd b. al-Rabīʿ]], [[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]],[^s4.102] [[Abū Dujānah]], [[Sahl b. Ḥunayf]], [[Sawād b. Ghaziyyah]],[^s4.104] [[ʿĀṣim b. Thābit]],[^s4.106] [[ʿAbbād b. Bishr]],[^s4.107] [[ʿUbādah b. al-Ṣāmit]], [[ʿAbdullāh b. Rawāḥah]],[^s4.108] [[ʿAbdullāh b. Jubayr]],[^i4.31] [[ʿAbdullāh b. ʿAbdillāh b. Ubayy]], [[ʿAbdullāh b. ʿAmr b. Ḥarām]],[^s4.109] [[ʿUtbān b. Mālik]],[^s4.110] [[Farwah b. ʿAmr al-Bayāḍī|Farwah b. ʿAmr]], [[Qatādah b. al-Nuʿmān]],[^s4.114] [[Abū Usayd al-Sāʿidī|Abū Usayd]], [[Mālik b. al-Dukhshum]],[^s4.116] [[Muḥammad b. Maslamah]],[^i6.28] [[Muʿādh b. Jabal]], [[Maʿn b. ʿAdī]],[^s4.118] [[al-Mundhir b. ʿAmr]] and [[al-Mundhir b. Qudāmah]] ﵃.[^s4.119] [[Murārah b. al-Rabīʿ]] and [[Hilāl b. Umayyah]] ﵄ are counted among them in the report of [[Kaʿb b. Mālik]] ﵁ about [[Ghazwat Tabūk|Tabūk]]. Some have denied that the two were at Badr, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds it correct that they were.[^s4.117] The presence of [[Saʿd b. ʿUbādah]] ﵁ is disputed too: [[al-Bukhārī]], Ibn al-Kalbī, [[al-Wāqidī]] and al-Madāʾinī affirm it.[^s4.102]
+
+Some who did not reach the field were given a share with them. It is said that the Prophet ﷺ sent [[Abū Lubābah b. ʿAbd al-Mundhir|Abū Lubābah]] and al-Ḥārith b. Ḥāṭib ﵄ back after they had set out, put Abū Lubābah in command of Madīnah, and assigned both their shares and their reward with the people of Badr.[^i7.290] [[al-Ḥārith b. al-Ṣimmah]] ﵁ suffered a break at [[al-Rawḥāʾ]]; he was sent back and given his share.[^i1.673] [[Khawwāt b. Jubayr]] ﵁ was hurt by a stone at al-Ṣafrāʾ and was given his share.[^s4.99] [[ʿĀṣim b. ʿAdī]] ﵁ was sent back from al-Rawḥāʾ and left in charge of the people of al-ʿĀliyah.[^s4.106] [[Ṭalḥah b. ʿUbaydillāh]] ﵁ had been sent towards al-Shām to learn the news of the caravan and came back after the battle;[^s4.106] [[Saʿīd b. Zayd]] ﵁ also came from al-Shām after it, and it is said that the two had been sent together. Each was given his share and his reward.[^s4.103] [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ stayed behind with his wife [[Ruqayyah bint Rasūlillāh|Ruqayyah]] ﵂, who was ill and died on the day the people of Badr reached Madīnah.[^s11.34] The Prophet ﷺ told him that he had the reward and the share of a man who had been present at Badr.[^bukh3130]
 
 ## Martyrs
 
@@ -97,3 +101,34 @@ The stipend of each of the Badrīs was five thousand, and ʿUmar said that he wo
 [^i4.156]: *al-Iṣābah*, 4:156.
 [^i7.290]: *al-Iṣābah*, no. 10471 (7:290), from Ibn Isḥāq.
 [^b10.669]: *al-Bidāyah wa-l-Nihāyah*, 10:669.
+[^s4.92]: *Subul al-Hudā*, 4:92.
+[^s4.93]: *Subul al-Hudā*, 4:93.
+[^s4.94]: *Subul al-Hudā*, 4:94.
+[^s4.97]: *Subul al-Hudā*, 4:97.
+[^s4.98]: *Subul al-Hudā*, 4:98.
+[^s4.99]: *Subul al-Hudā*, 4:99.
+[^s4.101]: *Subul al-Hudā*, 4:101.
+[^s4.102]: *Subul al-Hudā*, 4:102.
+[^s4.103]: *Subul al-Hudā*, 4:103.
+[^s4.104]: *Subul al-Hudā*, 4:104.
+[^s4.105]: *Subul al-Hudā*, 4:105.
+[^s4.106]: *Subul al-Hudā*, 4:106.
+[^s4.107]: *Subul al-Hudā*, 4:107.
+[^s4.108]: *Subul al-Hudā*, 4:108.
+[^s4.109]: *Subul al-Hudā*, 4:109.
+[^s4.110]: *Subul al-Hudā*, 4:110.
+[^s4.111]: *Subul al-Hudā*, 4:111.
+[^s4.112]: *Subul al-Hudā*, 4:112.
+[^s4.114]: *Subul al-Hudā*, 4:114.
+[^s4.116]: *Subul al-Hudā*, 4:116.
+[^s4.117]: *Subul al-Hudā*, 4:117.
+[^s4.118]: *Subul al-Hudā*, 4:118.
+[^s4.119]: *Subul al-Hudā*, 4:119.
+[^s4.120]: *Subul al-Hudā*, 4:120.
+[^s4.121]: *Subul al-Hudā*, 4:121.
+[^s4.122]: *Subul al-Hudā*, 4:122.
+[^s4.123]: *Subul al-Hudā*, 4:123.
+[^s4.124]: *Subul al-Hudā*, 4:124.
+[^i2.498]: *al-Iṣābah*, no. 2901 (2:498).
+[^i4.31]: *al-Iṣābah*, no. 4600 (4:31), in part from al-Bukhārī.
+[^i6.28]: *al-Iṣābah*, no. 7822 (6:28).

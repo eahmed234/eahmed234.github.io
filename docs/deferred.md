@@ -3943,3 +3943,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · S4.121.01 — the line naming Wahb b. Miḥṣan as ʿUkkāshah's brother adds that he is other than the Abū Sinān b. Miḥṣan coming in the kunyahs, but the kunyah list (4:123) has only Abū Sinān b. Wahb and Abū Sinān b. Ṣayfī, so the print looks wrong; reading taken: "His name is given as Wahb b. Miḥṣan", the clause not reported
 ## al-Marwah
 - 2026-12-25 · fix · M 1246 — ledger has no entry for Muʿāwiyah telling Ibn ʿAbbās that he shortened the Prophet's ﷺ hair at al-Marwah; reading taken: the note states it, cited to Muslim no. 1246
+## Busr b. Sufyān al-Khuzāʿī, ʿAbdullāh b. al-Zibaʿrā
+- 2026-12-25 · links · I 1:425 — the page has the blood of al-Walīd b. al-Walīd b. al-Mughīrah claimed from Khuzāʿah, which may be a slip for his father al-Walīd b. al-Mughīrah; reading taken: the notes name him as the page does

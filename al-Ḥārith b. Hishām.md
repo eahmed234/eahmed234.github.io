@@ -14,14 +14,16 @@ aliases:
 kunya: Abū ʿAbd al-Raḥmān
 nasab: al-Ḥārith b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm
 mother: Fāṭimah bint al-Walīd b. al-Mughīrah
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 clan: "[[Banū Makhzūm]]"
 role: Chief of Banū Makhzūm
 spouse: Fāṭimah, sister of Khālid b. al-Walīd
 children:
   - ʿAbd al-Raḥmān
   - "[[Umm Ḥakīm bint al-Ḥārith|Umm Ḥakīm]]"
-siblings: "[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]"
+siblings:
+  - "[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]"
+  - "[[Salāmah b. Hishām]]"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]] (with the polytheists)"
   - "[[Ghazwat Uḥud|Uḥud]] (with the polytheists)"
@@ -39,7 +41,7 @@ Al-Ḥārith b. Hishām ﵁, the brother of [[Abū Jahl (ʿAmr b. Hishām)|Abū 
 
 ## Lineage and family
 
-He was al-Ḥārith b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm, Abū ʿAbd al-Raḥmān al-Qurashī al-Makhzūmī. His mother was Fāṭimah bint al-Walīd b. al-Mughīrah, and he was a cousin of [[Khālid b. al-Walīd]] ﵁ through their fathers.[^i1.697] He was married to Fāṭimah, the sister of Khālid.[^b9.575]
+He was al-Ḥārith b. Hishām b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm, Abū ʿAbd al-Raḥmān al-Qurashī al-Makhzūmī. His mother was Fāṭimah bint [[al-Walīd b. al-Mughīrah|al-Walīd b. al-Mughīrah]], and he was a cousin of [[Khālid b. al-Walīd]] ﵁ through their fathers.[^i1.697] [[Salāmah b. Hishām]] ﵁ was also his brother.[^i3.130] He was married to Fāṭimah, the sister of Khālid.[^b9.575]
 
 According to al-Zubayr, al-Ḥārith left behind only his son ʿAbd al-Raḥmān. ʿAbd al-Raḥmān was brought to ʿUmar with Nājiyah bint ʿUtbah b. Sahl b. ʿAmr, and ʿUmar said: "Marry the girl who is left to the boy who is left; perhaps Allāh will spread offspring from the two of them." Many children came from them.[^i1.698] In another report the girl is Fākhitah bint ʿUtbah b. Suhayl b. ʿAmr, and both she and ʿAbd al-Raḥmān were young.[^i4.361] His daughter [[Umm Ḥakīm bint al-Ḥārith|Umm Ḥakīm]] was the wife of [[ʿIkrimah b. Abī Jahl]],[^i8.379] and she is listed among the women whom ʿUmar married.[^b10.196]
 
@@ -125,3 +127,4 @@ Ibn Lahīʿah narrated that al-Ḥārith made a contract of manumission with a s
 [^b10.68]: *al-Bidāyah wa-l-Nihāyah*, 10:68.
 [^b10.77]: *al-Bidāyah wa-l-Nihāyah*, 10:77.
 [^b10.196]: *al-Bidāyah wa-l-Nihāyah*, 10:196.
+[^i3.130]: *al-Iṣābah*, no. 3415 (3:130).

@@ -44,7 +44,7 @@ When "and have not mixed their faith with wrong" came down, the Companions asked
 A Jew, Mālik b. al-Ḍayf, came with a group and disputed with the Prophet ﷺ, who adjured him by the One who sent down the Tawrāh to Mūsā whether he did not find in it that Allāh hates the fat rabbi. Mālik was himself a fat rabbi, and said in anger that Allāh had sent down nothing to any human. His companions asked, "Not even to Mūsā?", he repeated his words, and the verse came down.[^s3.401] It is also reported that the one who said Allāh had sent down nothing to Muḥammad was Finḥāṣ the Jew; al-Suddī, who reports this, says the well-known view is that the verse came down about Mālik.[^s3.400]
 
 ### Reviling the idols (verse 108)
-It is reported that Abū Jahl b. Hishām told the Prophet ﷺ to leave off reviling their gods, or they would revile the god he worshipped. Allāh then sent down "Do not revile those whom they call upon besides Allāh, lest they revile Allāh", and it is said that the Prophet ﷺ stopped reviling their gods and set about calling them to Allāh.[^s2.470]
+It is reported that [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl b. Hishām]] told the Prophet ﷺ to leave off reviling their gods, or they would revile the god he worshipped. Allāh then sent down "Do not revile those whom they call upon besides Allāh, lest they revile Allāh", and it is said that the Prophet ﷺ stopped reviling their gods and set about calling them to Allāh.[^s2.470]
 
 ### Meat over which Allāh's name was not said (verse 121)
 The Jews came to the Prophet ﷺ and asked: "Do we eat what we have killed and not eat what Allāh has killed?" Allāh then sent down "Do not eat of that over which Allāh's name has not been mentioned".[^s9.308]

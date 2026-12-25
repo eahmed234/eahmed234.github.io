@@ -59,7 +59,7 @@ He rode to the place of standing, turned his she-camel's belly toward the rocks 
 
 The verse "This day I have perfected for you your religion, completed My favour upon you, and approved Islam for you as a religion" ([[Sūrat al-Māʾidah]] 5:3) was revealed to him while he was standing at ʿArafah on a Friday.[^bukh45][^s8.472] A Muslim in iḥrām fell from his mount and died there. The Prophet ﷺ ordered that he be washed with water and lote leaves and shrouded in his garment, without perfume and with his head and face uncovered, and said that he would be raised on the Day of Resurrection making the talbiyah.[^s8.472]
 
-People disagreed over whether the Prophet ﷺ was [[Ṣawm al-Nabī|fasting]] that day, so Umm al-Faḍl bint al-Ḥārith, the mother of [[ʿAbdullāh b. ʿAbbās]], sent him a cup of milk while he was standing on his camel, and he drank it in front of the people.[^bukh1661][^s8.470]
+People disagreed over whether the Prophet ﷺ was [[Ṣawm al-Nabī|fasting]] that day, so [[Umm al-Faḍl|Umm al-Faḍl]] bint al-Ḥārith, the mother of [[ʿAbdullāh b. ʿAbbās]], sent him a cup of milk while he was standing on his camel, and he drank it in front of the people.[^bukh1661][^s8.470]
 
 ### Departure
 

@@ -23,7 +23,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (3:156–157, no. 
 # Sinān b. Abī Sinān al-Asadī (سنان بن أبي سنان الأسدي)
 *Companion present at Badr, nephew of ʿUkkāshah*
 
-**Sinān b. Abī Sinān b. Miḥṣan al-Asadī** ﵁ was a Companion who fought at [[Ghazwat Badr al-Kubrā|Badr]], the son of the brother of [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] ﵁.[^i3.156] He is reported to have been the first to write to the Prophet ﷺ with the news of Ṭulayḥah b. Khuwaylid al-Asadī.[^i3.156][^i3.157] [[al-Wāqidī]] claimed that he was also the first to give the pledge under the tree, a distinction that others give to Abū Sinān al-Asadī.[^i3.157][^s5.50]
+**Sinān b. Abī Sinān b. Miḥṣan al-Asadī** ﵁ was a Companion who [[Ahl Badr|fought]] at [[Ghazwat Badr al-Kubrā|Badr]], the son of the brother of [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] ﵁.[^i3.156] He is reported to have been the first to write to the Prophet ﷺ with the news of Ṭulayḥah b. Khuwaylid al-Asadī.[^i3.156][^i3.157] [[al-Wāqidī]] claimed that he was also the first to give the pledge under the tree, a distinction that others give to Abū Sinān al-Asadī.[^i3.157][^s5.50]
 
 ## Family and Badr
 

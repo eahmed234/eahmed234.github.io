@@ -26,7 +26,7 @@ primary_source: "*Subul al-Hudā*, 6:198; *Ṣaḥīḥ al-Bukhārī*, no. 4920"
 # Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ (سرية عمرو بن العاص لهدم سواع)
 *The expedition to demolish Suwāʿ, the idol of Hudhayl*
 
-The expedition of [[ʿAmr b. al-ʿĀṣ]] ﵁ to Suwāʿ took place in Ramaḍān 8 AH, in the campaign of [[Fatḥ Makkah|the Conquest of Makkah]].[^s6.198] [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ sent him to demolish the idol, which belonged to [[Banū Hudhayl|Hudhayl b. Mudrikah]]. ʿAmr broke it, its treasury house was demolished, and its custodian submitted to Allāh.[^s6.198]
+The expedition of [[ʿAmr b. al-ʿĀṣ]] ﵁ to Suwāʿ took place in Ramaḍān 8 AH, in the campaign of [[Fatḥ Makkah|the Conquest of Makkah]].[^s6.198] [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ sent him to demolish the idol, which belonged to [[Banū Hudhayl|Hudhayl b. Mudrikah]]. ʿAmr broke it, its treasury house was demolished, and its custodian submitted to Allāh.[^s6.198] In the same month [[Khālid b. al-Walīd]] ﵁ was sent [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|against al-ʿUzzā]][^s6.196] and [[Saʿd b. Zayd al-Ashhalī]] ﵁ [[Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt|against Manāt]].[^s6.199]
 
 ## The idol
 
@@ -47,3 +47,5 @@ He then went up to the idol and broke it. On his order its treasury house was de
 
 [^bukh4920]: *Ṣaḥīḥ al-Bukhārī*, no. 4920, from Ibn ʿAbbās.
 [^s6.198]: *Subul al-Hudā*, 6:198; the account of the expedition is from al-Wāqidī and Ibn Saʿd.
+[^s6.196]: *Subul al-Hudā*, 6:196.
+[^s6.199]: *Subul al-Hudā*, 6:199.

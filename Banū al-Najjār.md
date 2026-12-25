@@ -31,7 +31,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (1:262–263, 530; 2:120–121; 
 # Banū al-Najjār (بنو النجار)
 *A clan of al-Khazraj, the maternal kin of the Prophet ﷺ in Madīnah*
 
-Banū al-Najjār were a clan of [[al-Khazraj]] among [[al-Anṣār]].[^s3.194][^bukh3789] The Prophet ﷺ had maternal kinship among them, because the mother of his grandfather [[ʿAbd al-Muṭṭalib]] was Salmā bint ʿAmr al-Najjāriyyah.[^s2.120] On coming to [[al-Madīnah al-Munawwarah|Madīnah]] he alighted in the courtyard of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁ and built his mosque on a garden of theirs,[^bukh428] and when their *naqīb* (chief representative) died he took that office himself.[^s1.530]
+Banū al-Najjār were a clan of [[al-Khazraj]] among [[al-Anṣār]].[^s3.194][^bukh3789] The Prophet ﷺ had maternal kinship among them, because the mother of his grandfather [[ʿAbd al-Muṭṭalib]] was Salmā bint ʿAmr al-Najjāriyyah.[^s2.120] On coming to [[al-Madīnah al-Munawwarah|Madīnah]] he alighted in the courtyard of [[Abū Ayyūb al-Anṣārī|Abū Ayyūb]] ﵁ and built his mosque on a garden of theirs,[^bukh428] and when their *[[al-Nuqabāʾ|naqīb]]* (chief representative) died he took that office himself.[^s1.530]
 
 ## Lineage and branches
 

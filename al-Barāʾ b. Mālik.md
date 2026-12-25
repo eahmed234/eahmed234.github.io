@@ -13,8 +13,8 @@ tags:
 aliases:
   - al-Barāʾ b. Mālik al-Anṣārī
   - Bara ibn Malik
-clan: Banū al-Najjār
-tribe: al-Khazraj
+clan: "[[Banū al-Najjār]]"
+tribe: "[[al-Khazraj]]"
 father: Mālik b. al-Naḍr
 brother: "[[Anas b. Mālik]] ﵁"
 battles:

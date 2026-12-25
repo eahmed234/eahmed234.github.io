@@ -16,7 +16,7 @@ tags:
 kunya: Abū Ayyūb
 name: Khālid b. Zayd
 lineage: Khālid b. Zayd b. Kulayb b. Thaʿlabah b. ʿAbd ʿAwf b. Ghanm b. Mālik b. al-Najjār
-tribe: al-Khazraj
+tribe: "[[al-Khazraj]]"
 mother: Hind bint Saʿīd b. ʿAmr
 spouse: Umm Ayyūb
 children: ʿUmārah

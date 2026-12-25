@@ -23,7 +23,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:51
 # Saʿd b. Zayd al-Ashhalī (سعد بن زيد الأشهلي)
 *Badrī of the Anṣār who demolished Manāt*
 
-Saʿd b. Zayd al-Ashhalī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i3.51] The Prophet ﷺ put him in command of the horsemen at [[Ghazwat Dhī Qarad|Dhū Qarad]][^s5.97] and, when [[Fatḥ Makkah|Makkah was conquered]], sent him to demolish the idol Manāt.[^s6.199]
+Saʿd b. Zayd al-Ashhalī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]].[^i3.51] The Prophet ﷺ put him in command of the horsemen at [[Ghazwat Dhī Qarad|Dhū Qarad]][^s5.97] and, when [[Fatḥ Makkah|Makkah was conquered]], sent him to demolish the idol Manāt.[^s6.199]
 
 ## Lineage
 

@@ -31,7 +31,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (2:190, no. 2140);
 
 *Anṣārī of Badr, brother in Islam to Abū Bakr, killed at Uḥud*
 
-Khārijah b. Zayd ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of the Banū al-Ḥārith b. [[al-Khazraj]].[^s3.266] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and was killed on the day of [[Ghazwat Uḥud|Uḥud]].[^i2.190] [[Abū Bakr al-Ṣiddīq]] ﵁ married his daughter.[^i2.190]
+Khārijah b. Zayd ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of the Banū al-Ḥārith b. [[al-Khazraj]].[^s3.266] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and was killed on the day of [[Ghazwat Uḥud|Uḥud]].[^i2.190] [[Abū Bakr al-Ṣiddīq]] ﵁ married his daughter.[^i2.190]
 
 ## Lineage and family
 

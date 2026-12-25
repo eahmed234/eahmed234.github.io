@@ -15,7 +15,7 @@ aliases:
   - Abū Khālid
 kunya: Abū Khālid
 clan: Banū Asad b. ʿAbd al-ʿUzzā
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 birth: "Inside the Kaʿbah, thirteen years before the Year of the Elephant"
 death: "50, 54, 58 or 60 AH"
 father: Ḥizām b. Khuwaylid

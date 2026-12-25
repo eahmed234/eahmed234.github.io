@@ -30,7 +30,7 @@ primary_source: "*al-Iṣābah*, 4:352–353 (no. 5391); *Subul al-Hudā*, 4:35�
 
 *The Muṭṭalibī Companion who duelled at Badr and died of his wound*
 
-ʿUbaydah b. al-Ḥārith b. al-Muṭṭalib b. ʿAbd Manāf al-Qurashī al-Muṭṭalibī ﵁, of [[Banū al-Muṭṭalib]], was an early Muslim who led an expedition before Badr. He was one of the three who came out to duel for the Muslims at [[Ghazwat Badr al-Kubrā|Badr]], and he died of the wound he received there.[^i4.352][^i4.353]
+ʿUbaydah b. al-Ḥārith b. al-Muṭṭalib b. ʿAbd Manāf al-Qurashī al-Muṭṭalibī ﵁, of [[Banū al-Muṭṭalib]], was an early Muslim who led an expedition before Badr. He was one of the three who [[Ahl Badr|came out to duel]] for the Muslims at [[Ghazwat Badr al-Kubrā|Badr]], and he died of the wound he received there.[^i4.352][^i4.353]
 
 ## Islam and life in Makkah
 

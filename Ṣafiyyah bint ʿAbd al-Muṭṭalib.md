@@ -12,7 +12,7 @@ tags:
 aliases:
   - Safiyyah bint Abd al-Muttalib
   - Safiyya bint Abd al-Muttalib
-tribe: Quraysh (Banū Hāshim)
+tribe: "[[Quraysh]] (Banū Hāshim)"
 father: "[[ʿAbd al-Muṭṭalib]]"
 mother: Hālah bint Wahb (also given as Wuhayb or Uhayb)
 spouses:

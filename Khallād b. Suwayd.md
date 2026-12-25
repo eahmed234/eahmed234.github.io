@@ -27,7 +27,7 @@ primary_source: "*al-Iṣābah*, no. 2283 (2:286); *Subul al-Hudā*, 5:13–16"
 # Khallād b. Suwayd (خلاد بن سويد) ﵁
 *Anṣārī of al-Khazraj, martyred against Banū Qurayẓah*
 
-**Khallād b. Suwayd** ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who was present at [[Ghazwat Badr al-Kubrā|Badr]] and was killed by a millstone thrown down on him during the campaign against [[Banū Qurayẓah]]. The Prophet ﷺ said that he had the reward of two martyrs.[^i2.286]
+**Khallād b. Suwayd** ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Khazraj]], who was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and was killed by a millstone thrown down on him during the campaign against [[Banū Qurayẓah]]. The Prophet ﷺ said that he had the reward of two martyrs.[^i2.286]
 
 ## Lineage and family
 

@@ -38,7 +38,7 @@ The clan descended from ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj 
 
 ## Chiefs and members
 
-At the time of their conversion the two chiefs of the clan were Saʿd b. Muʿādh and Usayd b. Ḥuḍayr.[^s3.198] Saʿd, the chief of al-Aws, was present at [[Ghazwat Badr al-Kubrā|Badr]], was struck by an arrow at [[Ghazwat al-Khandaq|al-Khandaq]], gave judgement on [[Banū Qurayẓah]] and died of his wound in the year 5 AH.[^i3.70] Usayd was one of the *naqībs* (leaders) on the night of al-ʿAqabah, the one for Banū ʿAbd al-Ashhal.[^s3.204]
+At the time of their conversion the two chiefs of the clan were Saʿd b. Muʿādh and Usayd b. Ḥuḍayr.[^s3.198] Saʿd, the chief of al-Aws, was present at [[Ghazwat Badr al-Kubrā|Badr]], was struck by an arrow at [[Ghazwat al-Khandaq|al-Khandaq]], gave judgement on [[Banū Qurayẓah]] and died of his wound in the year 5 AH.[^i3.70] Usayd was one of the *[[al-Nuqabāʾ|naqībs]]* (leaders) on the night of al-ʿAqabah, the one for Banū ʿAbd al-Ashhal.[^s3.204]
 
 [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that three of the Anṣār, all of Banū ʿAbd al-Ashhal, were unsurpassed in merit: Saʿd b. Muʿādh, Usayd b. Ḥuḍayr and [[ʿAbbād b. Bishr]] ﵃.[^i3.496] ʿAbbād was present at Badr, was among those who killed [[Kaʿb b. al-Ashraf]] and was martyred at al-Yamāmah.[^i3.496]
 

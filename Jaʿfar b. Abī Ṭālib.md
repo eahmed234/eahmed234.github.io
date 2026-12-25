@@ -24,7 +24,7 @@ epithet:
   - Dhū al-Hijratayn
   - al-Jawād
   - Abū al-Masākīn
-father: Abū Ṭālib b. ʿAbd al-Muṭṭalib
+father: "[[Abū Ṭālib]] b. ʿAbd al-Muṭṭalib"
 mother: Fāṭimah bint Asad b. Hāshim
 siblings:
   - "[[ʿAlī b. Abī Ṭālib]] (full brother)"

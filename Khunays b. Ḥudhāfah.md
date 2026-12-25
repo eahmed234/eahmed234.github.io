@@ -27,7 +27,7 @@ primary_source: "*al-Iṣābah*, 2:290–291 (no. 2299)"
 
 *Early Muslim of Banū Sahm, veteran of Badr and husband of Ḥafṣah before the Prophet ﷺ*
 
-Khunays b. Ḥudhāfah al-Sahmī ﵁ was an early Muslim who emigrated to [[Abyssinia|al-Ḥabashah]] and then to [[al-Madīnah al-Munawwarah|Madīnah]] and was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i2.290] He was the husband of [[Ḥafṣah bint ʿUmar]] ﵂, whom the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ married after him.[^i2.291]
+Khunays b. Ḥudhāfah al-Sahmī ﵁ was an early Muslim who emigrated to [[Abyssinia|al-Ḥabashah]] and then to [[al-Madīnah al-Munawwarah|Madīnah]] and was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]].[^i2.290] He was the husband of [[Ḥafṣah bint ʿUmar]] ﵂, whom the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ married after him.[^i2.291]
 
 ## Lineage
 

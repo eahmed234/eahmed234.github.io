@@ -18,7 +18,7 @@ aliases:
   - Zayd ibn Sahl
 death_hijri: "34, or two years earlier; or 50 or 51"
 lineage: "Zayd b. Sahl b. al-Aswad b. Ḥarām b. ʿAmr b. Zayd Manāt b. ʿAmr b. Mālik b. ʿAdī b. ʿAmr b. Mālik b. al-Najjār"
-spouse: Umm Sulaym bint Milḥān
+spouse: "[[Umm Sulaym bint Milḥān]]"
 children:
   - ʿAbdullāh
   - Abū ʿUmayr
@@ -55,7 +55,7 @@ Anas was pouring *faḍīkh* for a company in Abū Ṭalḥah's house when a cri
 
 ### Badr and Uḥud
 
-He was present at [[Ghazwat Badr al-Kubrā|Badr]],[^i2.503] and related that the Prophet ﷺ ordered twenty-four of the chiefs of [[Quraysh]] to be thrown into one of its wells.[^bukh3976]
+He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]],[^i2.503] and related that the Prophet ﷺ ordered twenty-four of the chiefs of [[Quraysh]] to be thrown into one of its wells.[^bukh3976]
 
 On the day of Uḥud, when the people fell back from the Prophet ﷺ, Abū Ṭalḥah stayed in front of him, covering him with a leather shield.[^bukh3811] He was an archer who drew hard, and he broke two or three bows that day. A man passing with a quiver would be told, "Scatter them out for Abū Ṭalḥah." When the Prophet ﷺ raised himself to look at the enemy, Abū Ṭalḥah would say: "O Prophet of Allāh, may my father and mother be your ransom! Do not raise yourself, lest one of the enemy's arrows hit you. My throat is before your throat."[^bukh3811] He was among those whom drowsiness overcame in the ranks that day, so that his sword fell from his hand again and again.[^bukh4068][^bukh4562]
 

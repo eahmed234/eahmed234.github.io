@@ -19,8 +19,8 @@ kunya:
 name: ʿAlī b. Abī Ṭālib al-Hāshimī
 nisbah: al-Qurashī al-Hāshimī
 mother: Fāṭimah bint Asad b. Hāshim
-tribe: Quraysh
-clan: Hāshim
+tribe: "[[Quraysh]]"
+clan: "[[Banū Hāshim|Hāshim]]"
 spouse:
   - "[[Fāṭimah al-Zahrāʾ]]"
   - Umāmah bint Abī al-ʿĀṣ

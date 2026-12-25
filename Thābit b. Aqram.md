@@ -28,7 +28,7 @@ primary_source: "*al-Iṣābah*, 1:500–501 (no. 874); *Subul al-Hudā*, 4:94, 
 # Thābit b. Aqram (ثابت بن أقرم البلوي)
 *Ally of the Anṣār who fought at Badr and passed the banner to Khālid at Muʾtah*
 
-**Thābit b. Aqram al-Balawī** ﵁ was a Companion and an ally of the [[al-Anṣār|Anṣār]] who fought at [[Ghazwat Badr al-Kubrā|Badr]].[^i1.500] At [[Ghazwat Muʾtah|Muʾtah]] he took up the banner after [[ʿAbdullāh b. Rawāḥah]] ﵁ was killed, and it passed from him to [[Khālid b. al-Walīd]] ﵁.[^i1.500][^s6.150] He was killed by Ṭulayḥah b. Khuwaylid al-Asadī in the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^i1.501]
+**Thābit b. Aqram al-Balawī** ﵁ was a Companion and an ally of the [[al-Anṣār|Anṣār]] who [[Ahl Badr|fought]] at [[Ghazwat Badr al-Kubrā|Badr]].[^i1.500] At [[Ghazwat Muʾtah|Muʾtah]] he took up the banner after [[ʿAbdullāh b. Rawāḥah]] ﵁ was killed, and it passed from him to [[Khālid b. al-Walīd]] ﵁.[^i1.500][^s6.150] He was killed by Ṭulayḥah b. Khuwaylid al-Asadī in the time of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^i1.501]
 
 ## Lineage and campaigns
 

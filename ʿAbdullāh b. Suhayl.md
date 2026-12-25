@@ -18,7 +18,7 @@ father: "[[Suhayl b. ʿAmr]]"
 mother: "Fākhitah bint ʿĀmir b. Nawfal b. ʿAbd Manāf"
 siblings:
   - "[[Abū Jandal b. Suhayl]]"
-tribe: "Quraysh"
+tribe: "[[Quraysh]]"
 death_place: "al-Yamāmah, or, it is said, Juwāthā in al-Baḥrayn"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
@@ -39,7 +39,7 @@ His father was [[Suhayl b. ʿAmr]] b. ʿAbd Shams b. ʿAbd Wudd b. Naṣr b. Mā
 
 ## Badr
 
-He went out to Badr with his father and the polytheists, then left them, went over to the Muslims and stayed with them.[^i4.107] He was present at Badr with the Messenger of Allāh ﷺ.[^s2.369]
+He went out to Badr with his father and the polytheists, then left them, went over to the Muslims and stayed with them.[^i4.107] He was [[Ahl Badr|present]] at Badr with the Messenger of Allāh ﷺ.[^s2.369]
 
 ## al-Ḥudaybiyah
 

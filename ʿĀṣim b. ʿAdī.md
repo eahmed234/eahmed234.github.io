@@ -34,7 +34,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:46
 
 *Chief of Banū al-ʿAjlān, who put to the Prophet ﷺ the question of a man who finds another with his wife*
 
-ʿĀṣim b. ʿAdī ﵁ was the chief of Banū al-ʿAjlān and a confederate of the [[al-Anṣār|Anṣār]].[^i3.463] He is known for the episode of *liʿān* (the oaths of mutual imprecation between husband and wife), in which a man of his tribe asked him to put his case to the Prophet ﷺ.[^bukh4745] He is counted among the people of [[Ghazwat Badr al-Kubrā|Badr]].[^i3.463]
+ʿĀṣim b. ʿAdī ﵁ was the chief of Banū al-ʿAjlān and a confederate of the [[al-Anṣār|Anṣār]].[^i3.463] He is known for the episode of *liʿān* (the oaths of mutual imprecation between husband and wife), in which a man of his tribe asked him to put his case to the Prophet ﷺ.[^bukh4745] He is counted [[Ahl Badr|among the people]] of [[Ghazwat Badr al-Kubrā|Badr]].[^i3.463]
 
 ## Lineage and family
 

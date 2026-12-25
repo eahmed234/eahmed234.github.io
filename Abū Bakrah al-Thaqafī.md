@@ -15,7 +15,7 @@ aliases:
   - Nufayʿ b. Masrūḥ
   - Abu Bakrah
 kunya: Abū Bakrah
-tribe: Thaqīf
+tribe: "[[Banū Thaqīf|Thaqīf]]"
 mother: Sumayyah
 death_hijri: "50, 51 or 52"
 primary_source: "*al-Iṣābah*, no. 8816 (6:369)"

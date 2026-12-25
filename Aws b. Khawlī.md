@@ -14,7 +14,7 @@ tags:
   - badri
   - unverified
 kunya: "Abū Laylā"
-tribe: "al-Khazraj"
+tribe: "[[al-Khazraj]]"
 clan: "Banū ʿAwf b. al-Khazraj"
 death: "Before the siege of ʿUthmān ﵁"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 1:299–300 (no. 334)"
@@ -28,7 +28,7 @@ battles:
 
 *Anṣārī veteran of Badr who was admitted to the washing of the Prophet ﷺ*
 
-**Aws b. Khawlī** ﵁ was an [[al-Anṣār|Anṣārī]] Companion of [[al-Khazraj]][^i1.299] who was present at [[Ghazwat Badr al-Kubrā|Badr]].[^i1.300] When the Prophet ﷺ died, he appealed to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ by their share in the Messenger of Allāh ﷺ and was admitted to the washing.[^s12.324]
+**Aws b. Khawlī** ﵁ was an [[al-Anṣār|Anṣārī]] Companion of [[al-Khazraj]][^i1.299] who was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]].[^i1.300] When the Prophet ﷺ died, he appealed to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ by their share in the Messenger of Allāh ﷺ and was admitted to the washing.[^s12.324]
 
 ## Name and lineage
 

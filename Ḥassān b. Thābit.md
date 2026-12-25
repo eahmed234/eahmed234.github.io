@@ -14,7 +14,7 @@ tags:
   - poet
   - unverified
 kunya: Abū al-Walīd
-clan: Banū al-Najjār (al-Khazraj)
+clan: "[[Banū al-Najjār]] (al-Khazraj)"
 mother: al-Furayʿah bint Khālid b. Ḥubaysh
 siblings:
   - Aws b. Thābit

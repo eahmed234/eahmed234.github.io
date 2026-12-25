@@ -14,7 +14,7 @@ tags:
   - unverified
 kunya: Abū Arwā
 mother: ʿAzzah bint Qays al-Fihriyyah
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 clan: "[[Banū Hāshim]]"
 relation: Cousin of the Prophet ﷺ
 spouse: Umm al-Ḥakam bint al-Zubayr

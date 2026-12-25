@@ -45,7 +45,7 @@ On the [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|expedition of ʿ
 
 He was one of the [[al-Muhājirūn|Muhājirūn]] sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ on the [[Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah|expedition to Baṭn Nakhlah]]; they numbered eight,[^s6.16] or, according to [[Ibn Saʿd]], twelve.[^s6.17] At Buḥrān, above al-Furʿ, he and [[Saʿd b. Abī Waqqāṣ]] ﵁ lost the camel on which they took turns riding.[^s6.17] The Messenger of Allāh ﷺ later refused to accept ransom for two captives until the two of them arrived, fearing for their safety.[^s6.19]
 
-He was present at [[Ghazwat Badr al-Kubrā|Badr]] and the campaigns that followed it.[^i4.364] His *mawlā* Khabbāb, one of the early Muslims, was also at Badr.[^b10.88]
+He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and the campaigns that followed it.[^i4.364] His *mawlā* Khabbāb, one of the early Muslims, was also at Badr.[^b10.88]
 
 According to a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the verse "Do not drive away those who call upon their Lord morning and evening" ([[Sūrat al-Anʿām|al-Anʿām]]: 52) came down about ʿUtbah's *mawlā* Saʿd, about Saʿd the *mawlā* of [[Ḥāṭib b. Abī Baltaʿah|Ḥāṭib]] ﵁, and about Ḥāṭib and ʿUtbah.[^i3.78]
 

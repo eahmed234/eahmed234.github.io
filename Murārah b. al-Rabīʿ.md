@@ -15,7 +15,7 @@ tags:
   - unverified
 nisbah: al-Anṣārī al-Awsī al-ʿAmrī
 father: al-Rabīʿ
-tribe: al-Aws
+tribe: "[[al-Aws]]"
 clan: Banū ʿAmr b. ʿAwf
 role: "Present at Badr on the sound view; one of the three whose repentance was accepted after Tabūk"
 battles:
@@ -26,7 +26,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (6:52, no. 7882); 
 # Murārah b. al-Rabīʿ (مرارة بن الربيع) ﵁
 *One of the three whose repentance was accepted after Tabūk*
 
-Murārah b. al-Rabīʿ ﵁ was a well-known Companion of the [[al-Anṣār|Anṣār]], present on the sound view at [[Ghazwat Badr al-Kubrā|Badr]], and one of the three whose repentance was accepted after they stayed behind from [[Ghazwat Tabūk|Tabūk]].[^i6.52][^bukh4418]
+Murārah b. al-Rabīʿ ﵁ was a well-known Companion of the [[al-Anṣār|Anṣār]], [[Ahl Badr|present]] on the sound view at [[Ghazwat Badr al-Kubrā|Badr]], and one of the three whose repentance was accepted after they stayed behind from [[Ghazwat Tabūk|Tabūk]].[^i6.52][^bukh4418]
 
 ## Lineage
 

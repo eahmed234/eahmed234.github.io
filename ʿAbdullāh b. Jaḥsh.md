@@ -57,7 +57,7 @@ In Rajab of the second year the Prophet ﷺ sent him to Baṭn Nakhlah.[^s6.16] 
 
 ## Badr
 
-He was present at Badr.[^i4.31] According to one report, the Prophet ﷺ consulted [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and ʿAbdullāh b. Jaḥsh ﵃ about the captives.[^i4.32]
+He was [[Ahl Badr|present]] at Badr.[^i4.31] According to one report, the Prophet ﷺ consulted [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and ʿAbdullāh b. Jaḥsh ﵃ about the captives.[^i4.32]
 
 ## Uḥud and death
 

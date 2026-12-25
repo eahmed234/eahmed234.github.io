@@ -37,7 +37,7 @@ primary_source: "*al-Iṣābah*, no. 4418 (3:475–478); *Subul al-Hudā*, 11:32
 
 *Amīn hādhihi al-Ummah — the trustworthy one of this community*
 
-Abū ʿUbaydah ʿĀmir b. ʿAbdillāh b. al-Jarrāḥ al-Fihrī ﵁[^i3.475] was the Companion whom the Prophet ﷺ named the trustworthy one (*amīn*) of this community.[^bukh3744] He was one of the ten who were first to Islam, emigrated both emigrations, was present at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it,[^i3.475] commanded expeditions for the Prophet ﷺ,[^bukh4361][^s6.81] later commanded in al-Shām,[^bukh5729][^b9.570] and died there in the plague of ʿAmwās.[^i3.478]
+Abū ʿUbaydah ʿĀmir b. ʿAbdillāh b. al-Jarrāḥ al-Fihrī ﵁[^i3.475] was the Companion whom the Prophet ﷺ named the trustworthy one (*amīn*) of this community.[^bukh3744] He was one of the ten who were first to Islam, emigrated both emigrations, was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it,[^i3.475] commanded expeditions for the Prophet ﷺ,[^bukh4361][^s6.81] later commanded in al-Shām,[^bukh5729][^b9.570] and died there in the plague of ʿAmwās.[^i3.478]
 
 ## Name, lineage and appearance
 

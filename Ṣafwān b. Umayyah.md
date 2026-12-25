@@ -18,7 +18,7 @@ aliases:
 kunya: Abū Wahb
 father: "[[Umayyah b. Khalaf]]"
 mother: Ṣafiyyah bint Maʿmar b. Ḥabīb
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 clan: "[[Banū Jumaḥ]]"
 spouse: Nājiyah bint al-Walīd b. al-Mughīrah (in another report, Fākhitah bint al-Walīd b. al-Mughīrah)
 children:
@@ -75,7 +75,7 @@ On the day of the [[Fatḥ Makkah|Conquest]] Ṣafwān, [[ʿIkrimah b. Abī Jahl
 
 Ṣafwān came back and found the Prophet ﷺ leading the afternoon prayer in the mosque. When the Prophet ﷺ had given the closing salām, Ṣafwān called out that ʿUmayr had brought him the cloak and told him that the Prophet ﷺ had invited him to come: if he was content with a matter, well and good, and if not, he would be given two months. The Prophet ﷺ said: "Dismount, Abū Wahb." Ṣafwān refused until the matter was made clear to him, and was told: "Rather, you have four months' grace."[^s5.254]
 
-His wife, Nājiyah bint al-Walīd b. al-Mughīrah, had accepted Islam, and the Prophet ﷺ returned her to him after four months.[^i3.350c] Another report names the wife of Ṣafwān who accepted Islam as Fākhitah bint al-Walīd b. al-Mughīrah.[^i8.380]
+His wife, Nājiyah bint [[al-Walīd b. al-Mughīrah|al-Walīd b. al-Mughīrah]], had accepted Islam, and the Prophet ﷺ returned her to him after four months.[^i3.350c] Another report names the wife of Ṣafwān who accepted Islam as Fākhitah bint al-Walīd b. al-Mughīrah.[^i8.380]
 
 ## Ḥunayn and acceptance of Islam
 

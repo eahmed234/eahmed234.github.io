@@ -36,7 +36,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:38
 # ʿUthmān b. Maẓʿūn (عثمان بن مظعون)
 *Early Muslim and the first of the Muhājirūn to die in al-Madīnah*
 
-ʿUthmān b. Maẓʿūn ﵁, Abū al-Sāʾib, was one of the early Muslims. He emigrated to [[Abyssinia|al-Ḥabashah]], was present at [[Ghazwat Badr al-Kubrā|Badr]], and was the first of the [[al-Muhājirūn|Muhājirūn]] to die in [[al-Madīnah al-Munawwarah|al-Madīnah]].[^bukh1243][^i4.381][^i4.382] He wished to take up celibacy, and the Prophet ﷺ forbade him.[^bukh5073][^musl1402]
+ʿUthmān b. Maẓʿūn ﵁, Abū al-Sāʾib, was one of the early Muslims. He emigrated to [[Abyssinia|al-Ḥabashah]], was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]], and was the first of the [[al-Muhājirūn|Muhājirūn]] to die in [[al-Madīnah al-Munawwarah|al-Madīnah]].[^bukh1243][^i4.381][^i4.382] He wished to take up celibacy, and the Prophet ﷺ forbade him.[^bukh5073][^musl1402]
 
 ## Lineage and family
 

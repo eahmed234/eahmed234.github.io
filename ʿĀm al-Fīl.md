@@ -86,7 +86,7 @@ The people of the elephant were Christians, People of a Book, whose religion at 
 
 ## In the Prophet's ﷺ words
 
-When Makkah was conquered the Prophet ﷺ stood among the people, praised Allāh and said that Allāh had held the elephant back from Makkah and had given His Messenger and the believers power over it.[^bukh2434] Earlier, at the time of [[al-Ḥudaybiyah]], his she-camel al-Qaṣwāʾ knelt and the people said that she had balked. He answered that she had not, nor was that her habit, but that the One who held back the elephant had held her back.[^bukh2731]
+When [[Fatḥ Makkah|Makkah was conquered]] the Prophet ﷺ stood among the people, praised Allāh and said that Allāh had held the elephant back from Makkah and had given His Messenger and the believers power over it.[^bukh2434] Earlier, at the time of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], his she-camel al-Qaṣwāʾ knelt and the people said that she had balked. He answered that she had not, nor was that her habit, but that the One who held back the elephant had held her back.[^bukh2731]
 
 ## Differences in the reports
 

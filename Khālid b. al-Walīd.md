@@ -17,6 +17,7 @@ tags:
 kunya: Abū Sulaymān
 epithet: Sword of Allāh
 lineage: Khālid b. al-Walīd b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm al-Qurashī al-Makhzūmī
+father: "[[al-Walīd b. al-Mughīrah]]"
 mother: Lubābah al-Ṣughrā bint al-Ḥārith al-Hilāliyyah
 death: "21 AH in Ḥimṣ (the majority view); it is also said in al-Madīnah"
 battles:
@@ -38,7 +39,7 @@ Khālid b. al-Walīd ﵁ was a Companion from [[Quraysh]], called the Sword of A
 
 ## Lineage and family
 
-He was Khālid b. al-Walīd b. al-Mughīrah b. ʿAbdillāh b. ʿAmr b. Makhzūm al-Qurashī al-Makhzūmī, of the [[Banū Makhzūm]], and his *kunyah* was Abū Sulaymān.[^i2.215] His mother was Lubābah al-Ṣughrā bint al-Ḥārith al-Hilāliyyah, known as al-ʿAṣmāʾ, whose own mother was Fākhitah bint ʿĀmir al-Thaqafiyyah.[^i8.299] Lubābah al-Ṣughrā was a sister of Lubābah al-Kubrā, the wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, and both were sisters of [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂, the wife of the Prophet ﷺ.[^i2.215] Maymūnah was thus maternal aunt to Khālid, as she was to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄.[^bukh5391]
+He was Khālid b. [[al-Walīd b. al-Mughīrah|al-Walīd b. al-Mughīrah]] b. ʿAbdillāh b. ʿAmr b. Makhzūm al-Qurashī al-Makhzūmī, of the [[Banū Makhzūm]], and his *kunyah* was Abū Sulaymān.[^i2.215] His mother was Lubābah al-Ṣughrā bint al-Ḥārith al-Hilāliyyah, known as al-ʿAṣmāʾ, whose own mother was Fākhitah bint ʿĀmir al-Thaqafiyyah.[^i8.299] Lubābah al-Ṣughrā was a sister of Lubābah al-Kubrā, the wife of [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, and both were sisters of [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵂, the wife of the Prophet ﷺ.[^i2.215] Maymūnah was thus maternal aunt to Khālid, as she was to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄.[^bukh5391]
 
 His brother [[al-Walīd b. al-Walīd]] was present at [[Ghazwat Badr al-Kubrā|Badr]] with the polytheists, was taken captive, and was ransomed by Khālid and another brother, Hishām.[^i6.484] His sons included ʿAbd al-Raḥmān and al-Muhājir, the latter of whom was with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ in his wars.[^i5.27]
 

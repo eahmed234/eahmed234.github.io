@@ -16,8 +16,8 @@ aliases:
 kunya: Abū Quḥāfah
 name: ʿUthmān b. ʿĀmir
 mother: Āminah bint ʿAbd al-ʿUzzā (it is said her name was Qaylah)
-tribe: Quraysh
-clan: Banū Taym
+tribe: "[[Quraysh]]"
+clan: "[[Banū Taym]]"
 death: 14 AH
 death_place: Makkah
 children:

@@ -58,7 +58,7 @@ After the season had ended, [[Maʿbad b. Abī Maʿbad al-Khuzāʿī]] went quick
 
 ## Disputed points
 
-**The deputy.** [[Ibn Isḥāq]] says the Prophet ﷺ left ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Salūl over Madīnah; Muḥammad b. ʿUmar says [[ʿAbdullāh b. Rawāḥah]] ﵁.[^s4.337]
+**The deputy.** [[Ibn Isḥāq]] says the Prophet ﷺ left [[ʿAbdullāh b. ʿAbdillāh b. Ubayy|ʿAbdullāh b. ʿAbdillāh b. Ubayy]] b. Salūl over Madīnah; Muḥammad b. ʿUmar says [[ʿAbdullāh b. Rawāḥah]] ﵁.[^s4.337]
 
 **The date.** Al-Wāqidī says the Messenger of Allāh ﷺ went out at the beginning of Dhū al-Qaʿdah. [[Ibn Kathīr]], quoted in *Subul al-Hudā*, takes this to mean the year four and holds that Ibn Isḥāq's view is correct, that it was in Shaʿbān of that year. [[Mūsā b. ʿUqbah]] agrees on Shaʿbān but says year three; Ibn Kathīr calls this an error, since the appointment was made at Uḥud, and Uḥud was in Shawwāl of year three.[^s4.339]
 

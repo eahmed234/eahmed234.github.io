@@ -254,7 +254,7 @@ In the year of the conquest Khuzāʿah killed a man of Banū Layth in return for
 
 > *"Makkah was made sacred by Allāh, and not by people. It is not lawful for anyone who believes in Allāh and the Last Day to shed blood in it or to cut down a tree in it. If anyone takes licence from the fighting of the Messenger of Allāh in it, say: 'Allāh gave leave to His Messenger, and He did not give leave to you.' He gave me leave only for an hour of a day, and today its sanctity has returned as it was yesterday. Let the one who is present tell the one who is absent."*[^bukh104]
 
-Allāh had held back the Elephant from Makkah, he said, and given His Messenger and the believers power over it. Its thorns were not to be cut nor its game startled, and what was dropped there could be picked up only by one who would announce it. At al-ʿAbbās's word he excepted *idhkhir*, a grass they used in their graves and their houses. The family of anyone killed could choose between blood-money and retaliation. "Write it for Abū Shāh," he said, when Abū Shāh ﵁, a man of Yemen, asked for this in writing.[^bukh2434][^musl1355]
+Allāh had held back [[ʿĀm al-Fīl|the Elephant]] from Makkah, he said, and given His Messenger and the believers power over it. Its thorns were not to be cut nor its game startled, and what was dropped there could be picked up only by one who would announce it. At al-ʿAbbās's word he excepted *idhkhir*, a grass they used in their graves and their houses. The family of anyone killed could choose between blood-money and retaliation. "Write it for Abū Shāh," he said, when Abū Shāh ﵁, a man of Yemen, asked for this in writing.[^bukh2434][^musl1355]
 
 ## Rulings given at Makkah
 

@@ -37,7 +37,7 @@ Zaynab bint Jaḥsh al-Asadiyyah ﵂ was a Mother of the Believers and a daughte
 
 ## Name and family
 
-Her father was Jaḥsh b. Riʾāb b. Yaʿmar al-Asadī,[^i4.31] and her mother was Umaymah bint ʿAbd al-Muṭṭalib, the Prophet's ﷺ paternal aunt.[^s11.201] Her brothers and sisters included [[ʿAbdullāh b. Jaḥsh]] ﵁[^i8.153] and Ḥamnah bint Jaḥsh.[^bukh4141] Her name had been Barrah, and it was changed to Zaynab;[^s11.201] in one account the Prophet ﷺ gave her the new name when she came to him.[^i8.154] Her *kunyah* was Umm al-Ḥakam.[^b10.107]
+Her father was Jaḥsh b. Riʾāb b. Yaʿmar al-Asadī,[^i4.31] and her mother was Umaymah bint [[ʿAbd al-Muṭṭalib|ʿAbd al-Muṭṭalib]], the Prophet's ﷺ paternal aunt.[^s11.201] Her brothers and sisters included [[ʿAbdullāh b. Jaḥsh]] ﵁[^i8.153] and Ḥamnah bint Jaḥsh.[^bukh4141] Her name had been Barrah, and it was changed to Zaynab;[^s11.201] in one account the Prophet ﷺ gave her the new name when she came to him.[^i8.154] Her *kunyah* was Umm al-Ḥakam.[^b10.107]
 
 ## Emigration
 

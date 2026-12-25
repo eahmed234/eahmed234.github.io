@@ -16,7 +16,7 @@ aliases:
   - Qays b. Saʿd al-Anṣārī
   - Qais ibn Sa'd
   - Abū al-Faḍl
-tribe: al-Khazraj (al-Anṣār)
+tribe: "[[al-Khazraj]] (al-Anṣār)"
 father: "[[Saʿd b. ʿUbādah]] ﵁"
 mother: Fukayhah bint ʿUbayd b. Dulaym
 spouse: Quraybah bint Abī Quḥāfah

@@ -28,7 +28,7 @@ primary_source: "*al-Iṣābah*, no. 10062 (7:163); *Subul al-Hudā*, 4:121, 5:1
 # Abū Sinān b. Miḥṣan (أبو سنان بن محصن) ﵁
 *Brother of ʿUkkāshah, present at Badr*
 
-**Abū Sinān b. Miḥṣan al-Asadī** ﵁ was a Companion, the brother of [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] ﵁.[^i7.163][^i3.156] He was among those present at [[Ghazwat Badr al-Kubrā|Badr]] and died while the Prophet ﷺ was besieging [[Banū Qurayẓah]].[^i7.163][^s5.15]
+**Abū Sinān b. Miḥṣan al-Asadī** ﵁ was a Companion, the brother of [[ʿUkkāshah b. Miḥṣan|ʿUkkāshah]] ﵁.[^i7.163][^i3.156] He was [[Ahl Badr|among those present]] at [[Ghazwat Badr al-Kubrā|Badr]] and died while the Prophet ﷺ was besieging [[Banū Qurayẓah]].[^i7.163][^s5.15]
 
 ## Name and family
 

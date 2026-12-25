@@ -16,7 +16,7 @@ aliases:
   - Fāris Rasūlillāh
 kunya: Abū Qatādah
 epithet: Fāris Rasūlillāh (horseman of the Messenger of Allāh)
-tribe: al-Khazraj
+tribe: "[[al-Khazraj]]"
 clan: "[[Banū Salimah]]"
 mother: Kabshah bint Muṭahhar b. Ḥarām
 battles:

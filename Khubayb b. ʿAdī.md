@@ -15,7 +15,7 @@ tags:
   - martyr
   - karamat
   - unverified
-tribe: al-Aws
+tribe: "[[al-Aws]]"
 clan: Banū Jaḥjabā
 lineage: "Khubayb b. ʿAdī b. Mālik b. ʿĀmir b. Majdaʿah b. Jaḥjabā b. ʿAwf b. Kulfah b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. al-Aws"
 death: Killed at al-Tanʿīm, outside Makkah, after his capture on the expedition of al-Rajīʿ
@@ -36,7 +36,7 @@ He was Khubayb b. ʿAdī b. Mālik b. ʿĀmir b. Majdaʿah b. Jaḥjabā b. ʿAw
 
 ## Badr
 
-Khubayb is counted among those present at [[Ghazwat Badr al-Kubrā|Badr]],[^s4.98][^i2.225] where he killed al-Ḥārith b. ʿĀmir b. Nawfal.[^bukh4086] His presence there and this killing have been disputed.
+Khubayb is counted [[Ahl Badr|among those present]] at [[Ghazwat Badr al-Kubrā|Badr]],[^s4.98][^i2.225] where he killed al-Ḥārith b. ʿĀmir b. Nawfal.[^bukh4086] His presence there and this killing have been disputed.
 
 ## The expedition of al-Rajīʿ
 

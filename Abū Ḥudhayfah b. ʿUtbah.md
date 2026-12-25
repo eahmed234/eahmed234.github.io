@@ -8,7 +8,7 @@ type: person
 name: "Disputed: Muhashshim, Hushaym, Hāshim or Qays, among others"
 nisbah: al-Qurashī al-ʿAbshamī
 father: "[[ʿUtbah b. Rabīʿah]]"
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 spouse:
   - Sahlah bint Suhayl b. ʿAmr
   - Thubaytah bint Yaʿār (in one statement)
@@ -32,13 +32,13 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (7:74
 
 *An early Muslim of Quraysh who fought at Badr and died a martyr at al-Yamāmah*
 
-Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf al-Qurashī al-ʿAbshamī ﵁ was among the first forerunners to Islam. He made both emigrations and prayed toward both qiblahs.[^i7.74] He was present at [[Ghazwat Badr al-Kubrā|Badr]] with the Prophet ﷺ and had adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁, who is known as his *mawlā*.[^bukh5088][^i3.11] He was killed on the day of al-Yamāmah.[^i7.74]
+Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf al-Qurashī al-ʿAbshamī ﵁ was among the first forerunners to Islam. He made both emigrations and prayed toward both qiblahs.[^i7.74] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] with the Prophet ﷺ and had adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁, who is known as his *mawlā*.[^bukh5088][^i3.11] He was killed on the day of al-Yamāmah.[^i7.74]
 
 ## Name and family
 
 His name is disputed: Muhashshim, Hushaym, Hāshim or Qays.[^i7.74] [[Ibn Hishām]] named him Muhashshim. Al-Suhaylī considered this an error, holding that Muhashshim was Abū Ḥudhayfah b. al-Mughīrah and that the son of ʿUtbah was Qays.[^s2.311] Against this it was objected that [[al-Wāqidī]], Abū Nuʿaym, al-ʿAskarī, al-Baghawī, al-Ḥākim and Ibn ʿAbd al-Barr named him Muhashshim.[^s2.312] He is also said to have been called Hishām, Ḥisl or Baḥshal.[^s2.312]
 
-His father was [[ʿUtbah b. Rabīʿah]]. His brothers included [[al-Walīd b. ʿUtbah]][^bukh5088] and Abū Hāshim b. ʿUtbah, his brother by their father.[^i7.346] His sisters included [[Hind bint ʿUtbah|Hind]],[^i8.275] Fāṭimah,[^i8.275] Umm Abān[^i8.354] and Umm Kulthūm.[^i8.462] His wife was Sahlah bint Suhayl b. ʿAmr ﵂.[^bukh5088]
+His father was [[ʿUtbah b. Rabīʿah]]. His brothers included [[al-Walīd b. ʿUtbah]][^bukh5088] and Abū Hāshim b. ʿUtbah, his brother by their father.[^i7.346] His sisters included [[Hind bint ʿUtbah|Hind]],[^i8.275] Fāṭimah,[^i8.275] Umm Abān[^i8.354] and Umm Kulthūm.[^i8.462] His wife was Sahlah bint [[Suhayl b. ʿAmr|Suhayl b. ʿAmr]] ﵂.[^bukh5088]
 
 He was tall and handsome, had a squint and had an extra tooth.[^i7.74][^b9.502]
 

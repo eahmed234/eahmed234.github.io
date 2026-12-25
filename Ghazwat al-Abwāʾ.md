@@ -47,6 +47,8 @@ In English: "In the name of Allāh, the Most Merciful, the Most Compassionate. T
 
 Then the Messenger of Allāh ﷺ returned to Madīnah; his absence had been fifteen nights.[^s4.14]
 
+Makhshī came to the Prophet ﷺ again at [[Ghazwat Badr al-Mawʿid|Badr al-Mawʿid]], when the Muslims were waiting there for Quraysh. The Prophet ﷺ offered to give him back the agreement between them if he wished. "No, by Allāh, we have no need of that," he said; his people would hold back their hands and keep to their pact.[^s4.338]
+
 ## The places and the names
 
 Al-Abwāʾ is a village between [[Makkah al-Mukarramah|Makkah]] and Madīnah. It is said that it was so named because of the pestilence (*wabāʾ*) in it, but were that so, the word would be *al-Awbāʾ* or a transposition of it; the correct view is that it was named because the floods settle (*tabawwaʾ*) in it, as Thābit b. Qāsim said. Waddān is a large village of the district of al-Farʿ.[^s4.14]
@@ -58,3 +60,4 @@ No report of an acceptance of Islam by Makhshī has been seen.[^s4.14]
 1. *Subul al-Hudā war-Rashād fī Sīrat Khayr al-ʿIbād*, Imām al-Ṣāliḥī. Dār al-Kutub al-ʿIlmiyyah, Beirut, 1414/1993, vol. 4, p. 14.
 
 [^s4.14]: *Subul al-Hudā*, 4:14. The account of the stay in Madīnah is given on the authority of Abū ʿUmar.
+[^s4.338]: *Subul al-Hudā*, 4:338.

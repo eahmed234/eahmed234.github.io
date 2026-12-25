@@ -25,6 +25,7 @@ kunya:
 epithet:
   - Asad Allāh wa-Asad Rasūlih
   - Sayyid al-Shuhadāʾ
+father: "[[ʿAbd al-Muṭṭalib]]"
 mother: Hālah bint Uhayb
 clan: "[[Banū Hāshim]]"
 relation: Paternal uncle of the Prophet ﷺ and his brother through suckling
@@ -46,11 +47,11 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 1343, 1344, 2645, 3966, 4003,
 # Ḥamzah b. ʿAbd al-Muṭṭalib (حمزة بن عبد المطلب) ﵁
 *The Lion of Allāh and the Lion of His Messenger, Master of the Martyrs*
 
-Ḥamzah b. ʿAbd al-Muṭṭalib ﵁ was the paternal uncle of [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ and his brother through suckling.[^i2.105] The Prophet ﷺ gave him the title "Lion of Allāh" (*Asad Allāh*) and named him "Master of the Martyrs" (*Sayyid al-Shuhadāʾ*).[^i2.106] His acceptance of Islam strengthened it, and [[Quraysh]] held back some of their abuse of the Prophet ﷺ for fear of him.[^s11.90] He fought at [[Ghazwat Badr al-Kubrā|Badr]] and was killed at [[Ghazwat Uḥud|Uḥud]].[^i2.106]
+Ḥamzah b. ʿAbd al-Muṭṭalib ﵁ was the paternal uncle of [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ and his brother through suckling.[^i2.105] The Prophet ﷺ gave him the title "Lion of Allāh" (*Asad Allāh*) and named him "Master of the Martyrs" (*Sayyid al-Shuhadāʾ*).[^i2.106] His acceptance of Islam strengthened it, and [[Quraysh]] held back some of their abuse of the Prophet ﷺ for fear of him.[^s11.90] He [[Ahl Badr|fought]] at [[Ghazwat Badr al-Kubrā|Badr]] and was killed at [[Ghazwat Uḥud|Uḥud]].[^i2.106]
 
 ## Lineage and family
 
-He was Ḥamzah b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf, of Quraysh and [[Banū Hāshim]]. His kunyah was Abū ʿUmārah,[^i2.105] and also Abū Yaʿlā, both after sons of his.[^s11.82] His mother, Hālah bint Uhayb b. ʿAbd Manāf b. Zuhrah, was the daughter of the paternal uncle of [[Āminah bint Wahb]], the mother of the Prophet ﷺ.[^i2.105] [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ was his full sister.[^s4.224] He was born two years before the Prophet ﷺ, or, it is said, four.[^i2.105]
+He was Ḥamzah b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf, of Quraysh and [[Banū Hāshim]]. His kunyah was Abū ʿUmārah,[^i2.105] and also Abū Yaʿlā, both after sons of his.[^s11.82] His mother, Hālah bint Uhayb b. ʿAbd Manāf b. Zuhrah, was the daughter of the paternal uncle of [[Āminah bint Wahb]], the mother of the Prophet ﷺ.[^i2.105] His father was [[ʿAbd al-Muṭṭalib]].[^i2.105] [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]] ﵂ was his full sister.[^s4.224] He was born two years before the Prophet ﷺ, or, it is said, four.[^i2.105]
 
 Thuwaybah, the freedwoman of Abū Lahab, suckled both him and the Prophet ﷺ.[^i2.105] When it was proposed that the Prophet ﷺ marry Ḥamzah's daughter, he declined: she was not lawful to him, being the daughter of his brother through suckling, and what is forbidden by lineage is forbidden by suckling.[^bukh2645][^musl1447]
 

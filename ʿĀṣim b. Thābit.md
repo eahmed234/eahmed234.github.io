@@ -40,7 +40,7 @@ On the night of al-ʿAqabah or the night of [[Ghazwat Badr al-Kubrā|Badr]], the
 
 ## Badr
 
-ʿĀṣim was present at Badr.[^s4.106] On the way back, at ʿIrq al-Ẓubyah, the Prophet ﷺ ordered the captive [[ʿUqbah b. Abī Muʿayṭ]] to be killed. ʿĀṣim is named as the one who carried out the order, though ʿAlī is also named (see below).[^s4.64]
+ʿĀṣim was [[Ahl Badr|present]] at Badr.[^s4.106] On the way back, at ʿIrq al-Ẓubyah, the Prophet ﷺ ordered the captive [[ʿUqbah b. Abī Muʿayṭ]] to be killed. ʿĀṣim is named as the one who carried out the order, though ʿAlī is also named (see below).[^s4.64]
 
 ## Uḥud
 

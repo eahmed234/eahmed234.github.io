@@ -14,7 +14,7 @@ tags:
   - quraysh
   - unverified
 nisbah: al-Hāshimī
-clan: Banū Hāshim
+clan: "[[Banū Hāshim]]"
 father: al-Ḥārith b. ʿAbd al-Muṭṭalib
 mother: Ghaziyyah bint Qays
 siblings:

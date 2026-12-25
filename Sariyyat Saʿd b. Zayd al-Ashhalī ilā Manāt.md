@@ -28,7 +28,7 @@ primary_source: "*Subul al-Hudā*, 6:199"
 # Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt (سرية سعد بن زيد الأشهلي إلى مناة)
 *The expedition of Saʿd b. Zayd al-Ashhalī to demolish the idol Manāt*
 
-The expedition of [[Saʿd b. Zayd al-Ashhalī]] ﵁ to Manāt was sent by the Messenger of Allāh ﷺ during the [[Fatḥ Makkah|conquest of Makkah]], when six nights remained of Ramaḍān in the year 8 AH. Saʿd went with twenty horsemen to al-Mushallal, where he and his companions demolished the idol.[^s6.199]
+The expedition of [[Saʿd b. Zayd al-Ashhalī]] ﵁ to Manāt was sent by the Messenger of Allāh ﷺ during the [[Fatḥ Makkah|conquest of Makkah]], when six nights remained of Ramaḍān in the year 8 AH. Saʿd went with twenty horsemen to al-Mushallal, where he and his companions demolished the idol.[^s6.199] In the same Ramaḍān [[Khālid b. al-Walīd]] ﵁ was sent [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|against al-ʿUzzā]][^s6.196] and [[ʿAmr b. al-ʿĀṣ]] ﵁ [[Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ|against Suwāʿ]].[^s6.198]
 
 ## Manāt
 
@@ -55,3 +55,5 @@ As Saʿd walked towards the idol, a naked black woman with dishevelled hair came
 [^musl1277]: *Ṣaḥīḥ Muslim*, no. 1277.
 [^musl1277b]: *Ṣaḥīḥ Muslim*, no. 1277, editor's note (taḥqīq).
 [^s6.199]: *Subul al-Hudā*, 6:199.
+[^s6.196]: *Subul al-Hudā*, 6:196.
+[^s6.198]: *Subul al-Hudā*, 6:198.

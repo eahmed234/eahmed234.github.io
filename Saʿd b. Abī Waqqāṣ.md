@@ -13,7 +13,7 @@ epithet: the horseman of Islam
 nisbah: al-Qurashī al-Zuhrī
 mother: Ḥamnah bint Sufyān b. Umayyah
 lineage: Saʿd b. Mālik b. Uhayb (it is said of him, Ibn Wuhayb) b. ʿAbd Manāf b. Zuhrah b. Kilāb
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 clan: "[[Banū Zuhrah]]"
 siblings: ʿUtbah b. Abī Waqqāṣ
 children:
@@ -78,7 +78,7 @@ He was among the Muhājirūn sent with [[ʿAbdullāh b. Jaḥsh]] ﵁ to [[Sariy
 Of the campaigns with the Prophet ﷺ Saʿd said that they had no food but the leaves of trees, so that a man would relieve himself as a camel or a sheep does.[^bukh3728] [[ʿUtbah b. Ghazwān]] ﵁ recalled that, as one of seven with the Messenger of Allāh ﷺ who had no food but the leaves of trees, he picked up a cloak and split it with Saʿd, each of them wrapping himself in half.[^musl2967][^musl2967b]
 
 ## Badr and Uḥud
-He was present at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it.[^b11.284] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ said that he, Saʿd and ʿAmmār agreed to share the booty of that day; Saʿd brought two captives and the other two brought nothing.[^b11.288] He also saw Saʿd fighting that day as a horseman fights a man on foot.[^b11.289]
+He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it.[^b11.284] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ said that he, Saʿd and ʿAmmār agreed to share the booty of that day; Saʿd brought two captives and the other two brought nothing.[^b11.288] He also saw Saʿd fighting that day as a horseman fights a man on foot.[^b11.289]
 
 At [[Ghazwat Uḥud|Uḥud]] the Prophet ﷺ emptied out his quiver for him and said: "Shoot, may my father and mother be your ransom."[^bukh4055] ʿAlī said that he did not hear the Prophet ﷺ name both his parents together in this way for anyone but Saʿd.[^bukh4059][^musl2411] His daughter ʿĀʾishah used to say that she was the daughter of the Emigrant for whom the Messenger of Allāh ﷺ offered both his parents.[^b11.287] Saʿd saw with the Prophet ﷺ that day two men in white clothes fighting fiercely for him, whom he had not seen before and did not see afterwards.[^bukh4054]
 

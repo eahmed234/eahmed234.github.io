@@ -52,7 +52,7 @@ Banū Yarbūʿ used to boast that the first man to kill one of the polytheists i
 
 ## Badr and after
 
-Wāqid was present at [[Ghazwat Badr al-Kubrā|Badr]][^i6.465][^s4.120] and at what came after it.[^b10.206]
+Wāqid was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]][^i6.465][^s4.120] and at what came after it.[^b10.206]
 
 ## Death and remembrance
 

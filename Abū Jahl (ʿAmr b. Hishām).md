@@ -16,6 +16,10 @@ tags:
 kunya: "Abū Jahl; earlier Abū al-Ḥakam"
 lineage: "ʿAmr b. Hishām b. al-Mughīrah b. ʿAbdullāh b. ʿUmar b. Makhzūm"
 clan: "[[Banū Makhzūm]]"
+siblings:
+  - "[[al-Ḥārith b. Hishām]]"
+  - "[[Salāmah b. Hishām]]"
+  - "[[ʿAyyāsh b. Abī Rabīʿah]] (by their mother)"
 children:
   - "[[ʿIkrimah b. Abī Jahl]]"
   - Juwayriyah
@@ -35,7 +39,7 @@ Abū Jahl ʿAmr b. Hishām was a man of [[Banū Makhzūm]] of [[Quraysh]] who fo
 ## Name and family
 His lineage was ʿAmr b. Hishām b. al-Mughīrah b. ʿAbdullāh b. ʿUmar b. Makhzūm.[^s2.469] He had been known by the *kunyah* Abū al-Ḥakam until the Prophet ﷺ gave him that of Abū Jahl.[^s2.470] It is also reported that the Prophet ﷺ said that whoever called him Abū al-Ḥakam had committed a wrong for which he should seek Allāh's forgiveness.[^s2.470]
 
-His son was [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] ﵁, who later became Muslim.[^s4.50] Among his daughters were Juwayriyah, also said to have been named Jamīlah, whom [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ sought to marry until the Prophet ﷺ said that the daughter of the Messenger of Allāh and the daughter of the enemy of Allāh would never be joined under one man;[^i8.72] al-Ḥanfāʾ, named among the women who pledged allegiance;[^i8.90] Ṣakhrah;[^i8.208] and Umm Ḥakīm.[^i8.379] Ibn Ḥazm claimed that the daughter ʿAlī sought was al-Ḥanfāʾ.[^i8.90] The daughter he sought is also called al-ʿAwrāʾ, which may have been Juwayriyah's nickname.[^i8.253] [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ was Abū Jahl's cousin and his brother by their mother.[^s3.226]
+His son was [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] ﵁, who later became Muslim.[^s4.50] Among his daughters were Juwayriyah, also said to have been named Jamīlah, whom [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ sought to marry until the Prophet ﷺ said that the daughter of the Messenger of Allāh and the daughter of the enemy of Allāh would never be joined under one man;[^i8.72] al-Ḥanfāʾ, named among the women who pledged allegiance;[^i8.90] Ṣakhrah;[^i8.208] and Umm Ḥakīm.[^i8.379] Ibn Ḥazm claimed that the daughter ʿAlī sought was al-Ḥanfāʾ.[^i8.90] The daughter he sought is also called al-ʿAwrāʾ, which may have been Juwayriyah's nickname.[^i8.253] [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ was Abū Jahl's cousin and his brother by their mother.[^s3.226] [[Salāmah b. Hishām]] and [[al-Ḥārith b. Hishām]] ﵄ were also his brothers.[^i3.130]
 
 ## Opposition in Makkah
 
@@ -173,3 +177,4 @@ It is reported that the Prophet ﷺ said that Abū Jahl was being punished until
 [^i8.208]: *al-Iṣābah*, no. 11396 (8:208).
 [^i8.253]: *al-Iṣābah*, no. 11555 (8:253).
 [^i8.379]: *al-Iṣābah*, no. 11983 (8:379).
+[^i3.130]: *al-Iṣābah*, no. 3415 (3:130).

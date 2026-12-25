@@ -6,7 +6,7 @@ aliases:
   - Nadr ibn al-Harith
 type: person
 lineage: al-Naḍr b. al-Ḥārith b. ʿAlqamah b. Kaladah b. ʿAbd Manāf b. ʿAbd al-Dār b. Quṣayy
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 clan: "[[Banū ʿAbd al-Dār]]"
 death: Put to death as a captive after Badr
 death_place: al-Uthayl

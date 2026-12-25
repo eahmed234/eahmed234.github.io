@@ -28,7 +28,7 @@ notables:
 # Bayʿat al-ʿAqabah al-Thāniyah (بيعة العقبة الثانية)
 *The pledge of the Anṣār to the Prophet ﷺ at the ravine of al-ʿAqabah*
 
-The Second Pledge of al-ʿAqabah was the night pledge given to the Messenger of Allāh ﷺ at the ravine by al-ʿAqabah by a company of the [[al-Anṣār|Anṣār]] who had come to the pilgrimage season; Jābir b. ʿAbdullāh puts them at seventy men, and [[Kaʿb b. Mālik]] ﵁ at seventy-three men with two women. They pledged to hear and obey and to protect him as they protected themselves, their wives and their sons, and twelve *nuqabāʾ* (leaders) were appointed over them.[^s3.201][^s3.203][^s3.204] It is also called the Third Pledge of al-ʿAqabah.[^s3.201]
+The Second Pledge of al-ʿAqabah was the night pledge given to the Messenger of Allāh ﷺ at the ravine by al-ʿAqabah by a company of the [[al-Anṣār|Anṣār]] who had come to the pilgrimage season; Jābir b. ʿAbdullāh puts them at seventy men, and [[Kaʿb b. Mālik]] ﵁ at seventy-three men with two women. They pledged to hear and obey and to protect him as they protected themselves, their wives and their sons, and twelve *[[al-Nuqabāʾ|nuqabāʾ]]* (leaders) were appointed over them.[^s3.201][^s3.203][^s3.204] It is also called the Third Pledge of al-ʿAqabah.[^s3.201]
 
 ## Background
 
@@ -96,7 +96,7 @@ The people left Minā, the group investigated the news and found that it had hap
 
 Saʿd said that a group of Quraysh came upon him, among them a handsome, white, tall man. He thought that if there was good in any of them it was in this man, but the man slapped him hard. This was [[Suhayl b. ʿAmr]], who became Muslim afterwards. Then, as they dragged Saʿd, another man of those with them took pity on him — Abū al-Bakhtarī b. Hishām, who died a disbeliever — and asked whether there was not a protection or a pact between him and any of Quraysh.[^s3.207][^s3.212]
 
-Saʿd said that he used to protect the trade of Jubayr b. Muṭʿim b. ʿAdī and prevent anyone who wished to wrong them in his country, and likewise for al-Ḥārith b. Ḥarb b. Umayyah. The man told him to call out their names and went to them, finding them in the mosque by the Kaʿbah, and told them that a man of the Khazraj was being beaten in al-Abṭaḥ and calling out to them. They asked who he was; he said Saʿd b. ʿUbādah. They said: "By Allāh, he speaks the truth — he used to protect our traders and prevent their being wronged in his country." The two freed Saʿd from their hands, and he went off.[^s3.207]
+Saʿd said that he used to protect the trade of [[Jubayr b. Muṭʿim|Jubayr b. Muṭʿim]] b. ʿAdī and prevent anyone who wished to wrong them in his country, and likewise for al-Ḥārith b. Ḥarb b. Umayyah. The man told him to call out their names and went to them, finding them in the mosque by the Kaʿbah, and told them that a man of the Khazraj was being beaten in al-Abṭaḥ and calling out to them. They asked who he was; he said Saʿd b. ʿUbādah. They said: "By Allāh, he speaks the truth — he used to protect our traders and prevent their being wronged in his country." The two freed Saʿd from their hands, and he went off.[^s3.207]
 
 The first poetry said about the [[al-Hijrah ilā al-Madīnah|hijrah]] was two lines by Ḍirār b. al-Khaṭṭāb b. Mirdās, of Banū Muḥārib b. Fihr, who became Muslim afterwards.[^s3.207]
 

@@ -13,7 +13,7 @@ aliases:
   - Sawda bint Zama
   - Umm al-Muʾminīn Sawdah
 nisbah: al-Qurashiyyah al-ʿĀmiriyyah
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 father: Zamʿah b. Qays
 mother: al-Shumūs bint Qays (Banū ʿAdī b. al-Najjār)
 siblings:

@@ -16,7 +16,7 @@ aliases:
   - Abū ʿAbd al-Raḥmān
 kunya: Abū ʿAbd al-Raḥmān
 nisbah: al-Qurashī al-Umawī
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 birth: Five years before the Prophetic mission (also said seven or thirteen)
 death: Rajab 60 AH
 death_place: Damascus

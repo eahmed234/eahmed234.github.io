@@ -28,6 +28,8 @@ The **Sariyyat Dūmat al-Jandal** was an expedition (*sariyyah*) led by [[ʿAbd 
 
 Dūmat al-Jandal, whose first word is also pronounced Dawmat and Dūmāʾ, was a fortress and villages on the edge of al-Shām, five nights from Damascus and fifteen or sixteen from [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.94]
 
+The Prophet ﷺ had himself gone out to the town in the year 5,[^i8.246] in [[Ghazwat Dūmat al-Jandal]], with a thousand of his Companions, and its people had scattered before him.[^s4.342]
+
 ## The summons
 
 The Prophet [[Muḥammad b. ʻAbdullah|Muḥammad]] ﷺ summoned ʿAbd al-Raḥmān and told him: "Make ready, for I am sending you on an expedition this very day or tomorrow, if Allāh Most High wills." [[ʿAbdullāh b. ʿUmar]] ﵄ heard this and resolved to pray the morning prayer with the Prophet ﷺ so as to hear his charge to ʿAbd al-Raḥmān.[^s6.93]
@@ -61,3 +63,5 @@ The Prophet ﷺ is also reported to have sent [[Abū ʿUbaydah b. al-Jarrāḥ]]
 [^s6.94b]: *Subul al-Hudā*, 6:94 n. 1 (taḥqīq): al-Haythamī ascribes it to al-Ṭabarānī in *al-Awsaṭ* and grades its chain *ḥasan*.
 [^s6.94c]: *Subul al-Hudā*, 6:94, from Ibn Isḥāq.
 [^s6.95]: *Subul al-Hudā*, 6:95.
+[^i8.246]: *al-Iṣābah*, no. 11512 (8:246).
+[^s4.342]: *Subul al-Hudā*, 4:342.

@@ -36,7 +36,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (6:98
 # Muṣʿab b. ʿUmayr (مصعب بن عمير) ﵁
 *Abū ʿAbdillāh al-ʿAbdarī: early Muslim, teacher of the Qurʾān in Madīnah before the hijrah, and banner-bearer at Uḥud*
 
-Muṣʿab b. ʿUmayr b. Hāshim b. ʿAbd Manāf b. ʿAbd al-Dār b. Quṣayy b. Kilāb al-ʿAbdarī ﵁, whose kunyah was Abū ʿAbdillāh, was one of the foremost to accept Islam.[^i6.98] The Prophet ﷺ sent him to [[al-Madīnah al-Munawwarah|Madīnah]] before the [[al-Hijrah ilā al-Madīnah|hijrah]] to teach its people the Qurʾān and Islam.[^s3.197] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and was killed at [[Ghazwat Uḥud|Uḥud]] while carrying the banner.[^i6.98]
+Muṣʿab b. ʿUmayr b. Hāshim b. ʿAbd Manāf b. ʿAbd al-Dār b. Quṣayy b. Kilāb al-ʿAbdarī ﵁, whose kunyah was Abū ʿAbdillāh, was one of the foremost to accept Islam.[^i6.98] The Prophet ﷺ sent him to [[al-Madīnah al-Munawwarah|Madīnah]] before the [[al-Hijrah ilā al-Madīnah|hijrah]] to teach its people the Qurʾān and Islam.[^s3.197] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and was killed at [[Ghazwat Uḥud|Uḥud]] while carrying the banner.[^i6.98]
 
 ## Islam and persecution
 

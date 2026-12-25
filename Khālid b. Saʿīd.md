@@ -8,7 +8,7 @@ aliases:
 type: person
 kunya: Abū Saʿīd
 lineage: Khālid b. Saʿīd b. al-ʿĀṣ b. Umayyah b. ʿAbd Shams b. ʿAbd Manāf
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 father: Saʿīd b. al-ʿĀṣ (Abū Uḥayḥah)
 mother: Umm Khālid bint Ḥubāb al-Thaqafiyyah
 spouse:
@@ -56,7 +56,7 @@ When the news reached his father, he punished him, withheld food from him and fo
 
 Khālid was among those who [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]], taking his wife with him.[^i2.202] [^i2.203] His daughter Amah and his son Saʿīd were his children by her.[^s2.409] Amah, known by her *kunyah* Umm Khālid, was born in al-Ḥabashah[^i2.202] and later married [[al-Zubayr b. al-ʿAwwām]] ﵁.[^i8.28] According to one report, the Prophet ﷺ sent Khālid to the king of al-Ḥabashah with a group of Quraysh.[^i2.202]
 
-There he acted for [[Umm Ḥabībah]] ﵂ in her marriage to the Prophet ﷺ. When the Negus (*al-Najāshī*) sent word to her to appoint someone to give her in marriage, she appointed Khālid,[^s11.194] her father's cousin.[^s11.196] He spoke before those present, and the dinars were handed to him.[^s11.195]
+There he acted for [[Umm Ḥabībah]] ﵂ in her marriage to the Prophet ﷺ. When the Negus (*[[al-Najāshī (Aṣḥamah)|al-Najāshī]]*) sent word to her to appoint someone to give her in marriage, she appointed Khālid,[^s11.194] her father's cousin.[^s11.196] He spoke before those present, and the dinars were handed to him.[^s11.195]
 
 ## Return to the Prophet ﷺ
 

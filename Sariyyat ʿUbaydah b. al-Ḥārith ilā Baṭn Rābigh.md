@@ -45,7 +45,7 @@ Two men fled from the unbelievers to the Muslims: [[al-Miqdād b. ʿAmr]] al-Bah
 
 ## Disputes
 
-**The first banner.** [[Ibn Isḥāq]] mentions that the first banner the Prophet ﷺ tied was that of ʿUbaydah b. al-Ḥārith. He adds that people differed over whether Ḥamzah's banner or ʿUbaydah's came first, because the Prophet ﷺ saw both men off together.[^s6.11] ʿUrwah, Ibn ʿUqbah, Muḥammad b. ʿUmar, [[Ibn Saʿd]] and others hold that the first banner tied in Islam was Ḥamzah's.[^s6.11]
+**The first banner.** [[Ibn Isḥāq]] mentions that the first banner the Prophet ﷺ tied was that of ʿUbaydah b. al-Ḥārith. He adds that people differed over whether [[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr|Ḥamzah's banner]] or ʿUbaydah's came first, because the Prophet ﷺ saw both men off together.[^s6.11] ʿUrwah, Ibn ʿUqbah, Muḥammad b. ʿUmar, [[Ibn Saʿd]] and others hold that the first banner tied in Islam was Ḥamzah's.[^s6.11]
 
 **The commander of the polytheists.** Abū Sufyān was over the polytheists; Muḥammad b. ʿUmar says this is the sound view with him. It is also said to have been Mikraz b. Ḥafṣ, and it is said [[ʿIkrimah b. Abī Jahl]].[^s6.13] It is not known that Mikraz became a Muslim; Ibn Ḥibbān alone mentions him among the Ṣaḥābah, saying "it is said he had companionship", and if that is sound he became a Muslim, and if not, not.[^s6.14]
 

@@ -11,7 +11,7 @@ tags:
   - hashimi
   - ahl_al_bayt
   - unverified
-clan: "Banū Hāshim"
+clan: "[[Banū Hāshim]]"
 father: "[[ʿAlī b. Abī Ṭālib]]"
 mother: "[[Fāṭimah al-Zahrāʾ]]"
 relation: "Granddaughter of the Prophet ﷺ through her mother Fāṭimah"

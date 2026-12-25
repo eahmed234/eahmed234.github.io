@@ -14,7 +14,7 @@ tags:
   - unverified
 clan: "[[Banū Hāshim]]"
 father: "[[al-ʿAbbās b. ʿAbd al-Muṭṭalib]]"
-mother: "Umm al-Faḍl"
+mother: "[[Umm al-Faḍl]]"
 siblings:
   - "[[ʿAbdullāh b. ʿAbbās]]"
 relation: "Cousin of the Prophet ﷺ"

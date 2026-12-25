@@ -14,6 +14,7 @@ tags:
   - unverified
 clan: "[[Banū Makhzūm]] (Quraysh)"
 lineage: "al-Walīd b. al-Walīd b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī"
+father: "[[al-Walīd b. al-Mughīrah]]"
 mother: "Āminah or ʿĀtikah bint Ḥarmalah"
 siblings:
   - "[[Khālid b. al-Walīd]]"
@@ -29,7 +30,7 @@ primary_source: "*al-Iṣābah*, 6:484–486 (no. 9172)"
 
 ## Lineage and family
 
-He was al-Walīd b. al-Walīd b. al-Mughīrah b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī. Hishām b. al-Walīd was his full brother, their mother being Āminah or ʿĀtikah bint Ḥarmalah.[^i6.484] [[Umm Salamah]] ﵂ was the daughter of his paternal uncle.[^i6.485]
+He was al-Walīd b. [[al-Walīd b. al-Mughīrah|al-Walīd b. al-Mughīrah]] b. ʿAbdillāh b. ʿUmar b. Makhzūm al-Qurashī al-Makhzūmī. Hishām b. al-Walīd was his full brother, their mother being Āminah or ʿĀtikah bint Ḥarmalah.[^i6.484] [[Umm Salamah]] ﵂ was the daughter of his paternal uncle.[^i6.485]
 
 ## Badr and his Islam
 

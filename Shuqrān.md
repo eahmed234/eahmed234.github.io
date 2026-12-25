@@ -27,7 +27,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 3:284
 
 *Abyssinian freedman of the Prophet ﷺ, who laid the cloak beneath him in his grave*
 
-Shuqrān ﵁ was an Abyssinian freedman (*mawlā*) of the Messenger of Allāh ﷺ.[^i3.284] He was present at [[Ghazwat Badr al-Kubrā|Badr]] while still a slave,[^i3.284] was present at the washing and burial of the Prophet ﷺ,[^i3.284] and related that he himself had put a cloak beneath him in the grave.[^s12.335]
+Shuqrān ﵁ was an Abyssinian freedman (*mawlā*) of the Messenger of Allāh ﷺ.[^i3.284] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] while still a slave,[^i3.284] was present at the washing and burial of the Prophet ﷺ,[^i3.284] and related that he himself had put a cloak beneath him in the grave.[^s12.335]
 
 ## Name and origin
 

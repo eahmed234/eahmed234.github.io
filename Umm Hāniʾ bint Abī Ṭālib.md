@@ -15,7 +15,7 @@ tags:
 kunya: Umm Hāniʾ
 name: Fākhitah (the best known; also given as Fāṭimah or Hind)
 father: "[[Abū Ṭālib]]"
-clan: Banū Hāshim
+clan: "[[Banū Hāshim]]"
 spouse: Hubayrah b. ʿAmr al-Makhzūmī (also given as Hubayrah b. Abī Wahb)
 children:
   - Jaʿdah

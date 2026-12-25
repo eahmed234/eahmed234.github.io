@@ -15,7 +15,7 @@ tags:
   - martyr
   - unverified
 father: al-Ṣimmah b. ʿAmr b. ʿAtīk
-clan: Banū al-Najjār (al-Khazraj)
+clan: "[[Banū al-Najjār]] (al-Khazraj)"
 children:
   - Abū Juhaym
 battles:

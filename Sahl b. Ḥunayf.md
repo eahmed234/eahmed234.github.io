@@ -41,7 +41,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:16
 
 *Anṣārī of al-Aws who stood firm at Uḥud and later served ʿAlī*
 
-Sahl b. Ḥunayf ﵁ was an Anṣārī Companion of [[al-Aws]] who fought at [[Ghazwat Badr al-Kubrā|Badr]], stood firm on the day of [[Ghazwat Uḥud|Uḥud]] and was present at all the later campaigns. After the Prophet's ﷺ death he served as a commander and governor under [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, and he died in al-Kūfah in 38 AH.[^i3.166][^b10.510] He is also the Companion who was struck by the evil eye as he washed, and was cured through the Prophet ﷺ.[^s12.167][^s12.168]
+Sahl b. Ḥunayf ﵁ was an Anṣārī Companion of [[al-Aws]] who [[Ahl Badr|fought]] at [[Ghazwat Badr al-Kubrā|Badr]], stood firm on the day of [[Ghazwat Uḥud|Uḥud]] and was present at all the later campaigns. After the Prophet's ﷺ death he served as a commander and governor under [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, and he died in al-Kūfah in 38 AH.[^i3.166][^b10.510] He is also the Companion who was struck by the evil eye as he washed, and was cured through the Prophet ﷺ.[^s12.167][^s12.168]
 
 ## Name and family
 

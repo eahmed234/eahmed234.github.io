@@ -22,7 +22,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:18
 
 *The Companion who asked to retaliate on the day of Badr, and embraced the Prophet ﷺ*
 
-Sawād b. Ghaziyyah al-Anṣārī ﵁ was a Companion who was present at [[Ghazwat Badr al-Kubrā|Badr]]. He is known for asking to retaliate when the Prophet ﷺ prodded him in the ranks that day, and then embracing him and kissing his belly.[^i3.180][^i3.181] He was also made governor over [[Khaybar]].[^i3.181]
+Sawād b. Ghaziyyah al-Anṣārī ﵁ was a Companion who was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]]. He is known for asking to retaliate when the Prophet ﷺ prodded him in the ranks that day, and then embracing him and kissing his belly.[^i3.180][^i3.181] He was also made governor over [[Khaybar]].[^i3.181]
 
 ## Name and lineage
 

@@ -58,7 +58,7 @@ Her memories of al-Ḥabashah included a church with images in it, which she and
 
 ## Marriage to the Prophet ﷺ
 
-The Messenger of Allāh ﷺ sent [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ to the Negus (*al-Najāshī*), who married her to him.[^s11.193] When her waiting period (*ʿiddah*) had ended, a slave girl of the Negus named Abrahah, who had charge of his clothes and oil, came to her door with the news that the Prophet ﷺ had written asking for her, and told her to appoint someone to give her in marriage. Umm Ḥabībah appointed Khālid b. Saʿīd b. al-ʿĀṣ ﵁, and in her joy gave Abrahah two silver bracelets, two anklets and silver toe rings.[^s11.194]
+The Messenger of Allāh ﷺ sent [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ to the Negus (*[[al-Najāshī (Aṣḥamah)|al-Najāshī]]*), who married her to him.[^s11.193] When her waiting period (*ʿiddah*) had ended, a slave girl of the Negus named Abrahah, who had charge of his clothes and oil, came to her door with the news that the Prophet ﷺ had written asking for her, and told her to appoint someone to give her in marriage. Umm Ḥabībah appointed Khālid b. Saʿīd b. al-ʿĀṣ ﵁, and in her joy gave Abrahah two silver bracelets, two anklets and silver toe rings.[^s11.194]
 
 That evening the Negus summoned [[Jaʿfar b. Abī Ṭālib]] ﵁ and the Muslims who were with him. He bore witness to the oneness of Allāh and to Muḥammad as His messenger, announced that the Prophet ﷺ had written asking him to marry him to Umm Ḥabībah, and poured out before them a dower of four hundred dinars on the Prophet's ﷺ behalf.[^s11.193][^s11.195] Khālid accepted, married her to him and took the money. When the company wished to rise, they were told to sit, since it was the practice of the prophets that food be eaten at a marriage; they ate and dispersed.[^s11.195]
 

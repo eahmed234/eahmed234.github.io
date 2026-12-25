@@ -14,7 +14,7 @@ tags:
   - statesman
   - unverified
 kunya: "Abū ʿĪsā or Abū Muḥammad; also Abū ʿAbdillāh"
-tribe: Thaqīf
+tribe: "[[Banū Thaqīf|Thaqīf]]"
 role: "Companion; scribe; governor of al-Baṣrah and al-Kūfah"
 battles:
   - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"

@@ -24,7 +24,7 @@ primary_source: "*al-Iṣābah*, no. 6993 (5:278–279); *Subul al-Hudā*, 3:273
 # Farwah b. ʿAmr al-Bayāḍī (فروة بن عمرو البياضي)
 *The Companion of Banū Bayāḍah who estimated the date harvest of Madīnah*
 
-Farwah b. ʿAmr al-Bayāḍī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]] and [[Ghazwat Badr al-Kubrā|Badr]].[^i5.278] The Prophet ﷺ used to send him to estimate the fruit of the date palms of [[al-Madīnah al-Munawwarah|Madīnah]],[^i5.278] and put him in charge of the spoils gathered at [[Ghazwat Khaybar|Khaybar]].[^s5.143]
+Farwah b. ʿAmr al-Bayāḍī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was [[Ahl Badr|present]] at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]] and [[Ghazwat Badr al-Kubrā|Badr]].[^i5.278] The Prophet ﷺ used to send him to estimate the fruit of the date palms of [[al-Madīnah al-Munawwarah|Madīnah]],[^i5.278] and put him in charge of the spoils gathered at [[Ghazwat Khaybar|Khaybar]].[^s5.143]
 
 ## Name and lineage
 

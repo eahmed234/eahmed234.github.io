@@ -37,7 +37,7 @@ primary_source: "*al-Iṣābah*, 5:535–536 (no. 7644)"
 
 *Mālik b. Rabīʿah of Banū Sāʿidah, standard-bearer of his clan at the Conquest*
 
-Abū Usayd Mālik b. Rabīʿah al-Sāʿidī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and the campaigns after them, and carried the banner of [[Banū Sāʿidah]] on the day of [[Fatḥ Makkah|the Conquest]].[^i5.535] With his death placed in 60 AH, he was the last of those who were at Badr to die; it is also said that he died in 40 or 30 AH.[^i5.536]
+Abū Usayd Mālik b. Rabīʿah al-Sāʿidī ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]], [[Ghazwat Uḥud|Uḥud]] and the campaigns after them, and carried the banner of [[Banū Sāʿidah]] on the day of [[Fatḥ Makkah|the Conquest]].[^i5.535] With his death placed in 60 AH, he was the last of those who were at Badr to die; it is also said that he died in 40 or 30 AH.[^i5.536]
 
 ## Name and lineage
 

@@ -63,7 +63,7 @@ In another account, the Prophet ﷺ sent ʿAmr b. Umayyah to him concerning Jaʿ
 
 ## The marriage of Umm Ḥabībah
 
-The other of the two letters asked him to marry [[Umm Ḥabībah]] ﵂, who was in his land, to the Prophet ﷺ.[^s11.194][^s11.365] His slave girl Abrahah brought her the news.[^s11.194] In the evening he summoned Jaʿfar and the Muslims, pronounced the testimony of faith, and announced that he had accepted the Prophet's ﷺ request and given her on his behalf a dower of four hundred dinars.[^s11.193][^s11.195] Khālid b. Saʿīd b. al-ʿĀṣ concluded the contract for her.[^s11.193] It is related that the king then sent her to the Prophet ﷺ with [[Shuraḥbīl b. Ḥasanah]] ﵁.[^s11.196] The amount of the dower and the person who concluded the contract are disputed.[^s11.193]
+The other of the two letters asked him to marry [[Umm Ḥabībah]] ﵂, who was in his land, to the Prophet ﷺ.[^s11.194][^s11.365] His slave girl Abrahah brought her the news.[^s11.194] In the evening he summoned Jaʿfar and the Muslims, pronounced the testimony of faith, and announced that he had accepted the Prophet's ﷺ request and given her on his behalf a dower of four hundred dinars.[^s11.193][^s11.195] [[Khālid b. Saʿīd|Khālid b. Saʿīd]] b. al-ʿĀṣ concluded the contract for her.[^s11.193] It is related that the king then sent her to the Prophet ﷺ with [[Shuraḥbīl b. Ḥasanah]] ﵁.[^s11.196] The amount of the dower and the person who concluded the contract are disputed.[^s11.193]
 
 ## The return of the emigrants
 

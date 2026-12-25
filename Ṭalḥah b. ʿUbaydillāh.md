@@ -16,7 +16,7 @@ nisbah: al-Qurashī al-Taymī
 father: ʿUbaydillāh
 mother: al-Ṣaʿbah bint al-Ḥaḍramī
 lineage: Ṭalḥah b. ʿUbaydillāh b. ʿUthmān b. ʿAmr b. Kaʿb b. Saʿd b. Taym b. Murrah b. Kaʿb b. Luʾayy b. Ghālib
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 clan: Taym
 spouses:
   - Ḥamnah bint Jaḥsh
@@ -66,7 +66,7 @@ tags:
 
 He was Ṭalḥah b. ʿUbaydillāh b. ʿUthmān b. ʿAmr b. Kaʿb b. Saʿd b. Taym b. Murrah b. Kaʿb b. Luʾayy b. Ghālib al-Qurashī al-Taymī, and his kunyah was Abū Muḥammad.[^i3.430] His line meets that of the Prophet ﷺ at [[Murrah b. Kaʿb|Murrah]].[^s11.308] His mother, al-Ṣaʿbah bint al-Ḥaḍramī, was a woman of the people of Yemen and the sister of al-ʿAlāʾ b. al-Ḥaḍramī, al-Ḥaḍramī's name being ʿAbdullāh b. ʿAbbād b. Rabīʿah.[^i3.430] She accepted Islam,[^s11.308][^i8.9] as did his brothers ʿUthmān and ʿAbd al-Raḥmān.[^s11.308] His paternal uncle ʿAmr b. ʿUthmān is listed among those of the second emigration to [[Abyssinia|al-Ḥabashah]].[^s2.397][^s2.404] Ṭalḥah was of the same age as [[Saʿd b. Abī Waqqāṣ|Saʿd]], [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] and [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵃.[^i3.62]
 
-His children included Muḥammad al-Sajjād and ʿImrān, by Ḥamnah bint Jaḥsh; Mūsā, Yaʿqūb and Isḥāq, by Ibān bint ʿUtbah b. Rabīʿah; Zakariyyā, Yūsuf and ʿĀʾishah, by Umm Kulthūm bint al-Ṣiddīq; ʿĪsā and Yaḥyā, by Suʿdā bint ʿAwf b. Khārijah; and also Umm Isḥāq, al-Ṣaʿbah, Maryam and Ṣāliḥ. He also had a number of freedmen (*mawālī*).[^s11.308] He married Ḥamnah bint Jaḥsh after [[Muṣʿab b. ʿUmayr]] ﵁.[^i8.163] It is said that he married four women who were each sisters of wives of the Prophet ﷺ: Umm Kulthūm bint Abī Bakr, sister of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; Ḥamnah, sister of [[Zaynab bint Jaḥsh|Zaynab]] ﵂; al-Fāriʿah bint Abī Sufyān, sister of [[Umm Ḥabībah]] ﵂; and Ruqayyah bint Abī Umayyah, sister of [[Umm Salamah]] ﵂.[^i3.432]
+His children included Muḥammad al-Sajjād and ʿImrān, by Ḥamnah bint Jaḥsh; Mūsā, Yaʿqūb and Isḥāq, by Ibān bint [[ʿUtbah b. Rabīʿah|ʿUtbah b. Rabīʿah]]; Zakariyyā, Yūsuf and ʿĀʾishah, by Umm Kulthūm bint al-Ṣiddīq; ʿĪsā and Yaḥyā, by Suʿdā bint ʿAwf b. Khārijah; and also Umm Isḥāq, al-Ṣaʿbah, Maryam and Ṣāliḥ. He also had a number of freedmen (*mawālī*).[^s11.308] He married Ḥamnah bint Jaḥsh after [[Muṣʿab b. ʿUmayr]] ﵁.[^i8.163] It is said that he married four women who were each sisters of wives of the Prophet ﷺ: Umm Kulthūm bint Abī Bakr, sister of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; Ḥamnah, sister of [[Zaynab bint Jaḥsh|Zaynab]] ﵂; al-Fāriʿah bint Abī Sufyān, sister of [[Umm Ḥabībah]] ﵂; and Ruqayyah bint Abī Umayyah, sister of [[Umm Salamah]] ﵂.[^i3.432]
 
 His son Mūsā described him as white tending to red, of middle height but nearer to short, broad of chest, wide between the shoulders and large of foot; when he turned, he turned all together.[^i3.430] According to [[al-Wāqidī]] he was brown, of handsome face and fine nose, with thick hair that was neither tightly curled nor lank; he walked briskly and did not dye his grey hair.[^i3.431]
 

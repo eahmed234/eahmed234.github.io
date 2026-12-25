@@ -29,7 +29,7 @@ death: Dhū al-Ḥijjah 35 AH (day disputed)
 burial: Ḥashsh Kawkab / al-Baqīʿ
 spouses:
   - "[[Ruqayyah bint Rasūlillāh]]"
-  - Umm Kulthūm bint Rasūlillāh
+  - "[[Umm Kulthūm bint Rasūlillāh]]"
   - Fākhitah bint Ghazwān
   - Umm ʿAmr bint Jundub
   - Fāṭimah bint al-Walīd
@@ -56,7 +56,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:377–379, no. 
 
 ## Name, family and description
 
-He was ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams al-Qurashī al-Umawī, with the *kunyah*s Abū ʿAbdillāh and Abū ʿUmar.[^i4.377] In the Jāhiliyyah he was called Abū ʿAmr, and then took his *kunyah* from his son ʿAbdullāh.[^b10.398] His mother was Arwā bint Kurayz b. Rabīʿah b. Ḥabīb b. ʿAbd Shams, who became Muslim; her mother was al-Bayḍāʾ bint ʿAbd al-Muṭṭalib, paternal aunt of the Messenger of Allāh ﷺ.[^i4.377] He was born six years after the Elephant, on the sound view.[^i4.377]
+He was ʿUthmān b. ʿAffān b. Abī al-ʿĀṣ b. Umayyah b. ʿAbd Shams al-Qurashī al-Umawī, with the *kunyah*s Abū ʿAbdillāh and Abū ʿUmar.[^i4.377] In the Jāhiliyyah he was called Abū ʿAmr, and then took his *kunyah* from his son ʿAbdullāh.[^b10.398] His mother was Arwā bint Kurayz b. Rabīʿah b. Ḥabīb b. ʿAbd Shams, who became Muslim; her mother was al-Bayḍāʾ bint [[ʿAbd al-Muṭṭalib|ʿAbd al-Muṭṭalib]], paternal aunt of the Messenger of Allāh ﷺ.[^i4.377] He was born six years after the Elephant, on the sound view.[^i4.377]
 
 He was of medium height, handsome of face, fine of skin, with a full beard and broad between the shoulders.[^i4.377] In the Jāhiliyyah [[Rabīʿah b. al-Ḥārith]] ﵁ was his partner in trade,[^i2.385] and, in a report with a sound chain, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that he and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ had given up wine before Islam.[^s11.251]
 

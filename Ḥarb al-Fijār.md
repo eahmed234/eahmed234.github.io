@@ -60,7 +60,7 @@ It used to be said that no poor man of Quraysh became a chief except ʿUtbah and
 
 ## Aftermath
 
-The pact of [[Ḥilf al-Fuḍūl]] was made in Dhū al-Qaʿdah, twenty years before the mission, on the return of Quraysh from al-Fijār.[^s2.154]
+The pact of [[Ḥilf al-Fuḍūl]] was made in Dhū al-Qaʿdah, twenty years before the [[Mabʿath al-Nabī|mission]], on the return of Quraysh from al-Fijār.[^s2.154]
 
 ## Disputes
 

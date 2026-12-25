@@ -39,7 +39,7 @@ tags:
 
 *Known as al-Miqdād b. al-Aswad; an early Muslim and a horseman at Badr*
 
-Al-Miqdād b. ʿAmr, known as al-Miqdād b. al-Aswad, was a Companion who accepted Islam early, made both emigrations and was present at [[Ghazwat Badr al-Kubrā|Badr]] and the battles after it.[^i6.160] He was a horseman at Badr,[^i6.160] and he told the Prophet ﷺ, "we will fight on your right and on your left, in front of you and behind you."[^bukh3952]
+Al-Miqdād b. ʿAmr, known as al-Miqdād b. al-Aswad, was a Companion who accepted Islam early, made both emigrations and was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and the battles after it.[^i6.160] He was a horseman at Badr,[^i6.160] and he told the Prophet ﷺ, "we will fight on your right and on your left, in front of you and behind you."[^bukh3952]
 
 ## Name and lineage
 

@@ -75,6 +75,10 @@ Ward b. ʿAmr b. Mirdās, of Banū Saʿd b. Hudhaym, was among those martyred wi
 
 The name of Qays's father is given as al-Musaḥḥar with the *sīn* before the *ḥāʾ* by al-Ṭabarī, and with the *ḥāʾ* first by others.[^s6.101]
 
+## Wādī al-Qurā after Khaybar
+
+The Prophet ﷺ himself came to Wādī al-Qurā on his way back from [[Ghazwat Khaybar|Khaybar]]. Its people refused his call to Islam and fought, and he took it by force; he left the land and the palms in the hands of the Jews, on terms like those he had given the people of Khaybar.[^s5.148]
+
 ## References
 
 - *Ṣaḥīḥ Muslim*.
@@ -93,3 +97,4 @@ The name of Qays's father is given as al-Musaḥḥar with the *sīn* before the
 [^i4.197]: *al-Iṣābah*, no. 4968 (4:197).
 [^i6.472]: *al-Iṣābah*, nos. 9141 and 9142 (6:472), from al-Ṭabarī and Ibn al-Kalbī.
 [^i8.186]: *al-Iṣābah*, no. 11325 (8:186).
+[^s5.148]: *Subul al-Hudā*, 5:148.

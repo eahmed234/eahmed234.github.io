@@ -52,7 +52,7 @@ On arriving he lodged with Saʿd b. Khaythamah.[^b8.343] The Prophet ﷺ made hi
 
 Al-Madīnah was then heavily stricken with fever, and ʿĀmir, Abū Bakr and Bilāl, who were in one house, all fell ill.[^s3.297] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ visited them and asked ʿĀmir how he was. He answered in verse that he had found death before tasting it, that the coward's death comes upon him from above, and that every man strives with all his strength, like a bull guarding its hide with its horn. She remarked that ʿĀmir did not know what he was saying.[^s3.297] When she told the Prophet ﷺ what she had heard from the sick men, he prayed: "O Allāh, make al-Madīnah beloved to us as You made Makkah beloved to us."[^s3.298]
 
-He was present at [[Ghazwat Badr al-Kubrā|Badr]] and [[Ghazwat Uḥud|Uḥud]].[^b8.343]
+He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and [[Ghazwat Uḥud|Uḥud]].[^b8.343]
 
 ## Death at Biʾr Maʿūnah
 

@@ -74,7 +74,7 @@ Khālid came near enough to see the Muslims and drew up his horsemen between the
 At the pass that leads down to al-Ḥudaybiyah his camel knelt. The people called out to her to get up, but she would not move, and they said that al-Qaṣwāʾ had turned stubborn. The Prophet ﷺ answered:[^bukh2731]
 
 > «ما خلأت القصواء، وما ذاك لها بخلق، ولكن حبسها حابس الفيل»
-> *"Al-Qaṣwāʾ has not turned stubborn, nor is that her nature. He who held back the Elephant has held her back."*[^bukh2731]
+> *"Al-Qaṣwāʾ has not turned stubborn, nor is that her nature. He who held back [[ʿĀm al-Fīl|the Elephant]] has held her back."*[^bukh2731]
 
 Then he said, "By Him in whose hand is my soul, they will not ask of me any plan by which they honour what Allāh has made sacred, but I will grant it to them." He urged her on and she sprang up. He turned aside, and halted at the far end of al-Ḥudaybiyah by a hollow with a little water in it.[^bukh2731]
 
@@ -198,7 +198,7 @@ They were still full of sorrow and dejection when the sūrah came down. "A verse
 
 ## The women who emigrated
 
-Then believing women came to him, and Allāh sent down: "You who believe, when believing women come to you as emigrants, test them" ([[Sūrat al-Mumtaḥanah|al-Mumtaḥanah]] 60:10).[^bukh2731] One of them was Umm Kulthūm bint ʿUqbah b. Abī Muʿayṭ ﵂, a girl newly come of age. Her family came to ask for her, and because of what Allāh had revealed the Prophet ﷺ did not send her back,[^bukh2711] though he had sent back every man who came to him in that time.[^bukh4180] To each woman who accepted the condition he said, "I have taken your pledge," in words alone; by Allāh, said [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, his hand never touched a woman's hand in the pledge.[^bukh2713] The same verse told the Muslims not to hold on to marriages with unbelieving women, and that day ʿUmar divorced two wives he had had since before Islam.[^bukh2731]
+Then believing women came to him, and Allāh sent down: "You who believe, when believing women come to you as emigrants, test them" ([[Sūrat al-Mumtaḥanah|al-Mumtaḥanah]] 60:10).[^bukh2731] One of them was Umm Kulthūm bint [[ʿUqbah b. Abī Muʿayṭ|ʿUqbah b. Abī Muʿayṭ]] ﵂, a girl newly come of age. Her family came to ask for her, and because of what Allāh had revealed the Prophet ﷺ did not send her back,[^bukh2711] though he had sent back every man who came to him in that time.[^bukh4180] To each woman who accepted the condition he said, "I have taken your pledge," in words alone; by Allāh, said [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, his hand never touched a woman's hand in the pledge.[^bukh2713] The same verse told the Muslims not to hold on to marriages with unbelieving women, and that day ʿUmar divorced two wives he had had since before Islam.[^bukh2731]
 
 ## Abū Baṣīr and the men on the coast
 

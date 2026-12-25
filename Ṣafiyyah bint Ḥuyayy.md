@@ -12,7 +12,7 @@ tags:
   - ahl_al_bayt
   - khaybar
   - unverified
-father: "Ḥuyayy b. Akhṭab"
+father: "[[Ḥuyayy b. Akhṭab]]"
 mother: "Barrah bint Samawʾal"
 tribe: "[[Banū al-Naḍīr]]"
 spouse:

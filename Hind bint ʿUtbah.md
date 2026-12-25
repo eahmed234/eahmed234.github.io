@@ -15,7 +15,7 @@ aliases:
   - Mother of Muʿāwiyah
   - Hind bint Utbah
 father: "[[ʿUtbah b. Rabīʿah]]"
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 spouse:
   - al-Fākih b. al-Mughīrah al-Makhzūmī
   - "[[Abū Sufyān b. Ḥarb]] ﵁"

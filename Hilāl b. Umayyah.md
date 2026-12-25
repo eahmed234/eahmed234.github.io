@@ -32,7 +32,7 @@ He was Hilāl b. Umayyah b. ʿĀmir b. Qays b. ʿAbd al-Aʿlam b. ʿĀmir b. Ka�
 
 ## Badr
 
-He was present at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it.[^i6.428] [[Kaʿb b. Mālik]] ﵁ was told of him and of [[Murārah b. al-Rabīʿ]] ﵁ as two righteous men who had witnessed Badr, in whom there was an example for him.[^bukh4418]
+He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and what came after it.[^i6.428] [[Kaʿb b. Mālik]] ﵁ was told of him and of [[Murārah b. al-Rabīʿ]] ﵁ as two righteous men who had witnessed Badr, in whom there was an example for him.[^bukh4418]
 
 ## The *liʿān*
 

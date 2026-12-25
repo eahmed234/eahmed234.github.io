@@ -15,8 +15,8 @@ aliases:
   - Abu Jandal
 kunya: Abū Jandal
 nisbah: al-Qurashī al-ʿĀmirī
-tribe: Quraysh
-clan: Banū ʿĀmir b. Luʾayy
+tribe: "[[Quraysh]]"
+clan: "[[Banū ʿĀmir b. Luʾayy]]"
 father: "[[Suhayl b. ʿAmr]]"
 brother: "[[ʿAbdullāh b. Suhayl]]"
 death: at al-Yamāmah, or in the plague of ʿAmwās

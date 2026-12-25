@@ -26,7 +26,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (6:113–114, no. 
 # Muʿādh b. ʿAmr b. al-Jamūḥ (معاذ بن عمرو بن الجموح) ﵁
 *Of Banū Salimah, one of those who killed Abū Jahl at Badr*
 
-Muʿādh b. ʿAmr b. al-Jamūḥ ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[Banū Salimah]] of [[al-Khazraj]]. He pledged himself to the Prophet ﷺ at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]], fought at [[Ghazwat Badr al-Kubrā|Badr]] and was one of those who killed [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], whose spoils were awarded to him.[^i6.113][^s3.222][^bukh3141]
+Muʿādh b. ʿAmr b. al-Jamūḥ ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[Banū Salimah]] of [[al-Khazraj]]. He pledged himself to the Prophet ﷺ at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]], [[Ahl Badr|fought]] at [[Ghazwat Badr al-Kubrā|Badr]] and was one of those who killed [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], whose spoils were awarded to him.[^i6.113][^s3.222][^bukh3141]
 
 ## Lineage
 

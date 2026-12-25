@@ -22,7 +22,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (9:430–433); Ṣaḥīḥ al-B
 
 *The splitting of the moon, shown to the people of Makkah when they asked for a sign*
 
-The splitting of the moon took place in the time of the Prophet ﷺ.[^bukh3638] The people of [[Makkah al-Mukarramah|Makkah]] asked him to show them a sign, and he showed them the moon in two halves, so that they saw [[Ḥirāʾ]] between them.[^bukh3868] It happened while they were still in Makkah, before the emigration to [[al-Madīnah al-Munawwarah|Madīnah]].[^s9.431] The Prophet ﷺ told those with him to bear witness,[^bukh3869] while the unbelievers said that he had bewitched their eyes.[^s9.430]
+The splitting of the moon took place in the time of the Prophet ﷺ.[^bukh3638] The people of [[Makkah al-Mukarramah|Makkah]] asked him to show them a sign, and he showed them the moon in two halves, so that they saw [[Ḥirāʾ]] between them.[^bukh3868] It happened while they were still in Makkah, before the [[al-Hijrah ilā al-Madīnah|emigration]] to [[al-Madīnah al-Munawwarah|Madīnah]].[^s9.431] The Prophet ﷺ told those with him to bear witness,[^bukh3869] while the unbelievers said that he had bewitched their eyes.[^s9.430]
 
 ## In the Qurʾān
 

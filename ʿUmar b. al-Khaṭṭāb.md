@@ -18,7 +18,7 @@ kunya: Abū Ḥafṣ
 nisbah: al-Qurashī al-ʿAdawī
 epithet: al-Fārūq
 lineage: ʿUmar b. al-Khaṭṭāb b. Nufayl b. ʿAbd al-ʿUzzā b. Riyāḥ b. ʿAbdullāh b. Qurṭ b. Razāḥ b. ʿAdī b. Kaʿb b. Luʾayy b. Ghālib
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 clan: "[[Banū ʿAdī]]"
 father: al-Khaṭṭāb b. Nufayl
 mother: Ḥantamah bint Hāshim b. al-Mughīrah al-Makhzūmiyyah (by another report, bint Hishām)
@@ -103,7 +103,7 @@ He then went to tell Abū Jahl, who shut the door in his face, and had Jamīl b.
 ## With the Prophet ﷺ in al-Madīnah
 In [[al-Muʾākhāh|the brotherhood]] made before the emigration the Prophet ﷺ paired him with Abū Bakr, and in al-Madīnah with [[ʿUtbān b. Mālik|ʿItbān b. Mālik]] ﵁.[^s3.363][^s3.365] When the Muslims considered how to announce the prayer, ʿUmar proposed sending a man to call to it, and the Prophet ﷺ told [[Bilāl b. Rabāḥ|Bilāl]] ﵁ to do so.[^bukh604] When Ḥafṣah was widowed of [[Khunays b. Ḥudhāfah]] ﵁, ʿUmar offered her in marriage to [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, who declined, and to Abū Bakr, who gave no answer; then the Prophet ﷺ asked for her. Abū Bakr explained that he had known the Prophet ﷺ had mentioned her.[^bukh5122]
 
-He was present at [[Ghazwat Badr al-Kubrā|Badr]].[^s11.186] His freedman Mihjaʿ was, according to [[Ibn Saʿd]], the first of the Muslims killed there.[^s4.45] When the Prophet ﷺ consulted over the captives, Abū Bakr advised taking ransom and ʿUmar advised beheading them, and the verses of al-Anfāl (8:67–69) then came down.[^musl1763]
+He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]].[^s11.186] His freedman Mihjaʿ was, according to [[Ibn Saʿd]], the first of the Muslims killed there.[^s4.45] When the Prophet ﷺ consulted over the captives, Abū Bakr advised taking ransom and ʿUmar advised beheading them, and the verses of al-Anfāl (8:67–69) then came down.[^musl1763]
 
 At [[Ghazwat Uḥud|Uḥud]], when [[Abū Sufyān b. Ḥarb|Abū Sufyān]] concluded that the Prophet ﷺ, Abū Bakr and ʿUmar had been killed, ʿUmar could not restrain himself and answered that he lied.[^bukh4043] He went with the Prophet ﷺ towards the ravine.[^s4.208] He later said from the pulpit that they had been routed that day and that he had fled up the mountain.[^s4.206]
 

@@ -17,7 +17,7 @@ aliases:
 kunya: Abū Bakr; later Abū Khubayb
 nasab: ʿAbdullāh b. al-Zubayr b. al-ʿAwwām b. Khuwaylid b. Asad b. ʿAbd al-ʿUzzā
 clan: Banū Asad b. ʿAbd al-ʿUzzā
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 birth: "Qubāʾ, 1 AH (al-Wāqidī: Shawwāl, 2 AH)"
 death_hijri: Jumādā al-Ūlā 73 AH
 death_place: Makkah

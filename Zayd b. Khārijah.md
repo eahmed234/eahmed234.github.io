@@ -30,7 +30,7 @@ primary_source: "*al-Iṣābah*, 2:498–499; *al-Bidāyah wa-l-Nihāyah*, 9:55�
 
 *Companion of the Anṣār who spoke after his death*
 
-**Zayd b. Khārijah** ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was present at [[Ghazwat Badr al-Kubrā|Badr]] and is known for having spoken after his death, in the time of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^i2.498][^b9.58] He also transmitted the Prophet's ﷺ answer on how to invoke blessing on him.[^s9.278]
+**Zayd b. Khārijah** ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and is known for having spoken after his death, in the time of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁.[^i2.498][^b9.58] He also transmitted the Prophet's ﷺ answer on how to invoke blessing on him.[^s9.278]
 
 ## Lineage and family
 

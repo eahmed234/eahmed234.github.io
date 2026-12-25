@@ -40,7 +40,7 @@ When the Prophet ﷺ entered Madīnah at the end of the [[al-Hijrah ilā al-Mad�
 
 ## Badr
 
-Abū Dujānah's presence at [[Ghazwat Badr al-Kubrā|Badr]] is agreed upon.[^i7.100][^s4.104] According to one report he killed Zamʿah b. al-Aswad there, though others credit Thābit b. al-Jidhʿ.[^s2.461]
+Abū Dujānah's [[Ahl Badr|presence]] at [[Ghazwat Badr al-Kubrā|Badr]] is agreed upon.[^i7.100][^s4.104] According to one report he killed Zamʿah b. al-Aswad there, though others credit Thābit b. al-Jidhʿ.[^s2.461]
 
 ## Uḥud
 

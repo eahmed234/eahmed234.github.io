@@ -19,7 +19,7 @@ aliases:
   - Suhail ibn Amr
 kunya: Abū Yazīd
 epithet: Khaṭīb Quraysh (the orator of Quraysh)
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 clan: "[[Banū ʿĀmir b. Luʾayy]]"
 spouse: Fāṭimah bint ʿAbd al-ʿUzzā
 children:

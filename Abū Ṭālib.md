@@ -21,7 +21,7 @@ children:
   - ʿAqīl
   - "[[Jaʿfar b. Abī Ṭālib]]"
   - "[[ʿAlī b. Abī Ṭālib]]"
-  - Umm Hāniʾ
+  - "[[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]]"
   - Jumānah
   - Umm Ṭālib
 relation: "Paternal uncle of the Prophet ﷺ, full brother of his father; his guardian after ʿAbd al-Muṭṭalib"

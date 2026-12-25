@@ -8,7 +8,7 @@ type: person
 nisbah: al-Qurashī al-Asadī
 father: Nawfal b. Asad
 lineage: Waraqah b. Nawfal b. Asad b. ʿAbd al-ʿUzzā b. Quṣayy
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 siblings:
   - Umm Qitāl
 relation: "Paternal cousin of [[Khadījah bint Khuwaylid|Khadījah]] ﵂"

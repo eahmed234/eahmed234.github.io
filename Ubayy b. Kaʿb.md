@@ -34,7 +34,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:18
 # Ubayy b. Kaʿb (أبي بن كعب) ﵁
 *The master of the reciters*
 
-Ubayy b. Kaʿb al-Anṣārī ﵁, Abū al-Mundhir, was the master of the reciters (*sayyid al-qurrāʾ*), one of the jurists among the Companions and a scribe of the Prophet ﷺ.[^i1.181][^s11.375] The Prophet ﷺ named him among four from whom the Qurʾān was to be taken.[^bukh3808] He was present at the second [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]], at [[Ghazwat Badr al-Kubrā|Badr]] and at all the later battles.[^i1.181]
+Ubayy b. Kaʿb al-Anṣārī ﵁, Abū al-Mundhir, was the master of the reciters (*sayyid al-qurrāʾ*), one of the jurists among the Companions and a scribe of the Prophet ﷺ.[^i1.181][^s11.375] The Prophet ﷺ named him among four from whom the Qurʾān was to be taken.[^bukh3808] He was [[Ahl Badr|present]] at the second [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]], at [[Ghazwat Badr al-Kubrā|Badr]] and at all the later battles.[^i1.181]
 
 ## Name and family
 He was Ubayy b. Kaʿb b. Qays b. ʿUbayd b. Zayd b. Muʿāwiyah b. ʿAmr b. Mālik b. al-Najjār.[^i1.180] He had two kunyahs, Abū al-Mundhir and Abū al-Ṭufayl.[^i1.181] The Prophet ﷺ gave him the first, and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ the second, after his son al-Ṭufayl.[^s11.375] His wife was Umm al-Ṭufayl.[^i8.424] His son Muḥammad, Abū Muʿādh, was born in the lifetime of the Prophet ﷺ to Umm al-Ṭufayl, daughter of al-Ṭufayl b. ʿAmr al-Sadūsī.[^i6.192]

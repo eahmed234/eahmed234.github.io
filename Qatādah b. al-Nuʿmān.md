@@ -31,7 +31,7 @@ primary_source: "*al-Iṣābah*, 5:317–319 (no. 7091)"
 
 *The Companion of Badr whose eye the Prophet ﷺ restored*
 
-**Qatādah b. al-Nuʿmān** ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who fought at [[Ghazwat Badr al-Kubrā|Badr]] and is known for the eye that was struck from its place and that the Prophet ﷺ [[Muʿjizāt al-Nabī|put back]].[^i5.318][^b10.200] He was one of the noted archers, and the maternal half-brother of [[Abū Saʿīd al-Khudrī]] ﵁.[^b10.200]
+**Qatādah b. al-Nuʿmān** ﵁ was a Companion of the [[al-Anṣār|Anṣār]] who [[Ahl Badr|fought]] at [[Ghazwat Badr al-Kubrā|Badr]] and is known for the eye that was struck from its place and that the Prophet ﷺ [[Muʿjizāt al-Nabī|put back]].[^i5.318][^b10.200] He was one of the noted archers, and the maternal half-brother of [[Abū Saʿīd al-Khudrī]] ﵁.[^b10.200]
 
 ## Lineage and family
 

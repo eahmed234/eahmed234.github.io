@@ -32,7 +32,7 @@ primary_source: "*al-Iṣābah*, 4:439–441 (no. 5648); [[Subul al-Hudā war-Ra
 
 *The Companion of "ʿUkkāshah has beaten you to it"*
 
-ʿUkkāshah b. Miḥṣan al-Asadī ﵁ was a Companion of [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ who fought at [[Ghazwat Badr al-Kubrā|Badr]] and led expeditions for him.[^i4.440][^s6.77][^s6.220] He is remembered for asking the Prophet ﷺ to pray that he be among the seventy thousand who will enter the Garden without reckoning; the answer to the next man who asked, "ʿUkkāshah has beaten you to it", became a proverb.[^bukh5752][^i4.440]
+ʿUkkāshah b. Miḥṣan al-Asadī ﵁ was a Companion of [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ who [[Ahl Badr|fought]] at [[Ghazwat Badr al-Kubrā|Badr]] and led expeditions for him.[^i4.440][^s6.77][^s6.220] He is remembered for asking the Prophet ﷺ to pray that he be among the seventy thousand who will enter the Garden without reckoning; the answer to the next man who asked, "ʿUkkāshah has beaten you to it", became a proverb.[^bukh5752][^i4.440]
 
 ## Lineage and family
 

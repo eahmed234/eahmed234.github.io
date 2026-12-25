@@ -36,7 +36,7 @@ Muʿawwidh b. al-Ḥārith, known after his mother as Ibn ʿAfrāʾ, was a Compa
 
 ## Lineage and family
 
-He was a son of al-Ḥārith b. Rifāʿah b. al-Ḥārith b. Sawād, of [[Banū al-Najjār]].[^i4.614] His mother was ʿAfrāʾ bint ʿUbayd b. Thaʿlabah b. Sawād b. Ghanm (it is also said Thaʿlabah b. ʿUbayd b. Thaʿlabah b. Ghanm b. Mālik b. al-Najjār). She gave the pledge to the Prophet ﷺ, and each of her three sons by al-Ḥārith, Muʿādh, Muʿawwidh and ʿAwf, was called Ibn ʿAfrāʾ. After al-Ḥārith she married al-Bukayr b. Yā Layl al-Laythī and bore him Iyās, ʿĀqil, Khālid and ʿĀmir. All seven of her sons were present at Badr.[^i8.240]
+He was a son of al-Ḥārith b. Rifāʿah b. al-Ḥārith b. Sawād, of [[Banū al-Najjār]].[^i4.614] His mother was ʿAfrāʾ bint ʿUbayd b. Thaʿlabah b. Sawād b. Ghanm (it is also said Thaʿlabah b. ʿUbayd b. Thaʿlabah b. Ghanm b. Mālik b. al-Najjār). She gave the pledge to the Prophet ﷺ, and each of her three sons by al-Ḥārith, Muʿādh, Muʿawwidh and ʿAwf, was called Ibn ʿAfrāʾ. After al-Ḥārith she married al-Bukayr b. Yā Layl al-Laythī and bore him Iyās, ʿĀqil, Khālid and ʿĀmir. All seven of her sons were [[Ahl Badr|present]] at Badr.[^i8.240]
 
 His daughter al-Rubayyiʿ, whose mother was Umm Yazīd bint Qays b. Zaʿūrāʾ, married Iyās b. al-Bukayr al-Laythī and bore him Muḥammad.[^i8.132] Another daughter was Furayʿah.[^i8.280]
 

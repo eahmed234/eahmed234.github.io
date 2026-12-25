@@ -39,7 +39,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (7:289–290); [[S
 
 *Anṣārī naqīb, deputy over Madīnah during Badr, who tied himself to a pillar of the mosque in repentance*
 
-Abū Lubābah b. ʿAbd al-Mundhir ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Aws]], and one of the *nuqabāʾ* (representatives) on the night of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]].[^i7.289][^i7.290] The Prophet ﷺ left him in charge of [[al-Madīnah al-Munawwarah|Madīnah]] during the campaign of [[Ghazwat Badr al-Kubrā|Badr]].[^s4.124] He is known for tying himself to a pillar of [[al-Masjid al-Nabawī|the Prophet's mosque]] until Allāh accepted his repentance.[^s5.8][^s5.9]
+Abū Lubābah b. ʿAbd al-Mundhir ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-Aws]], and one of the *[[al-Nuqabāʾ|nuqabāʾ]]* (representatives) on the night of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]].[^i7.289][^i7.290] The Prophet ﷺ left him in charge of [[al-Madīnah al-Munawwarah|Madīnah]] during the campaign of [[Ghazwat Badr al-Kubrā|Badr]].[^s4.124] He is known for tying himself to a pillar of [[al-Masjid al-Nabawī|the Prophet's mosque]] until Allāh accepted his repentance.[^s5.8][^s5.9]
 
 ## Name and lineage
 

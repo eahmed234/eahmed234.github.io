@@ -30,7 +30,7 @@ He was ʿUmayr b. al-Ḥumām b. al-Jamūḥ b. Zayd b. Ḥarām b. Kaʿb b. Sal
 
 ## Badr
 
-ʿUmayr was among those present at Badr.[^i4.593] The Muslims reached [[Badr]] before the polytheists. The Prophet ﷺ told them that none was to advance to anything until he was in front of it, and as the polytheists drew near he said: "Rise to a Garden whose breadth is that of the heavens and the earth." ʿUmayr asked: "O Messenger of Allāh, a Garden whose breadth is that of the heavens and the earth?" He said: "Yes." ʿUmayr said: "*Bakhin bakhin*!",[^musl1901] an expression that magnifies something good.[^musl1901b] Asked what made him say it, he answered: "Nothing, by Allāh, O Messenger of Allāh, but the hope that I may be one of its people." The Prophet ﷺ said: "You are indeed one of its people."[^musl1901]
+ʿUmayr was [[Ahl Badr|among those present]] at Badr.[^i4.593] The Muslims reached [[Badr]] before the polytheists. The Prophet ﷺ told them that none was to advance to anything until he was in front of it, and as the polytheists drew near he said: "Rise to a Garden whose breadth is that of the heavens and the earth." ʿUmayr asked: "O Messenger of Allāh, a Garden whose breadth is that of the heavens and the earth?" He said: "Yes." ʿUmayr said: "*Bakhin bakhin*!",[^musl1901] an expression that magnifies something good.[^musl1901b] Asked what made him say it, he answered: "Nothing, by Allāh, O Messenger of Allāh, but the hope that I may be one of its people." The Prophet ﷺ said: "You are indeed one of its people."[^musl1901]
 
 ʿUmayr took some dates out of his quiver[^musl1901b] and began to eat them. Then he said: "If I live until I have eaten these dates of mine, it is a long life!" He threw them away and fought until he was killed.[^musl1901]
 

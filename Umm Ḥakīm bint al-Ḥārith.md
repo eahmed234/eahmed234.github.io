@@ -13,11 +13,11 @@ tags:
 aliases:
   - Umm Ḥakīm al-Makhzūmiyyah
   - Umm Hakim bint al-Harith
-clan: Banū Makhzūm
+clan: "[[Banū Makhzūm]]"
 father: "[[al-Ḥārith b. Hishām]]"
 spouses:
   - "[[ʿIkrimah b. Abī Jahl]]"
-  - Khālid b. Saʿīd b. al-ʿĀṣ
+  - "[[Khālid b. Saʿīd]] b. al-ʿĀṣ"
   - "[[ʿUmar b. al-Khaṭṭāb]]"
 children:
   - Fāṭimah bint ʿUmar
@@ -42,7 +42,7 @@ She set out with a Byzantine slave of hers, who tried to seduce her. She kept hi
 ʿIkrimah sought to lie with her, but she refused, saying that he was an unbeliever and she a Muslim.[^s5.253] She stood veiled beside him when he came before the Prophet ﷺ, who confirmed that he was safe, and ʿIkrimah accepted Islam.[^s5.253]
 
 ## Syria and Marj al-Ṣuffar
-She went out with ʿIkrimah on the campaign against the Romans. After he was martyred, Khālid b. Saʿīd b. al-ʿĀṣ ﵁ married her.[^i8.379] At the battle of Marj al-Ṣuffar Khālid wished to consummate the marriage. She asked him to wait until Allāh had routed the enemy's hosts, but he said that his soul told him he would be killed, and she consented. The marriage was consummated at a bridge that was afterwards called the Bridge of Umm Ḥakīm (*Qanṭarat Umm Ḥakīm*).[^i8.379]
+She went out with ʿIkrimah on the campaign against the Romans. After he was martyred, [[Khālid b. Saʿīd|Khālid b. Saʿīd]] b. al-ʿĀṣ ﵁ married her.[^i8.379] At the battle of Marj al-Ṣuffar Khālid wished to consummate the marriage. She asked him to wait until Allāh had routed the enemy's hosts, but he said that his soul told him he would be killed, and she consented. The marriage was consummated at a bridge that was afterwards called the Bridge of Umm Ḥakīm (*Qanṭarat Umm Ḥakīm*).[^i8.379]
 
 In the morning Khālid gave a wedding feast. The guests had not finished eating when the Romans came upon them, and Khālid was killed in the fighting. Umm Ḥakīm tied her garments about her and came out, the traces of *khalūq*, a perfume, still on her. The two sides fought at the river, and that day she killed seven Romans with the pole of the tent in which the marriage had been consummated.[^i8.379]
 

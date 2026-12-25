@@ -33,7 +33,7 @@ The youth introduced himself as one of Banū Abdhā, of the group whose needs th
 
 ## Later meeting at Minā
 
-The delegation went back to their families. In the year 10 AH they met the Messenger of Allāh ﷺ during the season at [[Minā]] and said that they were Banū Abdhā.[^s6.285][^s10.202] He asked them about the youth, and they swore that they had never seen his like, nor heard of anyone more content with what Allāh had provided him: if people were dividing up the world, he would not look towards it.[^s6.285]
+The delegation went back to their families. In the year 10 AH they met the Messenger of Allāh ﷺ during [[Ḥajjat al-Wadāʿ|the season]] at [[Minā]] and said that they were Banū Abdhā.[^s6.285][^s10.202] He asked them about the youth, and they swore that they had never seen his like, nor heard of anyone more content with what Allāh had provided him: if people were dividing up the world, he would not look towards it.[^s6.285]
 
 The Prophet ﷺ praised Allāh and said: "I hope that he will die whole." One of them asked whether a man did not die whole, and he answered that a man's desires and cares branch out into the valleys of the world, that his appointed time may overtake him in one of those valleys, and that Allāh does not care in which of them he perishes. The delegates related that the youth lived among them in the best state, the most renouncing of the world and the most content with his provision.[^s6.285]
 

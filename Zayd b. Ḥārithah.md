@@ -43,7 +43,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 2:494
 # Zayd b. Ḥārithah (زيد بن حارثة) ﵁
 *The freedman and beloved of the Messenger of Allāh ﷺ*
 
-Zayd b. Ḥārithah al-Kalbī was the freedman of the Prophet ﷺ, who adopted him before Islam, and was called his beloved (*ḥibb*); he is named in the Qurʾān.[^s11.407][^musl2425][^i2.496][^i8.153] He was among the earliest to accept Islam, was present at [[Ghazwat Badr al-Kubrā|Badr]] and after it, led a number of expeditions, and was killed commanding at [[Ghazwat Muʾtah|Muʾtah]] in 8 AH.[^s2.306][^i2.496][^s11.407]
+Zayd b. Ḥārithah al-Kalbī was the freedman of the Prophet ﷺ, who adopted him before Islam, and was called his beloved (*ḥibb*); he is named in the Qurʾān.[^s11.407][^musl2425][^i2.496][^i8.153] He was among the earliest to accept Islam, was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and after it, led a number of expeditions, and was killed commanding at [[Ghazwat Muʾtah|Muʾtah]] in 8 AH.[^s2.306][^i2.496][^s11.407]
 
 ## Lineage
 
@@ -85,7 +85,7 @@ At [[Ghazwat al-Khandaq|al-Khandaq]] Zayd carried the banner of the [[al-Muhāji
 
 ## Marriages and children
 
-The Prophet ﷺ married him to his freedwoman Umm Ayman, who bore him Usāmah, and after adopting him married him to [[Zaynab bint Jaḥsh]] ﵂, daughter of the Prophet's paternal aunt Umaymah bint ʿAbd al-Muṭṭalib. After divorcing Zaynab he married Umm Kulthūm bint ʿUqbah, who bore him Zayd b. Zayd and Ruqayyah. He divorced her and married Durrah bint Abī Lahab, then divorced her and married Hind bint al-ʿAwwām, sister of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁.[^i2.496]
+The Prophet ﷺ married him to his freedwoman Umm Ayman, who bore him Usāmah, and after adopting him married him to [[Zaynab bint Jaḥsh]] ﵂, daughter of the Prophet's paternal aunt Umaymah bint [[ʿAbd al-Muṭṭalib|ʿAbd al-Muṭṭalib]]. After divorcing Zaynab he married Umm Kulthūm bint ʿUqbah, who bore him Zayd b. Zayd and Ruqayyah. He divorced her and married Durrah bint Abī Lahab, then divorced her and married Hind bint al-ʿAwwām, sister of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁.[^i2.496]
 
 ### Zaynab bint Jaḥsh
 

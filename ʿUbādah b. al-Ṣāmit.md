@@ -16,7 +16,7 @@ tags:
   - qadi
   - unverified
 kunya: Abū al-Walīd
-tribe: al-Khazraj (al-Anṣār)
+tribe: "[[al-Khazraj]] (al-Anṣār)"
 mother: Qurrat al-ʿAyn bint ʿUbādah b. Naḍlah
 siblings: Aws b. al-Ṣāmit
 spouse: Umm Ḥarām bint Milḥān
@@ -34,7 +34,7 @@ primary_source: "*al-Iṣābah*, no. 4515 (3:505–507)"
 # ʿUbādah b. al-Ṣāmit (عبادة بن الصامت) ﵁
 *A naqīb of al-ʿAqabah, a veteran of Badr and the first judge of Palestine*
 
-**ʿUbādah b. al-Ṣāmit**, Abū al-Walīd, of the [[al-Khazraj|Khazraj]] among the [[al-Anṣār|Anṣār]], was one of the *naqībs* (chiefs) on the night of al-ʿAqabah and witnessed [[Ghazwat Badr al-Kubrā|Badr]].[^i3.506][^bukh18] He renounced his alliance with [[Banū Qaynuqāʿ]] in favour of Allāh and His Messenger,[^s4.179][^s4.180] and later served in al-Shām, where he was the first to hold the judgeship of Palestine.[^i3.506][^i3.507]
+**ʿUbādah b. al-Ṣāmit**, Abū al-Walīd, of the [[al-Khazraj|Khazraj]] among the [[al-Anṣār|Anṣār]], was one of the *[[al-Nuqabāʾ|naqībs]]* (chiefs) on the night of al-ʿAqabah and [[Ahl Badr|witnessed]] [[Ghazwat Badr al-Kubrā|Badr]].[^i3.506][^bukh18] He renounced his alliance with [[Banū Qaynuqāʿ]] in favour of Allāh and His Messenger,[^s4.179][^s4.180] and later served in al-Shām, where he was the first to hold the judgeship of Palestine.[^i3.506][^i3.507]
 
 ## Lineage and family
 

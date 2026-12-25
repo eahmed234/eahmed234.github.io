@@ -8,9 +8,9 @@ tags:
   - makkan_era
   - protector
   - unverified
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 lineage: al-Muṭʿim b. ʿAdī b. Nawfal b. ʿAbd Manāf
-children: Jubayr b. Muṭʿim
+children: "[[Jubayr b. Muṭʿim]]"
 death: "After the Prophet's ﷺ hijrah, an unbeliever"
 primary_source: "[[Subul al-Hudā war-Rashād]]"
 ---

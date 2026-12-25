@@ -14,7 +14,7 @@ aliases:
   - Rayḥānat Rasūlillāh
 kunya: Abū ʿAbdillāh
 nasab: al-Ḥusayn b. ʿAlī b. Abī Ṭālib b. ʿAbd al-Muṭṭalib b. Hāshim al-Hāshimī
-clan: Banū Hāshim
+clan: "[[Banū Hāshim]]"
 father: "[[ʿAlī b. Abī Ṭālib]] ﵁"
 mother: "[[Fāṭimah al-Zahrāʾ]] ﵂"
 siblings:

@@ -7,7 +7,7 @@ aliases:
 type: person
 name: Jubayr b. Muṭʿim
 lineage: Jubayr b. Muṭʿim b. ʿAdī b. Nawfal b. ʿAbd Manāf al-Qurashī al-Nawfalī
-tribe: Quraysh
+tribe: "[[Quraysh]]"
 clan: Banū Nawfal
 father: "[[al-Muṭʿim b. ʿAdī]]"
 mother: Umm Ḥabīb bint Saʿīd; it is said Umm Jamīl bint Saʿīd

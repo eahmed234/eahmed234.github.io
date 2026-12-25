@@ -18,7 +18,7 @@ death_place: "[[Badr]]"
 siblings: Shaybah b. Rabīʿah
 children:
   - "[[al-Walīd b. ʿUtbah]] ☠"
-  - Abū Ḥudhayfah
+  - "[[Abū Ḥudhayfah b. ʿUtbah|Abū Ḥudhayfah]]"
   - Abū Hāshim
   - "[[Hind bint ʿUtbah]]"
   - Fāṭimah
@@ -90,7 +90,7 @@ Abū Jahl answered that ʿUtbah's lung had swelled, a phrase for cowardice, and 
 
 The Prophet ﷺ left the slain of Badr for three days, then stood over them and called to them by name, ʿUtbah among them, asking whether they had not found what their Lord had promised to be true. He then had them dragged and thrown into the well of Badr.[^musl2874] In another narration he asked them whether they now wished they had obeyed Allāh and His Messenger.[^s4.55]
 
-ʿUtbah's son Abū Ḥudhayfah ﵁, who was with the Muslims, looked grieved as his father was dragged to the well. He told the Prophet ﷺ that he had no doubt about his father's fate, but had known in him judgement, forbearance and merit, and had hoped that these would lead him to Islam. The Prophet ﷺ prayed for good for Abū Ḥudhayfah.[^s4.56][^s4.57]
+ʿUtbah's son [[Abū Ḥudhayfah b. ʿUtbah|Abū Ḥudhayfah]] ﵁, who was with the Muslims, looked grieved as his father was dragged to the well. He told the Prophet ﷺ that he had no doubt about his father's fate, but had known in him judgement, forbearance and merit, and had hoped that these would lead him to Islam. The Prophet ﷺ prayed for good for Abū Ḥudhayfah.[^s4.56][^s4.57]
 
 News of the deaths of ʿUtbah and Shaybah was called out in Madīnah,[^s4.57] and al-Ḥaysumān al-Khuzāʿī was the first to bring it to Makkah.[^s4.66] [[Ḥassān b. Thābit]] and [[Kaʿb b. Mālik]] ﵄ named ʿUtbah in their verses on Badr.[^s4.56][^s4.75]
 

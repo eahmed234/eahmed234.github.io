@@ -29,7 +29,7 @@ primary_source: "*Subul al-Hudā*, 6:196–197"
 
 *The expedition of Khālid b. al-Walīd to demolish al-ʿUzzā*
 
-The expedition of [[Khālid b. al-Walīd]] ﵁ to al-ʿUzzā, a house at Nakhlah, took place when five nights remained of Ramaḍān in the year 8 AH.[^s6.196] The Messenger of Allāh ﷺ sent him with thirty horsemen to demolish it. Khālid cut down its acacia trees and demolished it. Sent back by the Prophet ﷺ, he cut in two a black woman who came out to him, whom the Prophet ﷺ identified as al-ʿUzzā.[^s6.196]
+The expedition of [[Khālid b. al-Walīd]] ﵁ to al-ʿUzzā, a house at Nakhlah, took place when five nights remained of Ramaḍān in the year 8 AH.[^s6.196] The Messenger of Allāh ﷺ sent him with thirty horsemen to demolish it. Khālid cut down its acacia trees and demolished it. Sent back by the Prophet ﷺ, he cut in two a black woman who came out to him, whom the Prophet ﷺ identified as al-ʿUzzā.[^s6.196] In the same month [[ʿAmr b. al-ʿĀṣ]] ﵁ was sent [[Sariyyat ʿAmr b. al-ʿĀṣ ilā Suwāʿ|against Suwāʿ]][^s6.198] and [[Saʿd b. Zayd al-Ashhalī]] ﵁ [[Sariyyat Saʿd b. Zayd al-Ashhalī ilā Manāt|against Manāt]].[^s6.199]
 
 ## Al-ʿUzzā
 
@@ -55,3 +55,5 @@ The author of *al-Zahr* approved placing it before the expedition to Banū Jadh�
 
 [^s6.196]: *Subul al-Hudā*, 6:196.
 [^s6.197]: *Subul al-Hudā*, 6:197.
+[^s6.198]: *Subul al-Hudā*, 6:198.
+[^s6.199]: *Subul al-Hudā*, 6:199.

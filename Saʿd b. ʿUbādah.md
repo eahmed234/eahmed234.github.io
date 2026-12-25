@@ -48,7 +48,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 3:55�
 
 *Abū Thābit, chief of al-Khazraj and bearer of the banner of the Anṣār*
 
-Saʿd b. ʿUbādah ﵁ was the chief of [[al-Khazraj]] and one of the *nuqabāʾ* (leaders) of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]].[^i3.55] According to Ibn ʿAbbās, in all the battles of the Prophet ﷺ the banner of the [[al-Anṣār|Anṣār]] was with him, as that of the [[al-Muhājirūn|Muhājirūn]] was with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i3.55] He was famous for his generosity.[^i3.55] After the Prophet's ﷺ death the Anṣār gathered to him in the [[Saqīfat Banī Sāʿidah|Saqīfah of Banū Sāʿidah]].[^bukh3668] He held back from the pledge to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, went out to al-Shām and died there.[^i3.56]
+Saʿd b. ʿUbādah ﵁ was the chief of [[al-Khazraj]] and one of the *[[al-Nuqabāʾ|nuqabāʾ]]* (leaders) of [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]].[^i3.55] According to Ibn ʿAbbās, in all the battles of the Prophet ﷺ the banner of the [[al-Anṣār|Anṣār]] was with him, as that of the [[al-Muhājirūn|Muhājirūn]] was with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁.[^i3.55] He was famous for his generosity.[^i3.55] After the Prophet's ﷺ death the Anṣār gathered to him in the [[Saqīfat Banī Sāʿidah|Saqīfah of Banū Sāʿidah]].[^bukh3668] He held back from the pledge to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, went out to al-Shām and died there.[^i3.56]
 
 ## Lineage and family
 

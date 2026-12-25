@@ -30,7 +30,7 @@ primary_source: "*al-Iṣābah*, 2:499–500"
 # Zayd b. al-Khaṭṭāb (زيد بن الخطاب)
 *Elder brother of ʿUmar and bearer of the banner at al-Yamāmah ﵁*
 
-Zayd b. al-Khaṭṭāb ﵁ was a Companion and the elder brother of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ through their father. He accepted Islam before ʿUmar, was present at [[Ghazwat Badr al-Kubrā|Badr]] and the battles after it, and was killed carrying the banner at [[Ḥurūb al-Riddah|al-Yamāmah]] in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^i2.500][^b9.495]
+Zayd b. al-Khaṭṭāb ﵁ was a Companion and the elder brother of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ through their father. He accepted Islam before ʿUmar, was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and the battles after it, and was killed carrying the banner at [[Ḥurūb al-Riddah|al-Yamāmah]] in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁.[^i2.500][^b9.495]
 
 ## Lineage and family
 

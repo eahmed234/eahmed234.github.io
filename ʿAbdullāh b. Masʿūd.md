@@ -43,7 +43,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]], no. 
 # ʿAbdullāh b. Masʿūd (عبد الله بن مسعود الهذلي) ﵁
 *Ibn Umm ʿAbd, keeper of the Prophet's ﷺ sandals and reciter of the Qurʾān*
 
-**ʿAbdullāh b. Masʿūd**, Abū ʿAbd al-Raḥmān al-Hudhalī ﵁, was an early Muslim and a Companion closely attached to the Prophet ﷺ, whose sandals he looked after.[^i4.199] He was one of four men from whom the Prophet ﷺ told people to seek the recitation of the Qurʾān.[^bukh3760] He was present at [[Ghazwat Badr al-Kubrā|Badr]] and the later campaigns, and after the Prophet's ﷺ death ʿUmar ﵁ sent him to al-Kūfah to teach its people their religion.[^i4.199][^i4.201]
+**ʿAbdullāh b. Masʿūd**, Abū ʿAbd al-Raḥmān al-Hudhalī ﵁, was an early Muslim and a Companion closely attached to the Prophet ﷺ, whose sandals he looked after.[^i4.199] He was one of four men from whom the Prophet ﷺ told people to seek the recitation of the Qurʾān.[^bukh3760] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and the later campaigns, and after the Prophet's ﷺ death ʿUmar ﵁ sent him to al-Kūfah to teach its people their religion.[^i4.199][^i4.201]
 
 ## Lineage and family
 

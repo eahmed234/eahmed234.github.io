@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:154–155)"
 
 *The pact of Quraysh to stand with the wronged, witnessed by the Prophet ﷺ*
 
-Ḥilf al-Fuḍūl was a pact (*ḥilf*, a covenant and pledge) made in [[Makkah al-Mukarramah|Makkah]] in Dhū al-Qaʿdah, twenty years before the mission, on the return of [[Quraysh]] from [[Ḥarb al-Fijār|al-Fijār]].[^s2.154][^s2.155] Its cause was a trader's goods bought and not paid for. [[Banū Hāshim|Hāshim]], [[Banū Zuhrah|Zuhrah]] and [[Banū Taym|Taym]] bound themselves to side with the wronged against the wrongdoer, and recovered the goods.[^s2.154] [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, then twenty years old, witnessed it.[^s2.154] It was the noblest and most honourable pact heard of among the Arabs.[^s2.154]
+Ḥilf al-Fuḍūl was a pact (*ḥilf*, a covenant and pledge) made in [[Makkah al-Mukarramah|Makkah]] in Dhū al-Qaʿdah, twenty years before the [[Mabʿath al-Nabī|mission]], on the return of [[Quraysh]] from [[Ḥarb al-Fijār|al-Fijār]].[^s2.154][^s2.155] Its cause was a trader's goods bought and not paid for. [[Banū Hāshim|Hāshim]], [[Banū Zuhrah|Zuhrah]] and [[Banū Taym|Taym]] bound themselves to side with the wronged against the wrongdoer, and recovered the goods.[^s2.154] [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, then twenty years old, witnessed it.[^s2.154] It was the noblest and most honourable pact heard of among the Arabs.[^s2.154]
 
 ## The wronged trader
 

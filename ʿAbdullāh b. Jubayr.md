@@ -28,7 +28,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:31, no. 4600)"
 # ʿAbdullāh b. Jubayr (عبد الله بن جبير) ﵁
 *Commander of the archers at Uḥud*
 
-ʿAbdullāh b. Jubayr al-Anṣārī ﵁ was the Companion whom the Prophet ﷺ placed in command of the archers on the day of [[Ghazwat Uḥud|Uḥud]]. He had been present at al-ʿAqabah and [[Ghazwat Badr al-Kubrā|Badr]], and he was killed a martyr at Uḥud.[^i4.31]
+ʿAbdullāh b. Jubayr al-Anṣārī ﵁ was the Companion whom the Prophet ﷺ placed in command of the archers on the day of [[Ghazwat Uḥud|Uḥud]]. He had been [[Ahl Badr|present]] at al-ʿAqabah and [[Ghazwat Badr al-Kubrā|Badr]], and he was killed a martyr at Uḥud.[^i4.31]
 
 ## Lineage and family
 

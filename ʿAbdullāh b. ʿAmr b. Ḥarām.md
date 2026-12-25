@@ -35,7 +35,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (4:162–163, no. 
 
 *Abū Jābir, naqīb of al-ʿAqabah and martyr of Uḥud*
 
-ʿAbdullāh b. ʿAmr b. Ḥarām ﵁, Abū Jābir,[^s3.202] was one of the [[al-Anṣār|Anṣār]] and a *naqīb* (leader of his people) at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]]. He is counted among the people of [[Ghazwat Badr al-Kubrā|Badr]], and was martyred at [[Ghazwat Uḥud|Uḥud]].[^i4.162] He was the father of the Companion [[Jābir b. ʿAbdillāh]] ﵁.[^i4.162] The Prophet ﷺ said that the angels did not cease to shade ʿAbdullāh's body with their wings until it was lifted up.[^bukh1244]
+ʿAbdullāh b. ʿAmr b. Ḥarām ﵁, Abū Jābir,[^s3.202] was one of the [[al-Anṣār|Anṣār]] and a *[[al-Nuqabāʾ|naqīb]]* (leader of his people) at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]]. He is counted [[Ahl Badr|among the people]] of [[Ghazwat Badr al-Kubrā|Badr]], and was martyred at [[Ghazwat Uḥud|Uḥud]].[^i4.162] He was the father of the Companion [[Jābir b. ʿAbdillāh]] ﵁.[^i4.162] The Prophet ﷺ said that the angels did not cease to shade ʿAbdullāh's body with their wings until it was lifted up.[^bukh1244]
 
 ## Lineage and family
 

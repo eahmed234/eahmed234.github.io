@@ -16,7 +16,7 @@ aliases:
   - Rayḥānat Rasūlillāh
 kunya: Abū Muḥammad
 lineage: al-Ḥasan b. ʿAlī b. Abī Ṭālib b. ʿAbd al-Muṭṭalib b. Hāshim b. ʿAbd Manāf
-clan: Banū Hāshim
+clan: "[[Banū Hāshim]]"
 father: "[[ʿAlī b. Abī Ṭālib]] ﵁"
 mother: "[[Fāṭimah al-Zahrāʾ]] ﵂"
 relation: Grandson of the Prophet ﷺ through Fāṭimah

@@ -41,7 +41,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] 3:364
 
 *Abū Yaḥyā al-Namarī, al-Rūmī*
 
-Ṣuhayb b. Sinān ﵁ was an early Muslim and Companion of the Prophet ﷺ, known as al-Rūmī because the Romans (*al-Rūm*) took him captive as a child.[^i3.364] He was tormented in [[Makkah al-Mukarramah|Makkah]] for his faith, gave up his wealth to [[Quraysh]] so that he could emigrate, and was present at [[Ghazwat Badr al-Kubrā|Badr]] and the engagements after it.[^i3.365][^s3.227] The dying [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ charged him with leading the people in prayer until a successor was agreed upon.[^i3.366]
+Ṣuhayb b. Sinān ﵁ was an early Muslim and Companion of the Prophet ﷺ, known as al-Rūmī because the Romans (*al-Rūm*) took him captive as a child.[^i3.364] He was tormented in [[Makkah al-Mukarramah|Makkah]] for his faith, gave up his wealth to [[Quraysh]] so that he could emigrate, and was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and the engagements after it.[^i3.365][^s3.227] The dying [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ charged him with leading the people in prayer until a successor was agreed upon.[^i3.366]
 
 ## Name and lineage
 

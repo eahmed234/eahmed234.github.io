@@ -16,7 +16,7 @@ tags:
   - unverified
 epithet: Keeper of the Prophet's ﷺ secret
 nisbah: al-ʿAbsī
-father: Ḥusayl b. Jābir (al-Yamān)
+father: "[[Ḥusayl b. Jābir (al-Yamān)]]"
 mother: al-Rabāb bint Kaʿb (according to al-Wāqidī)
 siblings:
   - Saʿd
@@ -43,13 +43,13 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]] (2:39–40, no. 16
 
 ## Family
 
-His father was Ḥusayl, also called Ḥisl, b. Jābir b. Rabīʿah b. Farwah b. al-Ḥārith b. Māzin b. Qaṭīʿah b. ʿAbs, known as al-Yamān.[^i2.66][^i2.39] Al-Yamān had shed blood and fled to [[al-Madīnah al-Munawwarah|Madīnah]], where he made an alliance with [[Banū ʿAbd al-Ashhal]]. His people named him al-Yamān because he had allied himself with the Yamānīs. He married Ḥudhayfah's mother and had children born to him in Madīnah.[^i2.39]
+His father was [[Ḥusayl b. Jābir (al-Yamān)|Ḥusayl]], also called Ḥisl, b. Jābir b. Rabīʿah b. Farwah b. al-Ḥārith b. Māzin b. Qaṭīʿah b. ʿAbs, known as al-Yamān.[^i2.66][^i2.39] Al-Yamān had shed blood and fled to [[al-Madīnah al-Munawwarah|Madīnah]], where he made an alliance with [[Banū ʿAbd al-Ashhal]]. His people named him al-Yamān because he had allied himself with the Yamānīs. He married Ḥudhayfah's mother and had children born to him in Madīnah.[^i2.39]
 
-According to [[al-Wāqidī]], Ḥudhayfah's mother was al-Rabāb bint Kaʿb b. ʿAdī b. ʿAbd al-Ashhal, of the [[al-Anṣār|Anṣār]]; she is also named al-Rabāb bint Ḥārithah b. Sinān. She was among the women who gave the pledge to the Messenger of Allāh ﷺ, and she bore al-Yamān Ḥudhayfah, Saʿd, Ṣafwān, Mudlij and Laylā.[^i8.131] Ḥudhayfah's son Bilāl narrated from him.[^i2.39]
+According to [[al-Wāqidī]], Ḥudhayfah's mother was al-Rabāb bint Kaʿb b. ʿAdī b. ʿAbd al-Ashhal, of the [[al-Anṣār|Anṣār]]; she is also named al-Rabāb bint Ḥārithah b. Sinān. She was among the women who gave the pledge to the Messenger of Allāh ﷺ, and she bore al-Yamān Ḥudhayfah, Saʿd, Ṣafwān, Mudlij and Laylā.[^i8.131] A sister of his was the mother of [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim]] ﵁, who was martyred at Uḥud.[^i4.500] Ḥudhayfah's son Bilāl narrated from him.[^i2.39]
 
 ## Islam and early years in Madīnah
 
-Ḥudhayfah and his father accepted Islam.[^i2.39] Ḥudhayfah said that the Messenger of Allāh ﷺ gave him the choice between *hijrah* and *nuṣrah* (support), and that he chose *nuṣrah*.[^i2.39] In the brotherhood ([[al-Muʾākhāh]]) he was paired with [[ʿAmmār b. Yāsir]]. It is also said that ʿAmmār was paired with Thābit b. Qays b. al-Shammās instead, because Ḥudhayfah accepted Islam only at the time of Uḥud.[^s3.365]
+Ḥudhayfah and his father accepted Islam.[^i2.39] Ḥudhayfah said that the Messenger of Allāh ﷺ gave him the choice between *hijrah* and *nuṣrah* (support), and that he chose *nuṣrah*.[^i2.39] In the brotherhood ([[al-Muʾākhāh]]) he was paired with [[ʿAmmār b. Yāsir]]. It is also said that ʿAmmār was paired with [[Thābit b. Qays|Thābit b. Qays]] b. al-Shammās instead, because Ḥudhayfah accepted Islam only at the time of Uḥud.[^s3.365]
 
 He missed [[Ghazwat Badr al-Kubrā|Badr]] because the unbelievers of [[Quraysh]] seized him and his father on the way. The two said that they wanted only Madīnah, and their captors took from them a covenant by Allāh that they would go there and not fight alongside the Prophet ﷺ. When they told him, he said: "Go back; we will keep their covenant and seek Allāh's help against them."[^musl1787]
 
@@ -143,3 +143,4 @@ He narrated much from the Prophet ﷺ, and also narrated from ʿUmar. Those who 
 [^b10.116]: *al-Bidāyah wa-l-Nihāyah*, 10:116.
 [^b10.117]: *al-Bidāyah wa-l-Nihāyah*, 10:117.
 [^b10.122]: *al-Bidāyah wa-l-Nihāyah*, 10:122.
+[^i4.500]: *al-Iṣābah*, no. 5801 (4:500).

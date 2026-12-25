@@ -36,7 +36,7 @@ Al-Kharrār is a valley that drains into [[al-Juḥfah]], a large village five s
 
 ## Date
 
-Muḥammad b. ʿUmar and [[Ibn Saʿd]] mention all these sarāyā in the first year of the hijrah, and [[Ibn Isḥāq]] puts them in the second year.[^s6.15]
+The expedition of [[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr|Ḥamzah]] ﵁ is dated to Ramaḍān, at the head of seven months from the hijrah,[^s6.11] and that of [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|ʿUbaydah b. al-Ḥārith]] ﵁ to Shawwāl of the first year.[^s6.13] Muḥammad b. ʿUmar and [[Ibn Saʿd]] mention all these sarāyā in the first year of the hijrah, and [[Ibn Isḥāq]] puts them in the second year.[^s6.15]
 
 ## References
 
@@ -44,3 +44,5 @@ Muḥammad b. ʿUmar and [[Ibn Saʿd]] mention all these sarāyā in the first y
 
 [^s6.15]: *Subul al-Hudā*, 6:15.
 [^s1.16]: *Subul al-Hudā*, 1:16; 6:15. At 6:15 the text prints the name «الخزاز», and its gloss vowels it «بفتح الخاء المعجمة وتشديد الزاي الأولى»; the author's list of the book's chapters, at 1:16, gives this chapter as «سرية سعد بن أبي وقاص إلى الخرار».
+[^s6.11]: *Subul al-Hudā*, 6:11.
+[^s6.13]: *Subul al-Hudā*, 6:13.

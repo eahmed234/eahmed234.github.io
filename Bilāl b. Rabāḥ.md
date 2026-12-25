@@ -87,7 +87,7 @@ He was present with the Prophet ﷺ at all the battles.[^i1.455]
 
 ### Badr
 
-He is listed among those present at [[Ghazwat Badr al-Kubrā|Badr]].[^s4.93] [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, an old friend of Umayyah, was leading Umayyah away as a captive when Bilāl saw him.[^s4.47] Bilāl went to a gathering of the Anṣār and cried, "Umayyah b. Khalaf! May I not be saved if Umayyah is saved!"[^bukh2301] A band of them pursued, and killed Umayyah although ʿAbd al-Raḥmān threw himself over him.[^bukh2301] ʿAbd al-Raḥmān later said, "May Allāh have mercy on Bilāl: my mail was lost and he bereaved me of my captive."[^s4.47]
+He is listed [[Ahl Badr|among those present]] at [[Ghazwat Badr al-Kubrā|Badr]].[^s4.93] [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, an old friend of Umayyah, was leading Umayyah away as a captive when Bilāl saw him.[^s4.47] Bilāl went to a gathering of the Anṣār and cried, "Umayyah b. Khalaf! May I not be saved if Umayyah is saved!"[^bukh2301] A band of them pursued, and killed Umayyah although ʿAbd al-Raḥmān threw himself over him.[^bukh2301] ʿAbd al-Raḥmān later said, "May Allāh have mercy on Bilāl: my mail was lost and he bereaved me of my captive."[^s4.47]
 
 ### From Uḥud to Khaybar
 
