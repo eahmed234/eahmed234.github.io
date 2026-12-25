@@ -2,7 +2,7 @@
 
 - pages read: K 3776, 3777, 3779, 3782–3788, 3790, 3791, 3793–3795, 3798–3801; M 74–77, 1059, 1061, 2506–2510 (each report in full).
 - taḥqīq: not ledgered (editor's notes of M skipped).
-- feeds: al-Anṣār
+- feeds: al-Anṣār, al-Baḥrayn
 - skipped: isnāds; repeated routes.
 - unsettled: none.
 

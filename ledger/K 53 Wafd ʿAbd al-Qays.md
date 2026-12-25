@@ -2,7 +2,7 @@
 
 - pages read: K 53, 87, 523, 892, 1233, 3095, 3510, 4368–4371, 6176, 7266, 7556; M 17, 18, 834.
 - taḥqīq: none ledgered (Muslim's editor's notes on 17, 18 and 834 explain words and grammar).
-- feeds: Wafd ʿAbd al-Qays
+- feeds: Wafd ʿAbd al-Qays, al-Baḥrayn
 - skipped: isnāds; K 1233, 3095, 3510, 4371, 7556 repeat reports entered here and have no separate entries; wording repeated within M 17 and 18.
 - unsettled: M18.07 (the print gives no reply to the remark about rats, and no "said" before the words to al-Ashajj).
 
