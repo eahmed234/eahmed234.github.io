@@ -4603,3 +4603,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · B 11:248 — a notice after 8:79 that also states prophetic-era facts about al-Juhanī; reading taken: death dates and absence from Badr used, the breaking of idols with Muʿādh left out
 - 2026-12-25 · fix · I 4:13 (no. 4566) — «السلمي» is unvowelled; reading taken: al-Salamī, as vowelled at *Subul* 5:474
 - 2026-12-25 · verify · B 8:325 — brotherhood between al-Arqam and «عبد الله بن أنيس», no nisbah, and a prophetic-era fact from *al-Bidāyah*; reading taken: left out
+
+## Zayd al-Khayr
+- 2026-12-25 · rewrite · S 11:350 — «وشهد قتال الردة» after naming Ḥurayth, his father and his brother Muknif: unclear which of them was present; reading taken: the Riddah fighting is left out
+- 2026-12-25 · rewrite · I2.514.14 — «طريق سنين مولى بني هاشم» and «ترجمة بشير» unclear; reading taken: neither named in the note
