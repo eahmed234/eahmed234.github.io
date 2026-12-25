@@ -4317,3 +4317,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Saʿd b. Khaythamah
 - 2026-12-25 · rewrite · I3.47.01 — the print has «سعد بن خيثمة وابنه سعد», while the report goes on as Saʿd and his father; reading taken: the lots were between Saʿd and his father
 - 2026-12-25 · rewrite · I3.46.06 — the house is called «بيت الغراب» (S 3:266 speaks of العزاب); reading taken: the house's name is left out
+
+## ʿAbdullāh b. Zayd b. ʿAbd Rabbih
+- 2026-12-25 · ledger · I4.84.01, I4.84.08 — the heading has «عبد الله بن زيد: بن ثعلبة بن عبد الله» without «عبد ربه»; note 4 gives «ابن عبد ربه» in MS A but its marker is missing from the matn; reading taken: the lineage as printed, "ʿAbd Rabbih" entered as the variant of MS A (taḥqīq)
+- 2026-12-25 · ledger · I4.84.02 — the lineage has «ثعلبة» twice and Abū ʿUmar is said to have added it; reading taken: which one is not said
+- 2026-12-25 · ledger · I4.85.03, I4.85.04 — matn «ثم توضّأ», MS A «ثم توفي»; reading taken: both entered, neither preferred
+- 2026-12-25 · ledger · I4.85.05 — «فأعطاه من شعره» does not name the giver again; reading taken: "he gave him some of his hair"
+- 2026-12-25 · ledger · I4.85.08 — «وخالف ذلك في المستدرك» does not say what *al-Mustadrak* has; reading taken: only that he went against it there
