@@ -3586,3 +3586,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S7.324.07 — two years of ʿUthmān's rule before the ring was lost, against six in reports on 7:331 and 7:334 (not ledgered); reading taken: "In this account, after two years"
 - 2026-12-24 · rewrite · S7.306.02 — the report of the khamīṣah drawn over his face in the final illness is garbled in print; reading taken: left out
 - 2026-12-24 · rewrite · alias "The Prophet's Ring" — names one part of the note's subject rather than the note; reading taken: kept as a search alias
+- 2026-12-24 · verify · S7.301.04 — al-Nawawī is printed as saying «جميع العلماء» permitted safflower dye, beside «وقال جماعة» that it is mildly disliked (perhaps «جمهور»); reading taken: "all", as printed, with the group beside it
