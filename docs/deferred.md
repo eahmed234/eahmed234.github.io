@@ -3660,3 +3660,48 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.162.01 — the gloss on «أهضبوا» runs into «اقتادوا», and the report itself glosses it «تكلموا»; reading taken: the report's gloss
 - 2026-12-24 · ledger · M452.01 — Muslim no. 452 has «الأخريين من العصر» on half the standing where the sense calls for the last two of ẓuhr; reading taken: kept as printed (a note should not give a figure for the last two of ẓuhr from this wording; M452.03 gives one)
 - 2026-12-24 · verify · M486.01 — «وهو في المسجد» may mean in prostration or at his place of prayer; reading taken: neither is said, only that her hand fell on the soles of his upright feet
+
+## Ṭaʿām al-Nabī
+- 2026-12-24 · ledger · S7.165.09 — Muslim's report of Anas is printed «يأكل متكئا», against the *tanbīh* (7:180) giving *muqʿin*/*muḥtafiz* for it; reading taken: entry keeps the print and says not to cite it for reclining
+- 2026-12-24 · ledger · S7.167.05 — «فإذا أكثر الناس حتى رسول الله» looks like a misprint for a verb of kneeling; reading taken: the kneeling is not rendered from this entry
+- 2026-12-24 · ledger · S7.172.04 — the report is printed «وأبو داود وابن عمر … قال», with no mention of the Prophet ﷺ; reading taken: as printed, to be checked against Muslim in the Ṣaḥīḥayn pass
+- 2026-12-24 · ledger · S7.174.07 — the chain to al-Bukhārī's report of the shoulder is printed «عن عمرو بن أمية أن أباه أخبره»; reading taken: no narrator named from this entry
+- 2026-12-24 · ledger · S7.177.05 — the message to the leper of Thaqīf may be cut short in the print; reading taken: cite Muslim itself
+- 2026-12-24 · ledger · S7.164.08, S7.167.04 — «عبد الله بن بشر» here, «بسر» elsewhere in the chapter; reading taken: as printed in each entry
+- 2026-12-24 · ledger · S7.187.05 — the shoulder report is printed «عمر بن أمية», probably ʿAmr b. Umayyah; reading taken: as printed
+- 2026-12-24 · ledger · S7.187.06 — «ضبيعة بنت الزبير», possibly Ḍubāʿah; reading taken: as printed (Ḍubayʿah)
+- 2026-12-24 · ledger · S7.188.05 — in Jābir's report the turns between Jābir and his father are not clearly marked; reading taken: Jābir repeats the Prophet's ﷺ question to his father, who then speaks
+- 2026-12-24 · ledger · S7.188.07 — Abū Rāfiʿ's report has «ثم صلى» with no word of the Prophet ﷺ eating; reading taken: as printed
+- 2026-12-24 · ledger · S7.190.03 — the chicken report is given from «أبي بكر», just after the same from Abū Mūsā; reading taken: as printed, to be checked in the Ṣaḥīḥayn pass
+- 2026-12-24 · ledger · S7.191.01 — Khuzaymah's report of the rabbit breaks off at «إن لها دما»; reading taken: "It has blood", nothing added
+- 2026-12-24 · ledger · S7.193.09 — the gloss headed «الشواء» defines «الحصباء»; reading taken: a gloss of pebbles only
+- 2026-12-24 · ledger · S7.197.04 — «إني صنعت هذه» read as «أنى»; reading taken: "Where was this made?"
+- 2026-12-24 · ledger · S7.197.08 — «فغدا على رسول الله … وأبو بكر»; reading taken: both came to ʿItbān in the morning
+- 2026-12-24 · ledger · S7.199.10 — «وعليها الحجاب» does not say whose apartment; reading taken: no name given
+- 2026-12-24 · ledger · S7.204.06 — al-Bazzār's chain is printed «من طريق حسان بن سياه وفيه», a remark on Ḥassān apparently lost; reading taken: no verdict on the report
+- 2026-12-24 · ledger · S7.205.03 — «فأخذ يهديه، ثم قال: رأيته» does not name who speaks; reading taken: the narrator
+- 2026-12-24 · ledger · S7.205.04 — «علي بن الأثير» looks wrong for a narrator; reading taken: as printed
+- 2026-12-24 · ledger · S7.205.08 — the grapes report has a «very feeble» chain and al-Bayhaqī's «strong» side by side; reading taken: both gradings, as printed
+- 2026-12-24 · ledger · S7.210.07, S7.210.08 — the words after «قال فيه» on Ḥafṣ, Yūsuf and Aṣram are missing; reading taken: only «abandoned» where printed, no quotation
+- 2026-12-24 · ledger · S7.216.04 — «فيجر رجاله» after Saʿīd b. ʿUtaybah is unintelligible; reading taken: no verdict on him
+- 2026-12-24 · ledger · S7.217.01 — Muslim's onion report ends «وتجمعا»; reading taken: word left out, cite Muslim itself
+- 2026-12-24 · ledger · S7.217.03 — Abū Ayyūb's report has the Prophet ﷺ say «أستحي من الملائكة» with no question before it; reading taken: as printed, to be checked in the Ṣaḥīḥayn pass
+- 2026-12-24 · ledger · S7.201.07 — the ḥadīths of Muʿādh and Jābir on harīsah break off with no collector or verdict; reading taken: no verdict on them
+- 2026-12-24 · ledger · S7.222.05 — the well's name has several recorded readings (Anā among them); reading taken: "Anā"
+- 2026-12-24 · ledger · S7.223.11, S7.224.01 — «فقال: فمات وهو ابن ثمانين» reads as if words are missing; reading taken: the one who died at eighty is ʿUbādah b. Saʿd
+- 2026-12-24 · ledger · S7.225.06 — «وبئر جاسوم» is run into Abū Usayd's report; reading taken: a separate heading
+- 2026-12-24 · ledger · S7.228.06 — the report of ʿUmar and the child's grandmother («ابني ويستسقي لي») is broken; reading taken: only that water was drawn from the well of Abū ʿInabah
+- 2026-12-24 · ledger · S7.230.05 — al-ʿIrāqī's list prints «أبو بئر العهن»; reading taken: "or al-ʿIhn"
+- 2026-12-24 · ledger · S7.230.06 — the third tanbīh is headed «بئر إهاب», breaks off and turns to Rūmah; reading taken: only Ibn Ḥajar's remark on Rūmah
+- 2026-12-24 · ledger · S7.237.06 — the tanbīh on drinking standing opens in mid-sentence («وقوله فيء»); reading taken: al-Nawawī, the command to vomit is a recommendation
+- 2026-12-24 · ledger · S7.237.10 — no speaker at «وللشرب قائما آفات» after the quotation of al-Hady; reading taken: no speaker named
+- 2026-12-24 · ledger · S7.239.03 — «المشربة لك» in Ibn ʿAbbās's report; reading taken: "the drink is yours"
+- 2026-12-24 · ledger · S7.243.01 — the end of the sentence on karʿ is garbled; reading taken: the clear part only
+- 2026-12-24 · ledger · S7.245.04 — the reporter is «أبو الهيثم بن نصر» and the host «أبو الهيثم»; reading taken: not identified with each other
+- 2026-12-24 · ledger · S7.245.10 — the chain is printed «عن أبي الدرداء وابن ماجة، عن جابر»; reading taken: the narrator is Jābir, the print noted
+- 2026-12-24 · ledger · S7.245.13, S7.246.09 — «فيجر رجاله» is corrupt; reading taken: trustworthy narrators except the one named
+- 2026-12-24 · ledger · S7.246.04 — «أو داود» and «غذائه»; reading taken: Abū Dāwūd, the morning meal
+- 2026-12-24 · ledger · S7.246.07 — «والغد بعد الغد» probably lacks a «و»; reading taken: as printed
+- 2026-12-24 · ledger · S7.246.12 — «غيبات الرجال» looks corrupt; reading taken: as printed
+- 2026-12-24 · ledger · S7.247.05 — the report of Anas on barley sawīq breaks off (blank in the originals); reading taken: nothing beyond «كنت أسقي»
+- 2026-12-24 · ledger · S7.247.10 — no collector is named after «روى»; reading taken: "It is reported"- 2026-12-24 · verify · S7.208.04 — «يكسر حر هذا برد هذا» is printed unvocalised and does not settle which breaks which; reading taken: the note says the one offset the other, heat against coolness
