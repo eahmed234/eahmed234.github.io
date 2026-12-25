@@ -4565,3 +4565,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S6.316.91 — the gharīb on 6:316 glosses Banū al-Rabʿah as «حي من الأزد», against the report's lineage b. Qays b. Juhaynah; reading taken: the lineage, with the gloss noted beside it
 - 2026-12-25 · fix · K 4280, S 5:227 — ledger has no entry for al-Bukhārī's report (from ʿUrwah) that Khālid was ordered to enter Makkah from its upper part, at Kadāʾ, against al-Līṭ, the lower part, in Subul; reading taken: both reported, al-Bukhārī first
 - 2026-12-25 · fix · S 5:267 — ledger has no entry for the verdict that al-Bukhārī 4280's upper entrance for Khālid contradicts the sound reports; reading taken: both reports given, then the verdict in al-Ṣāliḥī's name
+
+## ʿĀmir b. al-Ṭufayl
+- 2026-12-25 · ledger · I3.474.04, I3.474.05 — the words of the pledge asked about «أعنة الخيل» are defective in the print (manuscripts differ or are blank), and who asks and who refuses is not certain; reading taken: the entry gives the words with a gap; a note should not state the condition
+- 2026-12-25 · ledger · S10.260.01 — the chapter heading has «زيد بن قيس» where the text has Arbad; reading taken: heading as printed, the man called Arbad
+- 2026-12-25 · ledger · S10.260.08 — «فلما أتى على رسول الله … فقال» looks faulty; reading taken: as printed, no timing drawn from it
