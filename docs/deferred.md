@@ -4580,3 +4580,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S10.260.01 — the chapter heading has «زيد بن قيس» where the text has Arbad; reading taken: heading as printed, the man called Arbad
 - 2026-12-25 · ledger · S10.260.08 — «فلما أتى على رسول الله … فقال» looks faulty; reading taken: as printed, no timing drawn from it
 - 2026-12-25 · verify · S3.183.01 — the print has «با بني قيلة»; reading taken: the vocative «يا», the note says "the sons of Qaylah, meaning the Anṣār"
+
+## Kaʿb b. Asad
+- 2026-12-25 · ledger · S4.374.05 — «وكان رجلا فيه حدة» does not say which man had the sharp temper (it most naturally refers to the Saʿd who was exchanging insults, not to Kaʿb); reading taken: left as "he"
+- 2026-12-25 · rewrite · S4.327.02 — Kaʿb will not follow the word of «هذا الإسرائيلي», and who is meant is not clear; reading taken: the note says only that Kaʿb held to what he had said
