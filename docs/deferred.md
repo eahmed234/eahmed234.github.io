@@ -4344,3 +4344,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sahl b. Saʿd al-Sāʿidī
 - 2026-12-25 · ledger · I3.167.07 — the print does not show whether «وهو آخر من مات بالمدينة من الصحابة، مات سنة إحدى وتسعين» is still al-Zuhrī's; reading taken: only the age at the Prophet's ﷺ death is attributed to him
 - 2026-12-25 · ledger · I3.167.10 — «وقيل ستا وتسعين» may be an age or a year; reading taken: an age (ninety-six), after «عاش»
+- 2026-12-25 · ledger · I3.65.05 — «وسمى أبو نعيم أباه سعدا، والمعروف أن اسمه مالك»: it is not plain whose father is meant; reading taken: rendered as printed, without naming the referent
