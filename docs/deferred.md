@@ -4186,3 +4186,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · S 4:252 — ledger has no entry for Ibn Masʿūd's «سألنا عن ذلك رسول الله» (this settles who answered in M1887.02, which Muslim's print does not name); reading taken: they asked the Prophet ﷺ, footnoted to Muslim 1887 and 4:252
 - 2026-12-25 · fix · S 4:223 — the note's ledgers have no entry for Ubayy b. Kaʿb's sixty-four Anṣār and six Muhājirūn; reading taken: given as a report beside Anas's seventy
 - 2026-12-25 · fix · I 6:46 — Mukhayrīq's third clan is printed «القطيون»; reading taken: Banū al-Qiṭyawn, as printed
+## Umm Kulthūm bint ʿUqbah
+- 2026-12-25 · ledger · I2.496.91 — Ibn al-Kalbī's report has Zayd divorce her, while Ibn Isḥāq (I8.463.51) has al-Zubayr marry her after Zayd was killed; reading taken: both given, as a dispute
