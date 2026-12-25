@@ -3559,3 +3559,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.280.10 — the numbering of the tanbīhāt passes from seventh to ninth; reading taken: nothing inferred
 - 2026-12-24 · ledger · S7.288.04 — «أمامة بن زيد», apparently a misprint; reading taken: kept as printed, a note should name no reporter
 - 2026-12-24 · ledger · S7.290.07 — the list of Companions who covered the head («وعمر بن الخطاب», «وعثمان») is printed as loose items; reading taken: each is supported only by the report that follows the name
+- 2026-12-24 · ledger · S7.295.01 — «معاوية بن مرة» printed, the same father appearing as «قرة بن إياس»; reading taken: kept as printed, a note should name Qurrah only from S7.295.06
+- 2026-12-24 · ledger · S7.295.05 — ʿĀʾishah's report of the two thick garments breaks off before any answer; reading taken: only her remark
+- 2026-12-24 · ledger · S7.296.02 — where Ibn Ḥajar's words on Qurrah's report end; reading taken: the whole sentence is his
+- 2026-12-24 · ledger · S7.297.08 — Asmāʾ's client is named «عبد الله»; reading taken: as printed
+- 2026-12-24 · ledger · S7.298.06 — the bedouin was given the jubbah at once, while other reports have a replacement still being woven at the death; reading taken: each as printed
+- 2026-12-24 · ledger · S7.301.05 — where al-Nawawī's words end before al-Bayhaqī; reading taken: the group's view and the mention of the Ṣaḥīḥayn are his
+- 2026-12-24 · ledger · S7.301.08 — ʿAlī's «نهاني» breaks off; reading taken: no object supplied
+- 2026-12-24 · ledger · S7.305.11 — Mālik's report has «قالت» with no narrator; reading taken: no narrator named
+- 2026-12-24 · ledger · S7.306.02 — «لما نزل رسول الله … إلى حذيفة» is corrupt; reading taken: the report of the final illness, to be checked against al-Bukhārī before use
+- 2026-12-24 · ledger · S7.306.05 — Ibn al-Ghasīl's report: six sons announced and five named, a garbled sentence on al-Haytham; reading taken: the five named
+- 2026-12-24 · ledger · S7.307.01 — «بمعدموق» and «مبرور الأزدي»; reading taken: kept as printed
+- 2026-12-24 · ledger · S7.312.11 — «عامر بن عمرو الذي»; reading taken: ʿĀmir b. ʿAmr
+- 2026-12-24 · ledger · S7.314.04 — «جبرة» for ḥibarah; reading taken: ḥibarah
+- 2026-12-24 · ledger · S7.315.08 — «العسير», explained on the page as saffron; reading taken: saffron
