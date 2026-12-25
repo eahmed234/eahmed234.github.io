@@ -4124,3 +4124,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S6.324.04 — the letter's «أنك أسلمت من أول حمير» does not name its addressee, though it follows the message to Zurʿah; reading taken: "its recipient", not named
 - 2026-12-25 · fix · S6.323.13 — the letter's «تبيع جذع أو جذعة» against the gloss on 6:325, which has the *tabīʿ* in its first year but a *jadhaʿ* of cattle in its second (or, it is said, third); reading taken: both words kept as printed, *tabīʿ* glossed as first-year, no age given for *jadhaʿ*
 - 2026-12-25 · rewrite · K 3190, K 4386 — the old note cited these, which speak of people of Yemen, not of Ḥimyar, and no page read joins them to this delegation or to Nāfiʿ b. Zayd (S6.415.03); reading taken: left out
+
+## Khadam al-Nabī
+- 2026-12-25 · ledger · S11.398.53 — «ذكوان بن عبد قيس أبو أيوب» runs two names together for the guard at Ṣafiyyah; reading taken: that occasion left out
+- 2026-12-25 · rewrite · S11.413.51 — Salmā is printed «مولاة أبي رافع», against *al-Iṣābah* 8:187 which calls her his wife; reading taken: wife, after al-Iṣābah
