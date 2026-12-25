@@ -79,7 +79,7 @@ Many men were put in charge of the *ṣadaqāt*, for every tribe had an officer 
 
 ## Deputies over Madīnah
 
-The Prophet ﷺ made [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ his deputy over the prayer and other affairs of Madīnah.[^s11.340] He left him over the city at [[Ghazwat al-Khandaq|al-Khandaq]], according to [[Ibn Hishām]],[^s4.371] and for [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]].[^s5.5] For the Conquest of Makkah the deputy was Abū Ruhm Kulthūm b. Ḥuṣayn al-Ghifārī.[^s5.212]
+The Prophet ﷺ made [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁ his deputy over the prayer and other affairs of Madīnah.[^s11.340] He left him over the city at [[Ghazwat al-Khandaq|al-Khandaq]], according to [[Ibn Hishām]],[^s4.371] and for [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]].[^s5.5] For the Conquest of Makkah the deputy was Abū Ruhm Kulthūm b. Ḥuṣayn al-Ghifārī.[^s5.212] When he went out to [[Ghazwat Tabūk|Tabūk]] he left [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ as his deputy. ʿAlī asked, "Do you leave me among the children and the women?" He answered: "Are you not content to be to me as Hārūn was to Mūsā, except that there is no prophet after me?"[^bukh4416]
 
 ## Commanders of expeditions
 
@@ -135,6 +135,7 @@ Al-Muhājir had not yet set out for his province when the Prophet ﷺ died, and 
 [^bukh4344]: *Ṣaḥīḥ al-Bukhārī*, no. 4344.
 [^bukh4349]: *Ṣaḥīḥ al-Bukhārī*, no. 4349.
 [^bukh4350]: *Ṣaḥīḥ al-Bukhārī*, no. 4350.
+[^bukh4416]: *Ṣaḥīḥ al-Bukhārī*, no. 4416.
 [^bukh4425]: *Ṣaḥīḥ al-Bukhārī*, no. 4425.
 [^bukh4468]: *Ṣaḥīḥ al-Bukhārī*, no. 4468.
 [^bukh4584]: *Ṣaḥīḥ al-Bukhārī*, no. 4584.

@@ -18,7 +18,7 @@ primary_event: "[[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah]]"
 
 *Those whose hearts were to be won with gifts from the spoils of Ḥunayn*
 
-**Al-Muʾallafah qulūbuhum** were nobles of the Arabs to whom the Prophet ﷺ gave from the spoils of [[Ghazwat Ḥunayn|Ḥunayn]], to win their hearts and through them their peoples.[^s5.396][^s5.398] A list of them runs to more than fifty men.[^s5.401]
+**Al-Muʾallafah qulūbuhum** were nobles of the Arabs to whom the Prophet ﷺ gave from the spoils of [[Ghazwat Ḥunayn|Ḥunayn]], to win their hearts and through them their peoples.[^s5.396][^s5.398] A list of them runs to more than fifty men.[^s5.401] The name is a phrase of the Qurʾān, «والمؤلفة قلوبهم» ("those whose hearts are reconciled"), which Mujāhid explained: he reconciles them with gifts.[^bukh4666]
 
 ## The gifts
 
@@ -108,7 +108,7 @@ The following are listed among them, with the gift where it is recorded.[^s5.396
 
 ## Afterwards
 
-Ṣafwān said that the Prophet ﷺ, who had been hateful to him, went on giving to him until he became the dearest of people to him.[^musl2313] It is said that on being given a valley full of camels and sheep he testified that Muḥammad ﷺ was the Messenger of Allāh.[^s5.398] The Prophet ﷺ told Ḥakīm that this property was sweet and green, and Ḥakīm swore to take nothing from anyone after him, refusing even his stipend from [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁. According to Ibn Abī al-Zinād, Ḥakīm took only the first hundred and left the rest.[^s5.397] Al-Aqraʿ's Islam became good.[^i1.252] [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]], who had fled to [[al-Ṭāʾif]], came to the Prophet ﷺ, received back his family and property with a hundred camels, became a good Muslim and was put in charge of those of his people who had accepted Islam.[^s5.405][^s5.406]
+Ṣafwān said that the Prophet ﷺ, who had been the most hateful of people to him, went on giving to him until he became the dearest of people to him.[^musl2313] It is said that on being given a valley full of camels and sheep he testified that Muḥammad ﷺ was the Messenger of Allāh.[^s5.398] The Prophet ﷺ told Ḥakīm that this property was sweet and green, and Ḥakīm swore to take nothing from anyone after him, refusing even his stipend from [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁. According to Ibn Abī al-Zinād, Ḥakīm took only the first hundred and left the rest.[^s5.397] Al-Aqraʿ's Islam became good.[^i1.252] [[Mālik b. ʿAwf al-Naṣrī|Mālik b. ʿAwf]], who had fled to [[al-Ṭāʾif]], came to the Prophet ﷺ, received back his family and property with a hundred camels, became a good Muslim and was put in charge of those of his people who had accepted Islam.[^s5.405][^s5.406]
 
 ## Disputes and doubtful names
 
@@ -128,6 +128,7 @@ Anas's words on the Anṣār's complaint are tied in some reports to the propert
 [^bukh3146]: *Ṣaḥīḥ al-Bukhārī*, no. 3146.
 [^bukh4331]: *Ṣaḥīḥ al-Bukhārī*, no. 4331.
 [^bukh4332]: *Ṣaḥīḥ al-Bukhārī*, no. 4332.
+[^bukh4666]: *Ṣaḥīḥ al-Bukhārī*, no. 4666, in the chapter heading that follows it.
 [^musl1064]: *Ṣaḥīḥ Muslim*, no. 1064.
 [^musl1059]: *Ṣaḥīḥ Muslim*, no. 1059, editor's note (taḥqīq).
 [^musl1060]: *Ṣaḥīḥ Muslim*, no. 1060.

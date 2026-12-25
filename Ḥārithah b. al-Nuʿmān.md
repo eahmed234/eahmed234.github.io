@@ -19,7 +19,7 @@ children:
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
   - "[[Ghazwat Ḥunayn|Ḥunayn]]"
-death: "In the caliphate of Muʿāwiyah; listed under 50 AH"
+death: "In the caliphate of Muʿāwiyah; listed under 51 AH"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:707–708, no. 1537)"
 ---
 
@@ -65,7 +65,7 @@ According to another report, Ḥārithah came upon the Prophet ﷺ while he was 
 
 Ḥārithah told [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁: "If you wish, we will fight in your defence."[^i1.708] He lost his sight, and fixed a thread from his place of prayer to the door of his room, and when a poor person came he would take something from his basket, and take hold of the end of the thread until he handed it to him. When his family offered to do this for him, he said that he had heard the Messenger of Allāh ﷺ say: "Handing to the poor person with one's own hand guards against evil ways of dying."[^i1.708]
 
-He died during the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^i1.708] Ibn al-Jawzī lists him among those who died in 50 AH.[^b11.244]
+He died during the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^i1.708] Ibn al-Jawzī lists him among those who died in 51 AH.[^b11.227][^b11.244]
 
 ## References
 
@@ -88,4 +88,5 @@ He died during the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.
 [^s5.329]: *Subul al-Hudā*, 5:329: the count from al-Bayhaqī; the words of Jibrīl and of Ḥārithah from al-Wāqidī, introduced with "it is said".
 [^s5.330]: *Subul al-Hudā*, 5:330, from al-Wāqidī.
 [^s8.123]: *Subul al-Hudā*, 8:123, from al-Nasāʾī.
+[^b11.227]: *al-Bidāyah*, 11:227, where the year opens.
 [^b11.244]: *al-Bidāyah*, 11:244.

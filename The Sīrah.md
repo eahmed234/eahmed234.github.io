@@ -581,14 +581,25 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Sūrat al-Tawbah]] — also called Barāʾah, much of it revealed concerning the expedition of Tabūk[^s5.479]
 - [[Sūrat Maryam]] — sūrah whose opening Jaʿfar b. Abī Ṭālib ﵁ recited before al-Najāshī[^s2.391]
 - [[Sūrat al-Isrāʾ]] — Makkan sūrah opening with the night journey of the Prophet ﷺ[^s3.4]
+- [[Sūrat al-Kahf]] — entry in preparation
+- [[Sūrat al-Rūm]] — entry in preparation
 - [[Sūrat al-Nūr]] — "The Light", with verses on the Slander against ʿĀʾishah ﵂[^bukh4750]
+- [[Sūrat al-Ḥajj]] — entry in preparation
+- [[Sūrat al-ʿAlaq]] — entry in preparation
+- [[Sūrat al-Muddaththir]] — entry in preparation
+- [[Sūrat al-Ḍuḥā]] — entry in preparation
 - [[Sūrat al-Aḥzāb]] — sūrah whose verses speak of the confederates of al-Khandaq[^s4.386] and their backers[^s5.3]
 - [[Sūrat Yā-Sīn]] — sūrah whose opening the Prophet ﷺ recited before the men at his door[^s3.232]
 - [[Sūrat al-Fatḥ]] — sūrah sent down to the Prophet ﷺ on his return from al-Ḥudaybiyah[^s5.152]
+- [[Sūrat al-Ḥujurāt]] — entry in preparation
 - [[Sūrat al-Ḥashr]] — sūrah that Ibn ʿAbbās ﵄ said was revealed concerning Banū al-Naḍīr[^bukh4882]
+- [[Sūrat al-Mujādilah]] — entry in preparation
 - [[Sūrat al-Mumtaḥanah]] — sūrah opening with words revealed over Ḥāṭib's ﵁ letter to Quraysh[^bukh4274]
 - [[Sūrat al-Munāfiqūn]] — "The Hypocrites", revealed about the words of ʿAbdullāh b. Ubayy[^s3.418]
+- [[Sūrat al-Jumuʿah]] — entry in preparation
+- [[Sūrat al-Taḥrīm]] — entry in preparation
 - [[Sūrat al-Kāfirūn]] — "The Unbelievers", revealed after a proposal that the Prophet ﷺ worship others' gods[^s2.425]
+- [[Sūrat al-Kawthar]] — entry in preparation
 - [[Sūrat al-Ikhlāṣ]] — sūrah that the Prophet ﷺ said equals a third of the Qurʾān[^bukh5013]
 - [[Sūrat al-Masad]] — sūrah on Abū Lahab and his wife, after he cursed the Prophet ﷺ[^bukh4972][^bukh4973]
 - [[Sūrat al-Naṣr]] — sūrah that Ibn ʿAbbās ﵄ explained as announcing the Prophet's ﷺ death[^bukh4294]
@@ -614,6 +625,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Banū al-Najjār]] — clan of al-Khazraj[^s3.194], kin of the Prophet ﷺ through his grandfather's mother[^s2.120]
 - [[Banū Salimah]] — clan of the Anṣār[^s3.202b], one of two that nearly lost heart at Uḥud[^bukh4558][^s4.188]
 - [[Banū ʿAbd al-Ashhal]] — clan of al-Aws, all but one of whom accepted Islam in one day[^s3.199]
+- [[Banū Ḥārithah]] — entry in preparation
+- [[Banū ʿAmr b. ʿAwf]] — entry in preparation
 - [[Banū Sāʿidah]] — clan in whose *saqīfah* the Anṣār gathered after the Prophet's ﷺ death[^bukh3668]
 
 ### The Jewish tribes of Madīnah
@@ -636,12 +649,16 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ghaṭafān]] — Arab tribe that formed part of the confederate army at the Trench[^s4.364]
 - [[Banū Kalb]] — people of Quḍāʿah whose idol before Islam was Wadd, at Dūmat al-Jandal[^s2.178][^bukh4920]
 - [[Banū Khuzāʿah]] — tribe that entered the covenant of the Prophet ﷺ at al-Ḥudaybiyah[^s5.200]
+- [[Muzaynah]] — entry in preparation
+- [[Juhaynah]] — entry in preparation
+- [[Banū al-Muṣṭaliq]] — entry in preparation
 
 ## Places
 
 ### Makkah and the pilgrimage
 - [[Makkah al-Mukarramah]] — town made sacred by Allāh on the day He created heavens and earth[^bukh1834]
 - [[al-Masjid al-Ḥarām]] — mosque surrounding the Kaʿbah[^s3.17], the first mosque to be set up[^bukh3425]
+- [[al-Jiʿrānah]] — entry in preparation
 - [[Zamzam]] — well by the Kaʿbah, dug again by ʿAbd al-Muṭṭalib after being lost[^s1.187][^s1.188]
 - [[al-Ṣafā]] — hill in Makkah on which the Prophet ﷺ stood to warn his kin[^bukh4770]
 - [[al-Marwah]] — hill where the Prophet ﷺ ended his going in the Farewell Pilgrimage[^musl1218]
@@ -649,6 +666,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ghār Thawr]] — entry in preparation
 - [[Jabal Abū Qubays]] — mountain of Makkah that Quraysh climbed to pray for rain in drought[^s2.131]
 - [[Dār al-Arqam]] — house by al-Ṣafā[^s2.320] where the Prophet ﷺ worshipped Allāh in secret[^s2.319]
+- [[Dār al-Nadwah]] — entry in preparation
 - [[Dhū Ṭuwā]] — valley at Makkah[^s1.211] where the Prophet ﷺ spent the night before entering[^bukh491]
 - [[Minā]] — place in the Ḥaram[^s8.474] where the Prophet ﷺ called the Arab tribes to Islam[^s2.451]
 - [[ʿArafāt]] — place outside the Ḥaram[^s8.474] where the Prophet ﷺ made his standing in pilgrimage[^musl1218]
@@ -677,6 +695,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ḥunayn]] — valley between Makkah and al-Ṭāʾif where the Prophet ﷺ fought Hawāzin[^s5.341]
 - [[al-Ṭāʾif]] — town of Thaqīf[^s2.438] that the Prophet ﷺ besieged without taking it[^bukh4325]
 - [[Khaybar]] — district of forts, farms and palms three days from Madīnah[^s5.151]
+- [[Wādī al-Qurā]] — entry in preparation
 - [[Dūmat al-Jandal]] — fortress town with villages on the edge of al-Shām[^s6.94]
 - [[Tabūk]] — place at the edge of al-Shām, the farthest the Prophet ﷺ reached[^s5.479]
 - [[Abyssinia]] — al-Ḥabashah, land to which Muslims made the first hijrah in Islam[^s2.363]

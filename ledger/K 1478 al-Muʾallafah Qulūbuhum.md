@@ -1,12 +1,16 @@
 # al-Muʾallafah Qulūbuhum — Ṣaḥīḥ al-Bukhārī nos. 1478, 3145, 3146, 3147, 3778, 4331–4334; Ṣaḥīḥ Muslim no. 1060
 
-- pages read: K 1478, 3145, 3146, 3147, 3778, 4331, 4332, 4333, 4334; M 1060 (with the editor's notes); added after the blind audit: M 1064. The other numbers of the Ṣaḥīḥayn pass were read and are listed in `review/al-Muʾallafah Qulūbuhum.sahihayn.md`.
+- pages read: K 1478, 3145, 3146, 3147, 3778, 4331, 4332, 4333, 4334; M 1060 (with the editor's notes); added after the blind audit: M 1064; the chapter heading printed after K 4666. The other numbers of the Ṣaḥīḥayn pass were read and are listed in `review/al-Muʾallafah Qulūbuhum.sahihayn.md`.
 - taḥqīq: M 1060 (one editor's note).
 - feeds: al-Muʾallafah Qulūbuhum
 - skipped: isnāds; in 1478 the glosses on Qurʾānic words that follow the report; in M 1060 two further lines of the poem. In 3147 and 4331–4334 the exchange with the Anṣār is kept as far as it bears on the gifts and those who received them.
 - unsettled: K3778.01 and K4332.01 (the division is dated «يوم فتح مكة», while K3147 and K4331 tie the Anṣār's words to the property of Hawāzin).
 
 ## Ṣaḥīḥayn
+
+### K4666.01 · matn · via
+> ﴿والمؤلفة قلوبهم﴾ قال مجاهد: يتألفهم بالعطية
+The chapter heading after no. 4666: "and those whose hearts are reconciled" (*wa-l-muʾallafati qulūbuhum*, words of the Qurʾān); Mujāhid said: he reconciles them with gifts.
 
 ### K1478.01 · matn · plain
 > عن أبيه قال: «أعطى رسول الله صلى الله عليه وآله وسلم رهطا وأنا جالس فيهم، قال: فترك رسول الله صلى الله عليه وآله وسلم منهم رجلا لم يعطه، وهو أعجبهم إلي

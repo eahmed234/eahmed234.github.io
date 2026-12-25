@@ -1,4 +1,1 @@
 # note	date	reason — delete a line to let the queue try that note again
-Umarāʾ al-Nabī	2026-12-25 06:08	1 major after the re-audit: GAP · MAJOR · Deputies over Madīnah (review/Umarāʾ al-Nabī.blind.md, .blind.1.md, .fixes.md)
-al-Muʾallafah Qulūbuhum	2026-12-25 06:09	1 major after the re-audit: GAP · MAJOR · Lead (review/al-Muʾallafah Qulūbuhum.blind.md, .blind.1.md, .fixes.md)
-Ḥārithah b. al-Nuʿmān	2026-12-25 06:21	3 major after the re-audit: UNSUPPORTED · MAJOR · Frontmatter (death); UNSUPPORTED · MAJOR · Later life and death; GAP · MAJOR · In the life of the Prophet ﷺ (review/Ḥārithah b. al-Nuʿmān.blind.md, .blind.1.md, .fixes.md)
