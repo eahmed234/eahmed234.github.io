@@ -28,7 +28,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:176–177)"
 # Ghazwat Dhī Amr (غزوة ذي أمر)
 *The expedition of Ghaṭafān to Najd, at which Duʿthūr b. al-Ḥārith drew his sword on the Prophet ﷺ*
 
-**Ghazwat Dhī Amr** is the expedition of the Prophet ﷺ to Dhū Amr in Najd, against a gathering of [[Ghaṭafān]]. It is also called the expedition of Ghaṭafān to Najd.[^s4.176] In the order of [[Ibn Isḥāq]] it comes after [[Ghazwat al-Suwayq]] and [[Ghazwat Banī Sulaym]] (at al-Kudr) and before the expedition of al-Furuʿ.[^s4.172]
+**Ghazwat Dhī Amr** is the expedition of the Prophet ﷺ to Dhū Amr in Najd, against a gathering of [[Ghaṭafān]],[^s4.176] in 3 AH.[^s4.172] It is also called the expedition of Ghaṭafān to Najd.[^s4.176] In the order of [[Ibn Isḥāq]] it comes after [[Ghazwat al-Suwayq]] and [[Ghazwat Banī Sulaym]] (at al-Kudr) and before the expedition of al-Furuʿ.[^s4.172]
 ## Cause and departure
 It reached the Messenger of Allāh ﷺ that a gathering of Banū Thaʿlabah b. Saʿīd b. Dhubyān b. Baghīḍ b. Rayth b. Ghaṭafān and of Banū Muḥārib b. Khaṣafah b. Qays had assembled at Dhū Amr, intending to strike at the outskirts of his territory. A man of theirs called [[Duʿthūr b. al-Ḥārith]] b. Muḥārib ﵁ had gathered them.[^s4.176] The Prophet ﷺ called the Muslims out and set out with four hundred and fifty men, who had a number of horses with them, leaving [[ʿUthmān b. ʿAffān]] ﵁ as deputy over [[al-Madīnah al-Munawwarah|Madīnah]].[^s4.176]
 
@@ -44,6 +44,8 @@ Duʿthūr went back to his people, who asked what was the matter with him. He sa
 The Prophet ﷺ returned to Madīnah and met no fighting.[^s4.176] His absence was fifteen nights.[^s4.176]
 
 ## Disputes
+**Date.** [[Ibn Saʿd]] dates the expedition to Rabīʿ al-Awwal, at the head of twenty-five months, and Ibn Isḥāq to Muḥarram of 3 AH.[^s4.172]
+
 **Length of the stay.** Abū ʿUmar said that the Prophet ﷺ stayed in Najd the whole of Ṣafar.[^s4.176]
 
 **Whether it is the same story as Dhāt al-Riqāʿ.** al-Bayhaqī said that a story resembling that of Duʿthūr will come in [[Ghazwat Dhāt al-Riqāʿ]], and that perhaps they are two stories.[^s4.177] It is said in *al-Bidāyah* that, if this one is preserved, it is certainly a different one: the man in that story was also named Ghawrath [b. al-Ḥārith] and did not become Muslim but stayed on his religion, though he made a covenant with the Prophet ﷺ not to fight him.[^s4.177]
@@ -53,4 +55,4 @@ The Prophet ﷺ returned to Madīnah and met no fighting.[^s4.176] His absence w
 
 [^s4.176]: *Subul al-Hudā*, 4:176.
 [^s4.177]: *Subul al-Hudā*, 4:177.
-[^s4.172]: *Subul al-Hudā*, 4:172, from Ibn Isḥāq.
+[^s4.172]: *Subul al-Hudā*, 4:172.
