@@ -4395,3 +4395,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · K2894.04 — the report has ʿUbādah marry her after the dream (so also K2877.05, M1912.11), while K2788.01 has her already his wife at it; reading taken: each entry keeps its report's wording; a note states the marriage and no order of the two
 - 2026-12-25 · verify · B11.309.22, B10.228.21 — Ibn Kathīr says the scholars mention no year but 27, while he himself reports Ibn Jarīr, after al-Wāqidī, putting the conquest of Cyprus, in which she died, under 28; reading taken: both years kept, the verdict given as his
 - 2026-12-25 · fix · I 8:376 / I8.376.09 — after «فلعل», «وهي أختها» may be a second possibility or a plain statement; reading taken: nickname and sisterhood both given as tentative («or»), with the writers of reports who state it firmly
+
+## Shujāʿ b. Wahb
+- 2026-12-25 · ledger · I3.256.01 — the nasab has «كبير» where the editors' note at *Subul* 6:77 (S6.77.33) prints «كثير»; reading taken: Kabīr, as printed in *al-Iṣābah*
+- 2026-12-25 · ledger · I3.256.07 — the sense of «وكذا قال الواقدي: عن شمر، عن الزهري» is unclear; reading taken: al-Wāqidī said the like of the report that he was sent to Jabalah, the chain left as printed
+- 2026-12-25 · rewrite · I3.256.07 — al-Wāqidī is also listed for al-Ḥārith (S11.358.12); reading taken: the note names only Ibn Mandah for «نحوه» and leaves al-Wāqidī on the al-Ḥārith side
+- 2026-12-25 · verify · S11.359.12 — «باد ملكه» can be read as a prayer or as a statement ("his kingship has perished"); reading taken: "May his kingship perish", as in the ledger and Kutub al-Nabī
