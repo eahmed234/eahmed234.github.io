@@ -4167,3 +4167,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S6.358.12 — the speaker of «قال» before «في زاد المعاد، وفي العيون» is unclear; reading taken: no speaker named
 - 2026-12-25 · ledger · S6.359.05 — the sense of «ولو أرادك بالأهدى» is unclear; reading taken: left open, only the first clause to be used
 - 2026-12-25 · verify · I2.513.01 — Zayd's delegation is dated to year 9, but the note also reports years 7 and 10 for ʿAdī's coming; reading taken: year 9 stated for Zayd in the text, no year tag
+
+## Wafd ʿAbd al-Qays
+- 2026-12-25 · ledger · S6.303.01 — Salamah b. ʿIyāḍ is called «الأسدي» and these pages do not say he was of ʿAbd al-Qays; reading taken: named as printed, as al-Jārūd's companion and ally
+- 2026-12-25 · ledger · S6.304.12 — the print of the description of al-Jārūd's and Salamah's lands is obscure; reading taken: only the questions and the advice given
+- 2026-12-25 · ledger · S6.305.03 — the correction quoted from al-Nūr reads "al-Jārūd Bishr b. al-Muʿallā"; reading taken: as printed
+- 2026-12-25 · ledger · S6.367.09 — the "two smallest things" saying is al-Ashajj's at 6:367 and the Prophet's ﷺ at 6:368; reading taken: each as printed
+- 2026-12-25 · ledger · S6.368.11 — «محراب» is a slip for «مرحبا»; reading taken: "welcome", as in the Ṣaḥīḥayn
+- 2026-12-25 · ledger · S6.371.09 — the reconciliation of Ibn Saʿd's twenty with the thirteen is garbled («مجمع عليه»); reading taken: only that the rest were followers
+- 2026-12-25 · ledger · S6.371.14 — the print says jihād "was then" an individual duty, against the sense of the argument; reading taken: clause not to be used
