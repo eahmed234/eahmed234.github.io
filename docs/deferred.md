@@ -4332,3 +4332,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · I7.365.05, I4.339.01 — Ibn Isḥāq is quoted as naming the brother at Badr ʿAtīk (7:365) and ʿUbayd (4:339); reading taken: both reported
 - 2026-12-25 · rewrite · S12.213.02 — the Prophet's ﷺ words stand in the editors' bracket and n. 2 gives a shorter manuscript text; reading taken: only the point both share
 - 2026-12-25 · verify · I7.366.21 — «وقال الطبراني وفيه موسى …» may be al-Ṭabarānī's own remark or al-Haythamī's after naming al-Ṭabarānī; reading taken: the narrator's weakness is stated of al-Ṭabarānī's chain with no grader named
+## ʿAbdullāh b. Abī Bakr
+- 2026-12-25 · ledger · I4.24.08–I4.25.05 — the speaker of «قال» and «قالوا» around the verdict on al-Haytham b. ʿAdī, and how far al-Ḥākim's report runs, are not clear; reading taken: no speaker named for the forty nights or the burial
+- 2026-12-25 · ledger · I4.26.05 — the print has «عبد الله بن أبي», without «بكر»; reading taken: kept as printed, with «(Bakr)» marked as supplied
+- 2026-12-25 · rewrite · S2.427.05 — «فكفله ابنة عبد الله»; reading taken: the note says his son ʿAbdullāh stood surety
+- 2026-12-25 · rewrite · S2.427.06 — ʿAbdullāh is in Makkah when Ubayy sets out for Uḥud, while I4.24.05 has him take the family to Madīnah (undated); reading taken: both told as printed, neither dated
+- 2026-12-25 · rewrite · I4.26.05 — al-Dāraquṭnī's «عبد الله بن أبي»; reading taken: the note gives the verdict as on a ḥadīth transmitted from the subject of the entry
+- 2026-12-25 · verify · S3.239.23 — «فبعث ابنة عبد الله»; reading taken: the note says Abū Bakr sent ʿAbdullāh, who carried the money to the cave
+- 2026-12-25 · fix · I 4:26 (I4.26.06) — «قد أوردته» follows al-Dāraquṭnī's remark and may mean the ḥadīth he mentions or al-Baghawī's; reading taken: the sentence on *al-Khiṣāl al-mukaffirah* stands after al-Dāraquṭnī's verdict, in the page's order, with "it"
