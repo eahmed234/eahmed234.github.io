@@ -20,6 +20,10 @@
 > ﴿الم * غلبت الروم﴾ إلى ﴿سيغلبون﴾ والروم قد مضى
 (Masrūq from Ibn Masʿūd) "Alif Lām Mīm. The Romans have been defeated" as far as "they will prevail": and the (matter of the) Romans has passed.
 
+### K4774.02 · matn · plain
+> ﴿لا تبديل لخلق الله﴾ لدين الله خلق الأولين دين الأولين، والفطرة الإسلام.
+(al-Bukhārī's chapter text following no. 4774) "There is no changing Allāh's creation": the religion of Allāh; "the creation of the ancients" is the religion of the ancients; and the *fiṭrah* is Islam.
+
 ### K4775.01 · matn · plain
 > ما من مولود إلا يولد على الفطرة، فأبواه يهودانه، أو ينصرانه، أو يمجسانه
 Abū Hurayrah: the Messenger of Allāh ﷺ said: "There is no child but is born on the *fiṭrah*; then his parents make him a Jew, a Christian or a Magian", as an animal brings forth a whole animal, in which no mutilation is perceived.

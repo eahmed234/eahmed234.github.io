@@ -4497,3 +4497,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Rūm
 - 2026-12-25 · rewrite · S2.427.05 — the print has «فكفله ابنة عبد الله», the next sentences speak of ʿAbdullāh b. Abī Bakr; reading taken: "ʿAbdullāh stood surety for him", no further name at that point
 - 2026-12-25 · rewrite · S2.427.02 — who says «أنا حبك» is not stated; reading taken: "a wager followed", no proposer named
+- 2026-12-25 · verify · S 2:426 — the pages place the opening's coming down while the news had reached the Prophet ﷺ at Makkah, but do not call the whole sūrah Makkan; reading taken: the body and `period` speak only of the opening, the `makki` tag is kept
+- 2026-12-25 · verify · S8.123.07 — two chains are run together in print; reading taken: "in Aḥmad, in one version from a man of the Companions"

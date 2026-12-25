@@ -48,11 +48,11 @@ The believers learned of the victory on the day it happened, the day of [[Ghazwa
 
 ## The verse of the *fiṭrah*
 
-[[Abū Hurayrah]] ﵁ reported that the Messenger of Allāh ﷺ said: "There is no child but is born on the *fiṭrah* (the nature on which Allāh created people); then his parents make him a Jew, a Christian or a Magian, as an animal brings forth a whole animal in which you find no mutilation." The report closes with verse 30: "The *fiṭrah* of Allāh upon which He created people; there is no changing Allāh's creation; that is the upright religion."[^bukh4775] In one wording Abū Hurayrah says: "Recite, if you wish", and quotes the verse.[^musl2658]
+[[Abū Hurayrah]] ﵁ reported that the Messenger of Allāh ﷺ said: "There is no child but is born on the *fiṭrah*; then his parents make him a Jew, a Christian or a Magian, as an animal brings forth a whole animal; do you perceive any mutilation in it?" The report closes with verse 30: "The *fiṭrah* of Allāh upon which He created people; there is no changing Allāh's creation; that is the upright religion."[^bukh4775] In one wording Abū Hurayrah says: "Recite, if you wish", and quotes the verse.[^musl2658] The words "Allāh's creation" in the verse mean the religion of Allāh, and the *fiṭrah* is Islam.[^bukh4774]
 
 ## Recitation in prayer
 
-The Prophet ﷺ recited Sūrat al-Rūm in [[Ṣalāt al-Nabī|prayer]];[^s8.121] one report places the recitation in the dawn prayer.[^s8.123]
+The Prophet ﷺ recited Sūrat al-Rūm in [[Ṣalāt al-Nabī|prayer]],[^s8.121] and reports place this in the dawn prayer. In one of them he faltered at a verse, and when he had finished he said that the Qurʾān was being confused for him by people who prayed with him without performing the ablution well, and that whoever attended the prayer should perform it well.[^s8.123]
 
 ## References
 
@@ -63,9 +63,10 @@ The Prophet ﷺ recited Sūrat al-Rūm in [[Ṣalāt al-Nabī|prayer]];[^s8.121]
 [^s2.426]: *Subul al-Hudā*, 2:426, from Aḥmad, al-Tirmidhī and others.
 [^s2.427]: *Subul al-Hudā*, 2:427.
 [^s8.121]: *Subul al-Hudā*, 8:121, from al-Agharr, in al-Ṭabarānī with trustworthy narrators.
-[^s8.123]: *Subul al-Hudā*, 8:123, from al-Agharr al-Muzanī, in al-Bazzār.
+[^s8.123]: *Subul al-Hudā*, 8:123, from al-Agharr al-Muzanī, in al-Bazzār; the faltering at a verse from Shabīb Abū Rawḥ, in Aḥmad, in one version from a man of the Companions.
 [^bukh1007]: *Ṣaḥīḥ al-Bukhārī*, no. 1007.
 [^bukh4767]: *Ṣaḥīḥ al-Bukhārī*, no. 4767.
+[^bukh4774]: *Ṣaḥīḥ al-Bukhārī*, no. 4774, in the chapter heading that follows it.
 [^bukh4775]: *Ṣaḥīḥ al-Bukhārī*, no. 4775.
 [^musl2658]: *Ṣaḥīḥ Muslim*, no. 2658.
 [^musl2798]: *Ṣaḥīḥ Muslim*, no. 2798.
