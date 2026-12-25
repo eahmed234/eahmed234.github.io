@@ -1,3 +1,1 @@
 # note	date	reason — delete a line to let the queue try that note again
-Umarāʾ al-Nabī	2026-12-25 03:22	2 major after the re-audit: GAP · MAJOR · Deputies over Madīnah; GAP · MAJOR · Makkah, Najrān, Taymāʾ and ʿUmān (review/Umarāʾ al-Nabī.blind.md, .blind.1.md, .fixes.md)
-al-Muʾallafah Qulūbuhum	2026-12-25 05:07	1 major after the re-audit: GAP · MAJOR · Lead (review/al-Muʾallafah Qulūbuhum.blind.md, .blind.1.md, .fixes.md)

@@ -33,12 +33,14 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Tajdīd al-Kaʿbah]] (before the mission; five years or fifteen are given[^s2.173]) — the rebuilding of the Kaʿbah by Quraysh, for whom he set the Black Stone in its place[^s2.171]
 - [[Mabʿath al-Nabī]] (aged forty[^s2.225]) — the beginning of revelation, in the cave of Ḥirāʾ[^bukh3]
 - [[al-Daʿwah al-Sirriyyah wal-Jahriyyah]] (in secret for three years or, by another report, four[^s2.322]) — the call to Islam in Makkah, first in secret and then in public[^s2.322][^bukh4971]
+- [[Islām Ḥamzah b. ʿAbd al-Muṭṭalib]] — entry in preparation
 - [[Inshiqāq al-Qamar]] (before the Hijrah[^s9.431]) — the splitting of the moon, shown to the people of Makkah when they asked for a sign[^bukh3868]
 - [[al-Hijrah ilā al-Ḥabashah]] (from Rajab of the fifth year of the mission[^s2.363]) — the two emigrations of Muslims to Abyssinia, for fear of being turned from their religion[^s2.363]
 - [[Islām ʿUmar b. al-Khaṭṭāb]] — entry in preparation
 - [[al-Ḥiṣār fī Shiʿb Abī Ṭālib]] (three years[^s2.379]) — the boycott and confinement of Banū Hāshim and Banū al-Muṭṭalib by Quraysh[^s2.377]
 - [[ʿĀm al-Ḥuzn]] (three years before the Hijrah, on the well-known view[^s2.428]) — the Year of Grief, in which Abū Ṭālib and Khadījah ﵂ died[^s2.428]
 - [[Riḥlat al-Ṭāʾif]] (Shawwāl of the tenth year[^s2.438]) — his journey to seek the help of Thaqīf, whose chiefs rejected him[^s2.438]
+- [[Islām al-Jinn]] — entry in preparation
 - [[ʿArḍ al-Nabī ʿalā al-Qabāʾil]] — entry in preparation
 - [[Yawm Buʿāth]] — entry in preparation
 - [[al-Isrāʾ wal-Miʿrāj]] (before the Hijrah[^s3.64]; the year is disputed[^s3.65]) — the journey by night from Makkah to Bayt al-Maqdis and the ascent through the heavens[^s3.67]
@@ -77,6 +79,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ghazwat Badr al-Mawʿid]] (4 AH; the month is disputed[^s4.339]) — the return to Badr to keep the appointment Abū Sufyān had named[^s4.337], which he did not keep[^s4.338]
 - [[Ghazwat Dūmat al-Jandal]] (Rabīʿ al-Awwal 5 AH[^i8.246]) — an expedition with a thousand Companions towards al-Shām, whose people scattered before it[^s4.342]
 - [[Ghazwat Banī al-Muṣṭaliq]] (Shaʿbān of 5 or 6 AH[^s4.355]) — the expedition also called al-Muraysīʿ, on which Ibn Ubayy spoke the words that Sūrat al-Munāfiqūn answers[^s4.344][^s4.354]
+- [[Nuzūl Āyat al-Tayammum]] — entry in preparation
 - [[Nuzūl al-Ḥijāb]] — entry in preparation
 - [[Ḥādithat al-Ifk]] (5 AH, by the view preferred over 6[^s4.355]) — the slander against ʿĀʾishah ﵂ and the revelation of her innocence[^bukh4141]
 - [[Ghazwat al-Khandaq]] (5 AH, according to the majority[^s4.396]) — the Battle of the Trench, the siege of Madīnah by Quraysh, Ghaṭafān and their allies[^s4.363][^s4.364]
@@ -95,12 +98,16 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Sariyyat Wādī al-Qurā]] (Ramaḍān 6 AH[^s6.99]) — Zayd b. Ḥārithah's ﵁ expedition against Banū Fazārah[^s6.99]
 - [[Sariyyat al-ʿUraniyyīn]] (6 AH; the month is disputed[^s6.117]) — the pursuit of men who had killed the Prophet's ﷺ herdsman and driven off his camels[^s6.115]
 - [[Ṣulḥ al-Ḥudaybiyah]] (Dhū al-Qaʿdah 6 AH, on the majority view[^s5.70]) — the Treaty of al-Ḥudaybiyah, a truce of ten years with Quraysh[^s5.52]
+- [[Siḥr Labīd b. al-Aʿṣam]] — entry in preparation
 - [[Bayʿat al-Riḍwān]] (Dhū al-Qaʿdah 6 AH, on the majority view[^s5.70]) — the pledge given to the Prophet ﷺ beneath a tree at al-Ḥudaybiyah[^musl1856]
 - [[Kutub al-Nabī ﷺ ilā al-Mulūk]] (from Dhū al-Ḥijjah 6 AH[^s11.344]) — his letters to kings, calling them to Islam[^s11.344][^musl1774]
 - [[Ghazwat Dhī Qarad]] (disputed: before al-Ḥudaybiyah, or three days before Khaybar[^s5.106]) — the pursuit of horsemen of Ghaṭafān who had raided the Prophet's ﷺ milch camels[^s5.95]
 - [[Ghazwat Khaybar]] (late Muḥarram 7 AH according to Ibn Isḥāq; the year is disputed[^s5.152]) — the campaign against the forts of Khaybar, a district three days from Madīnah[^s5.151]
+- [[Sariyyat Abān b. Saʿīd ilā Najd]] — entry in preparation
 - [[Ghazwat Dhāt al-Riqāʿ]] (disputed: 4 AH, 5 AH or after Khaybar[^s5.180]) — an expedition on which he met a gathering of Ghaṭafān without fighting and led the Prayer of Fear[^bukh4127]
 - [[Sariyyat al-Mayfaʿah]] (Ramaḍān 7 AH[^s6.133]) — Ghālib b. ʿAbdillāh al-Laythī's expedition against Banū ʿUwāl and Banū ʿAbd b. Thaʿlabah[^s6.133]
+- [[Sariyyat Bashīr b. Saʿd ilā Banī Murrah]] — entry in preparation
+- [[Sariyyat al-Ḥuraqāt]] — entry in preparation
 - [[ʿUmrat al-Qaḍāʾ]] (Dhū al-Qaʿdah 7 AH[^s5.189]) — the ʿumrah made under the terms of al-Ḥudaybiyah, with a stay of three days in Makkah[^s5.189][^bukh4251]
 - [[Sariyyat Dhāt Aṭlāḥ]] (Rabīʿ al-Awwal 8 AH[^s6.143]) — Kaʿb b. ʿUmayr's ﵁ expedition of fifteen men to Dhāt Aṭlāḥ in the land of al-Shām[^s6.143]
 - [[Ghazwat Muʾtah]] (Jumādā al-Ūlā 8 AH[^s6.144]) — the expedition to al-Balqāʾ[^s6.144], on which Zayd, Jaʿfar and Ibn Rawāḥah ﵃ were killed in command one after another[^bukh4262]
@@ -118,6 +125,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah]] (Dhū al-Qaʿdah[^s5.406] 8 AH[^s5.382]) — the division of the spoils of Ḥunayn[^s5.396]
 - [[Sariyyat al-Fuls]] (Rabīʿ al-Ākhir 9 AH[^s6.218]) — ʿAlī's ﵁ expedition to demolish al-Fuls, the idol of Ṭayyiʾ[^s6.218]
 - [[Ghazwat Tabūk]] (Rajab 9 AH[^s5.442]) — the Prophet's ﷺ last expedition, called the expedition of hardship[^s5.442][^bukh4417]
+- [[Īlāʾ al-Nabī min Nisāʾih]] — entry in preparation
 - [[Sariyyat Khālid b. al-Walīd ilā Ukaydir]] (Rajab 9 AH[^s6.220]) — Khālid's ﵁ expedition against the lord of Dūmat al-Jandal[^s6.220]
 - [[Hadam Masjid al-Ḍirār]] (on the return from Tabūk[^s5.471]) — the burning and levelling of a mosque built by hypocrites[^s5.471][^s5.472]
 
@@ -130,9 +138,17 @@ Names are written in the IJMES system of transliteration. The search box also fi
   - [[Wafd Bahrāʾ]] — thirteen men who lodged with al-Miqdād b. ʿAmr ﵁ and became Muslims[^s6.284]
   - [[Wafd Najrān]] — Christians who disputed about ʿĪsā ﵊[^s6.417], declined the mutual imprecation[^s6.419] and made peace on tribute[^s6.420]
   - [[Wafd Banī Ḥanīfah]] — the delegation of al-Yamāmah, among whom was Musaylimah the Liar[^s6.326]
+  - [[Wafd ʿAbd al-Qays]] — entry in preparation
+  - [[Wafd Banī ʿĀmir b. Ṣaʿṣaʿah]] — entry in preparation
+  - [[Wafd Ṭayyiʾ]] — entry in preparation
+  - [[Wafd Banī Saʿd b. Bakr]] — entry in preparation
   - [[Wafd Kindah]] (10 AH[^i1.239]) — horsemen of Kindah, among them al-Ashʿath b. Qays[^i1.239]
+  - [[Wafd Hamdān]] — entry in preparation
+  - [[Wafd Ḥimyar]] — entry in preparation
 - [[Ḥajjat Abī Bakr al-Ṣiddīq]] (9 AH[^s12.74]) — the pilgrimage led by Abū Bakr ﵁, at which Sūrat Barāʾah was announced[^bukh369]
+- [[Sariyyat Dhī al-Khalaṣah]] — entry in preparation
 - [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman]] (the second in Ramaḍān[^s6.238]) — ʿAlī's ﵁ two missions to Yemen, on which Hamdān and then Madhḥij accepted Islam[^s6.235][^s6.238]
+- [[Baʿth Abī Mūsā wa-Muʿādh ilā al-Yaman]] — entry in preparation
 - [[Ḥajjat al-Wadāʿ]] (10 AH[^musl1218]) — the Farewell Pilgrimage, the only ḥajj the Prophet ﷺ performed after the Hijrah[^musl1218]
 - [[Sariyyat Usāmah b. Zayd]] (ordered in late Ṣafar 11 AH[^s6.248]) — Usāmah's ﵁ expedition to Ubnā, ordered by the Prophet ﷺ and sent on by Abū Bakr ﵁[^s6.248][^i1.202]
 - [[Wafāt al-Nabī]] (a Monday in Rabīʿ al-Awwal, the twelfth according to most[^s12.305]) — the Prophet's ﷺ death at the age of sixty-three[^musl2349], in the house of ʿĀʾishah ﵂[^s12.261]
@@ -166,12 +182,15 @@ Names are written in the IJMES system of transliteration. The search box also fi
 ### How he lived
 - [[Ṣalāt al-Nabī]] — his prayer, from the opening *takbīr*[^bukh735] to the greeting of peace[^musl498]
 - [[Qiyām al-Nabī]] — his prayer by night, in which he stood until his feet swelled[^bukh4836]
+- [[Ṣalāt al-Khawf]] — entry in preparation
 - [[Ṣawm al-Nabī]] — his fasting, in Ramaḍān and through much of Shaʿbān[^bukh1969], and his retreat in the mosque[^musl1172]
 - [[Bayt al-Nabī]] — his apartments beside the mosque[^s3.348] and his life at home, where he served his household[^bukh676]
 - [[Ṭaʿām al-Nabī]] — what he ate and drank, and how; he never found fault with any food[^bukh5409]
 - [[Libās al-Nabī]] — his clothing, his sandals and the silver ring engraved "Muḥammad is the Messenger of Allāh"[^s7.324]
 - [[Nawm al-Nabī]] — how he slept, his words on lying down and waking[^bukh6312], and his dreams[^bukh3]
 - [[Safar al-Nabī]] — how he set out, rode and came home; he liked to leave on a Thursday[^s7.419]
+- [[Dawābb al-Nabī]] — entry in preparation
+- [[Silāḥ al-Nabī]] — entry in preparation
 - [[Aqḍiyat al-Nabī]] — his judgements in the cases that people brought to him[^s9.165]
 - [[Muʿjizāt al-Nabī]] — his miracles, among them the water that welled from between his fingers[^bukh3572]
 
@@ -209,6 +228,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-ʿAbbās b. ʿAbd al-Muṭṭalib]] ﵁ — paternal uncle of the Prophet ﷺ who stood firm at Ḥunayn[^i3.511]
 - [[Ṣafiyyah bint ʿAbd al-Muṭṭalib]] ﵂ — paternal aunt of the Prophet ﷺ and mother of al-Zubayr ﵁[^i8.213]
 - [[Jaʿfar b. Abī Ṭālib]] ﵁ — cousin of the Prophet ﷺ, emigrant to al-Ḥabashah, killed at Muʾtah[^i1.592][^i1.593]
+- [[Fāṭimah bint Asad]] ﵂ — entry in preparation
+- [[ʿAqīl b. Abī Ṭālib]] ﵁ — entry in preparation
 - [[ʿAbdullāh b. Jaʿfar]] ﵁ — son of Jaʿfar born in al-Ḥabashah, known for his generosity[^s11.113][^s11.112]
 - [[ʿAbdullāh b. ʿAbbās]] ﵄ — son of the Prophet's ﷺ paternal uncle, called Interpreter of the Qurʾān[^s11.121]
 - [[al-Faḍl b. al-ʿAbbās]] ﵁ — cousin of the Prophet ﷺ who rode behind him at the Farewell Pilgrimage[^bukh1544]
@@ -264,20 +285,31 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Zubayr b. al-ʿAwwām]] ﵁ — cousin and disciple of the Prophet ﷺ, one of the ten promised Paradise[^i2.457]
 - [[Saʿd b. Abī Waqqāṣ]] ﵁ — early Muslim, the first to shoot an arrow in the path of Allāh[^s11.315]
 - [[Saʿīd b. Zayd]] ﵁ — one of the ten attested Paradise, husband of ʿUmar's ﵁ sister[^i3.87][^s11.317]
+- [[Fāṭimah bint al-Khaṭṭāb]] ﵂ — entry in preparation
 - [[Abū ʿUbaydah b. al-Jarrāḥ]] ﵁ — Companion whom the Prophet ﷺ named the trustworthy one of this community[^bukh3744]
 
 ### Groups among the Companions
 - [[al-Muhājirūn]] — the Companions who emigrated, driven from their homes, helping Allāh and His Messenger ﷺ[^s4.329]
 - [[Ahl al-Bayt]] — entry in preparation
+- [[Awlād al-Nabī]] — entry in preparation
+- [[Aʿmām al-Nabī wa-ʿAmmātuh]] — entry in preparation
+- [[Marāḍiʿ al-Nabī]] — entry in preparation
 - [[al-Anṣār]] — al-Aws and al-Khazraj of Madīnah, who sheltered and helped the Prophet ﷺ[^s3.201][^s3.203]
 - [[al-Sābiqūn al-Awwalūn]] — entry in preparation
+- [[al-Mustaḍʿafūn]] — entry in preparation
+- [[al-Mustahziʾūn]] — entry in preparation
 - [[Ahl Badr]] — Companions present with the Prophet ﷺ at the battle of Badr[^bukh3956]
+- [[Shuhadāʾ Uḥud]] — entry in preparation
+- [[al-ʿAsharah al-Mubashsharah]] — entry in preparation
 - [[Ahl al-Ṣuffah]] — poor Muslims[^bukh602] who lodged in a shaded place in the Prophet's ﷺ mosque[^s6.120]
 - [[Kuttāb al-Nabī]] — entry in preparation
+- [[Qurrāʾ al-Ṣaḥābah]] — entry in preparation
 - [[Rusul al-Nabī]] — entry in preparation
 - [[Umarāʾ al-Nabī]] — entry in preparation
+- [[Khadam al-Nabī]] — entry in preparation
 - [[al-Nuqabāʾ]] — twelve men of the Anṣār chosen at al-ʿAqabah to be over their people[^s3.204]
 - [[al-Thalāthah alladhīna Khullifū]]
+- [[al-Bakkāʾūn]] — entry in preparation
 - [[al-Munāfiqūn]] — the hypocrites of Madīnah, who made a show of Islam and concealed unbelief[^s3.416]
 - [[al-Muʾallafah Qulūbuhum]] — entry in preparation
 
@@ -292,6 +324,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿUthmān b. Maẓʿūn]] ﵁ — early Muslim[^i4.381], the first of the Muhājirūn to die in al-Madīnah[^i4.382]
 - [[Abū Salamah b. ʿAbd al-Asad]] ﵁ — early emigrant, the Prophet's ﷺ cousin and brother by nursing, husband of Umm Salamah ﵂
 - [[ʿAbdullāh b. Jaḥsh]] ﵁ — commander of the expedition to Baṭn Nakhlah, killed at Uḥud[^s6.16][^i4.32]
+- [[Ḥamnah bint Jaḥsh]] ﵂ — entry in preparation
 - [[Abū Fukayhah]] ﵁ — early Muslim tortured for his faith until Abū Bakr ﵁ freed him[^i7.268]
 - [[Zunnīrah al-Rūmiyyah]] ﵂ — early Muslim woman who lost her sight under torment and had it restored[^i8.151]
 - [[Lubaybah]] ﵂ — slave-girl tormented for her faith in Makkah and bought by Abū Bakr ﵁[^s2.361]
@@ -314,13 +347,18 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Marthad b. Abī Marthad al-Ghanawī]] ﵁ — Companion present at Badr, martyred in the expedition of al-Rajīʿ[^i6.56]
 - [[Hishām b. al-ʿĀṣ]] ﵁ — brother of ʿAmr, prevented by his people from emigrating to Madīnah[^s3.226]
 - [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ — early emigrant held in Makkah[^i4.624], for whom the Prophet ﷺ prayed[^bukh804]
+- [[ʿAbdullāh b. Abī Umayyah]] ﵁ — entry in preparation
+- [[ʿAbdullāh b. Abī Rabīʿah]] ﵁ — entry in preparation
 - [[Salāmah b. Hishām]] ﵁ — early Muslim of Banū Makhzūm named in the Prophet's ﷺ prayer for deliverance[^i3.130]
 - [[al-Walīd b. al-Walīd]] ﵁ — brother of Khālid, imprisoned for his Islam and prayed for by name[^i6.484]
 - [[Shuraḥbīl b. Ḥasanah]] ﵁ — early emigrant to al-Ḥabashah who wrote for the Prophet ﷺ[^s11.385]
 - [[Asmāʾ bint Abī Bakr]] ﵂ — woman who divided her girdle to tie up the Prophet's ﷺ emigration provisions[^bukh2979]
+- [[ʿAbdullāh b. Abī Bakr]] ﵁ — entry in preparation
+- [[Umm Rūmān]] ﵂ — entry in preparation
 - [[Asmāʾ bint ʿUmays]] ﵂ — emigrant by ship, told by the Prophet ﷺ that the people of the ship had two emigrations[^musl2503]
 - [[Muḥraz b. Naḍlah]] ﵁ — horseman present at Badr and killed pursuing the raiders at Dhū Qarad[^i5.582]
 - [[ʿUbaydah b. al-Ḥārith]] ﵁ — Muṭṭalibī[^i4.352] who duelled at Badr and died of his wound[^i4.353]
+- [[Misṭaḥ b. Uthāthah]] ﵁ — entry in preparation
 - [[Abū Sinān b. Miḥṣan]] ﵁ — brother of ʿUkkāshah who died during the siege of Banū Qurayẓah[^i7.163]
 - [[Sinān b. Abī Sinān al-Asadī]] ﵁ — nephew of ʿUkkāshah ﵁ who fought at Badr[^i3.156]
 - [[Abū Baṣīr (ʿUtbah b. Asīd)]] ﵁ — Companion returned to Quraysh after al-Ḥudaybiyah, who escaped and intercepted their caravans[^bukh2731]
@@ -338,14 +376,21 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Barāʾ b. Maʿrūr]] ﵁ — Anṣārī chief[^s3.202] who faced the Kaʿbah in prayer before the Prophet ﷺ did[^i1.415]
 - [[Saʿd b. al-Rabīʿ]] ﵁ — Anṣārī leader who offered to share his wealth with ʿAbd al-Raḥmān b. ʿAwf[^bukh2048]
 - [[Asʿad b. Zurārah]] ﵁ — leader of Banū al-Najjār at al-ʿAqabah, early among the Anṣār[^s3.204]
+- [[Muʿādh b. ʿAfrāʾ]] ﵁ — entry in preparation
+- [[Saʿd b. Khaythamah]] ﵁ — entry in preparation
+- [[Abū al-Haytham b. al-Tayyihān]] ﵁ — entry in preparation
 - [[Jābir b. ʿAbdillāh]] ﵄ — Companion of the Anṣār who narrated much from the Prophet ﷺ[^i1.546]
 - [[Zayd b. Thābit]] ﵁ — scribe of the revelation who later collected the Qurʾān under Abū Bakr[^bukh4679]
 - [[Ubayy b. Kaʿb]] ﵁ — one of four from whom the Prophet ﷺ said to take the Qurʾān[^bukh3808]
+- [[Khuzaymah b. Thābit]] ﵁ — entry in preparation
 - [[Anas b. Mālik]] ﵁ — Anṣārī who served the Messenger of Allāh ﷺ for ten years[^s11.414]
+- [[Sahl b. Saʿd al-Sāʿidī]] ﵁ — entry in preparation
 - [[Kaʿb b. Mālik]] ﵁ — Anṣārī poet, one of the three who stayed behind from Tabūk[^i5.457]
 - [[al-Ḥubāb b. al-Mundhir]] ﵁ — Companion who advised moving to the water nearest the enemy at Badr[^s4.30]
 - [[ʿAbdullāh b. Rawāḥah]] ﵁ — Anṣārī poet[^i4.72], killed as the third commander at Muʾtah[^bukh4261][^bukh4262]
 - [[Abū Ayyūb al-Anṣārī]] ﵁ — Anṣārī with whom the Prophet ﷺ stayed on arriving in Madīnah[^i2.200]
+- [[ʿAbdullāh b. Zayd b. ʿAbd Rabbih]] ﵁ — entry in preparation
+- [[Ḥārithah b. al-Nuʿmān]] ﵁ — entry in preparation
 - [[Abū Lubābah b. ʿAbd al-Mundhir]] ﵁ — Anṣārī left in charge of Madīnah during the Badr campaign[^s4.124]
 - [[ʿUmayr b. al-Ḥumām]] ﵁ — Anṣārī who threw away his dates at Badr, fought and was killed[^musl1901]
 - [[Muʿādh b. ʿAmr b. al-Jamūḥ]] ﵁ — young Anṣārī counted among those who killed Abū Jahl at Badr[^bukh3141]
@@ -361,12 +406,14 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Sawād b. Ghaziyyah]] ﵁ — Companion who asked retaliation at Badr, then embraced the Prophet ﷺ[^i3.180][^i3.181]
 - [[ʿUbādah b. al-Ṣāmit]] ﵁ — leader on the night of al-ʿAqabah and witness of Badr[^bukh18]
 - [[Muḥammad b. Maslamah]] ﵁ — Anṣārī[^i6.28] who with his companions killed Kaʿb b. al-Ashraf[^bukh4037]
+- [[Maḥmūd b. Maslamah]] ﵁ — entry in preparation
 - [[al-Mundhir b. Qudāmah]] ﵁ — Anṣārī of Badr placed over the captives of Banū Qaynuqāʿ[^i6.172]
 - [[Abū Dujānah]] ﵁ — Anṣārī who took the Prophet's ﷺ sword at Uḥud[^s4.192][^s4.193]
 - [[al-Ḥārith b. al-Ṣimmah]] ﵁ — Anṣārī[^s6.61] who stood firm at Uḥud[^s4.197] and was martyred at Biʾr Maʿūnah[^i1.673]
 - [[Nusaybah bint Kaʿb]] ﵂ — Anṣārī woman who fought in defence of the Prophet ﷺ at Uḥud[^i8.442]
 - [[Thābit b. Qays]] ﵁ — orator of the Anṣār, given glad tidings of Paradise[^musl119]
 - [[Ḥassān b. Thābit]] ﵁ — poet of the Messenger of Allāh ﷺ[^i2.55], who defended him against the polytheists[^bukh3531]
+- [[Kaʿb b. Zuhayr]] ﵁ — entry in preparation
 - [[Abū Ṭalḥah al-Anṣārī]] ﵁ — Anṣārī archer who shielded the Prophet ﷺ at Uḥud[^bukh3811]
 - [[Abū Saʿīd al-Khudrī]] ﵁ — Anṣārī who reported much from the Prophet ﷺ[^i3.65], counted the most learned of the younger Companions[^i3.66]
 - [[al-Barāʾ b. Mālik]] ﵁ — brother of Anas ﵁, named by the Prophet ﷺ among those whose oath Allāh would fulfil[^i1.414]
@@ -404,6 +451,9 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — Companion whom the Prophet ﷺ sent to estimate the date harvest of Madīnah[^i5.278]
 - [[Qays b. Saʿd b. ʿUbādah]] ﵁ — Companion who was to the Prophet ﷺ as a chief of police to a commander[^bukh7155]
 - [[Umm Sulaym bint Milḥān]] ﵂ — mother of Anas ﵁ and wife of Abū Ṭalḥah ﵁, whose acceptance of Islam was her dower[^i8.409]
+- [[Khawlah bint Ḥakīm]] ﵂ — entry in preparation
+- [[Umm Ḥarām bint Milḥān]] ﵂ — entry in preparation
+- [[Ḥarām b. Milḥān]] ﵁ — entry in preparation
 
 ### Later Muslims of Quraysh
 - [[Khālid b. al-Walīd]] ﵁ — Companion whom the Prophet ﷺ called the Sword of Allāh at Muʾtah[^s11.342]
@@ -417,11 +467,17 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Yazīd b. Abī Sufyān]] ﵁ — commander in al-Shām and the first Muslim commander to govern Damascus[^b9.602]
 - [[Abū Quḥāfah]] ﵁ — father of Abū Bakr ﵁[^i4.374], who accepted Islam at the conquest of Makkah[^i4.375]
 - [[Suhayl b. ʿAmr]] ﵁ — orator of Quraysh who negotiated for them the settlement of al-Ḥudaybiyah[^i3.177]
+- [[ʿAddās]] ﵁ — entry in preparation
+- [[Hishām b. ʿAmr al-ʿĀmirī]] ﵁ — entry in preparation
+- [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]] ﵁ — entry in preparation
 - [[ʿIkrimah b. Abī Jahl]] ﵁ — fierce opponent of the Prophet ﷺ who accepted Islam in the year of the Conquest[^i4.443]
+- [[ʿAttāb b. Asīd]] ﵁ — entry in preparation
 - [[Umm Ḥakīm bint al-Ḥārith]] ﵂ — wife of ʿIkrimah ﵁ who obtained safety for him at the Conquest of Makkah[^i8.380]
+- [[Umm Kulthūm bint ʿUqbah]] ﵂ — entry in preparation
 - [[Abū al-ʿĀṣ b. al-Rabīʿ]] ﵁ — entry in preparation
 - [[al-Ḥārith b. Hishām]] ﵁ — brother of Abū Jahl[^i1.697] who became Muslim on the day of the Conquest[^i1.698]
 - [[Ṣafwān b. Umayyah]] ﵁ — man of Quraysh[^i3.349] who lent the Prophet ﷺ arms for Ḥunayn while still a polytheist[^s5.312]
+- [[ʿUmayr b. Wahb]] ﵁ — entry in preparation
 - [[Ḥakīm b. Ḥizām]] ﵁ — chief of Quraysh, nephew of Khadījah ﵂[^i2.97], born inside the Kaʿbah[^musl1532]
 - [[ʿAbdullāh b. al-Zibaʿrā]] ﵁ — poet of Quraysh, harsh against the Muslims, who accepted Islam at the Conquest[^i4.76]
 - [[ʿAbdullāh b. ʿAmr b. al-ʿĀṣ]] ﵁ — Companion who wrote down ḥadīth[^bukh113] and was told by the Prophet ﷺ to lighten his worship[^i4.166]
@@ -448,11 +504,14 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Ṭufayl b. ʿAmr al-Dawsī]] ﵁ — man of Daws who accepted Islam in Makkah from the Prophet ﷺ[^s2.417]
 - [[Abū Hurayrah]] ﵁ — Companion of Daws who has the most ḥadīth of all the Companions[^i7.352]
 - [[al-Aṣbagh b. ʿAmr al-Kalbī]] — Christian chief of Banū Kalb who accepted Islam at Dūmat al-Jandal[^i1.346]
+- [[Diḥyah b. Khalīfah al-Kalbī]] ﵁ — entry in preparation
 - [[Tumāḍir bint al-Aṣbagh]] ﵂ — woman of Banū Kalb whom ʿAbd al-Raḥmān b. ʿAwf ﵁ married at the Prophet's ﷺ command[^s6.94]
 - [[Salamah b. al-Akwaʿ]] ﵁ — Companion who pursued on foot the raiders of the Prophet's ﷺ milch camels[^musl1807]
 - [[Khirāsh b. Umayyah]] ﵁ — envoy to Quraysh at al-Ḥudaybiyah[^s5.46] who shaved the Prophet's ﷺ head[^i2.231]
+- [[al-ʿAlāʾ b. al-Ḥaḍramī]] ﵁ — entry in preparation
 - [[Maʿqil b. Yasār]] ﵁ — Companion who held a branch from the Prophet's ﷺ head at the Pledge of al-Riḍwān[^musl1858]
 - [[Budayl b. Warqāʾ al-Khuzāʿī]] ﵁ — man of Khuzāʿah who carried messages between the Prophet ﷺ and Quraysh at al-Ḥudaybiyah[^bukh2731]
+- [[ʿImrān b. Ḥuṣayn]] ﵁ — entry in preparation
 - [[Busr b. Sufyān al-Khuzāʿī]] ﵁ — man of Khuzāʿah[^i1.424] whom the Prophet ﷺ sent ahead as a scout before al-Ḥudaybiyah[^s5.34]
 - [[Numaylah b. ʿAbdillāh al-Laythī]] ﵁ — Companion who killed Miqyas b. Ṣubābah on the day of the Conquest of Makkah[^i6.373]
 - [[ʿAmr b. Sālim al-Khuzāʿī]] ﵁ — man of Khuzāʿah who sought the Prophet's ﷺ help after Banū Bakr's attack[^s5.202]
@@ -475,9 +534,17 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Furāt b. Ḥayyān]] ﵁ — guide hired by Quraysh for the caravan intercepted at al-Qaradah[^s6.32], later a Muslim[^i5.273]
 - [[ʿUrwah b. Masʿūd al-Thaqafī]] ﵁ — great man of Thaqīf[^i4.406] who was killed by his own people for calling them to Islam[^s6.296]
 - [[ʿUyaynah b. Ḥiṣn]] — chief of Fazārah who fought the Muslims at al-Khandaq[^s4.364] and later accepted Islam[^i4.639]
+- [[al-Ashʿath b. Qays]] ﵁ — entry in preparation
+- [[Jarīr b. ʿAbdillāh al-Bajalī]] ﵁ — entry in preparation
+- [[al-ʿAbbās b. Mirdās]] ﵁ — entry in preparation
+- [[Ṣafwān b. al-Muʿaṭṭal]] ﵁ — entry in preparation
 - [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ — brave Companion whom the Prophet ﷺ sent as his envoy to al-Najāshī[^i4.496]
+- [[Sibāʿ b. ʿUrfuṭah al-Ghifārī]] ﵁ — entry in preparation
+- [[ʿAbdullāh b. Ḥudhāfah al-Sahmī]] ﵁ — entry in preparation
+- [[Shujāʿ b. Wahb]] ﵁ — entry in preparation
 - [[al-Aqraʿ b. Ḥābis]] ﵁ — of Banū Tamīm, among those whose hearts were to be won over[^i1.252]
 - [[Hiraql]] — ruler of the Romans to whom the Prophet ﷺ wrote, calling him to Islam[^bukh2940]
+- [[al-Muqawqis]] — entry in preparation
 
 ### A Successor
 - [[Abū Salamah b. ʿAbd al-Raḥmān]] — senior Successor[^i8.235] who was appointed judge of Madīnah in 49 AH[^b11.180]
@@ -501,6 +568,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Muṭʿim b. ʿAdī]] — man of Quraysh who gave the Prophet ﷺ protection to re-enter Makkah[^s2.440]
 - [[al-Akhnas b. Sharīq]] — confederate of Banū Zuhrah who led them back before the battle of Badr[^i1.192]
 - [[Waraqah b. Nawfal]] — Khadījah's cousin, a Christian who recognised what came to the Prophet ﷺ as the *nāmūs* sent to Mūsā[^bukh3]
+- [[Zayd b. ʿAmr b. Nufayl]] — entry in preparation
 
 ## Sūrahs of the Qurʾān
 
