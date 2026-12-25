@@ -19,6 +19,7 @@ notable_members:
   - "[[Fāṭimah al-Zahrāʾ|Fāṭimah]]"
   - "al-Qāsim"
   - "[[Ibrāhīm b. Rasūlillāh|Ibrāhīm]]"
+  - "ʿAbd Allāh (disputed)"
 primary_source: "[[Subul al-Hudā war-Rashād]] (11:16–22)"
 ---
 
@@ -26,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (11:16–22)"
 
 *The sons and daughters of the Messenger of Allāh ﷺ*
 
-Six children of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ are agreed upon: two sons, al-Qāsim and [[Ibrāhīm b. Rasūlillāh|Ibrāhīm]], and four daughters, [[Zaynab bint Rasūlillāh|Zaynab]], [[Ruqayyah bint Rasūlillāh|Ruqayyah]], [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] and [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵅. All the daughters lived into Islam and emigrated with him.[^s11.16] All the children were born to [[Khadījah bint Khuwaylid]] ﵂ except Ibrāhīm, whose mother was [[Māriyah al-Qibṭiyyah]] ﵂.[^s11.16] Speaking of Khadījah, the Prophet ﷺ said, "I had children from her."[^bukh3818]
+Six children of [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ are agreed upon: two sons, al-Qāsim and [[Ibrāhīm b. Rasūlillāh|Ibrāhīm]], and four daughters, [[Zaynab bint Rasūlillāh|Zaynab]], [[Ruqayyah bint Rasūlillāh|Ruqayyah]], [[Umm Kulthūm bint Rasūlillāh|Umm Kulthūm]] and [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵅. All the daughters lived into Islam and emigrated.[^s11.16] All the children were born to [[Khadījah bint Khuwaylid]] ﵂ except Ibrāhīm, whose mother was [[Māriyah al-Qibṭiyyah]] ﵂.[^s11.16] Speaking of Khadījah, the Prophet ﷺ said, "I had children from her."[^bukh3818]
 
 ## Number
 
@@ -42,11 +43,9 @@ Salmā, the freedwoman of [[Ṣafiyyah bint ʿAbd al-Muṭṭalib]] ﵂, was Kha
 
 ## Order of birth
 
-Most hold that Zaynab was the eldest of the daughters. Al-Zubayr b. Bakkār and others gave Ruqayyah as the eldest, but the first view is sounder.[^s11.16] The order of the children is given in several ways:
+Most hold that Zaynab was the eldest of the daughters. Al-Zubayr b. Bakkār and others gave Ruqayyah as the eldest, but the first view is sounder.[^s11.16] It is also disputed whether Zaynab or al-Qāsim was born first.[^s11.29]
 
-- al-Zubayr b. Bakkār, as transmitted by Abū ʿUmar: al-Qāsim, Zaynab, ʿAbd Allāh, Umm Kulthūm, Fāṭimah, Ruqayyah;[^s11.16]
-- Ibn al-Kalbī: Zaynab, al-Qāsim, Umm Kulthūm, Fāṭimah, Ruqayyah, ʿAbd Allāh;[^s11.17]
-- ʿAlī b. ʿAbd al-ʿAzīz al-Jurjānī began with al-Qāsim as the eldest, then Zaynab.[^s11.17]
+The order of all the children is given in several ways. Al-Zubayr b. Bakkār, as transmitted by Abū ʿUmar, gave it as al-Qāsim, Zaynab, ʿAbd Allāh, Umm Kulthūm, Fāṭimah, Ruqayyah.[^s11.16] Ibn al-Kalbī gave Zaynab, al-Qāsim, Umm Kulthūm, Fāṭimah, Ruqayyah, ʿAbd Allāh, and ʿAlī b. ʿAbd al-ʿAzīz al-Jurjānī began with al-Qāsim as the eldest, then Zaynab.[^s11.17]
 
 On the youngest daughter, al-Jurjānī held it sound that it was Ruqayyah, and it is also said that it was Fāṭimah.[^i8.138] Abū ʿUmar held that what can be relied on with certainty is the order Zaynab, Ruqayyah, Umm Kulthūm, Fāṭimah.[^i8.263]
 
@@ -54,7 +53,7 @@ On the youngest daughter, al-Jurjānī held it sound that it was Ruqayyah, and i
 
 ### Al-Qāsim
 
-Al-Qāsim was the eldest of the Prophet's ﷺ children, who took his *kunyah* from him. He was born in [[Makkah al-Mukarramah|Makkah]] before the prophethood and was the first of the children to die. He died young, it is said after reaching the age of discernment.[^s11.19] His age at death is disputed. According to some shaykhs cited by al-Zubayr b. Bakkār, he lived until he could walk, and [[al-Suhaylī]] held that he reached walking but had not completed his suckling. Muḥammad b. Jubayr b. Muṭʿim and Qatādah put his age at two years. Mujāhid gave seven days, which al-Mufaḍḍal b. Ghassān called a mistake, giving seventeen months.[^s11.19]
+Al-Qāsim, from whom the Prophet ﷺ took his *kunyah*, is counted the eldest of the children.[^s11.19] He was born in [[Makkah al-Mukarramah|Makkah]] before the prophethood and was the first of the children to die. He died young, it is said after reaching the age of discernment.[^s11.19] His age at death is disputed. According to some shaykhs cited by al-Zubayr b. Bakkār, he lived until he could walk, and [[al-Suhaylī]] held that he reached walking but had not completed his suckling. Muḥammad b. Jubayr b. Muṭʿim and Qatādah put his age at two years. Mujāhid gave seven days, which al-Mufaḍḍal b. Ghassān called a mistake, giving seventeen months.[^s11.19]
 
 Whether he lived into the time of the prophethood is also disputed. Hishām b. ʿUrwah said that he died before Islam.[^s11.19] A report from Muḥammad b. ʿAlī b. al-Ḥusayn says that he was old enough to ride a mount, and that when he died al-ʿĀṣ b. Wāʾil said that Muḥammad had become *abtar* (cut off, without offspring), whereupon Sūrat al-Kawthar was revealed.[^s11.19] In another report Khadījah wished that Allāh had let him live until he completed his suckling, and the Prophet ﷺ said that its completion was in Paradise.[^s11.19] [[Ibn Ḥajar al-ʿAsqalānī|Al-Ḥāfiẓ Ibn Ḥajar]] judged that this report shows very clearly that he died in Islam, though its chain is weak.[^s11.19]
 
@@ -70,7 +69,7 @@ Ibrāhīm, the son of Māriyah, was born in Dhū al-Ḥijjah of the year 8 at al
 
 ## The daughters
 
-[[Zaynab bint Jaḥsh|Zaynab]] ﵂ married [[Abū al-ʿĀṣ b. al-Rabīʿ]] and died at the beginning of the year 8.[^s11.29][^i8.152] Ruqayyah ﵂ married [[ʿUthmān b. ʿAffān]] ﵁ and died at the time of [[Ghazwat Badr al-Kubrā|Badr]].[^i8.138][^bukh3130][^i8.139] ʿUthmān then married her sister Umm Kulthūm ﵂, who bore him no child. *Al-ʿUyūn* gives her death as Shaʿbān of the year 9, a date noted as needing verification.[^s11.36] Fāṭimah ﵂ married [[ʿAlī b. Abī Ṭālib]] ﵁,[^i8.262] and the line of the Prophet's ﷺ descendants continued only through her.[^i8.263]
+Zaynab ﵂ married [[Abū al-ʿĀṣ b. al-Rabīʿ]] and died at the beginning of the year 8.[^s11.29][^i8.152] Ruqayyah ﵂ married [[ʿUthmān b. ʿAffān]] ﵁ and died at the time of [[Ghazwat Badr al-Kubrā|Badr]].[^i8.138][^bukh3130][^i8.139] ʿUthmān then married her sister Umm Kulthūm ﵂, who bore him no child. Her death is put in Shaʿbān of the year 9, though this date needs verification.[^s11.36] Fāṭimah ﵂ married [[ʿAlī b. Abī Ṭālib]] ﵁, and the line of the Prophet's ﷺ descendants continued only through her.[^i8.263]
 
 ## Rejected reports
 
@@ -104,5 +103,4 @@ A report that [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ miscarried a child 
 [^i8.138]: *al-Iṣābah*, no. 11187 (8:138).
 [^i8.139]: *al-Iṣābah*, no. 11187 (8:139).
 [^i8.152]: *al-Iṣābah*, no. 11223 (8:152).
-[^i8.262]: *al-Iṣābah*, no. 11587 (8:262).
 [^i8.263]: *al-Iṣābah*, no. 11587 (8:263).
