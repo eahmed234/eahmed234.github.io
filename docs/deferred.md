@@ -4552,3 +4552,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S4.344.02, S11.210.03 — the two pages give the nasab of al-Ḥārith b. Abī Ḍirār differently (b. Ḥabīb b. Mālik b. Jadhīmah; b. al-Ḥārith b. al-Muṣṭaliq); reading taken: the note gives no nasab beyond «al-Ḥārith b. Abī Ḍirār»
 - 2026-12-25 · verify · S4.257.21, S5.82.01 — the two lists of the Aḥābīsh differ («بنو الحارث بن عبد مناف» against «بنو الحرث وبنو عبد مناة ابن كنانة»), and 4:257 glosses Banū al-Muṣṭaliq as «سعد بن عمرو» where 4:355 gives the name as Jadhīmah b. Saʿd b. ʿAmr; reading taken: the list of 5:82, and the name of 4:355
 - 2026-12-25 · fix · S 4:257, 5:81–82 — whether «وبنو الحرث وبنو عبد مناة» on 5:82 is a misprint for one group, as 4:257 has it, cannot be told from the pages; reading taken: the note now gives both lists (replacing the list reading in the line above)
+
+## Muzaynah
+- 2026-12-25 · rewrite · S6.247.83 — the report's narrator is printed «عمرو بن عمرة», the chapter heading has ʿAmr b. Murrah; reading taken: no narrator named
+- 2026-12-25 · rewrite · S6.412.02 — the sentence on whose brother "he" was follows the banner given to Khuzāʿī; reading taken: not used in the note
+- 2026-12-25 · rewrite · S6.411.12, S6.411.16, S6.411.18 — three accounts of the delegation (400 of Muzaynah and Juhaynah; 400 of Muzaynah in Rajab of year 5; Khuzāʿī with ten); reading taken: each told as its own account
+- 2026-12-25 · fix · S 7:295 — «معاوية بن مرة» printed, where the page and *al-Iṣābah* 6:146 elsewhere have Qurrah; no ruling; reading taken: "Muʿāwiyah b. Murrah", as printed
+- 2026-12-25 · fix · S 11:410 — ledger has no entry for Abū Muwayhibah's place in the list of the Prophet's ﷺ *mawālī* (S11.410.54 gives only his birth among Muzaynah); reading taken: "listed among the freedmen of the Prophet ﷺ"
