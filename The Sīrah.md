@@ -337,7 +337,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿAbdullāh b. Masʿūd]] ﵁ — early Muslim who looked after the Prophet's ﷺ sandals[^i4.199]
 - [[ʿAbdullāh b. ʿUmar]] ﵁ — son of ʿUmar ﵁ who narrated much from the Prophet ﷺ[^i4.156]
 - [[ʿAbdullāh b. Umm Maktūm]] ﵁ — blind caller to prayer, repeatedly left as the Prophet's ﷺ deputy over Madīnah[^musl381][^i4.495]
-- [[ʿAbdullāh b. Unays al-Juhanī]] — entry in preparation
+- [[ʿAbdullāh b. Unays al-Juhanī]] ﵁ — ally of Banū Salimah, sent alone against the chief gathering men at ʿUranah[^i4.14][^s6.36]
 - [[Ḥāṭib b. Abī Baltaʿah]] ﵁ — man of Badr[^i2.4] who carried the Prophet's ﷺ letter to al-Muqawqis[^i2.5]
 - [[Zayd b. al-Khaṭṭāb]] ﵁ — elder brother of ʿUmar, killed carrying the banner at al-Yamāmah[^i2.500]
 - [[ʿUtbah b. Ghazwān]] ﵁ — early Muslim who fought at Badr and laid out al-Baṣrah[^b9.641]
@@ -796,6 +796,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s3.373]: *Subul al-Hudā*, 3:373.
 [^s3.370]: *Subul al-Hudā*, 3:370.
 [^s4.79]: *Subul al-Hudā*, 4:79.
+[^i4.14]: *al-Iṣābah*, no. 4568 (4:14).
 [^i4.156]: *al-Iṣābah*, no. 4852 (4:156).
 [^s4.25]: *Subul al-Hudā*, 4:25.
 [^s4.48]: *Subul al-Hudā*, 4:48.

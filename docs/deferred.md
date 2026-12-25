@@ -4593,3 +4593,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S 5:320 / B11.602.01 — *Subul* (Shaybah's own account) has Ḥamzah kill his father at Uḥud; *al-Bidāyah* counts his father among those ʿAlī killed; reading taken: both, as "another report"
 - 2026-12-25 · verify · B11.603.02 — Ibn al-Jawzī's "this year" names no number; it stands in Ibn Kathīr's section for the year 61; reading taken: "in 61", beside 59
 - 2026-12-25 · fix · S 5:237 — ledger has no entry for «فجاء به فأجاله في حجره» (S5.237.07 stops before it); reading taken: "then he brought it"
+
+## ʿAbdullāh b. Unays al-Juhanī
+- 2026-12-25 · ledger · I4.014.12 — the objection to al-Mizzī's date prints «أنه مات في هذه السنة أو غيره», unclear as it stands; reading taken: the statement in Ibn Yūnus concerns another man listed two entries later
+- 2026-12-25 · ledger · I4.014.15 — *al-Iṣābah* 4:14 names the man Ibn Unays was sent to kill «خالد بن نبيح العنزي», *Subul* 6:36 «سفيان بن خالد [بن نبيح]»; reading taken: each as printed
+- 2026-12-25 · rewrite · S12.274.06 — «عبد الله بن أنيس» (no nisbah) is said to have wasted away and died of grief at the Prophet's ﷺ death, against his death in year 54; reading taken: not identified with al-Juhanī, left out
+- 2026-12-25 · rewrite · S5.337.01 — «عبد الله بن أنيس» (no nisbah) bears witness for Abū Qatādah at Ḥunayn; reading taken: not identified, left out
+- 2026-12-25 · rewrite · S7.367.09 — al-Ṭabarānī's report of «عبد الله بن أنيس» and the Prophet's ﷺ staff, no nisbah and unclear who hands it to whom; reading taken: left out
+- 2026-12-25 · fix · B 11:248 — a notice after 8:79 that also states prophetic-era facts about al-Juhanī; reading taken: death dates and absence from Badr used, the breaking of idols with Muʿādh left out
+- 2026-12-25 · fix · I 4:13 (no. 4566) — «السلمي» is unvowelled; reading taken: al-Salamī, as vowelled at *Subul* 5:474
+- 2026-12-25 · verify · B 8:325 — brotherhood between al-Arqam and «عبد الله بن أنيس», no nisbah, and a prophetic-era fact from *al-Bidāyah*; reading taken: left out
