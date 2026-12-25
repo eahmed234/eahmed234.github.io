@@ -4102,3 +4102,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · rewrite · S11.16.14 — who made the ʿaqīqah and engaged the wet-nurses (Salmā or Khadījah) is not clear; reading taken: stated in the passive, no one named
 - 2026-12-25 · rewrite · S11.16.23 — the print of al-Zubayr b. Bakkār's words («وفيما رواه عن الطبراني عنه برجال ثقات») is garbled; reading taken: his view stated, nothing said of the chain
 - 2026-12-25 · verify · S11.16.01 — «هاجرن معه» (the daughters emigrated with him) against S3.276.01 (Fāṭimah and Umm Kulthūm brought after him); reading taken: they "emigrated", without "with him"
+
+## Wafd Banī ʿĀmir b. Ṣaʿṣaʿah
+- 2026-12-25 · ledger · S6.361.02 — the print has «وابن حاتم», perhaps for Ibn Abī Ḥātim; reading taken: "Ibn Ḥātim", as printed
+- 2026-12-25 · ledger · S6.361.14 — «لعل أربد لا يحير شيئا» looks like a misprint; reading taken: as printed, nothing to rest on it
+- 2026-12-25 · ledger · S6.362.11 — «حتى سقط فرسه ميتا», perhaps for «سقط عن فرسه»; reading taken: "his horse fell dead", as printed
+- 2026-12-25 · ledger · S6.362.12 — «شانين» is unexplained; reading taken: left untranslated
+- 2026-12-25 · ledger · K4091.05 — the print's «وهو رجل أعرج» would make Ḥarām lame, against the rest of the report; reading taken: a lame man went with him, Ḥarām not called lame
+- 2026-12-25 · rewrite · K4091 / S6.363.11 — al-Bukhārī tells of ʿĀmir's death within its report of the seventy riders, while the delegation is dated both after and before the Conquest; reading taken: the note reports each as printed and does not reconcile them
