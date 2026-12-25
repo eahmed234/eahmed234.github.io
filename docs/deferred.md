@@ -4475,3 +4475,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · fix · I4.11.06, I4.12.12 — replaces the rewrite line on al-Khaṭīb's preference: 4:11 «مشى الخطيب على ذلك» and 4:12 «ورجحه الخطيب» are in some tension; reading taken: his preference for the denial is stated as 4:12 prints it, beside his record of those who mentioned a second brother
 ## ʿAddās
 - 2026-12-25 · ledger · I4.385.02 — «من أهل نينوى: قرية قرى الموصل» appears to lack a word; reading taken: "Nīnawā, a village of the villages of al-Mawṣil"
+## Khawlah bint Ḥakīm
+- 2026-12-25 · ledger · I8.116.06 — «بشر بن سعيد», while Muslim 2708 has «بسر بن سعيد»; reading taken: Bishr as printed
+- 2026-12-25 · ledger · I8.116.10 — «كنت خولة» for «كانت»; reading taken: "was"
+- 2026-12-25 · ledger · I8.117.07 — ʿĀʾishah's answer on fasting and night prayer does not make clear who fasts and prays; reading taken: rendered as printed; a note says only that she was as one with no husband and that he was reproved
+- 2026-12-25 · ledger · I8.117.09 — whether «وكان عثمان بن مظعون مات عنها» is still Ibn al-Kalbī's; reading taken: kept with his sentence, noted as unclear
+- 2026-12-25 · ledger · M2708.02 — the second narration prints «حليم» for «حكيم»; reading taken: the same woman, print kept in the snippet
+- 2026-12-25 · rewrite · B 8:221 — a reported view (*qīla*) that Umm Sharīk, whom the Prophet ﷺ married without consummating, was Khawlah bint Ḥakīm; prophetic-era matter in *al-Bidāyah*, not ledgered; reading taken: left out, only the reported *kunyah* (I8.116.04) is given
+- 2026-12-25 · verify · I8.117.09 — the speaker of the clause on her widowhood is unclear; reading taken: the widowhood is stated without naming Ibn al-Kalbī, and his repeat of the offering report is left out of the body
+- 2026-12-25 · verify · I8.102.01, I8.196.05, S11.165.08 — the pages do not say how Ibn Saʿd's two exchanges fit with ʿĀʾishah's account; reading taken: given as separate reports, no order stated
+- 2026-12-25 · fix · I 8:116, M 2708 — *al-Iṣābah* prints «بشر بن سعيد», Muslim «بسر بن سعيد» (Busr); no ruling covers it; reading taken: Bishr, as printed on the cited page
