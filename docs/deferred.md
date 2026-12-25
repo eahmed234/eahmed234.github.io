@@ -3744,3 +3744,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · rewrite · S9.190.03 — the page's denial of *īlāʾ* from him ﷺ was not checked against the Ṣaḥīḥayn (no *īlāʾ* report is in the ledgers); reading taken: the note says nothing of *īlāʾ*
 - 2026-12-24 · ledger · S9.221.13 — «لم يرد أهلها البنيان», the negative is unclear; reading taken: the clause on the owners' wish left out of any note
 - 2026-12-24 · verify · S9.218.09 — «فقال الآخر: لا أبالي وتورع الآخر عن اليمين» does not say clearly who says and who refrains; reading taken: "one of them refrained from the oath"
+
+## Safar al-Nabī
+- 2026-12-25 · ledger · S7.376.01 — the sentence on Ibn Mandah's work («وبلغ بهم أني زدت إليهم») is garbled; reading taken: only that he gathered the names, about fifty, in a small work
+- 2026-12-25 · ledger · S7.376.09, S7.376.10, S7.379.02, S7.380.06, S7.380.07 — «روى» with no collector named; reading taken: passive, "it is narrated" (qīla)
+- 2026-12-25 · ledger · S7.377.07 — Suhayl b. Bayḍāʾ «توفي على عهد رسول الله … في المسجد»; reading taken: died in his time, the mosque left out
+- 2026-12-25 · ledger · S7.382.03 — no 39th name; the list has «بريرة», the verse «بريدة»; reading taken: Barīrah, as in the list
+- 2026-12-25 · ledger · S7.421.04 — «فيرجئ الضيف», evidently «الضعيف»; reading taken: the weak
+- 2026-12-25 · ledger · S7.423.03 — «اللهم منايانا بها حتى تخرجنا منها» is elliptical; reading taken: a plea not to die in Makkah, as the following sentence says
