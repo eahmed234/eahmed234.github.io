@@ -96,6 +96,12 @@ A longer account comes from Ibn Zaml al-Juhanī, whose name was ʿAbdullāh, tho
 
 ʿĀʾishah said that the revelation began with good dreams in sleep, and that every dream he saw came true like the break of dawn.[^bukh3]
 
+He dreamed that he was emigrating from [[Makkah al-Mukarramah|Makkah]] to a land of palms. He thought that it was al-Yamāmah or Hajar, and it was Madīnah. In the same dream he shook a sword and its front part broke off: that was what befell the believers at [[Ghazwat Uḥud|Uḥud]]. He shook it again and it became as fine as it had ever been: that was the victory Allāh brought, and the gathering of the believers. He also saw cattle, and they were the believers on the day of Uḥud.[^bukh3622][^musl2272]
+
+In his sleep two bracelets of gold were put on his hands, and they troubled him. It was revealed to him to blow on them, and when he blew they flew away. He took them for two liars: the man of Ṣanʿāʾ, al-ʿAnsī, and the man of al-Yamāmah, [[Musaylimah al-Kadhdhāb|Musaylimah]].[^bukh7037][^musl2274]
+
+He told ʿĀʾishah that he had been shown her in his sleep before he married her. The angel brought her in a piece of silk and said, "This is your wife," and when he uncovered her face, it was she. "If this is from Allāh," he said, "He will bring it about." In one report he was shown her twice, and in another on three nights.[^bukh7012][^musl2438]
+
 ### The dream of the two comers
 
 Samurah b. Jundab ﵁ narrated that one morning the Prophet ﷺ told of two who had roused him in the night and taken him with them. He saw a man whose head was repeatedly smashed with a rock, another whose face was torn with an iron hook, naked men and women in something like an oven with flames beneath them, and a man swimming in a river who was fed stones. He passed a hideous man tending a fire, a very tall man in a garden surrounded by children, and a city of gold and silver bricks whose people were half beautiful and half ugly until they plunged into a river and came out with the ugliness gone. He was shown the Garden of ʿAdn and his own dwelling, which he would enter later.[^bukh7047]
@@ -124,6 +130,7 @@ He dreamed of drawing water while black and dust-white sheep came to him. Abū B
 [^bukh1141]: *Ṣaḥīḥ al-Bukhārī*, no. 1141.
 [^bukh1146]: *Ṣaḥīḥ al-Bukhārī*, no. 1146.
 [^bukh1147]: *Ṣaḥīḥ al-Bukhārī*, no. 1147.
+[^bukh3622]: *Ṣaḥīḥ al-Bukhārī*, no. 3622.
 [^bukh6281]: *Ṣaḥīḥ al-Bukhārī*, no. 6281.
 [^bukh6315]: *Ṣaḥīḥ al-Bukhārī*, no. 6315.
 [^bukh5017]: *Ṣaḥīḥ al-Bukhārī*, no. 5017.
@@ -137,8 +144,10 @@ He dreamed of drawing water while black and dust-white sheep came to him. Abū B
 [^bukh6993]: *Ṣaḥīḥ al-Bukhārī*, no. 6993.
 [^bukh6994]: *Ṣaḥīḥ al-Bukhārī*, no. 6994.
 [^bukh6996]: *Ṣaḥīḥ al-Bukhārī*, no. 6996.
+[^bukh7012]: *Ṣaḥīḥ al-Bukhārī*, no. 7012.
 [^bukh7030]: *Ṣaḥīḥ al-Bukhārī*, no. 7030.
 [^bukh7031]: *Ṣaḥīḥ al-Bukhārī*, no. 7031; the closing statement is al-Zuhrī's.
+[^bukh7037]: *Ṣaḥīḥ al-Bukhārī*, no. 7037.
 [^bukh7044]: *Ṣaḥīḥ al-Bukhārī*, no. 7044.
 [^bukh7047]: *Ṣaḥīḥ al-Bukhārī*, no. 7047.
 [^musl479]: *Ṣaḥīḥ Muslim*, no. 479.
@@ -148,7 +157,10 @@ He dreamed of drawing water while black and dust-white sheep came to him. Abū B
 [^musl2262]: *Ṣaḥīḥ Muslim*, no. 2262.
 [^musl2263]: *Ṣaḥīḥ Muslim*, no. 2263.
 [^musl2265]: *Ṣaḥīḥ Muslim*, no. 2265.
+[^musl2272]: *Ṣaḥīḥ Muslim*, no. 2272.
+[^musl2274]: *Ṣaḥīḥ Muslim*, no. 2274.
 [^musl2275]: *Ṣaḥīḥ Muslim*, no. 2275.
+[^musl2438]: *Ṣaḥīḥ Muslim*, no. 2438.
 [^musl2711]: *Ṣaḥīḥ Muslim*, no. 2711.
 [^musl2713]: *Ṣaḥīḥ Muslim*, no. 2713.
 [^musl2715]: *Ṣaḥīḥ Muslim*, no. 2715.

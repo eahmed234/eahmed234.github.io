@@ -1,3 +1,1 @@
 # note	date	reason — delete a line to let the queue try that note again
-al-Isrāʾ wal-Miʿrāj	2026-12-25 01:07	1 major after the re-audit: OMITTED-DISPUTE · MAJOR · Date and disputed points (review/al-Isrāʾ wal-Miʿrāj.blind.md, .blind.1.md, .fixes.md)
-Nawm al-Nabī	2026-12-25 01:44	2 major after the re-audit: GAP · MAJOR · His own dreams; GAP · MAJOR · His own dreams (review/Nawm al-Nabī.blind.md, .blind.1.md, .fixes.md)
