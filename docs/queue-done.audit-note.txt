@@ -1,38 +1,6 @@
-Bināʾ al-Masjid al-Nabawī
-Dustūr al-Madīnah
-Ghazwat Banī Qaynuqāʿ
-Ghazwat Banī Sulaym
-Ghazwat Buwāṭ
-Ghazwat Dhī Amr
-Ghazwat Safawān
-Ghazwat al-Abwāʾ
-Ghazwat al-ʿUshayrah
 Kurz b. Jābir al-Fihrī
-Maʾsāt Biʾr Maʿūnah
-Sariyyat Saʿd b. Abī Waqqāṣ ilā al-Kharrār
-Sariyyat al-Qaradah
-Sariyyat al-Rajīʿ
-Sariyyat al-ʿUraniyyīn
-Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah
-Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh
-Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr
-Taḥwīl al-Qiblah
 Umayyah b. Khalaf
-Wafd Bahrāʾ
-al-Muʾākhāh
-ʿUmrat al-Qaḍāʾ
-Ghazwat Banī al-Naḍīr
-Ghazwat Badr al-Mawʿid
 Muḥammad b. ʻAbdullah
-Mawlid al-Nabī
-Mabʿath al-Nabī
-al-Hijrah ilā al-Ḥabashah
-al-Isrāʾ wal-Miʿrāj
-Bayʿat al-ʿAqabah al-Thāniyah
-Ghazwat Khaybar
-Ghazwat Tabūk
-Wafāt al-Nabī
-Ḥajjat al-Wadāʿ
 ʿUmar b. al-Khaṭṭāb
 ʿUthmān b. ʿAffān
 ʿAlī b. Abī Ṭālib
@@ -67,16 +35,10 @@ Bayʿat al-Riḍwān
 Sariyyat Dūmat al-Jandal
 ʿĀm al-Wufūd
 Wafd Banī Tamīm
-Ghazwat Badr al-Kubrā
 Ghazwat Uḥud
-Ghazwat al-Khandaq
-Ghazwat Banī Qurayẓah
-Ṣulḥ al-Ḥudaybiyah
-al-Hijrah ilā al-Madīnah
 Ghazwat al-Suwayq
 Sariyyat al-Ghamr
 Abū Dujānah
-Fatḥ Makkah
 Abū Bakr al-Ṣiddīq
 Sariyyat Usāmah b. Zayd
 Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman
