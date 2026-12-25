@@ -762,6 +762,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-22 · ledger · S11.344.11 — the word order of «يوم مات بالمدينة وهو بالحبشة» is loose; reading taken: the prayer in Madinah, the death in Abyssinia
 - 2026-12-22 · ledger · S11.345.01–02 — unclear where Muslim's words end and whose «وليس هو أصحمة…» is; reading taken: separate entries, Muslim to be cited from Muslim itself
 - 2026-12-22 · ledger · S11.348.03, .06 — «وقارب الأمس» and «قوما فيهم أمتي» look corrupt; reading taken: "came near to the matter"; the second sentence not rendered as a statement
+- 2026-12-25 · fix · S11.360 — the page does not say which Ṣafwān b. Umayyah al-Ṣalṣal was sent to (al-Iṣābah 3:377 has a second one); reading taken: the name as printed, not linked
 - 2026-12-22 · ledger · S11.349.07 — unclear whether «ووصلت الهدايا… سنة سبع وقيل: سنة ثمان» is in the letter; reading taken: the author's narrative
 - 2026-12-22 · ledger · S11.350.02 — «أحد بني المهلب» may be a misprint; reading taken: as printed
 - 2026-12-22 · ledger · S11.352.04 — Khalīfah's «سنة خمس» against year six for the truce on 11:344; reading taken: as printed, attributed to Khalīfah
