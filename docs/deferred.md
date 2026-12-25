@@ -233,6 +233,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-08 · rewrite · S1.334.07 — the pronoun of «صححوه … ورجحه ابن دحية … مقتضى أكثر الأخبار» is not stated (it follows the list ending at «لثمان»); reading taken: the zīj, Ibn Diḥyah and al-Ḥāfiẓ statements are left out of the note. Settled 2026-12-25: they belong to the eighth, since on that page each remark follows the view it belongs to; now in the note.
 - 2026-12-08 · rewrite · S1.347.13 — the referent of «ورواه أبو عمر … وسنده غير صحيح» is not clear; reading taken: al-ʿIrāqī's verdict is not entered.
 - 2026-12-08 · fix · S 1:349 — «هذا حديث غريب الإسناد والمتن في المعجزات حسن» (Abū ʿUthmān al-Ṣābūnī) reads either as "gharīb in chain, and its text good among the miracles" or "gharīb in chain and text, good among the miracles"; reading taken: the note says only what both readings share (gharīb in its chain, good among the miracles), attributed to him.
+- 2026-12-25 · fix · S 1:328 — ledger has no entry for «وربما ترفعني وتعود»; reading taken: the courses at times stopped and then returned.
+- 2026-12-25 · fix · S 1:376 — ledger has no entry for «لكن يحتمل أن يكون ما يتعلق بالنبي … مخصوصا من ذلك»; reading taken: Ibn Ḥajar allows that what concerns the Prophet ﷺ may be an exception, citing the lightening for Abū Ṭālib.
 
 ## Mabʿath al-Nabī
 - 2026-12-08 · ledger · S2.226.03, S2.226.04 — the print gives no number for the report «ورواه الحاكم عن سعيد بن المسيب» and no subject for «أنه رفع وهو ابن مائة وعشرين»; reading taken: no number, and no subject beyond what the entries say.
