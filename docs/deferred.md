@@ -4240,3 +4240,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I2.321.02 (2:321) — the lineage prints «الخزرج» but spells its letters as al-Khazj; reading taken: al-Khazj, as spelled out
 - 2026-12-25 · rewrite · S11.352.04 (11:352) — Khalīfah's "year five, during the truce" although the truce of al-Ḥudaybiyah is year six (11:344); reading taken: given as Khalīfah's, as printed
 - 2026-12-25 · rewrite · S6.88 (6:88–89) — the raid that followed Diḥyah's return from Caesar is dated Jumādā al-Ākhirah of year six, while the meeting at Ḥimṣ is put at the end of year six or in year seven; reading taken: both dates given, with the view that the raid was after al-Ḥudaybiyah
+
+## ʿAttāb b. Asīd
+- 2026-12-25 · ledger · I4.356.04 — «إلى أن مات يوم مات» does not name whose death each verb means; reading taken: "until he died, on the day he died", nothing added
+- 2026-12-25 · fix · I4.356.04 — the blind audit reads the second «مات» as Abū Bakr, though the print names neither; this replaces the reading above; reading taken: "until his death, which came on the day Abū Bakr died", attributed to al-Wāqidī and others
+- 2026-12-25 · ledger · I4.356.07 — unclear whether his age when appointed is still what al-Wāqidī and others said; reading taken: stated as the page's own, outside «قالوا»
+- 2026-12-25 · ledger · I4.356.10 — unclear whether the appointment after al-Ṭāʾif is quoted from ʿUmar b. Shabbah's book; reading taken: no source named for it
+- 2026-12-25 · ledger · I4.357.01 — «ومقتضاه» has no clear referent; reading taken: "its implication is that ʿAttāb lived after Abū Bakr", the "it" not identified
+- 2026-12-25 · ledger · I4.357.04 — the print has «رواة أبي عمر بن مهدي», perhaps for «رواية»; reading taken: "the narrators … of Abū ʿUmar b. Mahdī", as printed
+- 2026-12-25 · rewrite · I4.357.07 — the dream report has only «أنه أتى باب الجنة», with no name for who came; reading taken: "that he came to the gate of Paradise", "he" left as printed
