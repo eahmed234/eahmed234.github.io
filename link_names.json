@@ -290,6 +290,10 @@
   "Yāsir b. ʿĀmir"
  ],
  "skip": {
+  "Banū al-Muṣṭaliq": [
+   "delegation",
+   "A delegation"
+  ],
   "Sahl b. Saʿd al-Sāʿidī": [
    "al-ʿAbbās"
   ],
