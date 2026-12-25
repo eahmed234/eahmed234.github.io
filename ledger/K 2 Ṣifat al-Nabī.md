@@ -2,7 +2,7 @@
 
 - pages read: the reports of al-Bukhārī and Muslim below, each on its own page (`audit.py --page`): the numbers the editors' notes of the chapter give that describe him ﷺ, and the reports the text of S 2:5–57, 2:73–92 and 2:115–119 quotes from the two books that were found.
 - taḥqīq: two entries, from the editor's notes to Muslim 2337 and 2339.
-- feeds: Ṣifat al-Nabī
+- feeds: Ṣifat al-Nabī, Umm Sulaym bint Milḥān
 - skipped: isnāds; the parts of a report that tell another matter.
 - unsettled: K5908.01 (Anas, or a man from Abū Hurayrah); K5911.01 (Anas or Jābir); M2339.04 (the sense of *ashkal*).
 

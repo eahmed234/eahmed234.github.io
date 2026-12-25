@@ -3846,3 +3846,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Umm Sulaym bint Milḥān
 - 2026-12-25 · ledger · S10.208.11 — the page does not show whether the closing remark on the boy is still the narrator's; reading taken: stated as the page's, no speaker named
+- 2026-12-25 · rewrite · I8.410.04 / K1301.01 — ten reciters among ʿAbdullāh's children, against nine children of «لهما» (the couple) who had recited; reading taken: each stated as its page has it, not reconciled
