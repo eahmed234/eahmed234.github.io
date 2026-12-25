@@ -1,5 +1,9 @@
 # Deferred points
 
+## Nuzūl Āyat al-Tayammum
+- 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag
+- 2026-12-25 · rewrite · alias "The Lost Necklace" — no cited page gives it as a name of the verse or episode; reading taken: alias removed
+
 ## al-Naḍr b. al-Ḥārith
 - 2026-12-24 · ledger · I6.338.71 — entry 8732 (a Muslim of the Conquest) may be al-Nuḍayr printed as al-Naḍr, or another brother; reading taken: a namesake, with both sides of Ibn al-Athīr's objection
 - 2026-12-24 · ledger · S10.258.06 — «أسود» is unvocalised; reading taken: lions
@@ -4058,3 +4062,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · M450.09 — the request for provision (and what follows) stands within Ibn Masʿūd's report in one route and is set apart as al-Shaʿbī's own words in another; reading taken: both recorded as the page has them
 - 2026-12-25 · rewrite · S2.446.02 — Ismāʿīl b. Abī Ziyād counts nine jinn but only eight names are printed; reading taken: nine, "among them" the eight
 - 2026-12-25 · verify · S2.449.08 — whether the closing judgement «وهو المعتمد» is still Ibn Ḥajar's or al-Ṣāliḥī's own («وتقدم»); reading taken: the verdict is kept as a verdict, no speaker named
+## Nuzūl Āyat al-Tayammum
+- 2026-12-25 · ledger · M367.01 — the print has «يطعن بيده في حاضرتي», evidently «خاصرتي» as in K 334; reading taken: snippet and note follow M 367 only for Usayd's words, the poke is told from K 334
+- 2026-12-25 · verify · S12.60.04 — it is unclear where al-Ḥāfiẓ's words end and whose shaykh doubted that the episode was at al-Muraysīʿ; reading taken: "one scholar", not identified
+- 2026-12-25 · verify · S12.61.02 — it is unclear whose inference from Abū Hurayrah's report this is; reading taken: stated without naming anyone
+- 2026-12-25 · verify · S11.169.12 — the reference «[النساء/ ٤٣]» is bracketed in the print and the quoted words also stand in al-Māʾidah 5:6; reading taken: al-Nisāʾ 4:43, as printed
