@@ -9,6 +9,7 @@ location: "In the corner of the Kaʿbah next to its door, in [[Makkah al-Mukarra
 primary_events:
   - "[[Tajdīd al-Kaʿbah]]"
   - "[[ʿUmrat al-Qaḍāʾ]]"
+  - "[[Fatḥ Makkah]]"
   - "[[Ḥajjat al-Wadāʿ]]"
 tags:
   - place
@@ -16,7 +17,7 @@ tags:
   - kabah
   - hajj
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (1:175–180; 2:171–172; 8:462–464); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:175–180; 2:171–172; 5:234–235; 8:462–464); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
 ---
 
 # al-Ḥajar al-Aswad (الحجر الأسود)
@@ -27,19 +28,21 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (1:175–180; 2:171–172; 8:462
 
 ## Its origin
 
-[[Jibrīl]] brought the Black Stone down while Ismāʿīl was looking for a stone in the valley; it had been raised to heaven when the earth was flooded and the House raised. Ibrāhīm set it in the place of the corner.[^s1.155] According to a ḥadīth of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Black Stone came down from Paradise whiter than milk, and the sins of the sons of Ādam blackened it.[^s1.175] The mountain [[Jabal Abū Qubays|Abū Qubays]] used to be called al-Amīn because the Stone had been deposited in it.[^s3.263]
+It is reported that [[Jibrīl]] brought the Black Stone down while Ismāʿīl was looking for a stone in the valley; it had been raised to heaven when the earth was flooded and the House raised. Ibrāhīm set it in the place of the corner.[^s1.155] According to a ḥadīth of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Black Stone came down from Paradise whiter than milk, and the sins of the sons of Ādam blackened it.[^s1.175] The mountain [[Jabal Abū Qubays|Abū Qubays]] used to be called al-Amīn because the Stone had been deposited in it.[^s3.263]
 
 ## Before the revelation and in Makkah
 
 In an account of [[ʿAbd al-Muṭṭalib]]'s prayer for rain, the men of Quraysh washed, perfumed themselves, touched the Corner, went round the House and climbed Abū Qubays.[^s2.131]
 
-When Quraysh rebuilt the Kaʿbah and the building reached the place of the Stone, they quarrelled, each clan wishing to raise it into place to the exclusion of the others, until they made alliances and prepared to fight.[^s2.171] Some transmitters asserted that Abū Umayyah b. al-Mughīrah then proposed that the first to enter by the door of the mosque should judge between them.[^s2.171] The first to enter was the Messenger of Allāh ﷺ, whom they called al-Amīn. He asked for a cloth and placed the Stone in it with his own hand, had each clan take hold of a side and raise it together, and then set it in its place himself.[^s2.171] [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] handed him a stone with which he made it firm.[^s2.172] The rebuilding is told in [[Tajdīd al-Kaʿbah]].
+When Quraysh rebuilt the Kaʿbah and the building reached the place of the Stone, they quarrelled, each clan wishing to raise it into place to the exclusion of the others, until they made alliances and prepared to fight.[^s2.171] Some transmitters asserted that Abū Umayyah b. al-Mughīrah then proposed that the first to enter by the door of the mosque should judge between them.[^s2.171] The first to enter was the Messenger of Allāh ﷺ, whom they called al-Amīn. He asked for a cloth and placed the Stone in it with his own hand, had each clan take hold of a side and raise it together, and then set it in its place himself.[^s2.171] [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] handed him a stone with which he made it firm.[^s2.172] In the account of Ibn Shihāb he was then a youth; he gave the chief of each clan a side of the cloth, climbed up, and set the Stone in place when they had raised it to him.[^s2.171] The rebuilding is told in [[Tajdīd al-Kaʿbah]].
 
-Al-Suhaylī held that the stone which used to greet the Prophet ﷺ was the Black Stone.[^s2.229] In [[Makkah al-Mukarramah|Makkah]], when his *qiblah* was towards al-Shām, he prayed between the Yamānī corner and the Black Stone, so that the Kaʿbah was between him and al-Shām.[^s2.340] When [[Abū Dharr al-Ghifārī|Abū Dharr]] came to Makkah, the Prophet ﷺ came, touched the Stone, went round the House with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and then prayed.[^musl2473]
+Al-Suhaylī said that the stone which used to greet the Prophet ﷺ was the Black Stone.[^s2.229] In [[Makkah al-Mukarramah|Makkah]], when his *qiblah* was towards al-Shām, he used to pray between the Yamānī corner and the Black Stone, so that the Kaʿbah was between him and al-Shām.[^s2.340] [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], who had vowed to crush his head with a stone, came at him while he was praying there and had prostrated, but turned back terrified, his hands withered on the stone.[^s2.341] While [[Abū Dharr al-Ghifārī|Abū Dharr]] was staying in Makkah, the Prophet ﷺ came one night, touched the Stone, went round the House with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and then prayed.[^musl2473]
 
-## The ʿUmrah and the Farewell Pilgrimage
+## The ʿUmrah, the Conquest and the Farewell Pilgrimage
 
 During [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ touched the corner with his crooked staff. He went briskly for three circuits and walked the rest, walking between the Yamānī corner and the Black corner, where the idolaters could not see him.[^s5.192]
+
+At the [[Fatḥ Makkah|conquest of Makkah]], when he reached the Kaʿbah with the Muslims, he went forward on his mount, touched the corner with his curved staff and said "Allāh is greatest", and the Muslims repeated it until Makkah shook.[^s5.234] He came to the Stone, touched it and went round the House.[^musl1780] He went round seven times on his mount, touching the Black corner with his staff in each circuit.[^s5.235]
 
 At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], on reaching Makkah he went to the Stone and touched it, then went at the brisk pace (*ramal*) for three circuits and walked for four.[^musl1218] [[Jābir b. ʿAbdillāh|Jābir]] related that he began with the Stone and touched it, his eyes overflowing with weeping, and that when he had finished he kissed it, put his hands on it and wiped his face with them.[^s8.462] He faced the Stone and touched it, and then went to his right with the House on his left.[^s8.463] He did not jostle at it, and he told [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁: "You are a strong man; do not jostle at the Stone, harming the weak. If you find an empty space, touch it; if not, face it and say *lā ilāha illā Llāh* and the *takbīr*."[^s8.463] Between the Yamānī corner and the Black Stone he would say: "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire."[^s8.463]
 
@@ -89,6 +92,7 @@ In the time of Yazīd b. Muʿāwiyah a catapult set up on Abū Qubays and other 
 [^musl1267b]: *Ṣaḥīḥ Muslim*, no. 1267, editor's note (taḥqīq).
 [^musl1268]: *Ṣaḥīḥ Muslim*, no. 1268.
 [^musl1271]: *Ṣaḥīḥ Muslim*, no. 1271.
+[^musl1780]: *Ṣaḥīḥ Muslim*, no. 1780.
 [^musl2473]: *Ṣaḥīḥ Muslim*, no. 2473.
 [^s1.155]: *Subul al-Hudā*, 1:155.
 [^s1.164]: *Subul al-Hudā*, 1:164.
@@ -104,13 +108,16 @@ In the time of Yazīd b. Muʿāwiyah a catapult set up on Abū Qubays and other 
 [^s1.203]: *Subul al-Hudā*, 1:203, from al-Zarkashī.
 [^s1.223]: *Subul al-Hudā*, 1:223.
 [^s2.131]: *Subul al-Hudā*, 2:131.
-[^s2.171]: *Subul al-Hudā*, 2:171, from Ibn Isḥāq and others.
+[^s2.171]: *Subul al-Hudā*, 2:171, from Ibn Isḥāq and others; the account of Ibn Shihāb from Yaʿqūb b. Sufyān.
 [^s2.172]: *Subul al-Hudā*, 2:172, from Ibn Saʿd and Abū Nuʿaym.
 [^s2.174]: *Subul al-Hudā*, 2:174.
 [^s2.229]: *Subul al-Hudā*, 2:229.
-[^s2.340]: *Subul al-Hudā*, 2:340.
+[^s2.340]: *Subul al-Hudā*, 2:340, from Ibn ʿAbbās.
+[^s2.341]: *Subul al-Hudā*, 2:340–341, from Ibn ʿAbbās.
 [^s3.263]: *Subul al-Hudā*, 3:263.
-[^s5.192]: *Subul al-Hudā*, 5:192.
+[^s5.192]: *Subul al-Hudā*, 5:192, from Ibn ʿAbbās; the crooked staff from Muḥammad b. ʿUmar, Ibn Saʿd and others.
+[^s5.234]: *Subul al-Hudā*, 5:234.
+[^s5.235]: *Subul al-Hudā*, 5:235, from the authorities on the campaigns.
 [^s7.73]: *Subul al-Hudā*, 7:73, from Ibn ʿAdī.
 [^s8.462]: *Subul al-Hudā*, 8:462.
 [^s8.463]: *Subul al-Hudā*, 8:463.

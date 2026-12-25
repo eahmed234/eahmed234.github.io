@@ -131,3 +131,17 @@ In another chain: "but I saw Abū al-Qāsim ﷺ solicitous towards you"; and the
 ### M1271.03 · taḥqīq · gloss
 > حفيا) أي معتنيا
 Editor's note: *ḥafiyyan* means attentive.
+
+## Added at verification (other pages)
+
+### S5.234.91 · matn · via
+> تقدم على راحلته، واستلم الركن بمحجنه، وكبر، فكبر المسلمون بتكبيره، فرجعوا التكبير حتى ارتجت مكة تكبيرا
+(At the Conquest, reaching the Kaʿbah with the Muslims) he went forward on his mount, touched the corner with his curved staff and said *Allāhu akbar*; the Muslims said it after him, repeating it until Makkah shook with it.
+
+### S5.235.91 · matn · via
+> سبعا على راحلته يستلم الركن الأسود بمحجنه كل طواف
+The authorities on the campaigns said: the Messenger of Allāh ﷺ went round seven times on his mount, touching the Black corner with his curved staff in every circuit.
+
+### M1780.91 · matn · plain
+> وأقبل رسول الله صلى الله عليه وآله وسلم حتى أقبل الحجر. فاستلمه. ثم طاف بالبيت
+(Abū Hurayrah, on the Conquest) The Messenger of Allāh ﷺ came forward to the Stone and touched it, then went round the House.
