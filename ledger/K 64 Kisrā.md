@@ -1,6 +1,6 @@
 # Kisrā — *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
 
-- pages read: al-Bukhārī nos. 64, 2939, 3027, 3618, 3619, 4424, 4425; Muslim nos. 1774, 2918, 2919, with the editor's notes printed under 1774 and 2919. No chapter of the five books is about Kisrā alone.
+- pages read: al-Bukhārī nos. 64, 2939, 3027, 3618, 3619, 4424, 4425, and one sentence of no. 4913 (verify); Muslim nos. 1774, 2918, 2919, with the editor's notes printed under 1774 and 2919. No chapter of the five books is about Kisrā alone.
 - taḥqīq: the editor's notes to Muslim nos. 1774 and 2919.
 - feeds: Kisrā
 - skipped: isnāds; in al-Bukhārī no. 3027 the closing words on war (another subject); in no. 4425 Abū Bakrah's opening words on the days of al-Jamal; in Muslim no. 2919 the report numbered 2920 and the editor's note on it (another subject).
@@ -40,6 +40,12 @@ Anas: the Prophet of Allāh ﷺ wrote to Kisrā, to Qayṣar, to al-Najāshī an
 ### M1774.02 · taḥqīq · gloss
 > (كسرى) بفتح الكاف وكسرها. وهو لقب لكل من ملك من ملوك الفرس
 Editor's note: Kisrā is the title of every one who ruled of the kings of the Persians.
+
+## Ṣaḥīḥayn — ʿUmar's weeping
+
+### K4913.05 · matn · plain
+> فرأيت أثر الحصير في جنبه فبكيت
+(ʿUmar:) I saw the mark of the mat on his side, and I wept.
 
 ## Ṣaḥīḥayn — no Kisrā after him
 
