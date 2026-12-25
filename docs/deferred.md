@@ -3965,3 +3965,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S3.192.09 — the print does not show whether the sentence on the slain chiefs continues Abū al-Faraj al-Umawī or is the author's own; reading taken: stated with no speaker named
 - 2026-12-25 · rewrite · B10.101.01 — *al-Bidāyah* 10:101 puts Buʿāth six years before the hijrah, against five on *Subul* 3:192; reading taken: the six-year date is left out (a pre-hijrah date is not cited from *al-Bidāyah*)
 - 2026-12-25 · verify · S3.193.02 — «وصوب ابن الأثير الأول … وصوب غيره الثالث» names the readings only by their order; reading taken: counted in the page's list, so "the first" is the majority's «جرحوا» and "the third" Ibn Abī Ṣufrah's
+
+## Sariyyat Abī Salamah ilā Qaṭan
+- 2026-12-25 · rewrite · S6.34.04 — «إن دارنا لعبيدة من يثرب» looks misprinted; reading taken: their land was far from Yathrib
+- 2026-12-25 · rewrite · S6.34.06 — «فتفرون بأنفسكم» may be a misprint for «فتغررون»; reading taken: they would be exposing themselves
