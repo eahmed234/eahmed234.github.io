@@ -28,7 +28,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (8:27
 
 *Sister of ʿUmar b. al-Khaṭṭāb and wife of Saʿīd b. Zayd*
 
-Fāṭimah bint al-Khaṭṭāb ﵂ was the sister of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ and an early Muslim, who accepted Islam with her husband [[Saʿīd b. Zayd]] ﵁.[^i8.271] She was the cause of [[Islām ʿUmar b. al-Khaṭṭāb|ʿUmar's acceptance of Islam]].[^s11.317]
+Fāṭimah bint al-Khaṭṭāb ﵂ was the sister of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ and an early Muslim, who accepted Islam with her husband [[Saʿīd b. Zayd]] ﵁.[^i8.271] She is named as the cause of [[Islām ʿUmar b. al-Khaṭṭāb|ʿUmar's acceptance of Islam]],[^s11.317] though that cause is disputed.[^s2.370]
 
 ## Name and family
 
@@ -38,7 +38,7 @@ She was Fāṭimah bint al-Khaṭṭāb b. Nufayl, of [[Quraysh]] and of [[Banū
 
 Fāṭimah and Saʿīd accepted Islam before ʿUmar did.[^bidayah11.247] Saʿīd later recalled that ʿUmar had had him bound on account of Islam, together with ʿUmar's sister, before ʿUmar himself became a Muslim.[^bukh3867]
 
-ʿUmar once set out with his sword to kill the Prophet ﷺ.[^s2.370] On the way Nuʿaym b. ʿAbdullāh, who was concealing his own Islam, told him that his sister and her husband had become Muslims, and ʿUmar turned back towards their house.[^s2.371] [[Khabbāb b. al-Aratt]] ﵁ was with them, teaching them to recite from a sheet containing Ṭā-Hā. When they heard ʿUmar, Khabbāb hid and Fāṭimah put the sheet under her thigh. ʿUmar had heard the recitation as he approached, and on entering asked what the murmuring was; they answered that he had heard nothing.[^s2.371]
+ʿUmar once set out with his sword to kill the Prophet ﷺ.[^s2.370][^s2.371] On the way Nuʿaym b. ʿAbdullāh, who was concealing his own Islam, told him that his sister and her husband had become Muslims, and ʿUmar turned back towards their house.[^s2.371] [[Khabbāb b. al-Aratt]] ﵁ was with them, teaching them to recite from a sheet containing Ṭā-Hā. When they heard ʿUmar, Khabbāb hid and Fāṭimah put the sheet under her thigh. ʿUmar had heard the recitation as he approached, and on entering asked what the murmuring was; they answered that he had heard nothing.[^s2.371]
 
 He then laid violent hands on Saʿīd. Fāṭimah rose to hold him back from her husband, and ʿUmar struck her and wounded her head. She and Saʿīd told him that they had indeed accepted Islam and believed in Allāh and His Messenger, and that he could do as he pleased. When ʿUmar saw the blood on his sister he regretted what he had done, and asked her for the sheet, so that he might see what Muḥammad ﷺ had brought. She said that they feared for it from him, and he swore by his gods that he would return it. She told him: "Brother, you are impure in your idolatry, and none touches it but the pure." ʿUmar bathed and she gave him the sheet. When he had read the opening of Ṭā-Hā, he said: "How beautiful and noble these words are!"[^s2.372]
 
