@@ -3954,3 +3954,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Idhn bi-al-Qitāl
 - 2026-12-25 · ledger · S4.5.14 — the print has «وعن ابن مالك الأشجعي، عن أبيه» among the narrators of "I have been commanded to fight the people", perhaps «أبي مالك»; reading taken: "Ibn Mālik al-Ashjaʿī", as printed
+## Kuttāb al-Nabī
+- 2026-12-25 · rewrite · S 11:383–384 — the chapter headed Saʿīd b. al-ʿĀṣ speaks of Saʿīd b. Saʿīd (killed at al-Ṭāʾif) and of a Saʿīd who died in 59; reading taken: both reported, neither identified further
+- 2026-12-25 · rewrite · S 11:380 — chapter ten is headed «الحصين بن عمير», the text has «الحصين بن نمير»; reading taken: "al-Ḥuṣayn b. Numayr"
+- 2026-12-25 · rewrite · S 11:375 — the four caliphs are not named on the page; reading taken: "the four caliphs" without names (ʿAlī appears from K 2698)
+- 2026-12-25 · fix · S 11:389 — ledger has no entry for the second view of where Ibn Khaṭal was killed («وقيل: بين المقام وزمزم»); reading taken: the note gives the coverings of the Kaʿbah, then "it is also said" between the Maqām and Zamzam
