@@ -21,7 +21,7 @@ primary_source: "*Ṣaḥīḥ al-Bukhārī*, nos. 198, 466, 679, 687, 1241–12
 
 *The death of the Messenger of Allāh ﷺ, his washing, his burial and the grief of the Muslims*
 
-The **death of the Prophet** [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ came on a Monday in Rabīʿ al-Awwal of the year 11, when he was sixty-three years old.[^s12.305][^s6.248][^bukh3902] He had been ill for thirteen days, according to most,[^s12.244] and was nursed in the room of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ until he died.[^bukh4450] When he could no longer go out to the mosque he ordered that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ lead the people in prayer.[^bukh687] On the last morning he raised the curtain of the room, looked at the Companions in their rows, and smiled.[^bukh4448] He died that day on ʿĀʾishah's chest, and his last words were "O Allāh, the Highest Companion."[^bukh4449][^bukh4463] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ swore that he had not died, until Abū Bakr recited to the people the verse "Muḥammad is only a messenger" (3:144).[^bukh3667][^bukh4454] He was washed in his shirt, prayed over by the people in groups without an imām, and buried in the place where he had died.[^s12.321][^s12.329][^s12.334]
+The **death of the Prophet** [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ came on a Monday in Rabīʿ al-Awwal of the year 11, when he was sixty-three years old.[^s12.305][^s6.248][^bukh3902] He had been ill for thirteen days, according to most,[^s12.244] and was nursed in the room of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ until he died.[^bukh4450] When he could no longer go out to the mosque he ordered that [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ lead the people in prayer.[^bukh687] On the last morning he raised the curtain of the room, looked at the Companions in their rows, and smiled.[^bukh4448] He died that day[^musl419] on ʿĀʾishah's chest, and his last words were "O Allāh, the Highest Companion."[^bukh4449][^bukh4463] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ swore that he had not died, until Abū Bakr recited to the people the verse "Muḥammad is only a messenger" (3:144).[^bukh3667][^bukh4454] He was washed in his shirt, prayed over by the people in groups without an imām, and buried in the place where he had died.[^s12.321][^s12.329][^s12.334]
 
 ## Signs that his time was near
 
@@ -41,9 +41,9 @@ The illness came in the last nights of Ṣafar or at the beginning of Rabīʿ al
 
 ʿĀʾishah had a headache. "O my head!" she said. He told her that if she were to die while he was alive, he would ask forgiveness for her and pray for her. "By Allāh, I think you want me to die," she said, "and if it happened you would spend the end of that very day with one of your wives." "No," he said, "rather it is I: O my head!" He had thought of sending for Abū Bakr and his son and giving his charge, he told her, in case people should wish for it; but Allāh would refuse, and the believers would not allow it.[^bukh5666]
 
-Women who came to visit him found a water-skin hung up beside him, dripping on him because of the heat of the fever. "The most severely tried of people are the prophets," he told them, "then those who come next to them."[^s12.239] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ touched him and said that he had a violent fever. "Yes," he said, "I have the fever of two men of you." No Muslim is harmed by a thorn or anything greater, he said, but Allāh sheds his sins for it as a tree sheds its leaves.[^bukh5648]
+Women who came to visit him found a water-skin hung up beside him, dripping on him because of the heat of the fever. "The most severely tried of people are the prophets," he told them, "then those who come next to them."[^s12.239] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ touched him[^s12.238] and said that he had a violent fever. "Yes," he said, "I have the fever of two men of you." No Muslim is harmed by a thorn or anything greater, he said, but Allāh sheds his sins for it as a tree sheds its leaves.[^bukh5648]
 
-He told her that he still felt the pain of the food he had eaten at [[Ghazwat Khaybar|Khaybar]], and that he now felt his great vein being cut by that poison.[^bukh4428] Ibn Masʿūd used to say that Allāh had taken him as a prophet and had made him a martyr.[^s12.303]
+He told ʿĀʾishah that he still felt the pain of the food he had eaten at [[Ghazwat Khaybar|Khaybar]], and that he now felt his great vein being cut by that poison.[^bukh4428] Ibn Masʿūd used to say that Allāh had taken him as a prophet and had made him a martyr.[^s12.303]
 
 When he was ill he used to recite the sūrahs of refuge, blow, and wipe himself with his hand. In this illness ʿĀʾishah recited them for him and wiped him with his own hand, hoping for its blessing.[^bukh4439][^musl2192] Once his family put medicine in the side of his mouth, though he signed to them not to. When he came round he said that everyone in the house was to be given the same, except his uncle [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, who had not been there.[^bukh4458]
 
@@ -168,7 +168,7 @@ Abū Bakr and ʿUmar went in with as many of [[al-Muhājirūn|the Muhājirūn]] 
 
 Some wanted to bury him with his Companions at al-Baqīʿ, and some in his mosque. Abū Bakr had heard the Messenger of Allāh ﷺ say, "No prophet has been taken but he is buried where he was taken." They lifted the bed on which he had died and dug beneath it.[^s12.333][^s12.334]
 
-[[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ dug graves as a straight trench, as for the people of Makkah, and [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ with a niche in the side (*laḥd*), as for the people of Madīnah. Al-ʿAbbās sent for both, and they said, "O Allāh, choose for Your Messenger." It was Abū Ṭalḥah who was found.[^s12.334]
+[[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ dug graves as a straight trench, as for the people of Makkah, and [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ with a niche in the side (*laḥd*), as for the people of Madīnah. Al-ʿAbbās sent a man to fetch each of them, and it was said, "O Allāh, choose for Your Messenger." It was Abū Ṭalḥah who was found.[^s12.334]
 
 He was buried in the middle of the night, the night before Wednesday. ʿAlī, al-Faḍl, Qutham and his freedman [[Shuqrān]] ﵁ went down into the grave. ʿAlī let Aws b. Khawlī come down too. A red wrap that the Prophet ﷺ used to wear was put in the grave.[^s12.334][^musl967] Shuqrān laid it there and said, "By Allāh, no one shall ever wear it after you."[^s12.334] Unbaked bricks were set upright over him,[^musl966] and [[Bilāl b. Rabāḥ|Bilāl]] ﵁ sprinkled the grave with water from a skin, beginning at his head.[^s12.335]
 
@@ -281,6 +281,7 @@ He left no dinar, dirham or slave, and nothing but his white mule, his weapons, 
 [^s12.235]: *Subul al-Hudā*, 12:235; the army and the onset from Ibn Isḥāq.
 [^s12.236]: *Subul al-Hudā*, 12:236; from Ibn ʿUmar.
 [^s12.237]: *Subul al-Hudā*, 12:237; from Ibn Isḥāq, related by al-Balādhurī.
+[^s12.238]: *Subul al-Hudā*, 12:238.
 [^s12.239]: *Subul al-Hudā*, 12:239; related by Aḥmad with a sound chain from Fāṭimah bint al-Yamān.
 [^s12.241]: *Subul al-Hudā*, 12:241; from ʿUrwah.
 [^s12.242]: *Subul al-Hudā*, 12:242; related by Ibn Saʿd, Abū Yaʿlā, al-Ṭabarānī and others.
