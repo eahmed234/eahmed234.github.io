@@ -1,3 +1,4 @@
 # note	date	reason — delete a line to let the queue try that note again
 Muʿjizāt al-Nabī	2026-12-24 23:40	1 major after the re-audit: GAP · MAJOR · Answered supplication (review/Muʿjizāt al-Nabī.blind.md, .blind.1.md, .fixes.md)
 Nawm al-Nabī	2026-12-25 00:17	1 major after the re-audit: GAP · MAJOR · How he slept (review/Nawm al-Nabī.blind.md, .blind.1.md, .fixes.md)
+Hiraql	2026-12-25 00:45	2 major after the re-audit: MISTRANSLATED · MAJOR · After the Prophet's ﷺ death; GAP · MAJOR · After the Prophet's ﷺ death (review/Hiraql.blind.md, .blind.1.md, .fixes.md)
