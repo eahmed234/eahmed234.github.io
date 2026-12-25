@@ -11,16 +11,15 @@ death_place: "al-Raqm, in the house of a woman of Banū Salūl"
 tags:
   - person
   - opponent
-  - tribe
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (5:133, no. 6574; 3:474; 4:496; 6:172); [[Subul al-Hudā war-Rashād]] (3:396; 6:57–66, 361–364; 10:260); Ṣaḥīḥ al-Bukhārī, nos. 4091, 4093, 4351; Ṣaḥīḥ Muslim, no. 1064"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (5:133, no. 6574; 3:474; 4:496; 6:172); [[Subul al-Hudā war-Rashād]] (3:183, 396; 6:57–66, 361–364; 10:260); Ṣaḥīḥ al-Bukhārī, nos. 4091, 4093, 4351; Ṣaḥīḥ Muslim, no. 1064"
 ---
 
 # ʿĀmir b. al-Ṭufayl (عامر بن الطفيل)
 
 *The chief of Banū ʿĀmir who turned on the Reciters at Biʾr Maʿūnah and died an unbeliever*
 
-ʿĀmir b. al-Ṭufayl al-ʿĀmirī was a well-known horseman[^i5.133] and a chief of Banū ʿĀmir in the Jāhiliyyah.[^i3.474] He was chief of the polytheists in the affair of [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], where the Reciters (*al-qurrāʾ*) sent by the Prophet ﷺ were killed.[^bukh4091] He later came to the Prophet ﷺ intending treachery against him,[^s6.361] and died of the plague without accepting Islam.[^s6.362][^i5.133]
+ʿĀmir b. al-Ṭufayl al-ʿĀmirī was a well-known horseman[^i5.133] and a chief of Banū ʿĀmir in the Jāhiliyyah.[^i3.474] He was chief of the polytheists in the affair of [[Maʾsāt Biʾr Maʿūnah|Biʾr Maʿūnah]], where the Reciters (*al-qurrāʾ*) sent by the Prophet ﷺ were killed.[^bukh4091][^s6.57] He came to the Prophet ﷺ intending treachery against him,[^s6.361] and died of the plague without accepting Islam.[^s6.362][^i5.133]
 
 ## Lineage
 
@@ -34,7 +33,7 @@ Abū Barāʾ had given his protection to the Companions whom the Prophet ﷺ sen
 
 While Ḥarām was delivering the message, the people signalled to a man, who came at him from behind and stabbed him.[^bukh4091] In another account the letter was not read, and ʿĀmir and men of Banū ʿĀmir leapt upon Ḥarām and killed him.[^s6.58] ʿĀmir then called on Banū ʿĀmir to help him against the Companions, but they refused to break Abū Barāʾ's protection. He turned to clans of [[Banū Sulaym]], ʿUṣayyah, Riʿl, Dhakwān and Zuʿb, who marched out with him and made him their head.[^s6.58][^i6.172] The Companions fought until they were killed;[^s6.58] the authorities on the *maghāzī* agree that only ʿAmr b. Umayyah and Kaʿb b. Zayd were not killed there.[^s6.63]
 
-[[ʿAmr b. Umayyah al-Ḍamrī|ʿAmr b. Umayyah]] ﵁ was taken prisoner.[^s6.59] ʿĀmir cut off his forelock and set him free,[^i4.496] saying that his mother had owed the freeing of a slave.[^s6.59] Pointing to one of the slain, he asked ʿAmr who he was, and was told that it was [[ʿĀmir b. Fuhayrah]] ﵁. ʿĀmir b. al-Ṭufayl said that after the man was killed he had seen him raised to the sky, until he saw the sky between him and the earth, and that he was then set down.[^bukh4093] Abū ʿUmar names ʿĀmir b. al-Ṭufayl as the killer of Ibn Fuhayrah in one place and Jabbār b. Sulmā in another.[^s6.60]
+[[ʿAmr b. Umayyah al-Ḍamrī|ʿAmr b. Umayyah]] ﵁ was taken prisoner.[^s6.59] ʿĀmir cut off his forelock and set him free,[^i4.496] saying that his mother had owed the freeing of a slave.[^s6.59] Pointing to one of the slain, he asked ʿAmr who he was, and was told that it was [[ʿĀmir b. Fuhayrah]] ﵁. ʿĀmir b. al-Ṭufayl said that after the man was killed he had seen him raised to the sky, until he saw the sky between him and the earth, and that he was then set down.[^bukh4093] Abū ʿUmar names ʿĀmir b. al-Ṭufayl as the killer of Ibn Fuhayrah in one place and Jabbār b. Sulmā in another.[^s6.59][^s6.60]
 
 The breach of his protection weighed heavily on Abū Barāʾ, and [[Ḥassān b. Thābit]] ﵁ urged Abū Barāʾ's sons in verse against ʿĀmir.[^s6.63] Rabīʿah, a son of Abū Barāʾ, charged ʿĀmir and stabbed him with a spear, wounding him in the thigh and unhorsing him without killing him. ʿĀmir said that this was Abū Barāʾ's doing: if he died, his blood was his uncle's and was not to be avenged, and if he lived, he would consider what to do.[^s6.64]
 
@@ -47,6 +46,8 @@ The breach of his protection weighed heavily on Abū Barāʾ, and [[Ḥassān b.
 On leaving, ʿĀmir swore that he would fill the land against the Prophet ﷺ with horses and men. The Prophet ﷺ said that Allāh would prevent him,[^s6.361] and prayed: "O Allāh, suffice me against ʿĀmir b. al-Ṭufayl."[^s10.260] ʿĀmir reproached Arbad, who answered that each time he set about the deed, ʿĀmir came between him and the man, so that he saw no one else.[^s10.260][^s6.362] In the report of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Saʿd b. Muʿādh]] and [[Usayd b. al-Ḥuḍayr]] ﵄ came out to the two at the Ḥarrah of Wāqim and ordered them to be gone as enemies of Allāh.[^s6.362]
 
 Ibn ʿAbbās and [[Ibn Isḥāq]] said that the words of Sūrat al-Raʿd beginning "Allāh knows what every female bears" (13:8) were revealed concerning ʿĀmir and Arbad.[^s6.362] The occasion of some of the verses that follow is disputed.[^s6.363]
+
+Abū Wāqid al-Laythī reported that he was sitting with the Prophet ﷺ when a man came and spoke into his ear, and the Prophet's ﷺ face changed. He then said that this was the messenger of ʿĀmir b. al-Ṭufayl, threatening him, and that Allāh had sufficed him against ʿĀmir with the two houses of the sons of Ismāʿīl, the sons of Qaylah, meaning the [[al-Anṣār|Anṣār]].[^s3.183]
 
 ## Death
 
@@ -74,6 +75,7 @@ Jaʿfar al-Mustaghfirī listed ʿĀmir among the Companions, which [[Ibn Ḥajar
 [^bukh4351]: *Ṣaḥīḥ al-Bukhārī*, no. 4351.
 [^musl1064]: *Ṣaḥīḥ Muslim*, no. 1064.
 [^musl1064b]: *Ṣaḥīḥ Muslim*, no. 1064, editor's note (taḥqīq).
+[^s3.183]: *Subul al-Hudā*, 3:183, from al-Ṭabarānī.
 [^s3.396]: *Subul al-Hudā*, 3:396 n. 1 (taḥqīq), quoting al-Rāzī.
 [^s6.57]: *Subul al-Hudā*, 6:57.
 [^s6.58]: *Subul al-Hudā*, 6:58.
