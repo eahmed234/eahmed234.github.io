@@ -36,7 +36,7 @@ He was Zayd b. al-Dathinah b. Muʿāwiyah b. ʿUbayd b. ʿĀmir b. Bayāḍah al
 
 ## The expedition of al-Rajīʿ
 
-The expedition of al-Rajīʿ took place in Ṣafar of year 3, and Zayd was one of its men.[^s6.39] In the report of [[Ibn Isḥāq]], a party of ʿAḍal and al-Qārah came to the Prophet ﷺ after Uḥud, saying that there was Islam among them and asking for Companions to instruct them in the religion, and he sent [[Khubayb b. ʿAdī]] and Zayd b. al-Dathinah with them.[^i2.500] According to another report, the Prophet ﷺ sent ten men as spies under [[ʿĀṣim b. Thābit]].[^bukh3989]
+The expedition of al-Rajīʿ took place in Ṣafar of year 3, and Zayd was one of its men.[^s6.39] In the report of [[Ibn Isḥāq]], a party of ʿAḍal and al-Qārah came to the Prophet ﷺ after Uḥud, saying that there was Islam among them and asking for Companions to instruct them in the religion, and among those he sent with them were [[Khubayb b. ʿAdī]] and Zayd b. al-Dathinah.[^i2.500] Ibn Isḥāq puts the number of Companions sent at six.[^s6.39] According to another report, the Prophet ﷺ sent ten men as spies under [[ʿĀṣim b. Thābit]].[^bukh3989]
 
 Between [[ʿUsfān]] and Makkah the party was pursued by [[Banū Liḥyān]] of [[Banū Hudhayl|Hudhayl]]. ʿĀṣim refused to come down under an unbeliever's protection and was killed with arrows, among seven men. Khubayb, Zayd and a third man remained; they were given a covenant and pledge and came down, and once their captors had them in their power they untied their bowstrings and bound them. The third man called this the first betrayal, refused to go with them and was killed.[^bukh4086] The Prophet ﷺ told his Companions their news on the day they were struck.[^bukh3989]
 
