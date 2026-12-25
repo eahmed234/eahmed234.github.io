@@ -4321,3 +4321,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I7.366.11 — whether «وقال» is al-Dūlābī's or Ṣāliḥ b. al-Wajīh's; reading taken: no speaker named for those words
 - 2026-12-25 · rewrite · I7.365.05, I4.339.01 — Ibn Isḥāq is quoted as naming the brother at Badr ʿAtīk (7:365) and ʿUbayd (4:339); reading taken: both reported
 - 2026-12-25 · rewrite · S12.213.02 — the Prophet's ﷺ words stand in the editors' bracket and n. 2 gives a shorter manuscript text; reading taken: only the point both share
+- 2026-12-25 · verify · I7.366.21 — «وقال الطبراني وفيه موسى …» may be al-Ṭabarānī's own remark or al-Haythamī's after naming al-Ṭabarānī; reading taken: the narrator's weakness is stated of al-Ṭabarānī's chain with no grader named
