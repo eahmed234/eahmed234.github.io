@@ -16,6 +16,7 @@
 
 ## Sariyyat al-ʿĪṣ
 - 2026-12-25 · ledger · S6.84.73 — 6:85 prints «لأن رسول الله … أرسل السرية لأجلها», where the sense seems to ask «لا أن»; reading taken: only that Ibn Isḥāq's words imply one of the raiding parties came upon the caravan
+- 2026-12-25 · verify · S6.85.62 — «وإلا فبعد الهدنة لم تتعرض سرايا…» may be the reason of Muḥammad b. ʿUmar and those with him or al-Ṣāliḥī's own; reading taken: stated as fact after their dating, not as their reason
 - 2026-12-24 · rewrite · S2.452.01 — «ولم يكن أحد من العرب أقبح ردا عليه منهم» may mean Banū Ḥanīfah alone; reading taken: nothing said of how Kalb answered
 - 2026-12-24 · rewrite · S6.401.02, I4.314.01 — the companion is «عاصم … من بني رقاش» (Subul) or «عصام … من بني رواس» (al-Iṣābah); reading taken: "a man of Banū ʿĀmir", unnamed
 - 2026-12-24 · rewrite · I1.706.03 — the letter's dues («على الحارثة العشر وعلى العامرة نصف العشر») are obscure; reading taken: "dues of a tenth and half a tenth"
