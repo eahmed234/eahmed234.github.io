@@ -6,6 +6,31 @@
 - 2026-12-25 · verify · S11.330.06, S11.332.09 — «سعيد بن عبيد» called "the reciter" may be a misprint for Saʿd b. ʿUbayd; reading taken: Saʿīd, as printed
 - 2026-12-25 · verify · S11.332.07 — the print gives Muʿādh b. Jabal the kunyah Abū Ḥalīmah, which may mean another Muʿādh is meant; reading taken: Muʿādh, as printed, without the kunyah
 - 2026-12-25 · fix · K 5005 — ledger has no entry for the closing verse (﴿ما ننسخ من آية أو ننسأها…﴾), and the report does not mark who cites it; reading taken: the verse is given as following, with no speaker named
+## Silāḥ al-Nabī
+- 2026-12-25 · ledger · S7.362.05 — «من السيوف» said of a bow; reading taken: listed as the fourth bow, "others left it out"
+- 2026-12-25 · ledger · S7.363.01 — «قبضة قوس» under the ornament of the swords; reading taken: bow, as printed
+- 2026-12-25 · ledger · S7.363.02, S7.363.04 — «نصل» of silver may be «نعل» (chape); reading taken: blade, as printed
+- 2026-12-25 · ledger · S7.363.03 — «بريدة القصري» looks misprinted; reading taken: kept as printed
+- 2026-12-25 · ledger · S7.363.07 — «لأبي [قثم]» "meaning his father"; reading taken: Abū [Qutham], as printed
+- 2026-12-25 · ledger · S7.363.09 — «للقاضي ابن منبه» looks misprinted; reading taken: no personal name given to that owner
+- 2026-12-25 · ledger · S7.364.13 — «فوهبها خالد» and how al-Ṣamṣāmah reached the Prophet ﷺ; reading taken: ʿAmr gave it to Khālid, nothing further
+- 2026-12-25 · ledger · S7.364.14 — al-Laḥīf counted as a sword with no description; reading taken: the name only
+- 2026-12-25 · ledger · S7.364.16 — «القيعة», probably «القبيعة»; reading taken: as printed
+- 2026-12-25 · ledger · S7.367.01 — «فصلى عليه» after throwing the whip, perhaps «إليه»; reading taken: "upon it", as printed
+- 2026-12-25 · ledger · S7.370.09 — «ابن داود», probably Abū Dāwūd; reading taken: narrator of the collection not named
+- 2026-12-25 · ledger · S7.372.02 — «يقول: هاهنا أمرك» may be a question; reading taken: a statement
+- 2026-12-25 · ledger · S7.372.13 — «ليس أرى», probably «ليتني أرى»; reading taken: left unrendered
+- 2026-12-25 · ledger · S7.373.05 — «أراهم»/«رأيتهم», probably «رايتهم»; reading taken: left unrendered
+- 2026-12-25 · rewrite · S7.364.13 — who gave al-Ṣamṣāmah to Khālid; reading taken: "was given to Khālid", no giver named
+- 2026-12-25 · rewrite · S7.372.10 — «عون بن مالك» in the Tabūk report, «عوف» at S7.366.11; reading taken: ʿAwn, as printed
+- 2026-12-25 · rewrite · S7.372.12 — «فأشار إلى عمران» is garbled; reading taken: only that the father of Ṣafwān put his head into the tent, no signal mentioned
+- 2026-12-25 · rewrite · S7.373.05 — the garbled wording of Muʿāwiyah's letter; reading taken: a people the enemy would not overcome, "in connection with" a man of Bakr b. Wāʾil
+- 2026-12-25 · verify · S7.366.10 — «عبد الله» walking with him is not identified on the page; reading taken: "ʿAbdullāh", not linked to Ibn Masʿūd
+- 2026-12-25 · verify · S7.366.13 — «رأى في يده خاتما»: whose hand is not clear; reading taken: "on his hand", "the wearer" threw it away
+- 2026-12-25 · verify · S7.371.09 — «تغرب بها», probably «تفر»; reading taken: "flee with it"
+- 2026-12-25 · fix · S7.363.01 — «قبضة قوس» under the ornament of the swords, with «سيف» in Ibn Saʿd's wording; reading taken: the note keeps "bow" under Bows, as printed
+- 2026-12-25 · fix · S7.373.05 — «رأيتهم», probably «رايتهم» (their flag is with a man of Bakr b. Wāʾil); reading taken: as printed, "a people whom he saw with a man of Banū Bakr b. Wāʾil"
+- 2026-12-25 · fix · S 7:372 (S7.372.12–13) — *Subul* prints «صفوان بن معلى» and «فأشار إلى عمران»; al-Bukhārī no. 1536 has «صفوان بن يعلى» and «فأشار عمر رضي الله عنه إلى يعلى»; reading taken: the narrator is not named, "the man who reports this put his head inside"
 
 ## Nuzūl Āyat al-Tayammum
 - 2026-12-25 · rewrite · S12.60.01 — the verse stands in the third year's list after «وقيل: في الرابعة», and it is unclear what that remark governs; reading taken: listed under the third year beside the remark, no year tag
