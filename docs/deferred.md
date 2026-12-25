@@ -3467,3 +3467,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Subul al-Hudā war-Rashād
 - 2026-12-24 · fix · S 3:4, 9:3 — ledger has no entry for the two chapter headings behind the corrected contents sentences; reading taken: the note cites 3:3 and 3:4 for the Night Journey and Ascension, and says the ninth volume begins with transactions
+
+## Jubayr b. Muṭʿim
+- 2026-12-24 · ledger · B10.127.01 — the report of Jubayr's appointment to al-Kūfah opens «قال» with no name, after a report of Ibn Jarīr from al-Wāqidī (10:126); reading taken: no speaker named
