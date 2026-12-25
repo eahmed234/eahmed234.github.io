@@ -3705,3 +3705,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S7.246.12 — «غيبات الرجال» looks corrupt; reading taken: as printed
 - 2026-12-24 · ledger · S7.247.05 — the report of Anas on barley sawīq breaks off (blank in the originals); reading taken: nothing beyond «كنت أسقي»
 - 2026-12-24 · ledger · S7.247.10 — no collector is named after «روى»; reading taken: "It is reported"- 2026-12-24 · verify · S7.208.04 — «يكسر حر هذا برد هذا» is printed unvocalised and does not settle which breaks which; reading taken: the note says the one offset the other, heat against coolness
+
+## Nawm al-Nabī
+- 2026-12-24 · ledger · S7.253.03 — «فزادها الآية التي في آخر الحشر» is unclear; reading taken: left in Arabic, no verse identified from it
+- 2026-12-24 · ledger · S7.255.01 — «يحيى بن كثير» for Yaḥyā b. Abī Kathīr, and the verse named differs from 7:253's end of al-Ḥashr; reading taken: each as printed
+- 2026-12-24 · ledger · S7.254.05, S7.254.06 — «عبد الله بن عمر», possibly ʿAbdullāh b. ʿAmr; reading taken: as printed
+- 2026-12-24 · ledger · S7.256.04 — «القوي» after each formula is unexplained; reading taken: left in Arabic
+- 2026-12-24 · ledger · S7.258.02 — «وروى أيضا عبد الله بن أبي أوفى», «عن» apparently dropped; reading taken: from ʿAbdullāh b. Abī Awfā
+- 2026-12-24 · ledger · S7.258.06 — «بهذه القراءة أو في هذه العيشة» looks misprinted; reading taken: left in Arabic
+- 2026-12-24 · ledger · S7.260.04 — «يقول على ما لم أقل»; reading taken: «عليّ», "of me"
+- 2026-12-24 · ledger · S7.261.03 — «إن الروح لا تلقى الروح», probably «لتلقى»; reading taken: the sentence left untranslated
+- 2026-12-24 · ledger · S7.264.07 — «بينا أن أنزع»; reading taken: «بينا أنا», "while I was drawing"
+- 2026-12-24 · ledger · S7.266.01, S7.266.07 — «قدنا لك» unexplained and «فرجع عثمان» probably «فرجح»; reading taken: left in Arabic
