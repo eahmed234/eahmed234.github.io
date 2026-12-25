@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī 1343, 2911, 3675, 3686, 4042, 4043, 4059, 4072, 4078, 4083, 4422, 6184, 7035; Muslim 1365, 1392; Subul al-Hudā 4:189, 4:190, 4:209, 4:210, 4:225, 4:226, 4:242, 4:243.
 - taḥqīq: none ledgered.
-- feeds: Saʿd b. Abī Waqqāṣ, Ṭalḥah b. ʿUbaydillāh, Jabal Uḥud, Jabal al-Rumāh
+- feeds: Saʿd b. Abī Waqqāṣ, Ṭalḥah b. ʿUbaydillāh, Jabal Uḥud, Jabal al-Rumāh, Shuhadāʾ Uḥud
 - skipped: chains; in Muslim 1365 and 1392, what is not about Uḥud (Khaybar, the sanctity of al-Madīnah, Wādī al-Qurā, the houses of the Anṣār). Reports on "the day of Uḥud" are taken only for what happened at the place in outline. Of the Subul pages, only what concerns the mountain and what happened at it.
 - unsettled: none.
 
