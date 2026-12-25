@@ -13,7 +13,7 @@ note, or a wrapped link fails the build, so nothing is deployed** and the live s
 (see **Unpublished notes**), runs `patch-quartz.mjs` (folds IJMES diacritics and Arabic script
 into ASCII URL slugs — without it the CDN produces redirect loops and 404s — and makes search fold
 diacritics and loads the index on first use; see **Search and names**), builds into `public/`, and
-runs `site_notice.py` over `public/` (every entry gets a slim notice saying how far it has been checked — see **Verification notices**; the hub and start page get a site-wide version), then runs `site_nav.py` and `site_search.py` over `public/`, and copies `start-here.html` to `index.html`, so the short start page
+runs `site_notice.py` over `public/` (every entry gets a slim notice saying how far it has been checked — see **Verification notices**; the hub and start page get a site-wide version), then runs `site_nav.py`, `site_search.py` and `site_web.py` over `public/`, and copies `start-here.html` to `index.html`, so the short start page
 is the homepage and the hub stays at `/the-sirah`; then the workflow uploads `public/` as a GitHub Pages artifact and deploys it (Settings → Pages → Source must be "GitHub Actions"; the repo is `eahmed234/eahmed234.github.io`, so the site is served from the root). The notice lives only in the built HTML — notes are
 never edited for it — so it changes on the next build when a note's tag or the audited list changes.
 The build runs locally without network access once `.quartz/` and its `node_modules` exist (`bash build.sh`,
@@ -108,6 +108,25 @@ line naming no note fails the build. How it works:
   `links`, writes no redirect for their names (a name shared with a published note goes to that note or to
   a disambiguation page listing only published notes), and skips an `expect` query whose note is
   unpublished.
+
+## Connections and the map
+
+`site_web.py` (after `site_search.py`) replaces Quartz's Backlinks and Graph plugins, both disabled. It reads the
+links Quartz recorded in `static/contentIndex.json`, so it follows the notes on every build; it edits no note.
+
+- **Connections** — a section on every entry, before its References and in "On this page": the entries that link
+  to it or that it links to, as events (in the hub's order), people, tribes and groups, places, sūrahs and themes,
+  scholars and books (whatever the hub lists under *Books and their authors*). A long group shows the six closest
+  entries — those linked both ways first, then those that share most connections — and a "Show all N…" button.
+- **`/connections`, the map** — one dot per entry (scholars and books left out), larger the more it is connected.
+  `site_web_layout.mjs` (Node) places them during the build, always the same way for the same links;
+  `site_web_page.mjs` is the page's script and `custom.scss` its styles. The data is inside the page (about 240 KB),
+  so nothing else loads it and no other page is heavier for it. `/connections#<page address>` opens the map on one
+  entry. A plain scroll moves the page; Ctrl or ⌘ with it, a pinch or the buttons zoom. The page uses the frame of
+  *How entries are checked*, and is linked from the Contents sidebar, the start page and every Connections section.
+
+Quartz's own Graph was not turned on because it fetches the whole search index on every page (see above) and
+draws tags among the entries.
 
 ## Editing from the site
 

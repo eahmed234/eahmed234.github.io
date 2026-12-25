@@ -97,7 +97,7 @@ He narrated much from the Prophet ﷺ, and also narrated from ʿUmar. Those who 
 
 ʿUmar appointed him over al-Madāʾin.[^i2.39] There, when a *dihqān* brought him water in a silver cup, he threw it at him, saying that he had forbidden him before and that the Prophet ﷺ had forbidden silk, brocade and drinking from vessels of gold and silver.[^bukh5632] Some days before ʿUmar was struck, he stood in Madīnah by Ḥudhayfah and ʿUthmān b. Ḥunayf and asked whether they feared they had laid on the land more than it could bear; they said they had not.[^bukh3700]
 
-Ḥudhayfah came to [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ at the time when the people of al-Shām and al-ʿIrāq were campaigning in the conquest of Armenia and Azerbaijan. Alarmed by their differences in reciting the Qurʾān, he said, "Amīr al-Muʾminīn, reach this community before they differ over the Book as the Jews and Christians differed." ʿUthmān then had the sheets [[Jamʿ al-Qurʾān|copied into *muṣḥaf*s]].[^bukh4987]
+Ḥudhayfah came to [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ at the time when the people of al-Shām and al-ʿIrāq were campaigning in the conquest of Armenia and Azerbaijan. Alarmed by their differences in reciting the Qurʾān, he said, "Amīr al-Muʾminīn, reach this community before they differ over the Book as the Jews and Christians differed." ʿUthmān then had the sheets [[Jamʿ al-Qurʾān|copied]] into *muṣḥaf*s.[^bukh4987]
 
 ## Death
 

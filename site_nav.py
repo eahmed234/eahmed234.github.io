@@ -42,6 +42,7 @@ from audit import load_notes, slugify  # noqa: E402  (frontmatter parser and ali
 HUB = "The Sīrah"
 HOME = "Start Here"          # the short start page; build.sh copies it to index.html
 CHRONO_HEADING = "Chronological Master Index"
+CONNECTIONS_SLUG = "connections"     # the map of connections, written by site_web.py
 MARK = "data-sirah-nav"
 EDIT_URL = "https://github.com/eahmed234/eahmed234.github.io/edit/drafts/"   # + the note's file name
 UNPUBLISHED_FILE = os.path.join(HERE, "docs", "unpublished.txt")
@@ -326,6 +327,7 @@ def sidebar_html(sections, linker, current_slug, depth):
         if slug:
             cur = ' class="sn-hub sn-active" aria-current="page"' if slug == current_slug else ' class="sn-hub"'
             parts.append(f'<a{cur} href="{linker.href(slug, depth)}">{label}</a>')
+    parts.append(f'<a class="sn-hub" href="{linker.href(CONNECTIONS_SLUG, depth)}">Map of connections</a>')
     for sec in sections:
         slugs_in = {linker.slug(t) for sub in sec["subs"] for t, _ in sub["entries"]}
         open_ = " open" if current_slug in slugs_in else ""

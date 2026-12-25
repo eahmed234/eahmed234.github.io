@@ -48,8 +48,8 @@ In another report the Prophet ﷺ struck Sawād with a date-bunch stalk, and the
 
 - *Ṣaḥīḥ al-Bukhārī*
 - *Ṣaḥīḥ Muslim*
-- [[Subul al-Hudā war-Rashād|*Subul al-Hudā war-Rashād*]]
-- [[al-Iṣābah fī Tamyīz al-Ṣaḥābah|*al-Iṣābah fī Tamyīz al-Ṣaḥābah*]]
+- *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād]]*
+- *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*
 
 [^i3.180]: *al-Iṣābah*, no. 3595 (3:180), with the report on Badr from Abū Ḥātim.
 [^i3.181]: *al-Iṣābah*, no. 3595 (3:181); the governorship from al-Dāraquṭnī, the retaliation at Badr from Ibn Isḥāq, the other reports of retaliation from ʿAbd al-Razzāq and al-Baghawī.

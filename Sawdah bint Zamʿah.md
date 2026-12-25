@@ -112,9 +112,9 @@ The well-known view is that she died in [[al-Madīnah al-Munawwarah|Madīnah]] a
 
 - [[Ṣaḥīḥ al-Bukhārī]], nos. 1420, 1680, 2218, 2581, 2593, 4303, 4795, 5212, 5268, 6686.
 - [[Ṣaḥīḥ Muslim]], nos. 1290, 1463, 1465, 1474, 2170, 2452.
-- [[al-Iṣābah fī Tamyīz al-Ṣaḥābah|Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*]], 3:113; 4:322; 8:196–197 (no. 11363).
-- [[Subul al-Hudā war-Rashād|al-Ṣāliḥī, *Subul al-Hudā war-Rashād*]], 2:369, 405; 3:276, 348; 4:65; 8:472; 11:31, 145, 148, 166, 198–200.
-- [[al-Bidāyah wa-l-Nihāyah|Ibn Kathīr, *al-Bidāyah wa-l-Nihāyah*]], 10:108; 11:280.
+- Ibn Ḥajar, *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*, 3:113; 4:322; 8:196–197 (no. 11363).
+- al-Ṣāliḥī, *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād]]*, 2:369, 405; 3:276, 348; 4:65; 8:472; 11:31, 145, 148, 166, 198–200.
+- Ibn Kathīr, *[[al-Bidāyah wa-l-Nihāyah|al-Bidāyah wa-l-Nihāyah]]*, 10:108; 11:280.
 
 [^bukh1420]: *Ṣaḥīḥ al-Bukhārī*, no. 1420.
 [^bukh1680]: *Ṣaḥīḥ al-Bukhārī*, no. 1680.

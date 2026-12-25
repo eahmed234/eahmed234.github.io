@@ -26,6 +26,9 @@
   --notice-bg: #fff8e6;
   --notice-border: #ecd9a6;
   --notice-text: #6b4a00;
+  --map-person: #257de0;
+  --map-event: #f47230;
+  --map-other: #00b894;
   --serif: "Source Serif 4", "KILF Honorifics", "KILF Naskh", "Noto Naskh Arabic", Georgia, serif;
   --sans: "Inter", "KILF Honorifics", "KILF Naskh", system-ui, -apple-system, "Segoe UI", sans-serif;   // Inter is loaded in the "code" typography slot
   --bodyFont: var(--serif);
@@ -39,6 +42,9 @@
   --notice-bg: #2a2413;
   --notice-border: #5c4a1a;
   --notice-text: #e9c979;
+  --map-person: #338ced;
+  --map-event: #e76624;
+  --map-other: #00a888;
 }
 
 /* ───────────────────────── Type ───────────────────────── */
@@ -61,7 +67,7 @@ a.internal, a.external, article a { background: none; }
 article a.internal, article a.external { text-decoration: none; font-weight: 400; }
 article a:hover { text-decoration: underline; }
 /* a link inside running text is underlined, quietly, so that it is not told apart by colour alone */
-article :is(p, li, td, blockquote) a:is(.internal, .external):not(sup a, .sn-infobox a, .page-listing a, [role="anchor"], [data-footnote-backref], .tag-link) {
+article :is(p, li, td, blockquote) a:is(.internal, .external):not(sup a, .sn-infobox a, .page-listing a, .nw-conn li a, [role="anchor"], [data-footnote-backref], .tag-link) {
   text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
   text-decoration-color: color-mix(in srgb, var(--secondary) 55%, transparent);
 }
@@ -292,7 +298,7 @@ noscript .sn-far { display: list-item; }
   .sn-en { display: block; font-size: 13px; color: var(--gray); }
 }
 
-/* ───────────────────────── Right column and backlinks ───────────────────────── */
+/* ───────────────────────── Right column ───────────────────────── */
 .right.sidebar {
   font-family: var(--sans); font-size: 13.5px; line-height: 1.4;
   h3 { margin: 0 0 8px; font-family: var(--sans); font-size: 12px; font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray); }
@@ -303,6 +309,77 @@ noscript .sn-far { display: list-item; }
   .toc-content li a, .toc-content a { padding-left: 0; opacity: 1; }
   .toc-content ul, .toc-content li { opacity: 1; }
   .toc-content li.depth-2 a { padding-left: 12px; }
+}
+
+/* ───────────────────────── site_web.py: an entry's connections ───────────────────────── */
+.nw-conn {
+  clear: both;
+  > p { font-family: var(--sans); font-size: 14px; color: var(--gray); }
+  .nw-conn-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); grid-auto-flow: dense; gap: 20px 32px; font-family: var(--sans); font-size: 14px; line-height: 1.4; }
+  h3 { margin: 0 0 4px; font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--dark); span { margin-left: 4px; font-weight: 400; color: var(--gray); } }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { margin: 0; }
+  li a.internal, .sn-showall { display: block; padding: 5px 0; border: 0; color: var(--secondary); text-decoration: none; background: none; }
+  li a.internal:hover, .sn-showall:hover { color: var(--tertiary); text-decoration: underline; }
+  .sn-en { display: block; font-size: 12.5px; color: var(--gray); }
+  .sn-showall { width: 100%; font: inherit; text-align: left; cursor: pointer; color: var(--gray); }
+  ul.sn-trim:not(.sn-expanded) .sn-far { display: none; }
+  /* a list opened to its full length takes the whole width, in columns */
+  .nw-conn-group:has(> .sn-expanded) { grid-column: 1 / -1; }
+  .sn-expanded { columns: 220px; column-gap: 32px; li { break-inside: avoid; } }
+}
+@media (max-width: 800px) { .nw-conn li a.internal, .nw-conn .sn-showall { padding: 9px 0; } }
+
+/* ───────────────────────── site_web.py: map of connections ───────────────────────── */
+@media (min-width: 1201px) { body[data-slug="connections"] .page > #quartz-body .center { grid-column: 2 / 4; } }
+body[data-slug="connections"] .right.sidebar { display: none; }
+.nw-map-intro { max-width: 780px; }
+.nw-map {
+  display: grid; grid-template-columns: minmax(0, 1fr) 260px; border: 1px solid var(--lightgray); border-radius: 8px;
+  font-family: var(--sans); font-size: 14px; line-height: 1.4;
+  .nw-map-bar { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding: 10px 12px; border-bottom: 1px solid var(--lightgray); }
+  .nw-map-find { position: relative; flex: 1 1 220px; max-width: 340px; }
+  input {
+    width: 100%; box-sizing: border-box; min-height: 40px; padding: 0 12px; border: 1px solid var(--lightgray); border-radius: 8px;
+    background: var(--light); color: var(--dark); font: inherit; font-size: 16px;
+  }
+  .nw-map-found {
+    position: absolute; z-index: 5; top: calc(100% + 4px); left: 0; right: 0; margin: 0; padding: 4px; list-style: none;
+    border: 1px solid var(--lightgray); border-radius: 8px; background: var(--light);
+    li { margin: 0; padding: 8px 10px; border-radius: 6px; cursor: pointer; color: var(--dark); span { display: block; font-size: 12.5px; color: var(--gray); } }
+    li[aria-selected="true"], li:hover { background: var(--highlight); }
+    li.nw-map-none { cursor: default; color: var(--gray); background: none; }
+  }
+  .nw-map-found[hidden] { display: none; }
+  button { font: inherit; color: var(--dark); background: none; border: 0; cursor: pointer; }
+  .nw-map-key { display: flex; flex-wrap: wrap; gap: 4px 8px;
+    button { min-height: 36px; padding: 0 8px; }
+    button[aria-pressed="false"] { color: var(--gray); text-decoration: line-through; i { opacity: 0.3; } }
+    i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 50%; }
+    .k0 { background: var(--map-person); } .k1 { background: var(--map-event); } .k2 { background: var(--map-other); }
+  }
+  .nw-map-view { position: relative; height: min(74vh, 760px); min-height: 420px; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+  .nw-map-zoom { position: absolute; left: 12px; bottom: 12px; display: flex; gap: 6px;
+    button { min-width: 40px; min-height: 40px; padding: 0 12px; border: 1px solid var(--lightgray); border-radius: 8px; background: var(--light); }
+    button:hover { border-color: var(--secondary); }
+  }
+  .nw-map-panel {
+    height: min(74vh, 760px); min-height: 420px; box-sizing: border-box; overflow-y: auto; padding: 14px 16px; border-left: 1px solid var(--lightgray);
+    h2 { margin: 0; padding: 0; border: 0; font-family: var(--serif); font-size: 19px; line-height: 1.3; color: var(--dark); }
+    h3 { margin: 16px 0 2px; font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--gray); }
+    p { margin: 4px 0; color: var(--gray); }
+    ul { list-style: none; margin: 0; padding: 0; }
+    li { margin: 0; }
+    li button { display: block; width: 100%; padding: 4px 0; text-align: left; }
+    li button:hover { color: var(--secondary); text-decoration: underline; }
+  }
+}
+@media (max-width: 1000px) {
+  .nw-map { grid-template-columns: minmax(0, 1fr);
+    .nw-map-view { height: 62vh; min-height: 320px; }
+    .nw-map-panel { height: auto; min-height: 0; max-height: none; border-left: 0; border-top: 1px solid var(--lightgray); li button { padding: 8px 0; } }
+  }
 }
 
 /* ───────────────────────── Tag, disambiguation and 404 pages ───────────────────────── */
@@ -342,9 +419,9 @@ footer { font-family: var(--sans); font-size: 13px; color: var(--gray); a { colo
 }
 
 /* ───────────────────────── Start page (Start Here.md → index.html) ───────────────────────── */
-/* Short lists become rows of large tap targets; the page's own title, breadcrumb and backlinks are hidden. */
+/* Short lists become rows of large tap targets; the page's own title, and breadcrumb are hidden. */
 body[data-slug="start-here"] {
-  .article-title, .nw-crumbs, .breadcrumb-container, .backlinks, .nw-epithet, .nw-english { display: none; }
+  .article-title, .nw-crumbs, .breadcrumb-container, .nw-epithet, .nw-english { display: none; }
   article h1 { font-size: 40px; line-height: 1.15; margin: 0.5rem 0; }
   article ul {
     list-style: none; padding: 0; margin: 0.6rem 0 1.4rem; display: grid;

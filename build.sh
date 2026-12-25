@@ -69,6 +69,10 @@ python3 ../site_nav.py ../public
 # names; fails the build if a query listed under "expect" in site_search.json no longer matches (see site_search.py)
 python3 ../site_search.py ../public
 
+# Connections on every entry (events, people, places … that link to it or that it links to) and the map of
+# connections at /connections (see site_web.py)
+python3 ../site_web.py ../public
+
 # The feed lists the newest notes only (no tag or index pages); see site_feed.py
 python3 ../site_feed.py ../public
 

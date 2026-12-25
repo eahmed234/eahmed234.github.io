@@ -16,7 +16,7 @@ tags:
 
 nabiwiki is an encyclopedia of the Sīrah. Its entries are being rewritten from five works — *Ṣaḥīḥ al-Bukhārī*, *Ṣaḥīḥ Muslim*, ***[[Subul al-Hudā war-Rashād]]***, ***[[al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*** and *al-Bidāyah wa-l-Nihāyah* — and a rewritten entry cites the volume and page, or the ḥadīth number, for what it says.
 
-Use **Search** at the top of the page with any spelling ("Abu Bakr", "Aisha", "Battle of Uhud"), start from the short lists below, or open the **[[The Sīrah|full index]]** of every event, person, tribe and place.
+Use **Search** at the top of the page with any spelling ("Abu Bakr", "Aisha", "Battle of Uhud"), start from the short lists below, open the **[[The Sīrah|full index]]** of every event, person, tribe and place, or see how they are all joined on the **[map of connections](https://eahmed234.github.io/connections)**.
 
 ## The Prophet ﷺ
 

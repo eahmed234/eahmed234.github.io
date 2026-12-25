@@ -36,6 +36,9 @@ configuration:
     - site_search.json
     - site_arabic.py
     - site_feed.py
+    - site_web.py
+    - site_web_layout.mjs
+    - site_web_page.mjs
     - site_publish.py
     - spot_check.py
     - fix_check.py
@@ -185,7 +188,7 @@ plugins:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
-    enabled: false
+    enabled: false   # replaced by site_web.py; it would also fetch the search index on every page
     options:
       localGraph:
         drag: true
@@ -227,7 +230,7 @@ plugins:
       groupOptions:
         grow: true
   - source: "@quartz-community/backlinks"
-    enabled: true
+    enabled: false   # replaced by site_web.py
     layout:
       position: right
       priority: 50

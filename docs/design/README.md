@@ -62,7 +62,7 @@ popovers, search box and results, tables (asbāb al-nuzūl), disambiguation page
   against the books." It comes from `site_notice.py`.
 - Footnotes: small sans superscript numbers in the text; the list at the foot in 13.5px Inter, muted.
 - Foot of the article: before/after links as two bordered cards (already produced by `site_nav.py`), then
-  backlinks.
+  the edit link; an entry's connections (`site_web.py`) stand before its references.
 - Touch targets ≥ 44px. Links are distinguishable without colour alone (underline on hover is enough for
   body links; nav links may be plain).
 

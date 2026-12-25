@@ -57,6 +57,7 @@ The Prophet ﷺ is also reported to have sent [[Abū ʿUbaydah b. al-Jarrāḥ]]
 ## References
 
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar al-ʿAsqalānī.
 
 [^s6.93]: *Subul al-Hudā*, 6:93, the account from Ibn Isḥāq and al-Wāqidī on the authority of ʿAbdullāh b. ʿUmar.
 [^s6.94]: *Subul al-Hudā*, 6:94.

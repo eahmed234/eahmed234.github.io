@@ -101,7 +101,7 @@ He [[Riḥlat al-Ṭāʾif|went to al-Ṭāʾif]] to seek the help of [[Banū Th
 ## References
 
 - *Ṣaḥīḥ al-Bukhārī*
-- [[Subul al-Hudā war-Rashād|*Subul al-Hudā war-Rashād*]], al-Ṣāliḥī, vols. 2–3
+- *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād]]*, al-Ṣāliḥī, vols. 2–3
 
 [^bukh1360]: *Ṣaḥīḥ al-Bukhārī*, no. 1360.
 [^bukh3231]: *Ṣaḥīḥ al-Bukhārī*, no. 3231.

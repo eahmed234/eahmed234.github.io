@@ -112,7 +112,7 @@ Usayd has ḥadīths in the two *Ṣaḥīḥs* and elsewhere.[^i1.234] In one, 
 
 ## After the Prophet ﷺ
 
-When the Anṣār gathered to Saʿd b. ʿUbādah in the [[Saqīfat Banī Sāʿidah|*saqīfah* of Banū Sāʿidah]], Usayd sided with the [[al-Muhājirūn|Muhājirūn]] and Abū Bakr, among Banū ʿAbd al-Ashhal.[^s12.311] He and [[Bashīr b. Saʿd]] ﵁ raced to pledge allegiance to Abū Bakr; [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ got there first, and then the two pledged together; some narrations of [[Ibn Isḥāq]], and [[Ibn Saʿd]], have it that Bashīr pledged before ʿUmar.[^s12.313] Usayd was also among those who came with ʿUmar to ʿAlī and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄ at the house of [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂.[^s12.317] Abū Bakr did not put anyone of the Anṣār before him.[^i1.235] He came to al-Shām with ʿUmar.[^b10.102]
+When the Anṣār gathered to Saʿd b. ʿUbādah in the *[[Saqīfat Banī Sāʿidah|saqīfah]]* of [[Banū Sāʿidah]], Usayd sided with the [[al-Muhājirūn|Muhājirūn]] and Abū Bakr, among Banū ʿAbd al-Ashhal.[^s12.311] He and [[Bashīr b. Saʿd]] ﵁ raced to pledge allegiance to Abū Bakr; [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ got there first, and then the two pledged together; some narrations of [[Ibn Isḥāq]], and [[Ibn Saʿd]], have it that Bashīr pledged before ʿUmar.[^s12.313] Usayd was also among those who came with ʿUmar to ʿAlī and [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵄ at the house of [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂.[^s12.317] Abū Bakr did not put anyone of the Anṣār before him.[^i1.235] He came to al-Shām with ʿUmar.[^b10.102]
 
 ## Death
 

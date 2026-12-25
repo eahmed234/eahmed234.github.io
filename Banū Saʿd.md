@@ -62,7 +62,7 @@ The year of his coming is disputed: [[al-Wāqidī]] and others place it in the y
 
 - *Ṣaḥīḥ al-Bukhārī*
 - *Ṣaḥīḥ Muslim*
-- [[Subul al-Hudā war-Rashād|*Subul al-Hudā war-Rashād*]]
+- *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād]]*
 
 [^bukh63]: *Ṣaḥīḥ al-Bukhārī*, no. 63.
 [^musl162]: *Ṣaḥīḥ Muslim*, no. 162.

@@ -105,8 +105,8 @@ The Prophet ﷺ said: "The voice of Abū Ṭalḥah in the army is better than a
 
 - *Ṣaḥīḥ al-Bukhārī*
 - *Ṣaḥīḥ Muslim*
-- [[Subul al-Hudā war-Rashād|*Subul al-Hudā war-Rashād*]]
-- [[al-Iṣābah fī Tamyīz al-Ṣaḥābah|*al-Iṣābah fī Tamyīz al-Ṣaḥābah*]]
+- *[[Subul al-Hudā war-Rashād|Subul al-Hudā war-Rashād]]*
+- *[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah fī Tamyīz al-Ṣaḥābah]]*
 
 [^bukh171]: *Ṣaḥīḥ al-Bukhārī*, no. 171.
 [^bukh1342]: *Ṣaḥīḥ al-Bukhārī*, no. 1342. Fulayḥ, one of its narrators, thought that the word refers to sin.

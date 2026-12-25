@@ -9,11 +9,13 @@ import unittest
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import link_notes     # noqa: E402
 import site_arabic    # noqa: E402
 import site_feed      # noqa: E402
 import site_nav       # noqa: E402
 import site_publish   # noqa: E402
 import site_search    # noqa: E402
+import site_web       # noqa: E402
 
 AR = '<span class="nw-ar" lang="ar" dir="rtl">'
 NODIR = '<span class="nw-ar" lang="ar">'
@@ -148,6 +150,109 @@ class Publish(unittest.TestCase):
                 os.makedirs(os.path.join(d, os.path.dirname(rel)), exist_ok=True)
                 open(os.path.join(d, rel), "w").close()
             self.assertEqual(site_publish.private_files(d), sorted(bad))
+
+class Connections(unittest.TestCase):
+    """site_web.py: the connections section and the map."""
+    def setUp(self):
+        kinds = {"badr": "event", "uhud": "event", "ali": "person", "saul": "source", "makkah": "place"}
+        kinds.update({f"p{i}": "person" for i in range(9)})
+        self.index = {s: {"links": []} for s in kinds}
+        self.index["badr"]["links"] = ["ali", "uhud", "unpublished", "badr"] + [f"p{i}" for i in range(9)]
+        self.index["ali"]["links"] = ["badr", "saul"]
+        self.index["p8"]["links"] = ["badr", "ali"]
+        self.index["makkah"]["links"] = ["badr"]
+        self.kinds, self.web = kinds, site_web.web_of(self.index, kinds)
+
+    def html(self, slug):
+        order = {"uhud": 0}
+        return site_web.connections_html(slug, self.web, self.kinds, str.upper, lambda s: "Mount" if s == "uhud" else "", lambda s: (order.get(s, 1), s))
+
+    def test_links_run_both_ways(self):
+        self.assertEqual(self.web["badr"]["ali"], True)
+        self.assertEqual(self.web["makkah"], {"badr": False})
+        self.assertIn("makkah", self.web["badr"])
+        self.assertNotIn("unpublished", self.web["badr"])
+        self.assertNotIn("badr", self.web["badr"])
+
+    def test_groups_and_closest_first(self):
+        s = self.html("badr")
+        self.assertLess(s.index("<h3>Events <span>1</span>"), s.index("<h3>People <span>10</span>"))
+        self.assertIn("Show all 10…", s)
+        self.assertEqual(s.count('class="sn-far"'), 10 - site_web.SHOWN)
+        for near in ("ali", "p8"):                       # linked both ways: always shown
+            self.assertIn(f'<li><a href="./{near}"', s)
+        self.assertIn('UHUD<span class="sn-en">Mount</span>', s)
+
+    def test_a_group_just_over_the_limit_is_shown_whole(self):
+        self.assertNotIn("Show all", self.html("ali"))
+
+    def test_no_connections_no_section(self):
+        self.web["makkah"] = {}
+        self.assertEqual(self.html("makkah"), "")
+
+    def test_scholars_are_not_sent_to_the_map(self):
+        self.assertIn("#ali", self.html("ali"))
+        self.assertNotIn("on the map", self.html("saul"))
+
+    def test_kind_of_note(self):
+        g = site_web.group_of
+        self.assertEqual([g({"type": t}) for t in ("person", "text", "topic", "source", "index")],
+                         ["person", "theme", "theme", "source", None])
+        self.assertEqual(g({"type": "person"}, book=True), "source")
+        self.assertEqual(g({"type": "person", "tags": ["scholar"]}), "person")     # Ibn ʿAbbās is a Companion
+
+    def test_placed_before_the_references_once(self):
+        page = ('<ul><li class="depth-1"><a href="#references" data-for="references">References</a></li></ul>'
+                '<article><p>x</p><h2 id="references">References</h2></article>')
+        s = self.html("ali")
+        new = site_web.add_connections(page, s)
+        self.assertLess(new.index('<h2 id="connections">'), new.index('<h2 id="references">'))
+        self.assertLess(new.index('href="#connections"'), new.index('href="#references"'))
+        self.assertEqual(site_web.add_connections(new, s), new)
+
+    def test_every_entry_gets_a_place_and_always_the_same(self):
+        for s in self.index:
+            self.index[s]["otherNames"] = "Other; بدر"
+        runs = [site_web.map_data(self.index, self.web, self.kinds, str.upper, lambda s: "") for _ in range(2)]
+        self.assertEqual(runs[0], runs[1])
+        self.assertEqual(len(runs[0]["n"]), len(self.kinds) - 1)
+        self.assertNotIn("saul", [n[4] for n in runs[0]["n"]])
+        self.assertEqual(runs[0]["n"][0][6], "Other")
+        self.assertEqual(len({tuple(n[2:4]) for n in runs[0]["n"]}), len(runs[0]["n"]))
+
+
+class LinkNotes(unittest.TestCase):
+    """link_notes.py: which words become a link."""
+    TITLES = {"Ahl Badr", "Ghazwat Badr al-Kubrā", "ʿUmar b. al-Khaṭṭāb", "ʿAbdullāh b. ʿUmar", "Bilāl b. Rabāḥ"}
+    CFG = {"names": {}, "honorific": {"ʿUmar": "ʿUmar b. al-Khaṭṭāb"}, "never": ["Badr"], "skip": {},
+           "patterns": [["\\b(people of Badr)", "Ahl Badr"], ["\\bof (Badr)\\b", "Ghazwat Badr al-Kubrā"]]}
+
+    def link(self, text, **cfg):
+        return link_notes.apply(text, link_notes.proposals("X", text, self.TITLES, {**self.CFG, **cfg}))
+
+    def test_wider_phrase_wins_and_the_other_waits(self):
+        self.assertEqual(self.link("The people of Badr came. On the day of Badr it rained."),
+                         "The [[Ahl Badr|people of Badr]] came. On the day of [[Ghazwat Badr al-Kubrā|Badr]] it rained.")
+
+    def test_only_the_first_mention(self):
+        self.assertEqual(self.link("Bilāl b. Rabāḥ and Bilāl b. Rabāḥ"), "[[Bilāl b. Rabāḥ]] and Bilāl b. Rabāḥ")
+
+    def test_another_mans_name_is_left_alone(self):
+        self.assertEqual(self.link("ʿAbdullāh b. ʿUmar ﵄ and ʿUmar ﵁"), "[[ʿAbdullāh b. ʿUmar]] ﵄ and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁")
+
+    def test_no_italics_inside_a_link(self):
+        """The site shows the asterisks of [[note|*word*]]; it must be *[[note|word]]*."""
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        bad = []
+        for name in os.listdir(root):
+            if name.endswith(".md"):
+                with open(os.path.join(root, name), encoding="utf-8") as f:
+                    bad += [f"{name}: {m}" for m in re.findall(r"\[\[[^\]|\n]*\|[^\]\n]*\*[^\]\n]*\]\]", f.read())]
+        self.assertEqual(bad, [])
+
+    def test_skip(self):
+        s = "The people of Badr came."
+        self.assertEqual(self.link(s, skip={"X": ["people of Badr"]}), s)
 
 
 if __name__ == "__main__":

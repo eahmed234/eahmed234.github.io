@@ -287,7 +287,11 @@ Now the skill asks for them and `rewrite-queue.sh` runs `link_notes.py` on the n
 the ledger, so the verify session reads the links too. The script wraps words that are already there and
 refuses to change the visible text. It uses titles and `link_names.json`, never a note's `aliases:`, which
 are search aids and often shared. A wrong link (a namesake) is removed from the note **and** its phrase
-added to `"skip"` under that note in `link_names.json`; otherwise the next run restores it. A new short
+added to `"skip"` under that note in `link_names.json`; otherwise the next run restores it. Where two names
+overlap the longer one is linked ("the people of Badr" → *Ahl Badr*, not "Badr" → the battle), and the
+shorter one waits for its next mention. `"patterns"` holds the phrases that lead to a group, a theme or an
+event. Links that depend on the sense of a sentence (a meal → *Ṭaʿām al-Nabī*, a cause or result of a small
+expedition) are placed by hand. A new short
 name goes in `"names"` only if it means one person throughout the vault, in `"honorific"` if only when
 ﵁ or ﵂ follows. After editing that file, run `python3 link_notes.py --done --dry` and read the output.
 
