@@ -2,7 +2,7 @@
 
 - pages read: K 2845, 3613, 4846, 5273–5276; M 119.
 - taḥqīq: the editor's glosses on M 119 (vocabulary) are not ledgered.
-- feeds: Thābit b. Qays, ʿĀṣim b. ʿAdī
+- feeds: Thābit b. Qays, ʿĀṣim b. ʿAdī, Sūrat al-Ḥujurāt
 - skipped: the chains of transmission; the reports with Musaylimah (K 3620, 4373; M 2273), ledgered elsewhere.
 - unsettled: none.
 
