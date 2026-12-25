@@ -246,6 +246,10 @@ It was first sent down at the Messenger of Allāh's ﷺ consummation of his marr
 > فقام رسول الله صلى الله عليه وآله وسلم فخرج وخرجت معه كي يخرجوا، فمشى رسول الله صلى الله عليه وآله وسلم ومشيت معه، حتى جاء عتبة حجرة عائشة
 The Messenger of Allāh ﷺ rose and went out, and I went out with him, so that they would leave; he walked, and I with him, until he came to the threshold of ʿĀʾishah's apartment.
 
+### K6238.04 · matn · plain
+> ثم ظن رسول الله صلى الله عليه وآله وسلم أنهم خرجوا، فرجع ورجعت معه، حتى دخل على زينب، فإذا هم جلوس لم يتفرقوا، فرجع رسول الله صلى الله عليه وآله وسلم ورجعت معه، حتى بلغ عتبة حجرة عائشة، فظن أن قد خرجوا، فرجع ورجعت معه، فإذا هم قد خرجوا
+Then the Messenger of Allāh ﷺ thought they had left, so he came back, and I with him, until he went in to Zaynab, and there they were, sitting, not dispersed. He turned back, and I with him, until he reached the threshold of ʿĀʾishah's apartment; he thought they had left and came back, and I with him, and there they had gone.
+
 ### K6240.01 · matn · plain
 > فرآها عمر بن الخطاب وهو في المجلس، فقال: عرفتك يا سودة، حرصا على أن ينزل الحجاب، قالت: فأنزل الله عز وجل آية الحجاب
 ʿĀʾishah said: ʿUmar b. al-Khaṭṭāb, sitting in the gathering, saw her and said, "I have recognised you, Sawdah," out of eagerness that the *ḥijāb* be sent down; then Allāh sent down the verse of *ḥijāb*.

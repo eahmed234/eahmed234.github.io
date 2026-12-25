@@ -23,7 +23,7 @@ primary_source: "Ṣaḥīḥ al-Bukhārī, nos. 4790–4795, 6238, 6240; Ṣa�
 
 *The sending down of the verse of the screen*
 
-The verse of *ḥijāb* (the screen) was sent down in [[al-Madīnah al-Munawwarah|Madīnah]] at the wedding feast of the Prophet ﷺ and [[Zaynab bint Jaḥsh]] ﵂, when some of the guests stayed on talking in his house.[^bukh6238][^musl1428] The books also connect it with the wish of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ that the Prophet's ﷺ wives be screened.[^bukh4790][^musl2170] It is placed in the fourth year of the [[al-Hijrah ilā al-Madīnah|hijrah]].[^s12.63]
+The verse of *ḥijāb* (the screen) was sent down in [[al-Madīnah al-Munawwarah|Madīnah]] at the wedding feast of the Prophet ﷺ and [[Zaynab bint Jaḥsh]] ﵂, when some of the guests stayed on talking in his house.[^bukh6238][^musl1428] It is also connected with the wish of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ that the Prophet's ﷺ wives be screened.[^bukh4790][^musl2170] It is placed in the fourth year of the [[al-Hijrah ilā al-Madīnah|hijrah]].[^s12.63]
 
 ## ʿUmar's request
 
@@ -33,13 +33,13 @@ The verse of *ḥijāb* (the screen) was sent down in [[al-Madīnah al-Munawwara
 
 When Zaynab's waiting period had ended, the Prophet ﷺ said to [[Zayd b. Ḥārithah|Zayd]] ﵁, "Mention me to her." The Qurʾān then came down, and the Prophet ﷺ went in to her without asking leave.[^musl1428] The Qurʾān meant is the words "when Zayd had ended his need of her, We married her to you".[^musl1428n]
 
-He gave for none of his wives a feast such as he gave for Zaynab: he gave it with a sheep,[^bukh5168] and fed the people their fill of bread and meat.[^bukh4794] [[Anas b. Mālik]] ﵁ was sent to invite them. Group after group came, ate and left until he found no one else to invite.[^bukh4793] [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂, the mother of Anas, sent the Prophet ﷺ a gift of *ḥays* in a stone vessel; he put his hand on the food and supplicated over it, and about three hundred people came.[^musl1428] In another report Anas took him the *ḥays* before the verse of the screen came down, and everyone in the house and in the apartment ate from it, with as much left in the vessel as had been brought.[^s11.202] It is possible that the feast of bread and meat came after this one.[^s11.202]
+He gave for none of his wives a feast such as he gave for Zaynab: he gave it with a sheep,[^bukh5168] and fed the people their fill of bread and meat.[^bukh4794] [[Anas b. Mālik]] ﵁ was sent to invite them. Group after group came, ate and left until he found no one else to invite.[^bukh4793] [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂, the mother of Anas, sent the Prophet ﷺ a gift of *ḥays* in a stone vessel; he put his hand on the food and supplicated over it, and about three hundred people came.[^musl1428] In another report Anas took him the *ḥays* before the verse of the screen came down, and everyone in the house and in the apartment ate from it, with as much left in the vessel as had been brought.[^s11.202] It is possible that of this meal and the feast of bread and meat, one came after the other.[^s11.202]
 
 ## The guests who stayed
 
 After the meal some of the guests sat talking in the house while the Prophet ﷺ was sitting there and his wife had turned her face to the wall. They were burdensome to him, but he was too bashful to say anything to them.[^musl1428] He made as though getting ready to rise, but they did not get up. When he rose, some rose with him and three men stayed seated.[^bukh4791] He went out, with Anas, so that they would leave, and walked as far as the threshold of ʿĀʾishah's apartment.[^bukh6238] He greeted her, and she returned the greeting and asked, "How did you find your wife? May Allāh bless you." He went round the apartments of all his wives, greeting each, and they answered him as ʿĀʾishah had.[^bukh4793]
 
-Thinking the guests had left, he came back and found them still sitting, so he went again towards ʿĀʾishah's apartment; when he returned a second time they had gone.[^bukh6238] Anas did not know whether he had told the Prophet ﷺ that they had left or someone else had. The Prophet ﷺ came back, and with one foot inside the threshold of the door and the other outside he let down the curtain between himself and Anas, and the verse of *ḥijāb* was sent down.[^bukh4793]
+Thinking the guests had left, he came back and found them still sitting, so he went again towards ʿĀʾishah's apartment; when he returned a second time they had gone.[^bukh6238] Anas did not know whether he had told the Prophet ﷺ that they had left or he had been told. The Prophet ﷺ came back, and with one foot inside the threshold of the door and the other outside he let down the curtain between himself and Anas, and the verse of *ḥijāb* was sent down.[^bukh4793]
 
 ## The verse
 
@@ -53,7 +53,7 @@ In another report from ʿĀʾishah, Sawdah went out for a need after the screen 
 
 **Order of Sawdah's going out.** One report from ʿĀʾishah places ʿUmar's calling to Sawdah before the *ḥijāb* and as the occasion of its being sent down;[^musl2170][^bukh6240] another places his encounter with her after the screen had been imposed.[^bukh4795]
 
-**Year.** The sending down of the *ḥijāb* is listed among the events of the fourth year, and so is the marriage to Zaynab, though it is also said that the marriage was in the fifth year.[^s12.63] Maʿmar b. al-Muthannā dated the marriage to the third year, with the fourth and fifth also reported.[^s11.201]
+**Year.** The *ḥijāb* is placed in the fourth year, as is the marriage to Zaynab, though it is also said that the marriage was in the fifth year.[^s12.63] Maʿmar b. al-Muthannā dated the marriage to the third year, with the fourth and fifth also reported.[^s11.201]
 
 **The guests.** Anas's reports speak of three men who remained talking,[^bukh4791][^bukh4793] and elsewhere of two.[^bukh4794][^musl1428] As to the number fed with the *ḥays*, one report has about three hundred,[^musl1428] another seventy-one men, with a doubt whether it was seventy-two.[^s11.202]
 
@@ -76,5 +76,5 @@ In another report from ʿĀʾishah, Sawdah went out for a need after the screen 
 [^musl1428n]: *Ṣaḥīḥ Muslim*, no. 1428, editor's note (taḥqīq).
 [^musl2170]: *Ṣaḥīḥ Muslim*, no. 2170.
 [^s11.201]: *Subul al-Hudā*, 11:201.
-[^s11.202]: *Subul al-Hudā*, 11:202, from Ibn Saʿd.
+[^s11.202]: *Subul al-Hudā*, 11:202; the report of the *ḥays* is from Ibn Saʿd.
 [^s12.63]: *Subul al-Hudā*, 12:62–63.

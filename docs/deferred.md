@@ -4015,3 +4015,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · S11.9.10–11 (11:9) — the *tanbīh*'s sentence breaks off at «فمن سبه منهم» with no ruling stated before the Mālikī judge's case; reading taken: "a legal caution concerns", with the case, and no general penalty stated
 - 2026-12-25 · fix · S 11:11 — «أبي جعفر بن محمد بن علي» looks like a slip for «أبي جعفر محمد»; reading taken: the note says only "Abū Jaʿfar"
 - 2026-12-25 · fix · S 11:190 — «وفاطمة في حجرها», whose lap is unclear and «حجرها» may be a slip for «حجره»; reading taken: "with al-Ḥasan, al-Ḥusayn and Fāṭimah by him", no lap named
+
+## Nuzūl al-Ḥijāb
+- 2026-12-25 · verify · S11.202.17 — «فيحتمل إن يكون هذا بعد ذاك» does not say which meal is «هذا», the *ḥays* or the bread and meat; reading taken: one of the two may have come after the other, no order stated
