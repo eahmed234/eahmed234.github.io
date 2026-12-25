@@ -4428,3 +4428,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · I4.51.08, I4.52.01 — the report on sacrificial meat and «أمر ابن حذافة», with no object, followed by an empty «قلت:»; reading taken: as printed, no order supplied, and Ibn ʿAsākir's verdict (I4.51.10) kept beside it
 - 2026-12-25 · ledger · I4.52.04 — «بعث عبد الله بن حذافة» gives no errand; reading taken: none supplied
 - 2026-12-25 · ledger · I4.52.11 — the bracketed words on the captive thrown into the pot are missing from one manuscript; reading taken: cited as matn
+
+## ʿAddās
+- 2026-12-25 · ledger · I4.385.02 — «من أهل نينوى: قرية قرى الموصل» appears to lack a word; reading taken: "Nīnawā, a village of the villages of al-Mawṣil"
