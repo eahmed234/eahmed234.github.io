@@ -2698,6 +2698,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S11.419.01 — the giver of the mule Fiḍḍah is printed «عمرو بن عمرو الجذامي», where 11:421 has Farwah b. ʿAmr; reading taken: Farwah named only from 11:421
 - 2026-12-24 · rewrite · S 6:262 — the Azd delegation lodged with a «فروة بن عمرو», with no nisbah, and the page does not say he is this man; reading taken: not used in the note
 
+## Kaʿb b. Zuhayr
+- 2026-12-25 · rewrite · I5.443.18 — «فعرفت رسول الله … بالصفة» may be "by the description" or "at al-Ṣuffah"; reading taken: he recognised the Prophet ﷺ, neither given
+- 2026-12-25 · rewrite · I5.444.09 — the print has «ابن خطل» and then «خطل»; reading taken: Ibn Khaṭal
+- 2026-12-25 · rewrite · I5.445.09 — the matn of Ibn Durayd's version does not name the boy; reading taken: a son of Zuhayr's, with the manuscript reading naming Kaʿb cited as taḥqīq
+
 ## Mukhayrīq
 
 - 2026-12-24 · ledger · I6.46.04 — it is unclear where the words of al-Wāqidī and al-Balādhurī end («ويقال من بني القطيون، كان عالما»; also I6.46.05–07); reading taken: the Qiṭyawn view kept as "it is said", the rest stated with no speaker named
