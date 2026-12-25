@@ -2,7 +2,7 @@
 
 - pages read: Ṣaḥīḥ al-Bukhārī nos. 1968 (3:38), 4897 (6:151); Ṣaḥīḥ Muslim no. 2546 (4:1972–1973).
 - taḥqīq: none.
-- feeds: Salmān al-Fārisī, Abū al-Dardāʾ
+- feeds: Salmān al-Fārisī, Abū al-Dardāʾ, Sūrat al-Jumuʿah
 - skipped: the isnāds; the chapter heading printed after Muslim no. 2546.
 - unsettled: none.
 

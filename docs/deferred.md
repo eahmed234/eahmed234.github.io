@@ -4527,3 +4527,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Kawthar
 - 2026-12-25 · ledger · S10.477.07 — al-Suhaylī's example of particularisation and its conclusion are garbled in the print («إن يزيدا هو الفاسق … فدل أن الحصر من يزعم غير ذلك»); reading taken: the example is not rendered, only that «هو» gives particularisation
 - 2026-12-25 · rewrite · M 400, S 10:476–477, 11:19 — no page read calls the sūrah Makkan or Madinan (Anas was present, "in the mosque" in one narration; the other occasions concern al-ʿĀṣ and al-Qāsim in Makkah); reading taken: neither is stated and no `period` is given
+
+## Sūrat al-Jumuʿah
+- 2026-12-25 · rewrite · M 863, M 2546, S 8:227–228 — no page read calls the sūrah as a whole Makkan or Madinan (M 863 places only the caravan of 62:11 at al-Madīnah); reading taken: neither is stated, and the `madani` tag is removed
