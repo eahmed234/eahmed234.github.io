@@ -3846,3 +3846,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Aqraʿ b. Ḥābis
 - 2026-12-25 · rewrite · S5.339.90, S5.340.91 — «أن القتيل ما جلي قط» in al-Aqraʿ's oath is unclear (possibly a misprint); reading taken: he would bring fifty men of Banū Layth to testify and have the blood go unavenged, the content of the testimony not stated
+
+## Hiraql
+- 2026-12-25 · rewrite · S11.352.04 — Khalīfah's «سنة خمس» for Diḥyah's mission in the truce, though S 11:344 dates al-Ḥudaybiyah to year 6; reading taken: year 5, as printed
+- 2026-12-25 · rewrite · I6.424.07, B8.537.01 — whether the Hishām sent to Hiraql is al-Umawī or al-Sahmī; reading taken: "Hishām b. al-ʿĀṣ al-Umawī", not linked to the Sahmī's note
