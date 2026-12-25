@@ -3574,3 +3574,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S9.179.10 — «زمن الإسفار», perhaps «الإثغار»; reading taken: left untranslated as *isfār*
 - 2026-12-24 · ledger · S9.180.01 — «لحق الطالب», likely «الجالب»; reading taken: left as *al-ṭālib*
 - 2026-12-24 · ledger · S9.180.04 — «لأحد», read as «لا حد»; reading taken: "no limit"
+- 2026-12-24 · ledger · S9.184.02 — «نكاح دلية», likely a misprint; reading taken: left untranslated as *dulyah*
+- 2026-12-24 · ledger · S9.184.08 — «وروى الإمام أحمد وعائشة», probably «عن عائشة»; reading taken: "Aḥmad's narration with ʿĀʾishah"
+- 2026-12-24 · ledger · S9.186.05 — «البخاري عن ابن عباس والدارقطني», order disturbed; reading taken: al-Bukhārī from Ibn ʿAbbās, and al-Dāraquṭnī
+- 2026-12-24 · ledger · S9.187.01 — «عن ابن عباس عن ابن عمر», perhaps «عن عمر»; reading taken: Ibn ʿUmar as printed
+- 2026-12-24 · ledger · S9.187.04 — «قال عقبة», speaker unclear; reading taken: "ʿUqbah said", as printed, not identified
+- 2026-12-24 · ledger · S9.189.02 — «وروى عنه», referent unclear; reading taken: "from him", narrator not to be named
+- 2026-12-24 · ledger · S9.190.03 — the page says *īlāʾ* does not occur from him ﷺ; reading taken: as printed; check the Ṣaḥīḥayn's reports of his *īlāʾ* before the note repeats it
