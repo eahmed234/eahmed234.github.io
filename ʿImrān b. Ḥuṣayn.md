@@ -39,7 +39,7 @@ He was ʿImrān b. Ḥuṣayn b. ʿUbayd b. Khalaf b. ʿAbd Nuhm b. Ḥudhayfah 
 
 Whether his father Ḥuṣayn accepted Islam is disputed. A report with a sound chain from ʿImrān has Ḥuṣayn come to the Prophet ﷺ before his Islam and then accept it, and al-Ṭabarānī held this to be the sound view. Another report from ʿImrān, in which Ḥuṣayn asks about a man who had kept the ties of kinship and fed guests, ends with a death as a polytheist within twenty nights.[^i2.76]
 
-In one account, [[Quraysh]], who revered Ḥuṣayn, asked him to speak to the Prophet ﷺ, who had been reviling their gods. The Prophet ﷺ had room made for the old man, questioned him about the gods he worshipped, and called him to Islam. Ḥuṣayn did not rise until he had accepted it. ʿImrān, who had not risen or turned towards his father when he came in as an unbeliever, then got up and kissed his head, hands and feet. The Prophet ﷺ wept and said that ʿImrān's act had moved him to tenderness: once his father became a Muslim, ʿImrān had given him his due.[^i2.76][^i2.77]
+In one account, [[Quraysh]], who revered Ḥuṣayn, asked him to speak to the Prophet ﷺ on their behalf, saying that he spoke of their gods and reviled them. The Prophet ﷺ had room made for the old man, questioned him about the gods he worshipped, and called him to Islam. Ḥuṣayn did not rise until he had accepted it. ʿImrān, who had not risen or turned towards his father when he came in as an unbeliever, then got up and kissed his head, hands and feet. The Prophet ﷺ wept and said that ʿImrān's act had moved him to tenderness: once his father became a Muslim, ʿImrān had given him his due.[^i2.76][^i2.77]
 
 ## With the Prophet ﷺ
 
