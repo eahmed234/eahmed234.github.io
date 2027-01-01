@@ -48,6 +48,8 @@ He was born while [[Banū Hāshim]] were [[al-Ḥiṣār fī Shiʿb Abī Ṭāli
 
 Ibn ʿAbbās said that he and his mother were among the oppressed (*al-mustaḍʿafīn*), he among the children and she among the women,[^bukh1357] and that they were among those whom Allāh excused.[^bukh4588]
 
+He emigrated with his father before the Conquest, and the two met the Prophet ﷺ at [[al-Juḥfah]] as he was going to conquer [[Makkah al-Mukarramah|Makkah]]. Ibn ʿAbbās was present at the Conquest, [[Ḥunayn]] and al-Ṭāʾif in 8 AH (it is also said that it was in 9), and at the Farewell Ḥajj in 10 AH.[^b12.81]
+
 He spent [[Qiyām al-Nabī|a night in the house]] of his aunt Maymūnah when it was the Prophet's ﷺ night with her.[^bukh117] When the Prophet ﷺ rose to pray, Ibn ʿAbbās made ablution and stood at his left, and the Prophet ﷺ took him by the ear and moved him to his right.[^s11.131] In another report about such a night, the Prophet ﷺ, on hearing from Maymūnah that Ibn ʿAbbās had offered to rest his head with theirs from behind the pillow, said: "This is the elder of [[Quraysh]]."[^s11.132] On another occasion Ibn ʿAbbās drew back while praying beside him and, asked why, said: was it fitting for anyone to pray level with him, when he was the Messenger of Allāh? The Prophet ﷺ then prayed that Allāh increase him in knowledge and understanding.[^i4.124]
 
 The Prophet ﷺ also taught him: "Be mindful of Allāh and He will protect you... When you ask, ask Allāh; when you seek help, seek help from Allāh", and that if all creation gathered to give him what Allāh had not written for him, or to withhold what Allāh had written for him, they could not.[^s11.130]
@@ -114,7 +116,7 @@ Ibn ʿAbbās died at [[al-Ṭāʾif]], and Muḥammad b. al-Ḥanafiyyah prayed 
 
 ## Disputed points
 
-**Age at the Prophet's ﷺ death.** He is reported to have been thirteen,[^s11.121] and [[al-Wāqidī]] held that there was no disagreement about this among his authorities.[^i4.122] Other reports from him give ten, or fifteen, the latter also through narrators of the *Ṣaḥīḥ*.[^s11.121] The report of ten has been explained as dropping the fraction,[^i4.122] while al-Muḥibb al-Ṭabarī thought fifteen perhaps the most likely, since Ibn ʿAbbās said he had neared puberty at the Farewell Ḥajj; Abū ʿUmar, however, judged another of these ages sound.[^s11.121] He also said that he had been circumcised when the Prophet ﷺ died. Males were then not circumcised until they reached maturity.[^bukh6299]
+**Age at the Prophet's ﷺ death.** He is reported to have been thirteen,[^s11.121] and [[al-Wāqidī]] held that there was no disagreement about this among his authorities.[^i4.122] Other reports from him give ten, or fifteen, the latter also through narrators of the *Ṣaḥīḥ*.[^s11.121] The report of ten has been explained as dropping the fraction,[^i4.122] while al-Muḥibb al-Ṭabarī thought fifteen perhaps the most likely, since Ibn ʿAbbās said he had neared puberty at the Farewell Ḥajj; Abū ʿUmar, however, judged the first of these ages sound.[^s11.121] He also said that he had been circumcised when the Prophet ﷺ died. Males were then not circumcised until they reached maturity.[^bukh6299]
 
 **Year of death and age.** The year is given as 65, 67 or 68, the last being the sound view according to the majority. His age is given as 71, 72 or 74, of which 71 has been judged the strongest,[^i4.131] and 72 the sounder.[^b12.110]
 
@@ -170,6 +172,7 @@ Ibn ʿAbbās died at [[al-Ṭāʾif]], and Muḥammad b. al-Ḥanafiyyah prayed 
 [^s11.131]: *Subul al-Hudā*, 11:131.
 [^s11.132]: *Subul al-Hudā*, 11:132.
 [^s11.133]: *Subul al-Hudā*, 11:133.
+[^b12.81]: *al-Bidāyah wa-l-Nihāyah*, 12:81.
 [^b12.90]: *al-Bidāyah wa-l-Nihāyah*, 12:90.
 [^b12.105]: *al-Bidāyah wa-l-Nihāyah*, 12:105.
 [^b12.106]: *al-Bidāyah wa-l-Nihāyah*, 12:106.
