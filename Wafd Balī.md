@@ -28,10 +28,10 @@ The elder of the delegation, Abū al-Ḍubayb ﵁, who is also called Abū al-�
 ## Questions put to the Prophet ﷺ
 Abū al-Ḍubayb said that he was a man with a liking for hospitality, and asked whether there was a reward for him in it. The Prophet ﷺ answered: "Yes, and every good turn you do to a rich man or a poor man is charity (*ṣadaqah*)." Asked how long hospitality lasts, he said that it is three days, and that what comes after is charity; it is not lawful for a guest to stay so long that he puts his host in difficulty.[^s6.282]
 
-He then asked about a stray sheep or goat found in the open desert. The Prophet ﷺ said: "It is for you, or for your brother, or for the wolf." Of a stray camel he said: "What have you to do with it? Leave it until its owner finds it." The delegation also asked about other things concerning their religion, and he answered them.[^s6.282]
+He then asked about a stray sheep or goat found in the open desert. The Prophet ﷺ said: "It is for you and your brother, or for the wolf." Of a stray camel he said: "What have you to do with it? Leave it until its owner finds it." The delegation also asked about other things concerning their religion, and he answered them.[^s6.282]
 
 ## Stay and departure
-When Ruwayfiʿ had taken his guests back to his dwelling, the Messenger of Allāh ﷺ came with a load of dates and told him to help himself with them. The guests ate of these and of other food. After three days they came to take their leave of him. He ordered gifts for them, as he used to give to those who came before them, and they returned to their land.[^s6.282]
+When Ruwayfiʿ had taken his guests back to his dwelling, the Messenger of Allāh ﷺ came with a load of dates and said: "Make use of these dates to help you." The guests ate of these and of other food. After three days they came to take their leave of him. He ordered gifts for them, as he used to give to those who came before them, and they returned to their land.[^s6.282]
 
 ## Ruwayfiʿ and Abū al-Ḍubays
 Ruwayfiʿ b. Thābit al-Balawī, with whom the delegation lodged, is not the same man as Ruwayfiʿ b. Thābit al-Anṣārī, according to Ibn Fatḥūn.[^s6.282n2]
