@@ -34,7 +34,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:60
 
 He was ʿUmayr b. Abī Waqqāṣ b. Uhayb b. ʿAbd Manāf b. Zuhrah b. Kilāb, of [[Quraysh]].[^i4.602] He is named among those who were early in accepting Islam.[^s2.308]
 
-Saʿd related that a bowl was once brought to the Prophet ﷺ, who ate from it and, when some was left over, said that a man of the people of Paradise would come from the mountain pass and eat it. Saʿd had left ʿUmayr performing his ablution and said to himself that it would be ʿUmayr, but it was [[ʿAbdullāh b. Salām]] ﵁ who came and ate it.[^i4.602][^i4.603]
+Saʿd related that a bowl was brought to the Prophet ﷺ, who ate from it and, when some was left over, said that a man of the people of Paradise would come from the mountain pass and eat it. Saʿd had left ʿUmayr performing his ablution and had said that it would be ʿUmayr, but it was [[ʿAbdullāh b. Salām]] ﵁ who came and ate it.[^i4.602][^i4.603]
 
 ## Badr
 
