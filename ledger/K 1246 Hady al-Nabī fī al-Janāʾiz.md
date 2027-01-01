@@ -1,6 +1,6 @@
 # Hady al-Nabī fī al-Janāʾiz — *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
 
-- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1343, 1344, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315 (each number in full, with the editors' notes).
+- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1343, 1344, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315; M 916, 977 (added for gaps found by the blind audit) (each number in full, with the editors' notes).
 - taḥqīq: editors' notes in Muslim on 964, 968 and 974; other word glosses left out.
 - feeds: Hady al-Nabī fī al-Janāʾiz, Faḍālah b. ʿUbayd
 - skipped: isnāds; chapter headings printed under a number; K 4, 5, 6, 6511 and M 662, 666, 669 (not about this subject).
@@ -144,6 +144,18 @@ The man said: "You say a purification? No, it is a fever boiling — or raging �
 ### K5664.01 · matn · plain
 > عن جابر رضي الله عنه قال: «جاءني النبي صلى الله عليه وآله وسلم يعودني ليس براكب بغل ولا برذون
 Jābir said: the Prophet ﷺ came to visit me in my illness, not riding a mule or a workhorse.
+
+### M916.01 · matn · plain
+> لقنوا موتاكم: لا إله إلا الله
+From Abū Saʿīd al-Khudrī, the Messenger of Allāh ﷺ: "Prompt your dead with: There is no god but Allāh."
+
+### M916.02 · taḥqīq · plain
+> أي ذكروا، من حضره الموت منكم، بكلمة التوحد
+The editor's note: that is, remind those among you to whom death has come of the word of *tawḥīd*.
+
+### M977.01 · matn · plain
+> نهيتكم عن زيارة القبور، فزوروها
+From Buraydah, the Messenger of Allāh ﷺ: "I forbade you to visit graves; now visit them."
 
 ### M950.01 · matn · plain
 > أن رسول الله صلى الله عليه وآله وسلم مر عليه بجنازة. فقال

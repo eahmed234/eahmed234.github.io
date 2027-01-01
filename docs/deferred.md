@@ -4840,6 +4840,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · K1342.01 — «لم يقارف»: Fulayḥ says "I think he means sin" (K 1342); reading taken: given only as Fulayḥ's supposition
 - 2027-01-01 · verify · S8.352.09 — the editors' weak grading (8:352 n. 7) is given for al-Ṭabarānī's route, while the matn cites Isḥāq; reading taken: al-Sāʾib's report given without a grading
 - 2027-01-01 · fix · S 8:352 n. 7 — the blind audit asked for the caveat; the page does not settle whether the weak narrator is in Isḥāq's chain too; reading taken: the note says al-Ṭabarānī's transmission of the report has a weak narrator (replaces the reading in the line above); ledger has no entry for this grading
+- 2027-01-01 · fix · S 8:376 n. 6 — the editors' remark on Abū ʿUtbah al-Kindī is on al-Ṭabarānī's route, while the matn cites Aḥmad b. Manīʿ; reading taken: the note says al-Ṭabarānī's transmission has a narrator al-Haythamī did not know; ledger has no entry for this remark
 ## Hady al-Nabī fī al-Asmāʾ wal-Kunā
 - 2027-01-01 · ledger · S9.358.07 — «ومسلم عن سعد وابن أبي شيبة»: what «عن سعد» stands for is unclear; reading taken: left out, the report given from Ibn ʿAbbās
 - 2027-01-01 · ledger · S9.358.09 — the end of Zaynab bint Abī Salamah's report («فقلت لها: اسمي …») is garbled; reading taken: not rendered
