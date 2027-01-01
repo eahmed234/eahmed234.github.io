@@ -5206,3 +5206,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I6.164.02 — «لما قتل عامر قتيل من رهط مكرز» is ungrammatical, and the man is ʿĀmir b. al-Mulawwaḥ here but ʿĀmir b. Yazīd at *Subul* 5:74; reading taken: ʿĀmir had killed a man of Mikraz's kin; the two names not identified with each other
 - 2027-01-01 · ledger · I6.164.03 — «اجعلوا القيد في رجل مكان رجليه», perhaps a misprint for «رجلي»; reading taken: as printed, Mikraz not said to have taken Suhayl's place
 - 2027-01-01 · ledger · M1807.01 — the Mikraz of al-ʿAbalāt brought in by ʿĀmir b. al-Akwaʿ is given no father's name, and Mikraz b. Ḥafṣ is of Banū ʿĀmir b. Luʾayy; reading taken: not stated to be the same man
+
+## al-Aswad al-ʿAnsī
+- 2027-01-01 · ledger · B9.429.03 — «كهف خبان. في سبعمائة مقاتل» seems to lack words such as "he set out"; reading taken: the gap marked, no verb supplied
+- 2027-01-01 · ledger · B9.430.08 — the page does not mark where Sayf b. ʿUmar's words end in the account on 9:430–435; reading taken: no speaker given to the following entries unless the page names one
+- 2027-01-01 · ledger · B9.431.06 — «قيس بن مشكوح» beside «قيس بن مكشوح»; reading taken: Qays b. Makshūḥ
