@@ -5145,3 +5145,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I3.23.17 — «سنة إحدى» and «سنة أربع» have no decade; reading taken: rendered as printed, presumably within the nineties but not stated
 - 2027-01-01 · ledger · I3.23.19 — whether the remark on Yaʿqūb b. Sufyān is Ibn Abī Dāwūd's or Ibn Ḥajar's; reading taken: stated as a mistake, no one named
 - 2027-01-01 · ledger · I6.516.02–03 — the father's lineage at 6:516 differs from that at 3:22, with a second version, and «حليف بني أمية» may describe father or son; reading taken: both printed forms kept, the alliance given of the father
+- 2027-01-01 · rewrite · S2.116.09–10 — whether the «السائب بن يزيد» named as forefather of al-Shāfiʿī is this man (the next report has «السائب بن عبيد الله»); reading taken: left out of the note
+- 2027-01-01 · rewrite · I3.23.04 — who «حالف بني كنانة» refers to; reading taken: an alliance is mentioned, no one named as making it
