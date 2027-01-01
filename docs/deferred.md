@@ -5137,3 +5137,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.207.10 — «ومات سنة إحدى وستين» follows Abū Barzah's prayer; whose death it is and who says so is unclear; reading taken: the entry records that it then gives 61, without a speaker
 - 2027-01-01 · verify · S5.439.81 — *Subul* 5:439 prints «إني لأجد الرهط», apparently for «أحد»; reading taken: Ibn Mughaffal said he was one of the group named in al-Tawbah 9:92
 - 2027-01-01 · fix · I 4:206–207 — «ربيعة بن عدي، وقيل عدي بن ثعلبة»: the second form is printed like the first, so what differs is unclear; reading taken: the note says another form is also given at ʿAdī, without spelling it
+
+## al-Sāʾib b. Yazīd
+- 2027-01-01 · ledger · I3.23.06–08 / K1858.01 — al-Iṣābah has «وأنا ابن ست سنين» and «حج أبي» (one manuscript «حج بي»), al-Bukhārī no. 1858 «حج بي … وأنا ابن سبع سنين»; reading taken: al-Bukhārī's wording leads, six given as another report
+- 2027-01-01 · ledger · I3.23.11 — «أم أم السائب أم العلاء بنت شريح» may double «أم»; reading taken: as printed, the mother of his mother
+- 2027-01-01 · ledger · I3.23.13 — «وخاله [نصر]» (against al-ʿAlāʾ as his uncle) and «حويطب بن عبد العزيز»; reading taken: the ledger keeps the print; a note names neither this uncle nor that nasab
+- 2027-01-01 · ledger · I3.23.17 — «سنة إحدى» and «سنة أربع» have no decade; reading taken: rendered as printed, presumably within the nineties but not stated
+- 2027-01-01 · ledger · I3.23.19 — whether the remark on Yaʿqūb b. Sufyān is Ibn Abī Dāwūd's or Ibn Ḥajar's; reading taken: stated as a mistake, no one named
