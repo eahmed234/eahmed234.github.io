@@ -5086,3 +5086,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Qays b. ʿĀṣim
 - 2027-01-01 · ledger · I5.367.02 — the nasab is printed «بن منقر بن خالد», while the editors' n. 2 gives «بن خالد بن منقر» from other works; reading taken: the printed order kept, the variant entered as taḥqīq
 - 2027-01-01 · ledger · I5.367.09 — the sense of «لأدعن عدتها قليلا» is unclear, the rest of the ḥadīth not being quoted; reading taken: rendered literally, "I will surely leave their number small"
+- 2027-01-01 · rewrite · S6.399.01 — the report of Ghālib b. Abjar in the chapter on Qays b. ʿĀṣim («ذكرت قيس») reads as speaking of the tribe Qays; reading taken: not used in the note
