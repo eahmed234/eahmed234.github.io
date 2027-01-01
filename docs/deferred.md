@@ -4683,3 +4683,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I4.94.04 — «أمة أشعرية» is printed where «أمه» (his mother) is expected; reading taken: his mother was an Ashʿarī woman
 - 2026-12-25 · verify · B10.649.52, B10.226.52 — al-Andalus is credited to ʿAbdullāh in his obituary, but 10:226 has ʿUthmān send two other commanders there; reading taken: both stated, the first as "counted among his deeds"
 - 2026-12-25 · fix · B 10:225, B10.225.51 — the print does not mark where al-Wāqidī's and Abū Maʿshar's words end, before or after «وكان أخا عثمان لأمه»; reading taken: the kinship through the mother is stated with no speaker named
+
+## Hady al-Nabī fī al-Janāʾiz
+- 2027-01-01 · ledger · S8.349.05 — «خناف» printed for «خفاف» (M 925); reading taken: "khuffs", as in Muslim
+- 2027-01-01 · ledger · S8.351.09 — the report from Umm Salamah is broken in the print; reading taken: marked not usable
+- 2027-01-01 · ledger · S8.352.03 — words seem missing before «سبع مرات»; reading taken: "seven times" with the words as printed
+- 2027-01-01 · ledger · S8.353.01 — «وأجلك في أجلك» is unclear; reading taken: left out
+- 2027-01-01 · ledger · S8.353.06 — «يا عفان» is said to ʿUthmān; reading taken: the name is not repeated
+- 2027-01-01 · ledger · S8.353.08 — «وخير إلي أن أقولها», apparently «وخير لي»; reading taken: "whether it was better for him to say it"
+- 2027-01-01 · ledger · S8.359.10 — the gloss of «المقعد» (a seat) does not fit the crippled man of the report; reading taken: gloss not to be used
+- 2027-01-01 · ledger · S8.365.07 — the narrator is not named; reading taken: no narrator named
