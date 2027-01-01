@@ -9,7 +9,7 @@ tags:
   - topic
   - shamail
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (1:400–412, 536–537); Ṣaḥīḥ al-Bukhārī, nos. 110, 3532, 4896; Ṣaḥīḥ Muslim, nos. 2354, 2355"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:400–412, 416–417, 536–537); Ṣaḥīḥ al-Bukhārī, nos. 110, 3532, 4896; Ṣaḥīḥ Muslim, nos. 2354, 2355"
 ---
 
 # Asmāʾ al-Nabī (أسماء النبي ﷺ)
@@ -46,7 +46,11 @@ Among the properties attributed to the name is that an unbeliever's entry into I
 
 According to al-Qāḍī ʿIyāḍ, Allāh kept anyone before him from being named Aḥmad, the name found in the earlier books. Nor was anyone among the Arabs or others named Muḥammad until, shortly before his birth, word spread that a prophet of that name would be sent.[^s1.409] Muḥammad b. ʿAdī b. Rabīʿah reported that his father had heard this from a monk while travelling with a group of [[Banū Tamīm]], and that each of them then named his newborn son Muḥammad.[^s1.409]
 
-Those so named in the Jāhiliyyah were fewer than twenty, and Allāh guarded them so that none claimed prophethood or showed its signs, and no one claimed it for him.[^s1.409] Among those listed are Muḥammad b. Uḥayḥah b. al-Julāḥ,[^s1.409] Muḥammad b. Sufyān b. Mujāshiʿ (an ancestor of the poet al-Farazdaq), Muḥammad b. Usāmah, Muḥammad b. al-Barr, Muḥammad b. Ḥirmāz, Muḥammad b. Ḥumrān al-Juʿfī, Muḥammad b. Khuzāʿī al-Sulamī and Muḥammad b. al-Yaḥmad al-Azdī, whom the genealogists of Yemen claim as the first of the name.[^s1.410] Al-Suhaylī counted only three and al-Qāḍī seven. Al-Qāḍī included [[Muḥammad b. Maslamah]], but it was objected that he was born more than fifteen years after the Prophet ﷺ; others answered that al-Qāḍī meant any born in the Jāhiliyyah with the name. The one of them who lived into Islam and became Muslim was Muḥammad b. Rabīʿah.[^s1.411]
+Those so named in the Jāhiliyyah were fewer than twenty, and Allāh guarded them so that none claimed prophethood or showed its signs, and no one claimed it for him.[^s1.409] Among those listed are Muḥammad b. Uḥayḥah b. al-Julāḥ,[^s1.409] Muḥammad b. Sufyān b. Mujāshiʿ (an ancestor of the poet al-Farazdaq), Muḥammad b. Usāmah, Muḥammad b. al-Barr, Muḥammad b. Ḥirmāz, Muḥammad b. Ḥumrān al-Juʿfī, Muḥammad b. Khuzāʿī al-Sulamī and Muḥammad b. al-Yaḥmad al-Azdī, whom the genealogists of Yemen claim as the first of the name, though another report gives that priority to someone else.[^s1.410] Al-Suhaylī counted only three and al-Qāḍī seven. Al-Qāḍī included [[Muḥammad b. Maslamah]], but it was objected that he was born more than fifteen years after the Prophet ﷺ; others answered that al-Qāḍī meant any born in the Jāhiliyyah with the name. The one of them who lived into Islam and became Muslim was Muḥammad b. Rabīʿah.[^s1.411]
+
+## The name Aḥmad
+
+In the Qurʾān, ʿĪsā ﵊ gives glad tidings of a messenger who will come after him, whose name is Aḥmad.[^s1.416] Scholars differed over its meaning: some took it as the one who praises his Lord most, others as the one most deserving of praise.[^s1.416] Ibn al-Qayyim preferred the latter: *Muḥammad* points to the abundance of praise he receives, and *Aḥmad* to its quality, as he is praised with better than that with which others are praised.[^s1.417]
 
 ## Kunyahs
 
@@ -95,5 +99,7 @@ Many scholars devoted works to the names, and some put them into verse, among th
 [^s1.410]: *Subul al-Hudā*, 1:410.
 [^s1.411]: *Subul al-Hudā*, 1:411.
 [^s1.412]: *Subul al-Hudā*, 1:412.
+[^s1.416]: *Subul al-Hudā*, 1:416.
+[^s1.417]: *Subul al-Hudā*, 1:417.
 [^s1.536]: *Subul al-Hudā*, 1:536.
 [^s1.537]: *Subul al-Hudā*, 1:537.
