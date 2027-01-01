@@ -49,7 +49,7 @@ His other works include:
 - a *Mukhtaṣar* (abridgement), in which he agreed with al-Ḥākim's grading of the report in the *Mustadrak* that the Prophet ﷺ was born on the day of the Elephant.[^s1.335]
 
 ## Judgements on reports and history
-He agreed with al-Ḥākim's grading of some reports[^i1.235] and not of others.[^i4.146] Of a report that al-Ḥākim had graded sound, containing the words "were it not for Muḥammad I would not have created Ādam", he said that its chain includes ʿAmr b. Aws, who is unknown.[^s1.74]
+He agreed with al-Ḥākim's grading of some reports[^i1.235] and not of others.[^i4.146] Of a report that al-Ḥākim had graded sound, containing the words "were it not for Muḥammad I would not have created Ādam", he said that its chain includes ʿAmr b. Aws, who is unknown.[^s1.74] In *Mīzān al-Iʿtidāl* he wrote that ʿAmr b. Aws brought a *munkar* (rejected) report, included by al-Ḥākim in the *Mustadrak*, which he thought fabricated.[^s1.74]
 
 On the life of the Prophet ﷺ, he held it sound that his father died while his mother was still carrying him.[^s1.331] He questioned al-Ḥākim's statement that the reports of his [[Mawlid al-Nabī|birth]] already circumcised are *mutawātir* (mass-transmitted), saying that he did not even know them to be sound. He called the report that [[Jibrīl]] circumcised him *munkar* (rejected), and said that his grandfather circumcised him according to the custom of the Arabs.[^s1.347] He stated firmly that Baḥīrā did not live to the time of the mission,[^s2.145] called it certain that [[Ghazwat al-Khandaq|al-Khandaq]] was in the year 5,[^s4.396] and called sound the view that the Prophet ﷺ died at the age of sixty-three.[^s12.308]
 
