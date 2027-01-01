@@ -62,7 +62,7 @@ Hawāzin were archers. When the Muslims charged they gave way; the Muslims fell 
 
 ## Pursuit, Awṭās and al-Ṭāʾif
 
-The defeated divided. Mālik b. ʿAwf and a party made for [[al-Ṭāʾif]] and fortified themselves there, and another camped at Awṭās.[^s6.206] Durayd was overtaken and killed by Rabīʿah b. Rufayʿ of Sulaym.[^s5.333][^s5.334] The Prophet ﷺ sent [[Abū ʿĀmir al-Ashʿarī]] ﵁ [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|to Awṭās]]. Abū ʿĀmir was mortally wounded, and [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ took command and routed them, taking spoils and captives.[^s6.206][^s6.207] The Prophet ﷺ then [[Ghazwat al-Ṭāʾif|besieged al-Ṭāʾif]].[^s6.206]
+The defeated divided. Mālik b. ʿAwf and a party made for [[al-Ṭāʾif]] and fortified themselves there, and another camped at Awṭās.[^s6.206] Durayd was overtaken and killed by Rabīʿah b. Rufayʿ of Sulaym.[^s5.333][^s5.334] The Prophet ﷺ sent [[Abū ʿĀmir al-Ashʿarī]] ﵁ [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|to Awṭās]]. In another report it was when Abū ʿĀmir's army met him that Durayd was killed.[^bukh4323] Abū ʿĀmir was mortally wounded, and [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ took command and routed them, taking spoils and captives.[^s6.206][^s6.207] The Prophet ﷺ then [[Ghazwat al-Ṭāʾif|besieged al-Ṭāʾif]].[^s6.206]
 
 Among those captured was al-Shaymāʾ, who told the Prophet ﷺ that she was his sister through nursing and showed him the mark of a bite he had given her. He spread his cloak for her and offered to let her stay with him or go back to her people with a gift. She chose to return, and accepted Islam.[^s5.333]
 
@@ -70,7 +70,7 @@ Among those captured was al-Shaymāʾ, who told the Prophet ﷺ that she was his
 
 The captives, six thousand women and children, were held at [[al-Jiʿrānah]] with uncounted camels and sheep, and the Prophet ﷺ delayed over them in the hope that a delegation would come. By another count there were twenty-four thousand camels and four thousand *ūqiyyah* of silver, while the sheep were beyond counting, or more than forty thousand.[^s5.390] He waited some ten nights or more after returning from al-Ṭāʾif.[^bukh4318] Fourteen men of Hawāzin then came as Muslims, headed by Zuhayr b. Ṣurad. Zuhayr pleaded that among the captives in the enclosures were the Prophet's ﷺ paternal and maternal aunts and the women who had looked after him,[^s5.390] and told him that he was the best of those ever taken into care.[^s5.391]
 
-The Prophet ﷺ asked them to choose between their captives and their property, and they chose their captives.[^bukh4318] He gave up to them what belonged to him and to Banū ʿAbd al-Muṭṭalib.[^s5.393] He then told the Muslims that their brothers had come repentant, and that any who would not give up their share freely would be repaid from the first spoils Allāh granted. The people agreed, and confirmed it through their *ʿurafāʾ* (spokesmen).[^bukh4318] According to another account, the [[al-Muhājirūn|Muhājirūn]] and the Anṣār gave up their share, but [[al-Aqraʿ b. Ḥābis]] and [[ʿUyaynah b. Ḥiṣn]] refused for themselves and their tribes, as did [[al-ʿAbbās b. Mirdās]], whose tribe, Sulaym, overruled him. The Prophet ﷺ promised six camels for each captive to whoever held to his right, and the Muslims returned the women and children, all but ʿUyaynah, who had taken an old woman and refused to give her back.[^s5.393]
+The Prophet ﷺ asked them to choose between their captives and their property, and they chose their captives.[^bukh4318] He gave up to them what belonged to him and to Banū ʿAbd al-Muṭṭalib.[^s5.393] He then told the Muslims that their brothers had come repentant, and that any who would not give up their share freely would be repaid from the first spoils Allāh granted. The people agreed, and confirmed it through their *ʿurafāʾ* (spokesmen).[^bukh4318] According to another account, the [[al-Muhājirūn|Muhājirūn]] and the Anṣār gave up their share, but [[al-Aqraʿ b. Ḥābis]] and [[ʿUyaynah b. Ḥiṣn]] refused for themselves and their tribes, as did [[al-ʿAbbās b. Mirdās]], whose tribe, Sulaym, overruled him. The Prophet ﷺ promised six camels for each captive to whoever held to his right, and the Muslims returned the women and children, all but ʿUyaynah, who had taken an old woman and at first refused to give her back.[^s5.393] He is reported to have returned her later for six camels, or, by another report, for nothing.[^s5.394]
 
 From the property of Hawāzin he gave men of Quraysh a hundred camels each.[^bukh3147] When some of the Anṣār objected, he told them that he gave to men only lately out of unbelief, to win their hearts, and asked whether they were not content that others went home with wealth while they went home with the Messenger of Allāh ﷺ.[^bukh3147][^bukh4331]
 
@@ -97,6 +97,7 @@ Durayd's age at Ḥunayn is given as a hundred and sixty, and it is also said a 
 [^bukh3147]: *Ṣaḥīḥ al-Bukhārī*, no. 3147.
 [^bukh4317]: *Ṣaḥīḥ al-Bukhārī*, no. 4317.
 [^bukh4318]: *Ṣaḥīḥ al-Bukhārī*, no. 4318.
+[^bukh4323]: *Ṣaḥīḥ al-Bukhārī*, no. 4323.
 [^bukh4331]: *Ṣaḥīḥ al-Bukhārī*, no. 4331.
 [^bukh4333]: *Ṣaḥīḥ al-Bukhārī*, no. 4333.
 [^s1.378]: *Subul al-Hudā*, 1:378.
@@ -120,6 +121,7 @@ Durayd's age at Ḥunayn is given as a hundred and sixty, and it is also said a 
 [^s5.390]: *Subul al-Hudā*, 5:390.
 [^s5.391]: *Subul al-Hudā*, 5:391.
 [^s5.393]: *Subul al-Hudā*, 5:393.
+[^s5.394]: *Subul al-Hudā*, 5:394.
 [^s5.405]: *Subul al-Hudā*, 5:405.
 [^s5.406]: *Subul al-Hudā*, 5:406.
 [^s6.97]: *Subul al-Hudā*, 6:97.
