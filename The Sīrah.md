@@ -416,7 +416,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Anas b. Mālik]] ﵁ — Anṣārī who served the Messenger of Allāh ﷺ for ten years[^s11.414]
 - [[Sahl b. Saʿd al-Sāʿidī]] ﵁ — one of the last Companions left in Madīnah, fifteen when the Prophet ﷺ died[^bukh5248][^i3.167]
 - [[Kaʿb b. Mālik]] ﵁ — Anṣārī poet, one of the three who stayed behind from Tabūk[^i5.457]
-- [[Kaʿb b. ʿUjrah]] ﵁ — entry in preparation
+- [[Kaʿb b. ʿUjrah]] ﵁ — ally of the Anṣār concerning whom the *fidyah* was revealed at al-Ḥudaybiyah
 - [[al-Ḥubāb b. al-Mundhir]] ﵁ — Companion who advised moving to the water nearest the enemy at Badr[^s4.30]
 - [[ʿAbdullāh b. Rawāḥah]] ﵁ — Anṣārī poet[^i4.72], killed as the third commander at Muʾtah[^bukh4261][^bukh4262]
 - [[ʿAbdullāh b. ʿAtīk]] ﵁ — entry in preparation
