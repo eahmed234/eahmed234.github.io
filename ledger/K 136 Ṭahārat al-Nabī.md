@@ -486,3 +486,18 @@ When he finished his ghusl he stood and prayed eight rakʿahs, wrapped in a sing
 ### K687.02 · matn · plain
 > ضعوا لي ماء في المخضب. فقعد فاغتسل، ثم ذهب لينوء فأغمي عليه، ثم أفاق
 This happened again: he sat and made ghusl, tried to rise, fainted and came round.
+
+## Ṣaḥīḥayn — added at the rewrite
+
+### K248.01 · matn · plain
+> كان إذا اغتسل من الجنابة، بدأ فغسل يديه، ثم يتوضأ كما يتوضأ للصلاة، ثم يدخل أصابعه في الماء، فيخلل بها أصول شعره، ثم يصب على رأسه ثلاث غرف بيديه، ثم يفيض الماء على جلده كله
+ʿĀʾishah: when he made ghusl from *janābah* he began by washing his hands, then made wuḍūʾ as for prayer, then put his fingers into the water and worked it through the roots of his hair, then poured three handfuls over his head with his hands, then poured water over all his skin.
+
+### M262.01 · matn · plain
+> لقد نهانا أن نستقبل القبلة لغائط أو بول. أو أن نستنجي باليمين. أو أن نستنجي بأقل من ثلاثة أحجار. أو أن نستنجي برجيع أو بعظم
+Salmān, told that their Prophet ﷺ had taught them everything, even how to relieve themselves, said yes: he forbade them to face the qiblah when defecating or urinating, to clean themselves with the right hand, with fewer than three stones, or with dung or bone.
+
+### M316.01 · matn · plain
+> ثم يأخذ الماء. فيدخل أصابعه في أصول الشعر. حتى إذا رأى أن قد استبرأ، حفن على رأسه ثلاث حفنات. ثم أفاض على سائر جسده. ثم غسل رجليه
+ʿĀʾishah: after washing his hands and private part and making the wuḍūʾ of prayer, he worked water into the roots of his hair until he saw he had wetted it all, poured three double handfuls over his head, poured water over the rest of his body, then washed his feet.
+- note: some transmissions on the same number omit the washing of the feet.
