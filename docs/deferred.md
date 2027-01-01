@@ -5244,3 +5244,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · B 9:425–436 — the chapter narrates al-Aswad's rising and killing, before the Prophet's ﷺ death, while *al-Bidāyah* is ruled for what follows it (pages from 8:79); reading taken: used, as the finished notes Muʿādh b. Jabal and Khālid b. Saʿīd do
 - 2027-01-01 · rewrite · I5.405.02 / B9.436.05 — whether the Prophet ﷺ died after the news reached Madīnah or that morning; reading taken: he told of the killing on its night, and the arrival of the news to Abū Bakr told with both reports
 - 2027-01-01 · verify · S3.378.01 — whether «ويقال» (al-Nuʿmān killed by al-Aswad) is al-Wāqidī's or al-Ṣāliḥī's; reading taken: the narrower one, footnoted as in al-Wāqidī's account and kept "it is said"
+
+## al-Jadd b. Qays
+- 2027-01-01 · ledger · I1.576.06 — *al-Iṣābah* prints «والجد بن قيس لم يتب عليهم», which does not fit as it stands; reading taken: Qatādah's verse report names al-Jadd among those it came down about, and nothing is said from these words about whether he was forgiven
+- 2027-01-01 · ledger · I1.576.08 — whether «ومات في خلافة عثمان» falls under «يقال» in Abū ʿUmar's words; reading taken: kept under "it is said"
