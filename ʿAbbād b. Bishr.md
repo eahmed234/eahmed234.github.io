@@ -68,7 +68,7 @@ He was given a banner (*rāyah*) for the fighting at [[Wādī al-Qurā]].[^s5.14
 
 ## Death
 
-ʿAbbād was killed a martyr on the day of al-Yamāmah, aged forty-five; he acquitted himself well there and was of great service.[^b9.499] Abū Ḥudhayfah, his brother by the Prophet's pairing, was also killed that day.[^b9.502]
+ʿAbbād was killed a martyr on the day of al-Yamāmah, aged forty-five; he acquitted himself well there and was of great service.[^b9.499] Abū Ḥudhayfah, his brother by the Prophet's pairing, was also killed that day.[^b9.502] A group of the scholars of *sīrah* and history dated the battle of al-Yamāmah to Rabīʿ al-Awwal of 12 AH, and it is also said to have been at the end of the year before; the two are reconciled by its having begun in the earlier year and ended in the later.[^b9.510]
 
 A ḥadīth is transmitted from him through [[Ibn Isḥāq]]; Ibn al-Madīnī said that he knew of no other.[^i3.496]
 
@@ -113,3 +113,4 @@ Another report names a man of Banū Ḥārithah, ʿAbbād b. Bishr b. Qayẓī, 
 [^s3.371]: *Subul al-Hudā*, 3:371.
 [^b9.499]: *al-Bidāyah wa-l-Nihāyah*, 9:499, in part from Mūsā b. ʿUqbah and Ibn Isḥāq.
 [^b9.502]: *al-Bidāyah wa-l-Nihāyah*, 9:502.
+[^b9.510]: *al-Bidāyah wa-l-Nihāyah*, 9:510.
