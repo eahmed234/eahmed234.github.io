@@ -14,6 +14,7 @@ role: "Judge of Damascus"
 battles:
   - "[[Ghazwat Uḥud]]"
   - "[[Ghazwat Khaybar]]"
+  - "[[Ghazwat Tabūk]]"
 tags:
   - person
   - sahabi
@@ -28,7 +29,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (5:28
 
 *Companion of the Anṣār and judge of Damascus*
 
-Faḍālah b. ʿUbayd al-Anṣārī al-Awsī ﵁, Abū Muḥammad, was a Companion who fought at [[Ghazwat Uḥud|Uḥud]] and afterwards, later became judge of Damascus, and narrated from the Prophet ﷺ.[^i5.283]
+Faḍālah b. ʿUbayd al-Anṣārī al-Awsī ﵁, Abū Muḥammad, was a Companion who was present at [[Ghazwat Uḥud|Uḥud]] and what came after it, later became judge of Damascus, and narrated from the Prophet ﷺ.[^i5.283]
 
 ## Lineage and family
 
@@ -38,15 +39,15 @@ He was Faḍālah b. ʿUbayd b. Nāfidh b. Qays b. Ṣuhayb b. al-Aṣram b. Ja�
 
 Faḍālah accepted Islām early. He was not present at [[Ghazwat Badr al-Kubrā|Badr]], but he was present at Uḥud and what came after it.[^i5.283] He was among those who [[Bayʿat al-Riḍwān|gave the pledge under the tree]].[^i5.283]
 
-At [[Ghazwat Khaybar|Khaybar]] a necklace of beads and gold from the spoils, which was being sold, was brought to the Prophet ﷺ. He ordered the gold to be removed and set apart, and said: "Gold for gold, weight for weight." In another report Faḍālah bought such a necklace for twelve dīnārs on the day of Khaybar, separated it and found in it more than twelve dīnārs. When he mentioned this, the Prophet ﷺ said that it was not to be sold until it had been separated. Faḍālah also related that they were trading with the Jews that day, an ūqiyah of gold for two or three dīnārs, and that the Prophet ﷺ forbade selling gold for gold except weight for weight.[^musl1591]
+At [[Ghazwat Khaybar|Khaybar]] a necklace of beads and gold from the spoils, which was being sold, was brought to the Prophet ﷺ. He ordered the gold to be removed and set apart, and said: "Gold for gold, weight for weight." In another report Faḍālah bought a necklace of gold and beads for twelve dīnārs on the day of Khaybar, separated them and found in it more than twelve dīnārs. When he mentioned this, the Prophet ﷺ said that it was not to be sold until it had been separated. Faḍālah also related that they were trading with the Jews that day, an ūqiyah of gold for two or three dīnārs, and that the Prophet ﷺ forbade selling gold for gold except weight for weight.[^musl1591]
 
-He narrated that on the expedition of [[Ghazwat Tabūk|Tabūk]] the mounts were badly exhausted, and the people complained of it to the Prophet ﷺ. He stood at a narrow pass as they went by, breathed on the animals and prayed to Allāh to bless them and to bear loads on them in His way. By the time they reached [[al-Madīnah al-Munawwarah|Madīnah]] the mounts were pulling against their reins. The chain of this report has been graded sound.[^s9.516][^s5.465]
+He narrated that on the expedition of [[Ghazwat Tabūk|Tabūk]] the mounts were badly exhausted, and the people complained of it to the Prophet ﷺ. He stood at a narrow pass as they went by, breathed on the animals and prayed to Allāh to bless them and to bear loads on them in His way. By the time "we entered [[al-Madīnah al-Munawwarah|Madīnah]]", he said, the mounts were pulling against them at the reins. The chain of this report has been graded sound.[^s9.516][^s5.465]
 
 ## In al-Shām
 
 Faḍālah was present at the conquest of al-Shām and then of Egypt. He settled in al-Shām and was put in charge of raiding expeditions.[^i5.283] [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ appointed him judge of Damascus after [[Abū al-Dardāʾ]] ﵁, on the advice of Abū al-Dardāʾ,[^i5.283] and once left him as his deputy over the city while away on a journey.[^i5.284]
 
-On a campaign a necklace of gold, silver and gems fell to the share of Ḥanash and his companions. Ḥanash wished to buy it, and Faḍālah told him to weigh its gold against his own and take only like for like, as he had heard the Prophet ﷺ command.[^musl1591] At Rhodes, in the land of the Romans, when one of his companions died, Faḍālah had the grave levelled and said that he had heard the Messenger of Allāh ﷺ order that graves be levelled.[^musl968]
+On a campaign with Faḍālah, a necklace of gold, silver and gems fell to the share of Ḥanash and his companions. Ḥanash wished to buy it, and Faḍālah told him to take out its gold, weigh it against his own and take only like for like, for he had heard the Prophet ﷺ command this.[^musl1591] At Rhodes, in the land of the Romans, when one of his companions died, Faḍālah had the grave levelled and said that he had heard the Messenger of Allāh ﷺ order that graves be levelled.[^musl968]
 
 Muslim b. Ziyād al-Qurashī saw him among four Companions who wore turbans with the ends hanging behind them.[^s7.280]
 
@@ -54,13 +55,13 @@ Muslim b. Ziyād al-Qurashī saw him among four Companions who wore turbans with
 
 Faḍālah narrated from the Prophet ﷺ, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ and Abū al-Dardāʾ.[^i5.283] He also related from [[ʿUbādah b. al-Ṣāmit]] ﵁,[^i3.506] and Abū al-Dardāʾ in turn narrated from him.[^i4.622] Among those who narrated from him were Thumāmah b. Shufayy, ʿAlī b. Rabāḥ, Abū ʿAlī al-Janbī and Muḥammad b. Kaʿb al-Quraẓī.[^i5.283] He is counted among the Qurʾān reciters of the Companions.[^s11.332]
 
-He reported that the Prophet ﷺ heard a man supplicating in his prayer without having glorified Allāh or invoked blessing on the Prophet ﷺ, and said: "This one was hasty." He then taught that one who prays should begin by glorifying his Lord, then invoke blessing on the Prophet ﷺ, and then ask for what he wishes.[^s12.448] He also reported that when the Prophet ﷺ halted on a journey or entered his house, he did not sit until he had prayed two *rakʿahs*.[^s7.423]
+He reported that the Prophet ﷺ heard a man supplicating in his prayer without having glorified Allāh or invoked blessing on the Prophet ﷺ, and said: "This one was hasty." He then called the man and told him, or another, that one who prays should begin by glorifying his Lord, then invoke blessing on the Prophet ﷺ, and then ask for what he wishes.[^s12.448] He also reported that when the Prophet ﷺ halted on a journey or entered his house, he did not sit until he had prayed two *rakʿahs*.[^s7.423]
 
 ## Death
 
-Faḍālah died in Damascus, where Muʿāwiyah had made him judge and built him a house.[^i5.284] According to Ibn Ḥibbān he died in the caliphate of Muʿāwiyah, who was among those who carried his bier.[^i5.283]
+Faḍālah died in Damascus, where Muʿāwiyah had made him judge and built him a house.[^i5.284]
 
-The year is disputed. Al-Madāʾinī and Ibn al-Sakan place his death in 53, though it is also said that he died later. Hārūn al-Ḥammāl and Ibn Abī Ḥātim place it in the middle of Muʿāwiyah's rule. Abū ʿUmar reports a view that he died in 69, and the first date is judged the sounder.[^i5.284]
+The year is disputed. Ibn Ḥibbān places his death in the caliphate of Muʿāwiyah and has Muʿāwiyah among those who carried his bier.[^i5.283] Al-Madāʾinī and Ibn al-Sakan place his death in 53, though it is also said that he died later. Hārūn al-Ḥammāl and Ibn Abī Ḥātim place it in the middle of Muʿāwiyah's rule. Abū ʿUmar reports a view that he died in 69, and the first date is judged the sounder.[^i5.284]
 
 ## References
 
