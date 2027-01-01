@@ -17,7 +17,7 @@ battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
   - "[[Ghazwat Uḥud|Uḥud]]"
   - "[[Ghazwat al-Khandaq|al-Khandaq]]"
-death: "In the Prophet's ﷺ lifetime, or in the caliphate of ʿUmar"
+death: "In the Prophet's ﷺ lifetime, or in the caliphate of ʿUmar; also given as 20 AH"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:619–620, no. 6127)"
 ---
 
@@ -32,11 +32,11 @@ His name is a diminutive form. He was ʿUwaym b. Sāʿidah b. ʿĀʾish b. Qays 
 
 ## Al-ʿAqabah
 
-According to [[Mūsā b. ʿUqbah]], ʿUwaym, of [[Banū ʿAmr b. ʿAwf]], was one of eight men of the [[al-Anṣār|Anṣār]] at their first meeting with the Prophet ﷺ.[^s3.195] [[Ibn Isḥāq]] names him among the twelve of [[Bayʿat al-ʿAqabah al-Ūlā|the first pledge of al-ʿAqabah]].[^s3.197]
+According to [[Mūsā b. ʿUqbah]], ʿUwaym, of [[Banū ʿAmr b. ʿAwf]], was one of eight men of the [[al-Anṣār|Anṣār]] at their first meeting with the Prophet ﷺ.[^s3.195] [[Ibn Isḥāq]] names him among the twelve of [[Bayʿat al-ʿAqabah al-Ūlā|the first pledge of al-ʿAqabah]].[^s3.197] He was present at both pledges of al-ʿAqabah.[^b10.109][^b10.204]
 
 ## Campaigns
 
-ʿUwaym was present at Badr, at Uḥud and in the campaigns.[^i4.620] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ is reported to have said that no banner was ever set up for the Prophet ﷺ without ʿUwaym being under its shade.[^i4.620]
+ʿUwaym was present at Badr, at Uḥud and in all the battles.[^i4.620][^b10.109] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ is reported to have said that no banner was ever set up for the Prophet ﷺ without ʿUwaym being under its shade.[^i4.620]
 
 After [[Ghazwat Uḥud|Uḥud]] he carried out a sentence of death on al-Ḥārith b. Suwayd. Suwayd b. al-Ṣāmit, al-Ḥārith's father, had been killed before Islam by al-Mujadhdhar b. Dhiyād, whose own father Suwayd had killed. Al-Ḥārith and al-Mujadhdhar both became Muslims and were at Badr, and in the turmoil at Uḥud al-Ḥārith struck al-Mujadhdhar from behind and beheaded him. When the Prophet ﷺ had returned from [[Ghazwat Ḥamrāʾ al-Asad|Ḥamrāʾ al-Asad]], [[Jibrīl]] ﵊ informed him of it. He rode to [[Qubāʾ]] on a hot day, and on seeing al-Ḥārith he told ʿUwaym to take him to the door of the mosque and behead him for al-Mujadhdhar, whom he had killed by treachery. Al-Ḥārith admitted the killing, said that he had not done it out of apostasy or doubt in Islam, and offered to pay the blood money, fast two consecutive months and free a slave. The Prophet ﷺ told ʿUwaym to take him forward, and ʿUwaym beheaded him.[^s4.240][^s4.241] Who carried out the sentence is [[#Disputed points|disputed]].
 
@@ -44,7 +44,9 @@ During [[Ghazwat al-Khandaq|al-Khandaq]], [[Ḥuyayy b. Akhṭab]] sent word to 
 
 ## Merits
 
-The Prophet ﷺ was asked who the men were of whom Allāh said that they "love to purify themselves" ([[Sūrat al-Tawbah|al-Tawbah]] 9:108), and it has been reported that he answered: "What an excellent man among them is ʿUwaym b. Sāʿidah."[^i4.620] The same words about him have come on their own in a ḥadīth of [[Jābir b. ʿAbdillāh|Jābir]] ﵁.[^i4.620] A saying of the Prophet ﷺ is also narrated from ʿUwaym: "Whoever insults my Companions, upon him is the curse of Allāh, the angels and all people."[^s11.449]
+The Prophet ﷺ was asked who the men were of whom Allāh said that they "love to purify themselves" ([[Sūrat al-Tawbah|al-Tawbah]] 9:108), and it has been reported that he answered: "What an excellent man among them is ʿUwaym b. Sāʿidah."[^i4.620] The same words about him have come on their own in a ḥadīth of [[Jābir b. ʿAbdillāh|Jābir]] ﵁.[^i4.620] The verse came down about him, and he was the first to clean himself with water after relieving himself.[^b10.109] A ḥadīth from him on cleaning with water is found in Aḥmad and Ibn Mājah.[^b10.204]
+
+A saying of the Prophet ﷺ is also narrated from ʿUwaym: "Whoever insults my Companions, upon him is the curse of Allāh, the angels and all people."[^s11.449]
 
 ## After the death of the Prophet ﷺ
 
@@ -52,7 +54,7 @@ When the Prophet ﷺ died, ʿUmar said to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] �
 
 ## Death
 
-[[al-Wāqidī]] held that ʿUwaym died in the lifetime of the Prophet ﷺ; others, that he died in the caliphate of ʿUmar.[^i4.620] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] finds support for the latter in the report of the two men who met ʿUmar on the way to the Saqīfah.[^i4.620] Ibn Isḥāq places his death in [[al-Madīnah al-Munawwarah|Madīnah]] in the year 20.[^b10.109] Ibn ʿAbd al-Barr stated that he died in the Prophet's ﷺ lifetime, and it is also said that it was in ʿUmar's caliphate.[^b10.204][^b10.205]
+[[al-Wāqidī]] and Ibn ʿAbd al-Barr held that ʿUwaym died in the lifetime of the Prophet ﷺ; others say that he died in the caliphate of ʿUmar.[^i4.620][^b10.204][^b10.205] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] finds support for the latter in the report of the two men who met ʿUmar on the way to the Saqīfah.[^i4.620] He is also listed, on the mention of Ibn Isḥāq, among those who died in the year 20, with [[al-Madīnah al-Munawwarah|Madīnah]] as the place of his death.[^b10.109]
 
 According to a report from his family, which [[al-Bukhārī]] transmits in his *al-Tārīkh*, ʿUmar was called to his funeral.[^i4.620] The report comes through al-Ṣafrāʾ, daughter of ʿUthmān b. ʿUtbah b. ʿUwaym b. Sāʿidah, from her grandmother.[^i4.620] Standing at his grave, ʿUmar is said to have declared that no one could say he was better than the man who lay in it.[^b10.205]
 
