@@ -5070,3 +5070,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I6.462.05 — «ووهم البخاري في ذلك» is unclear in what «ذلك» refers to and how «وهم» is read; reading taken: a note reports neither reading
 - 2027-01-01 · ledger · I6.462.12 — «ابن مائة وخمس وستين سنة» is probably a misprint; reading taken: the year 83 without the age
 - 2027-01-01 · ledger · I6.462.14 — «ثمان وسبعين» sits uneasily with his having been at Tabūk; reading taken: kept as printed and marked as possibly a misprint
+- 2027-01-01 · rewrite · I6.462.14 — the age 78 at death in 85 cannot be squared with his presence at Tabūk; reading taken: the note gives the year 85 without an age
