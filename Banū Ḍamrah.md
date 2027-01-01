@@ -50,9 +50,11 @@ In the year of [[al-Ḥudaybiyah]], on the way there,[^s5.39] the Prophet ﷺ sa
 
 He is also described as a man of Banū Ḍamrah, from the coast, who was thought to be one of the Companions, and who was found with [[Saʿīd b. Zayd]] ﵁. Saʿīd told him to go to the Messenger of Allāh ﷺ to have him ask forgiveness for him.[^s5.39] While the man was searching for his camel in the mountains of Surāwiʿ, his sandal slipped, and he fell and died; nothing was known of him until wild beasts had eaten him.[^s5.40] It is said that the owner of the red camel was the [[al-Munāfiqūn|hypocrite]] [[al-Jadd b. Qays]].[^musl2780t][^s5.39t]
 
-## The Conquest of Makkah
+## The Conquest of Makkah and Tabūk
 
-At the conquest of [[Makkah al-Mukarramah|Makkah]] Banū Ḍamrah passed before Abū Sufyān in a contingent of Kinānah, together with Banū Layth and Saʿd b. Bakr. The contingent numbered two hundred, and [[Abū Wāqid al-Laythī]] carried its banner. When [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ told him that these were [[Banū Bakr b. ʿAbd Manāt|Banū Bakr]], Abū Sufyān called them people of ill omen, on whose account Muḥammad had marched against Quraysh.[^s5.219][^s5.220] Abū Wāqid also carried the banner of the three at [[Ghazwat Ḥunayn|Ḥunayn]].[^i7.370]
+The Prophet ﷺ sent Abū al-Jaʿd al-Ḍamrī to muster his people for the campaign of the Conquest, and Abū al-Jaʿd was over them on it.[^i7.55] At the conquest of [[Makkah al-Mukarramah|Makkah]] Banū Ḍamrah passed before Abū Sufyān in a contingent of Kinānah, together with Banū Layth and Saʿd b. Bakr. The contingent numbered two hundred, and [[Abū Wāqid al-Laythī]] carried its banner. When [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ told him that these were [[Banū Bakr b. ʿAbd Manāt|Banū Bakr]], Abū Sufyān called them people of ill omen, on whose account Muḥammad had marched against Quraysh.[^s5.219][^s5.220] Abū Wāqid also carried the banner of the three at [[Ghazwat Ḥunayn|Ḥunayn]].[^i7.370]
+
+When the Prophet ﷺ wished to set out for [[Tabūk]], he again sent Abū al-Jaʿd to call out his people. Abū al-Jaʿd went out to them on the coast, and they set out with him to the Prophet ﷺ.[^i7.55]
 
 ## ʿAmr b. Umayyah
 
@@ -78,3 +80,4 @@ At the conquest of [[Makkah al-Mukarramah|Makkah]] Banū Ḍamrah passed before 
 [^s5.220]: *Subul al-Hudā*, 5:220, from Muḥammad b. ʿUmar (al-Wāqidī).
 [^i7.370]: *al-Iṣābah*, no. 10701 (7:370), from Ibn Saʿd.
 [^i4.496]: *al-Iṣābah*, no. 5781 (4:496).
+[^i7.55]: *al-Iṣābah*, no. 9693 (7:55–56), from Ibn Saʿd and al-Baghawī.
