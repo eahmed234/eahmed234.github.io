@@ -5319,3 +5319,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Yamāmah
 - 2027-01-01 · fix · I 5:273 — «وأقطعه أرضا بالبحرين» (al-Baghawī, subject unstated) beside Ibn al-Sakan's grant in al-Yamāmah; whether a rival account or a second grant is not said; reading taken: the note gives the grant in al-Yamāmah and adds that Furāt is also reported to have been granted land in al-Baḥrayn, naming no grantor for the second
+
+## Wafd Banī Saʿd Hudhaym
+- 2027-01-01 · ledger · S6.343.13 — «ثم أمره … علينا: فكان يومنا», likely a slip for «يؤمنا»; reading taken: he was made commander over them, «فكان يومنا» left unrendered
+- 2027-01-01 · ledger · S6.344.04 — the page does not mark where the words quoted from *al-Nūr* end; reading taken: «ولا أعلمه صلى … إلا عليه» read as their continuation, and the later verdict on the Muslim ḥadīth left without a named speaker
+- 2027-01-01 · ledger · S6.344.06 — «حديث عبادة في مسلم», the print may intend another narrator's name; reading taken: "ʿUbādah", as printed
