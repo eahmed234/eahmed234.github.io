@@ -5026,3 +5026,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I5.284.06 — whether «والأول أصح» is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "the first is sounder", no one named
 - 2027-01-01 · ledger · I5.284.07 — «بالرحلة» in Ibn al-Kalbī's account of the father is unclear; reading taken: left untranslated
 - 2027-01-01 · rewrite · S9.208.01 — the narrator of the report on the thief's severed hand is printed «فضالة بن عبيد الله», not «ابن عبيد»; reading taken: the report is left out of the note
+
+## Abū Masʿūd al-Badrī
+- 2027-01-01 · ledger · I4.432.05 — «أبو عتبة بن سلام» may be a misprint; reading taken: name as printed
+- 2027-01-01 · ledger · I4.432.10 — whether «وقيل» also covers «وشهد أحدا وما بعدها …»; reading taken: stated without it, only the water at Badr marked "it is said"
+- 2027-01-01 · verify · S3.203.21 / I4.432.06 — the editors' footnote has al-Bukhārī following Ibn Isḥāq in counting him at Badr; Ibn al-Barqī says Ibn Isḥāq did not name him; reading taken: both reported
+- 2027-01-01 · verify · S11.11.02 — print «أبي جعفر بن محمد بن علي»; reading taken: "Abū Jaʿfar Muḥammad b. ʿAlī b. al-Ḥusayn"
+- 2027-01-01 · verify · S11.368.12 — chapter heading on sending ʿUqbah b. ʿAmr to Ṣanʿāʾ, text empty, not clearly the same man; reading taken: left out of the note
+- 2027-01-01 · verify · B10.680.01 — the year 39 comes from where the notice stands (deaths of 39), not from its text; reading taken: "records his death among those of the year 39"
+- 2027-01-01 · fix · S 11:11 — print «أبي جعفر بن محمد بن علي بن الحسين», probably a stray «بن», no ruling; reading taken: "a saying of Abū Jaʿfar", no nasab
