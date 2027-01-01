@@ -5259,3 +5259,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Ḍamrah
 - 2027-01-01 · rewrite · S5.39.10 / S5.39.11 — the matn calls the rider on the red camel a man of Banū Ḍamrah, the editors' note names al-Jadd b. Qays (al-Anṣārī at 5:49); reading taken: the matn in the narrative, the identification given as the editors', not reconciled
 - 2027-01-01 · rewrite · M 2520, editor's note — «غفار هو ابن مليل بن ضمرة بن بكر»: whether this Ḍamrah b. Bakr is the forefather of Banū Ḍamrah b. ʿAbd Manāt (4:14) is not said; reading taken: Banū Ghifār not presented as a branch of Banū Ḍamrah
+- 2027-01-01 · verify · M2780.93 / S 5:39 — Muslim's second report calls the man of the red camel a bedouin, *Subul* (Abū Saʿīd) a man of Banū Ḍamrah of the coast; reading taken: Muslim's account first, then "he is also described as a man of Banū Ḍamrah"
