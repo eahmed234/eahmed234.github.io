@@ -4968,3 +4968,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.603.76 — the narrator is printed «سعيد» where the speaker calls ʿUmayr «أخي» (ʿUmayr's brother in the entry is Saʿd); reading taken: "his brother", not named
 - 2027-01-01 · rewrite · S4.75.91 — age "sixteen or seventeen" at 4:75 against "sixteen" at 4:23 and I 4:603; reading taken: both given
 - 2027-01-01 · rewrite · S4.75 — the list of Badr martyrs does not clearly mark which names are Muhājirūn; reading taken: the old `muhajir` tag removed and no emigration stated
+## Thawbān
+- 2027-01-01 · ledger · I1.528.02 — it is not clear whether «قاله ابن سعد وغيره» (1:528) covers the whole account of his purchase, service, move and death or only its last sentence; reading taken: attached to the move and death
+- 2027-01-01 · ledger · I1.528.04 — «فقلت: أنا من أهل البيت» has no question mark; reading taken: rendered as printed, with a note that it may be a question
