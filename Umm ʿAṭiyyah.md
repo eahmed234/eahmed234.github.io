@@ -60,7 +60,7 @@ Umm ʿAṭiyyah came to al-Baṣrah and stayed at the fort of Banū Khalaf.[^i8.
 
 ## Other names and namesakes
 
-Some reports say that an Umm ʿAṭiyyah was called Khawlah. Ibn Ḥajar remarks that if this is the Anṣārī woman, whose well-known name is Nusaybah, she may have had two names, or one of them may have been a nickname.[^i8.117] A report in which an Umm ʿAṭiyyah narrates from her sister Ḍubāʿah led Abū ʿUmar to take her for the Anṣārī woman; Ibn Ḥajar judges that he was misled by that version.[^i8.221] Ibn Mandah and al-Mustaghfirī listed Umm ʿAṭiyyah al-Anṣāriyyah, a circumciser of women, separately from her, while [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] allowed that the two were the same.[^i8.438c]
+Some reports say that an Umm ʿAṭiyyah was called Khawlah. Ibn Ḥajar remarks that if this is the Anṣārī woman, whose well-known name is Nusaybah, she may have had two names, or one of them may have been a nickname. He concludes, however, from another route of the ḥadīth, which names Khawlah the wife of [[ʿUthmān b. Maẓʿūn]], that it was this Khawlah who had the kunyah Umm ʿAṭiyyah; she was of [[Banū Sulaym|Sulaym]], not of the [[al-Anṣār|Anṣār]], so the Anṣārī woman is someone else.[^i8.117] A report in which an Umm ʿAṭiyyah narrates from her sister Ḍubāʿah led Abū ʿUmar to take her for the Anṣārī woman; Ibn Ḥajar judges that he was misled by that version.[^i8.221] Ibn Mandah and al-Mustaghfirī listed Umm ʿAṭiyyah al-Anṣāriyyah, a circumciser of women, separately from her, while Abū Mūsā allowed that the two were the same.[^i8.438c]
 
 ## References
 
@@ -73,7 +73,7 @@ Some reports say that an Umm ʿAṭiyyah was called Khawlah. Ibn Ḥajar remarks
 [^i8.438b]: *al-Iṣābah*, 8:438, from Ibn Saʿd.
 [^i8.438c]: *al-Iṣābah*, no. 12172 (8:438).
 [^i8.460]: *al-Iṣābah*, 8:460.
-[^i8.117]: *al-Iṣābah*, 8:117.
+[^i8.117]: *al-Iṣābah*, 8:117–118.
 [^i8.221]: *al-Iṣābah*, 8:221.
 [^bukh324]: *Ṣaḥīḥ al-Bukhārī*, no. 324.
 [^bukh1253]: *Ṣaḥīḥ al-Bukhārī*, no. 1253.
