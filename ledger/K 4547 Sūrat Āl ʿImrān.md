@@ -2,7 +2,7 @@
 
 - pages read: K 4069, 4077, 4454, 4547, 4548, 4549, 4551, 4552, 4553, 4554, 4557, 4559, 4560, 4561, 4562, 4565, 4566, 4567, 4568, 4569; M 1791, 1887, 2665, 2777.
 - taḥqīq: none ledgered.
-- feeds: Sūrat Āl ʿImrān
+- feeds: Sūrat Āl ʿImrān, ʿAbdullāh b. Abī Awfā
 - skipped: the isnāds; K 4548, 4552, 4553, 4554, 4557, 4565, 4569 and the parts of K 4566 already in another ledger or not an occasion of revelation.
 - unsettled: none.
 
