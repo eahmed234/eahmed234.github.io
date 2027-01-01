@@ -51,15 +51,10 @@ Yasār, a *mawlā* of the Prophet ﷺ, told him that he knew of an unguarded poi
 
 A man of Banū Thaʿlabah related from his father that when the Prophet ﷺ came back from al-Jiʿirrānah in the year 8, four of them came to him as a [[ʿĀm al-Wufūd|delegation]], professing Islam. They lodged in the house of Ramlah bint al-Ḥārith, where Bilāl brought them a bowl of *tharīd* with milk and ghee. They told the Prophet ﷺ that they came on behalf of their people, who also professed Islam but were tied to their herds, and that they had been told there was no Islam without *hijrah*. He answered, "Wherever you are, if you fear Allāh, it will not harm you." They stayed some days, learning the Qurʾān and the *sunan*. When they took leave, the Prophet ﷺ told Bilāl to give them gifts as he gave other delegations, and each received five *ūqiyyah*s of silver.[^s6.295]
 
-## Juʿāl
-
-A man named Juʿāl, who is said to have been one of Banū Thaʿlabah, was among the Companions on the campaign against [[Banū al-Muṣṭaliq]] in the account of [[Mūsā b. ʿUqbah]].[^i1.588]
-
 ## References
 
 - *Ṣaḥīḥ al-Bukhārī*
 - *Subul al-Hudā war-Rashād*
-- *al-Iṣābah*
 
 [^bukh4126]: *Ṣaḥīḥ al-Bukhārī*, no. 4126.
 [^s4.14]: *Subul al-Hudā*, 4:14, on the phrase.
@@ -73,4 +68,3 @@ A man named Juʿāl, who is said to have been one of Banū Thaʿlabah, was among
 [^s6.115]: *Subul al-Hudā*, 6:115.
 [^s6.133]: *Subul al-Hudā*, 6:133, from Ibn Isḥāq and Ibn Saʿd.
 [^s6.295]: *Subul al-Hudā*, 6:295, from al-Wāqidī and Ibn Saʿd.
-[^i1.588]: *al-Iṣābah*, 1:588.
