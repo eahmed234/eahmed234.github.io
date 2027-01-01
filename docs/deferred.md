@@ -5016,3 +5016,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S11.11.02 — print «أبي جعفر بن محمد بن علي»; reading taken: "Abū Jaʿfar Muḥammad b. ʿAlī b. al-Ḥusayn"
 - 2027-01-01 · verify · S11.368.12 — chapter heading on sending ʿUqbah b. ʿAmr to Ṣanʿāʾ, text empty, not clearly the same man; reading taken: left out of the note
 - 2027-01-01 · verify · B10.680.01 — the year 39 comes from where the notice stands (deaths of 39), not from its text; reading taken: "records his death among those of the year 39"
+- 2027-01-01 · fix · S 11:11 — print «أبي جعفر بن محمد بن علي بن الحسين», probably a stray «بن», no ruling; reading taken: "a saying of Abū Jaʿfar", no nasab

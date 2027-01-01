@@ -52,7 +52,7 @@ He narrated too that a man complained to the Prophet ﷺ that he could hardly at
 
 He reported that the Prophet ﷺ used to pray ʿAṣr while the sun was still white, high and clear, so that a man could travel the six miles to [[Dhū al-Ḥulayfah]] before sunset.[^s8.79] The Prophet ﷺ, he said, would stroke their shoulders at the prayer and tell them to be level and not to differ, lest their hearts differ, and to let those of maturity and understanding stand nearest him, then those next to them.[^s8.101] When Sālim al-Barrād and others came to him and asked about the prayer of the Messenger of Allāh ﷺ, he stood before them and said the *takbīr*. In bowing he placed his palms on his knees, with his fingers below them and spread apart, and held his elbows away from his sides until every part of him had settled.[^s8.136]
 
-He also related from the Prophet ﷺ that a prayer in which one does not invoke blessings on him and on the people of his house is not accepted. This is also transmitted as a saying of Abū Masʿūd's own,[^s11.10] and al-Dāraquṭnī judged it to be a saying of Abū Jaʿfar Muḥammad b. ʿAlī b. al-Ḥusayn.[^s11.11]
+He also related from the Prophet ﷺ that a prayer in which one does not invoke blessings on him and on the people of his house is not accepted.[^s11.10] A saying of Abū Masʿūd's own is also transmitted, in different words: were he to pray a prayer in which he did not invoke blessings on the family of Muḥammad, he would not consider his prayer complete.[^s11.10][^s11.11] Al-Dāraquṭnī judged it to be a saying of Abū Jaʿfar.[^s11.11]
 
 ## In al-Kūfah
 
