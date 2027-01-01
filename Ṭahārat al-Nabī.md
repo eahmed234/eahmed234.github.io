@@ -17,15 +17,15 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (8:10–21, 26–53, 60–68); �
 
 *How the Prophet ﷺ relieved himself, cleaned his teeth, and made wuḍūʾ and ghusl*
 
-The [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ went out of sight to relieve himself and cleaned himself with water or stones.[^s8.10][^musl271][^bukh156] He used the *siwāk*, a tooth-stick, when he came home and when he rose at night.[^musl253][^musl255] For wuḍūʾ he used little water, washing each part once, twice or three times.[^bukh201][^bukh157][^bukh158][^musl230] He liked to begin with the right.[^bukh426] For ghusl after *janābah* (the state of major ritual impurity) he washed his hands, made wuḍūʾ, worked water into the roots of his hair and poured it over his whole body.[^bukh248]
+The [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ went out of sight to relieve himself and cleaned himself with water or stones.[^s8.10][^musl271][^bukh156] He used the *siwāk*, a tooth-stick, when he came home and when he rose at night.[^musl253][^musl255] He made wuḍūʾ with a *mudd* of water, washing once, twice or three times.[^bukh201][^bukh157][^bukh158][^musl230] He liked to begin with the right.[^bukh426] For ghusl after *janābah* (the state of major ritual impurity) he washed his hands, made wuḍūʾ, worked water into the roots of his hair and poured it over his whole body.[^bukh248]
 
 ## Relieving himself
 
 ### Seclusion
 
-[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ reported that he used to go out to al-Mughammas for this, which Nāfiʿ put at about two miles, by [[Makkah al-Mukarramah|Makkah]].[^s8.10] On a journey, according to [[Jābir b. ʿAbdillāh|Jābir]] ﵁, he went until he could not be seen.[^s8.10] What he liked best as a screen was a raised structure or a thick cluster of palms.[^s8.12] He once came out with a leather shield, screened himself with it and urinated.[^s8.12]
+[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ reported that the Prophet ﷺ used to go out to al-Mughammas to relieve himself, which Nāfiʿ put at about two miles, by [[Makkah al-Mukarramah|Makkah]].[^s8.10] On a journey, according to [[Jābir b. ʿAbdillāh|Jābir]] ﵁, he went until he could not be seen.[^s8.10] What he liked best as a screen was a raised structure or a thick cluster of palms.[^s8.12] He once came out with a leather shield, screened himself with it and urinated.[^s8.12]
 
-On hard ground he poked the soil with a stick until it was loose, and he looked for soft ground for urinating.[^s8.19] [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ saw him urinate on soft ground at the foot of a wall, after which he said: "When one of you wishes to urinate, let him look for a suitable place."[^s8.11] He did not raise his garment until he was near the ground.[^s8.13]
+On hard ground he poked the earth with a stick until he had raised the soil, and he looked for soft ground for urinating.[^s8.19] [[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ saw him urinate on soft ground at the foot of a wall, after which he said: "When one of you wishes to urinate, let him look for a suitable place."[^s8.11] The chain of this report has an unknown narrator.[^s8.11n] He did not raise his garment until he was near the ground.[^s8.13]
 
 ### The palm trees
 
@@ -33,7 +33,7 @@ Yaʿlā b. Siyābah ﵁ related that on a march the Prophet ﷺ wished to reliev
 
 ### Going in and coming out
 
-On entering the privy he said: "O Allāh, I seek refuge with You from *al-khubuth* and *al-khabāʾith*",[^bukh142] that is, the male and female devils.[^s8.20] When he had finished he said: "Your forgiveness" (*ghufrānak*).[^s8.18] A report that on coming out he praised Allāh for removing the harm from him and keeping him well is graded weak.[^s8.18][^s8.18n] It is also reported that he put off his ring when entering, a report whose grading is disputed: al-Ḥākim held it sound, al-Tirmidhī good and rare, and Abū Dāwūd rejected it as *munkar*.[^s8.11][^s8.11n]
+On entering the privy he said: "O Allāh, I seek refuge with You from *al-khubuth* and *al-khabāʾith*",[^bukh142] that is, the male and female devils.[^s8.20] When he had finished he said: "Your forgiveness" (*ghufrānak*).[^s8.18] A report that on coming out he praised Allāh for removing the harm from him and keeping him well is graded weak.[^s8.18][^s8.18n] It is also reported that he put off his ring when entering, a report whose grading is disputed: al-Ḥākim held it sound, al-Tirmidhī good and rare, and Abū Dāwūd rejected it as *munkar*.[^s8.11][^s8.11n] That he covered his head on entering is reported with a weak chain, though al-Tirmidhī graded the report good, sound and rare.[^s8.11]
 
 He did not answer a man who greeted him while he was urinating.[^musl370] In one report he answered only after making wuḍūʾ, and excused himself: "I disliked to mention Allāh except in a state of purity."[^s8.19]
 
@@ -53,9 +53,9 @@ At night he urinated into a vessel of palm wood kept under his bed.[^s8.15]
 
 He said: "I was commanded to use the siwāk until I thought a revelation would be sent down to me about it."[^s8.26] Ibn Masʿūd used to gather him a siwāk of *arāk*,[^s8.26] a well-known tree.[^s8.31] It was the first thing he turned to on entering his house.[^musl253] He did not sleep without it beside him, and on waking he began with it.[^s8.27] When he rose to pray at night he rubbed his mouth with it,[^bukh245][^musl255] and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, who spent a night with him, saw him use it again each time he rose to pray.[^s8.28] He did not go out to any prayer until he had used it.[^s8.29] Jābir said that it sat at his ear where a scribe keeps his pen.[^s8.31]
 
-Abū Mūsā once found him cleaning his teeth with it, the siwāk in his mouth, making a sound "uʿ uʿ" as though he were retching.[^bukh244][^s8.29] He cleaned crosswise over the teeth.[^s8.29] [[ʿĀmir b. Rabīʿah]] saw him use it while fasting more times than he could count.[^s8.30] ʿĀʾishah said that he would give it to her to wash, and she would use it herself first, then wash it and return it to him.[^s8.30] He related that he saw himself handing a siwāk to the younger of two men and being told to give it to the elder, which he did.[^bukh246]
+Abū Mūsā once found him cleaning his teeth with it, the siwāk in his mouth, making a sound "uʿ uʿ" as though he were retching.[^bukh244][^s8.29] He cleaned crosswise over the teeth.[^s8.29] [[ʿĀmir b. Rabīʿah]] saw him use it while fasting more times than he could count.[^s8.30] ʿĀʾishah said that he would give it to her to wash, and she would use it herself first, then wash it and return it to him.[^s8.30] The Prophet ﷺ related that he saw himself handing a siwāk to the younger of two men and being told to give it to the elder, which he did.[^bukh246]
 
-The siwāk was also among the last things he did. [[ʿAbd al-Raḥmān b. Abī Bakr]] came in with a fresh palm stick while the Prophet ﷺ lay against ʿĀʾishah in his last illness. Seeing him look at it, she chewed its end and gave it to him, and he cleaned his teeth with it as well as he ever had.[^bukh4451] See [[Wafāt al-Nabī]].
+He used the siwāk on the last day of his life. [[ʿAbd al-Raḥmān b. Abī Bakr]] passed by with a fresh palm stick, and the Prophet ﷺ looked at it. ʿĀʾishah, thinking that he wanted it, took it, chewed its end, shook it out and gave it to him, and he cleaned his teeth with it as well as he ever had.[^bukh4451] See [[Wafāt al-Nabī]].
 
 ## Wuḍūʾ
 

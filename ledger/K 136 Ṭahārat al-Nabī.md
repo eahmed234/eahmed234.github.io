@@ -98,6 +98,10 @@ Abū Burdah's father: I came to the Prophet ﷺ and found him cleaning his teeth
 > أراني أتسوك بسواك فجاءني رجلان أحدهما أكبر من الآخر فناولت السواك الأصغر منهما فقيل لي كبر فدفعته إلى الأكبر منهما
 Ibn ʿUmar: the Prophet ﷺ said: "I saw myself cleaning my teeth with a siwāk; two men came to me, one older than the other, and I handed the siwāk to the younger; I was told, 'The elder,' so I gave it to the elder of the two."
 
+### K245.01 · matn · plain
+> كان النبي صلى الله عليه وآله وسلم إذا قام من الليل يشوص فاه بالسواك
+Ḥudhayfah: when the Prophet ﷺ rose in the night he rubbed his mouth with the siwāk.
+
 ### M253.01 · matn · plain
 > بأي شيء كان يبدأ النبي صلى الله عليه وآله وسلم إذا دخل بيته؟ قالت: بالسواك
 Shurayḥ asked ʿĀʾishah with what the Prophet ﷺ began when he entered his house; she said: with the siwāk.
