@@ -5012,3 +5012,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.476.04 — whether «وذكره أكثرهم فيمن شهد بدرا» is still Abū ʿUmar's; reading taken: stated with no speaker named
 - 2027-01-01 · ledger · I4.476.07 — who «قالوا» are before the brotherhood, and whether the sentence on the son is theirs; reading taken: "they said", no one named
 - 2027-01-01 · ledger · I4.476.13 — the print has «قضى باليمن مع الشاهد»; reading taken: «باليمين», the oath together with the witness, not Yemen
+- 2027-01-01 · rewrite · B12.185.01 — the «عمارة بن حزم» whose head was sent to ʿAbd al-Malik cannot be the man killed at al-Yamāmah, and the page does not identify him; reading taken: not used in the note
