@@ -37,7 +37,7 @@ Ibn Isḥāq related reports from his father,[^i3.506] al-Zuhrī,[^i4.521] Ṣā
 
 ## The *Maghāzī*
 
-The first to compose a work on the *maghāzī* was ʿUrwah b. al-Zubayr, followed by his two pupils [[Mūsā b. ʿUqbah]] and Ibn Shihāb al-Zuhrī.[^s4.11] Ibn Isḥāq's *Maghāzī* has been judged the most famous, and the most comprehensive of three such works, while Mālik held that the *Maghāzī* of Mūsā b. ʿUqbah was the soundest.[^s4.11] His book is also called *al-Sīrah al-Nabawiyyah*,[^b13.424] and a work of his entitled *al-Mubtadaʾ* is also cited.[^s2.164][^s3.274]
+The first to compose a work on the *maghāzī* was ʿUrwah b. al-Zubayr, followed by his two pupils [[Mūsā b. ʿUqbah]] and Ibn Shihāb al-Zuhrī.[^s4.11] Ibn Isḥāq's *Maghāzī* has been judged the most famous such work, while Mālik held that the *Maghāzī* of Mūsā b. ʿUqbah was the soundest.[^s4.11] His book is also called *al-Sīrah al-Nabawiyyah*,[^b13.424] and a work of his entitled *al-Mubtadaʾ* is also cited.[^s2.164][^s3.274]
 
 Its transmissions differ, some having material that others lack.[^s4.11] One of those who transmitted from him was Yūnus b. Bukayr.[^i8.322] Another was Ziyād b. ʿAbd Allāh al-Bakkāʾī, who is judged truthful and firm in the *maghāzī*, though somewhat weak in his ḥadīth from others than Ibn Isḥāq.[^s4.11] [[Ibn Hishām]] relied on al-Bakkāʾī's transmission. He pruned and revised it, added much to it and objected to some things in it, many of which objections are conceded to him, so that the *Sīrah* came to be ascribed to him.[^s4.11][^b14.236] Abū ʿUthmān Saʿīd b. Yaḥyā al-Umawī also gathered most of the transmissions from Ibn Isḥāq in a book of his own, with many additions.[^s4.11]
 

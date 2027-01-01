@@ -2969,6 +2969,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S4.11.09 — «ورواها عن جمع» may be a slip for «عنه جمع»; reading taken: no statement of whom he took it from or who took it from him rests on it
 - 2026-12-24 · ledger · I6.555.02 — «جد محمد بن يسار صاحب المغازي» omits «إسحاق»; reading taken: the ledger renders it as printed; Yasār is the grandfather of Muḥammad b. Isḥāq b. Yasār, author of the Maghāzī
 - 2026-12-24 · verify · I5.319.01 — the page prints «عاصم بن قتادة» for the man Ibn Isḥāq took the account from; reading taken: "ʿĀṣim b. Qatādah", as printed
+- 2027-01-01 · fix · S 4:11 (S4.11.04) — «وأجمع الثلاثة، وأشهرها»: which three are meant is not clear (the three just named are ʿUrwah, Mūsā b. ʿUqbah and al-Zuhrī), and the print may be elliptical; reading taken: the note says only that Ibn Isḥāq's *Maghāzī* has been judged the most famous such work
 
 ## Kaʿb b. Luʾayy
 - 2026-12-24 · ledger · S1.278.13 — «أحد من الجمع», apparently «أخذ من الجمع»; reading taken: the name is taken from *al-jamʿ* (gathering)
