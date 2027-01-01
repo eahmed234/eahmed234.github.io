@@ -4703,3 +4703,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.369.13 — «فبقيت حتى ذكر» has no clear subject; reading taken: "it (or she) remained until it was mentioned"
 - 2027-01-01 · ledger · S9.371.03 — «وروى» before ʿAbdullāh b. Abī Awfā names no collector; reading taken: none named
 - 2027-01-01 · ledger · S9.371.04 — «وجب بغير أمان» may be a misprint; reading taken: the word left untranslated
+- 2027-01-01 · fix · S9.370.03 — «ويأخذ منها» may mean taking hold of the lock or trimming from it; reading taken: "a lock of hair" which he used to "draw out and take from"

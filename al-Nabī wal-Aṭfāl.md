@@ -57,7 +57,7 @@ Anas used to walk with the Messenger of Allāh ﷺ, who would greet the children
 
 Umm Khālid came to him with her father, wearing a yellow shirt. The Prophet ﷺ said, "*Sanah, sanah*", which is "lovely, lovely" in the language of [[Abyssinia]]. She went to play with the [[Ṣifat al-Nabī|seal of prophethood]], and her father scolded her, but the Prophet ﷺ said, "Let her be." He then said, "Wear it until it is worn out and ragged," and repeated the words.[^s9.369b]
 
-Mūsā b. Ṭalḥah came in to him with ʿAlqamah and found him eating dates from a tray with some of his Companions. He took a handful of them for the two and stroked their heads.[^s9.369c] Anas had a forelock, which, in a report with a fair (*ḥasan*) chain, the Prophet ﷺ used to draw out and take hold of.[^s9.370e] In another report with a fair chain, al-Miqdām b. Maʿdī Karib was told that people claimed he had not seen the Messenger of Allāh ﷺ. He answered that the Prophet ﷺ had taken hold of his ear, as he walked with an uncle, and asked the uncle, "Do you think this one remembers his mother and father?"[^s9.370f]
+Mūsā b. Ṭalḥah came in to him with ʿAlqamah and found him eating dates from a tray with some of his Companions. He took a handful of them for the two and stroked their heads.[^s9.369c] In a report with a fair (*ḥasan*) chain, Anas said that he had a lock of hair, which the Prophet ﷺ used to draw out and take from.[^s9.370e] In another report with a fair chain, al-Miqdām b. Maʿdī Karib was told that people claimed he had not seen the Messenger of Allāh ﷺ. He answered that the Prophet ﷺ had taken hold of his ear, as he walked with an uncle, and asked the uncle, "Do you think this one remembers his mother and father?"[^s9.370f]
 
 ## Women other than his wives
 
