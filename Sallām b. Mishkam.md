@@ -47,7 +47,7 @@ After [[Ghazwat Khaybar|Khaybar]], al-Ḥārith b. ʿAwf told [[ʿUyaynah b. Ḥ
 
 ## Wives and property
 
-[[Ṣafiyyah bint Ḥuyayy]] ﵂ was Sallām's wife before Kinānah b. al-Rabīʿ b. Abī al-Ḥuqayq married her,[^i8.210][^s11.212] and she bore him no child.[^s11.212] Zaynab bint al-Ḥārith, who presented the poisoned sheep at [[Khaybar]], is also named as his wife.[^s5.134] In one report, when she was asked why she had done it, she answered that her father, her uncle, her husband and her brother had been killed; her husband was Sallām b. Mishkam.[^s5.135]
+[[Ṣafiyyah bint Ḥuyayy]] ﵂ was Sallām's wife before Kinānah b. al-Rabīʿ b. Abī al-Ḥuqayq married her,[^i8.210][^s11.212] and she bore him no child.[^s11.212] Zaynab bint al-Ḥārith, who presented the poisoned sheep at [[Khaybar]], is also named as his wife.[^s5.134] In one report, when the Prophet ﷺ asked her why she had done it, she answered, "You killed my father, my uncle, my husband and my brother"; her husband was Sallām b. Mishkam.[^s5.135]
 
 According to one report, the seven gardens of Banū al-Naḍīr that formed the Prophet's ﷺ charitable endowment had belonged to Sallām.[^s8.407] It is also said that the gardens endowed were the property of [[Mukhayrīq]].[^s8.407]
 
