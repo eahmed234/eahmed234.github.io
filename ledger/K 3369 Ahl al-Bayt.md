@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī 3369, 3370; Muslim 406, 407 (the reports *Subul* 11:11 cites as «روى الشيخان», found by their words).
 - taḥqīq: none entered.
-- feeds: Ahl al-Bayt
+- feeds: Ahl al-Bayt, Kaʿb b. ʿUjrah
 - skipped: chains; al-Bukhārī 6357, 6360 and the further routes of Muslim 406, which are parallels.
 - unsettled: none.
 

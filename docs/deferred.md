@@ -4996,3 +4996,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Thawbān
 - 2027-01-01 · ledger · I1.528.02 — it is not clear whether «قاله ابن سعد وغيره» (1:528) covers the whole account of his purchase, service, move and death or only its last sentence; reading taken: attached to the move and death
 - 2027-01-01 · ledger · I1.528.04 — «فقلت: أنا من أهل البيت» has no question mark; reading taken: rendered as a question, since the answer is «نعم» (changed by fix)
+
+## Kaʿb b. ʿUjrah
+- 2027-01-01 · ledger · I5.448.08 — «ذكره ابن سعد بإسناده» does not say what it refers to; reading taken: "Ibn Saʿd mentioned it with his chain", referent not named
+- 2027-01-01 · verify · B 10:376–378 — Kaʿb's report that the Prophet ﷺ spoke of a fitnah and said ʿUthmān would be on the truth is on al-Bidāyah pages, and B is cited only for what followed the Prophet's ﷺ death; reading taken: the note leaves it out

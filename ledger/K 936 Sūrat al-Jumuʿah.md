@@ -2,7 +2,7 @@
 
 - pages read: K 936, 2058, 2064, 4897, 4898, 4899; M 863, 864, 877, 2546 (with the editor's notes printed under M 863).
 - taḥqīq: the editor's notes under M 863.
-- feeds: Sūrat al-Jumuʿah
+- feeds: Sūrat al-Jumuʿah, Kaʿb b. ʿUjrah
 - skipped: isnāds. M 879 and the parts of K 4897 and M 877 already entered in other ledgers (M879.01, M879.02, K4897.01, M877.01).
 - unsettled: none.
 

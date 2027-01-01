@@ -2,7 +2,7 @@
 
 - pages read: K 1815, 2699, 4147–4148, 4150, 4152–4155, 4157–4158, 4163, 4169, 4186–4187, 4834; M 1196, 1201, 1253, 1856, 1857.
 - taḥqīq: the editor's notes on M 1856.
-- feeds: al-Ḥudaybiyah
+- feeds: al-Ḥudaybiyah, Kaʿb b. ʿUjrah
 - skipped: isnāds; repeated narrations that add nothing; in M 1196 and M 1201 the narrations that do not name al-Ḥudaybiyah.
 - unsettled: none. The number present is reported as 1,300, 1,400, 1,500 and "ten-odd hundred"; each is kept as its report gives it.
 
