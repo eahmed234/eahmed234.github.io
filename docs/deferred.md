@@ -5204,3 +5204,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAmr b. al-Ḥaḍramī
 - 2027-01-01 · ledger · S4.31.01 — «وقد أصابوا بالأمس عمرو بن الحضرمي»: literally "yesterday", of the earlier sariyyah of Nakhlah; reading taken: "earlier", and a note gives no interval
 - 2027-01-01 · rewrite · I4.445.01 — «وكان اسمه عبد الله بن عماد …» does not say outright whether it names al-ʿAlāʾ's father; reading taken: the father (the next sentence calls him ʿAbdullāh al-Ḥaḍramī), given beside the other forms at B 8:350
+- 2027-01-01 · verify · I4.543.91, I 3:469 — ʿĀmir b. al-Ḥaḍramī: Ibn Ḥajar says at 4:543 that ʿĀmir was killed at Badr with the polytheists, and at 3:469 (from Muqātil) that ʿĀmir later accepted Islam and emigrated; reading taken: the note names ʿĀmir as a brother and says nothing of ʿĀmir's fate
