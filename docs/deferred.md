@@ -5071,3 +5071,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I6.462.12 — «ابن مائة وخمس وستين سنة» is probably a misprint; reading taken: the year 83 without the age
 - 2027-01-01 · ledger · I6.462.14 — «ثمان وسبعين» sits uneasily with his having been at Tabūk; reading taken: kept as printed and marked as possibly a misprint
 - 2027-01-01 · rewrite · I6.462.14 — the age 78 at death in 85 cannot be squared with his presence at Tabūk; reading taken: the note gives the year 85 without an age
+- 2027-01-01 · fix · I 6:462 — the blind audit asks for the remark on al-Bukhārī after the list of kunyahs; it reads two ways; reading taken: unchanged, the kunyahs other than al-Wāqidī's stay qualified and neither reading is reported
+- 2027-01-01 · fix · I6.462.15 — «وهو آخر من مات بدمشق من الصحابة» may be al-Wāqidī's or Ibn Ḥajar's; reading taken: the note attributes it to al-Wāqidī

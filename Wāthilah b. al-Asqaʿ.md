@@ -60,7 +60,7 @@ He reported that the Prophet ﷺ said that among the gravest of lies is for a ma
 
 ## Later life and death
 
-He settled in al-Shām[^i6.462] and was present at the conquest of Damascus, Ḥimṣ and other places.[^i6.462] He died in the caliphate of ʿAbd al-Malik. The year is given as 83, and by Abū Mushir, al-Wāqidī and others as 85. He was the last of the Companions to die in Damascus.[^i6.462]
+He settled in al-Shām and was present at the conquest of Damascus, Ḥimṣ and other places.[^i6.462] He died in the caliphate of ʿAbd al-Malik. The year is given as 83, and by Abū Mushir, al-Wāqidī and others as 85. Al-Wāqidī added that he was the last of the Companions to die in Damascus.[^i6.462]
 
 ## References
 
