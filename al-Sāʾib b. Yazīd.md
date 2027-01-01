@@ -10,7 +10,7 @@ tags:
   - person
   - sahabi
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:22–23, no. 3084); Ṣaḥīḥ al-Bukhārī, nos. 190, 1858, 1859, 3540, 4426; Ṣaḥīḥ Muslim, no. 2345"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:22–23, no. 3084); Ṣaḥīḥ al-Bukhārī, nos. 190, 1858, 1859, 2824, 3540, 4426, 6779; Ṣaḥīḥ Muslim, nos. 883, 1352, 2345"
 ---
 
 # al-Sāʾib b. Yazīd (السائب بن يزيد)
@@ -33,7 +33,7 @@ His maternal aunt took him to the Prophet ﷺ and said: "O Messenger of Allāh, 
 
 He was taken on the pilgrimage with the Messenger of Allāh ﷺ when he was seven years old,[^bukh1858] among the Prophet's baggage.[^bukh1859] He also remembered going out with the boys to Thaniyyat al-Wadāʿ to meet the Prophet ﷺ on his way from [[Ghazwat Tabūk|Tabūk]].[^bukh4426][^i3.23]
 
-On another occasion he had a complaint and was carried to the Prophet ﷺ, who spent the night treating him with *ruqyah* from the Qurʾān and blowing on him.[^s8.352]
+He also related that when he had a complaint he was carried to the Prophet ﷺ, who spent the night treating him with *ruqyah* from the Qurʾān and blowing on him.[^s8.352]
 
 ## Reports and transmission
 
@@ -41,11 +41,11 @@ Al-Sāʾib narrated from the Prophet ﷺ, and from his father, [[ʿUmar b. al-Kh
 
 He said that he kept company with Ṭalḥah, Saʿd, [[al-Miqdād b. ʿAmr|al-Miqdād]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵃, and heard none of them narrate from the Messenger of Allāh ﷺ, except that he heard Ṭalḥah speak about [[Ghazwat Uḥud|Uḥud]].[^bukh2824]
 
-Among his reports are that the Prophet ﷺ wore two coats of mail, one over the other, on the day of Uḥud,[^s7.368] and that he had only one [[al-Adhān|muʾadhdhin]] for all the prayers, Friday included.[^s8.87] He also reported that in the Prophet's ﷺ time, under [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and early in ʿUmar's caliphate, a man brought for drinking was beaten with hands, sandals and cloaks.[^bukh6779]
+Among his reports are that the Prophet ﷺ wore two coats of mail, one over the other, on the day of Uḥud,[^s7.368] and that he had only one [[al-Adhān|muʾadhdhin]] for all the prayers, Friday included.[^s8.87] He also reported that in the Prophet's ﷺ time, under [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and early in ʿUmar's caliphate, when a man was brought for drinking they would set upon him with their hands, sandals and cloaks.[^bukh6779]
 
 ## After the Prophet's ﷺ death
 
-ʿUmar appointed him over the market of [[al-Madīnah al-Munawwarah|Madīnah]], together with Sulaymān b. Abī Khaythamah and ʿAbdullāh b. ʿUtbah b. Masʿūd.[^i3.23] He once prayed the Friday prayer with Muʿāwiyah in the *maqṣūrah* and stood up to pray again after the imam's closing salutation. Muʿāwiyah then told him not to join another prayer to the Friday prayer until he had spoken or gone out.[^musl883]
+ʿUmar appointed him over the market of [[al-Madīnah al-Munawwarah|Madīnah]], together with Sulaymān b. Abī Khaythamah and ʿAbdullāh b. ʿUtbah b. Masʿūd.[^i3.23] He once prayed the Friday prayer with Muʿāwiyah in the *maqṣūrah*, and after the imam's closing salutation stood up in his place and prayed. Muʿāwiyah then told him not to join another prayer to the Friday prayer until he had spoken or gone out, for the Messenger of Allāh ﷺ had commanded this.[^musl883]
 
 Al-Juʿayd b. ʿAbd al-Raḥmān saw him at ninety-four, sturdy and upright. Al-Sāʾib said that he knew he had been allowed to enjoy his hearing and sight only through the prayer of the Messenger of Allāh ﷺ.[^bukh3540]
 
@@ -55,7 +55,7 @@ Abū Nuʿaym places his death in 82 AH; it is also said that he died after 90, a
 
 ## Disputed points
 
-On his age at the pilgrimage, the report that he was taken on it at seven[^bukh1858] stands beside another in which he says that his father performed the pilgrimage with the Prophet ﷺ when he, al-Sāʾib, was six.[^i3.23] One manuscript of that second report reads that he himself was taken on the pilgrimage.[^i3.23n]
+On his age at the pilgrimage, the report that he was taken on it at seven[^bukh1858] stands beside another in which he says that his father performed the pilgrimage with the Prophet ﷺ when he, al-Sāʾib, was six.[^i3.23] In another wording of that second report his father took him on the pilgrimage,[^i6.516] and one manuscript likewise reads that he was taken on it.[^i3.23n]
 
 ## References
 
@@ -65,7 +65,7 @@ On his age at the pilgrimage, the report that he was taken on it at seven[^bukh1
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
 
 [^i3.22]: *al-Iṣābah*, no. 3084 (3:22).
-[^i3.23]: *al-Iṣābah*, no. 3084 (3:23), with reports from al-Bukhārī, al-Zuhrī and Muṣʿab al-Zubayrī; the words on his mother's mother are missing from two manuscripts (3:23 n. 3, taḥqīq).
+[^i3.23]: *al-Iṣābah*, no. 3084 (3:23), with reports from al-Bukhārī, al-Zuhrī, Muṣʿab al-Zubayrī, Abū Nuʿaym and Ibn Abī Dāwūd; the words on his mother's mother are missing from two manuscripts (3:23 n. 3, taḥqīq).
 [^i3.23n]: *al-Iṣābah*, 3:23 n. 1 (taḥqīq).
 [^i6.516]: *al-Iṣābah*, nos. 9283–9284 (6:516).
 [^i2.363]: *al-Iṣābah*, 2:363.

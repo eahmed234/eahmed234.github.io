@@ -19,3 +19,8 @@ Al-Sāʾib: "I prayed the Friday prayer with him (Muʿāwiyah) in the *maqṣūr
 ### M883.03 · matn · via
 > إذا صليت الجمعة فلا تصلها بصلاة حتى تكلم أو تخرج
 (Muʿāwiyah sent for him and told him:) "When you have prayed the Friday prayer, do not join another prayer to it until you have spoken or gone out."
+
+### M883.04 · matn · via
+> فإن رسول الله صلى الله عليه وآله وسلم أمرنا بذك. أن لا توصل صلاة بصلاة حتى نتكلم أو نخرج
+(Muʿāwiyah continued:) "For the Messenger of Allāh ﷺ commanded us that: that no prayer be joined to a prayer until we have spoken or gone out."
+- note: «بذك» as printed, for «بذلك».
