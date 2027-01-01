@@ -4964,3 +4964,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I3.288.09 — the speaker of «فقال: ما شبهته يومئذ إلا بالجنة» (and of the added report) is not named; reading taken: "he said", no speaker named
 - 2027-01-01 · fix · I 3:288 / I3.288.09 — the speaker is not named, but the words are those of the one shielded («وقاني بنفسه»); reading taken: "the one he shielded said", the speaker still not named
 - 2027-01-01 · verify · I3.289.01 / S4.226.91 — al-Wāqidī is cited as saying Shammās died in Madīnah and was buried at al-Baqīʿ, and also as saying he alone of those carried to Madīnah was brought back, being reached before burial; the pages do not reconcile the two; reading taken: both are reported, unreconciled
+## ʿUmayr b. Abī Waqqāṣ
+- 2027-01-01 · ledger · I4.603.76 — the narrator is printed «سعيد» where the speaker calls ʿUmayr «أخي» (ʿUmayr's brother in the entry is Saʿd); reading taken: "his brother", not named
+- 2027-01-01 · rewrite · S4.75.91 — age "sixteen or seventeen" at 4:75 against "sixteen" at 4:23 and I 4:603; reading taken: both given
+- 2027-01-01 · rewrite · S4.75 — the list of Badr martyrs does not clearly mark which names are Muhājirūn; reading taken: the old `muhajir` tag removed and no emigration stated
