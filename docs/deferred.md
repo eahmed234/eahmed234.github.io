@@ -3142,6 +3142,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Ghaṭafān
 - 2026-12-24 · rewrite · S6.295, S6.375 — the delegations of Banū Thaʿlabah and Banū ʿAbs are not said on the page to be the clans of Ghaṭafān (ʿAbs is also a clan of al-Azd, S5.357.02); reading taken: both delegations left out of the note
 - 2026-12-24 · verify · S6.185.02, S6.185.05 — Abū Qatādah's party is sixteen men counting him in one report and fourteen in another; reading taken: both numbers given, without saying whether the fourteen include him
+- 2027-01-01 · fix · S4.176, S10.257 — Duʿthūr is «دعثور بن الحارث بن محارب» in a gathering of Thaʿlabah and Muḥārib on 4:176 and «الغطفاني» in the heading on 10:257; reading taken: both given
 
 ## Minā
 
