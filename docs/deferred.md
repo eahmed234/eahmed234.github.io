@@ -4724,3 +4724,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Kalām al-Nabī
 - 2027-01-01 · rewrite · S7.130.03 — the light between the teeth is ascribed to «البخاري» with no work named, and is not among the Ṣaḥīḥ numbers read; reading taken: reported from Ibn ʿAbbās, al-Bukhārī not named
 - 2027-01-01 · rewrite · S7.137.07, M2789.01 — *Subul* ascribes «شبك بيدي أبو القاسم» to Muslim with no Companion named; Muslim as read has "took my hand"; reading taken: Muslim's wording given first, the interlacing as "another wording" without attribution to Muslim
+- 2027-01-01 · fix · S7.137.02 — «فليشهد بجنبيه مضجعا» looks like a misprint, and no ruling covers it; reading taken: as printed, "let him witness with his sides a bed in the Fire"
+- 2027-01-01 · fix · M 573 — ledger has no entry for the wordings naming the prayer as ẓuhr or ʿaṣr; reading taken: the note gives ẓuhr, ʿaṣr and ʿishāʾ
+- 2027-01-01 · fix · S 7:140 — ledger has no entry for «زاد غيره: أو بسيف أو بثوب أو غير ذلك» (S7.140.04 stops before it); reading taken: the note adds that a sword, garment or other thing is also used

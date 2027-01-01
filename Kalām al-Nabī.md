@@ -52,7 +52,7 @@ He also struck his thigh in wonder.[^s7.136] [[ʿAlī b. Abī Ṭālib|ʿAlī]] 
 
 ### The stick and the ground
 
-[[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ was with him in one of the gardens of [[al-Madīnah al-Munawwarah|Madīnah]], where he had a stick in his hand and was striking with it between the water and the clay.[^bukh6216][^musl2403] At a funeral in Baqīʿ al-Gharqad he sat with his Companions around him, bowed his head and began to scratch the ground with a short staff (*mikhṣarah*). He said: "There is none of you but his place in Paradise or the Fire has already been settled." Asked whether they should then rely on that, he answered: "Act, for each is eased."[^bukh6217][^musl2647] It is related from [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ that he wiped the ground with his hand as he repeated: "Whoever lies about me, let him prepare for his sides a bed in the Fire."[^s7.137]
+[[Abū Mūsā al-Ashʿarī|Abū Mūsā]] ﵁ was with him in one of the gardens of [[al-Madīnah al-Munawwarah|Madīnah]], where he had a stick in his hand and was striking with it between the water and the clay.[^bukh6216][^musl2403] At a funeral in Baqīʿ al-Gharqad he sat with his Companions around him, bowed his head and began to scratch the ground with a short staff (*mikhṣarah*). He said: "There is none of you but his place in Paradise or the Fire has already been settled." Asked whether they should then rely on that, he answered: "Act, for each is eased."[^bukh6217][^musl2647] It is related from [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ that he wiped the ground with his hand as he repeated: "Whoever lies about me, let him witness with his sides a bed in the Fire."[^s7.137]
 
 ### The fingers
 
@@ -66,9 +66,9 @@ Abū Hurayrah related that the Messenger of Allāh ﷺ took him by the hand and 
 
 ### Posture
 
-Ibn ʿUmar saw him in the courtyard of the Kaʿbah, the open space before it, sitting with his knees drawn up and held with his hand (*iḥtibāʾ*);[^bukh6272][^s7.140] one version adds that he interlaced his fingers.[^s7.138b] In this posture the knees are upright and the hands joined over them, with the fingers interlaced or one hand holding the other.[^s7.140]
+Ibn ʿUmar saw him in the courtyard of the Kaʿbah, the open space before it, sitting with his knees drawn up and held with his hand (*iḥtibāʾ*);[^bukh6272][^s7.140] one version adds that he interlaced his fingers.[^s7.138b] In this posture the knees are upright and the hands joined over them, with the fingers interlaced or one hand holding the other; it is also done with a sword, a garment or something else.[^s7.140]
 
-Once, after praying only two *rakʿahs* of one of the two prayers of the later part of the day and giving the closing *salām*, he went to a piece of wood laid across the mosque, or a palm trunk at its *qiblah*, and leaned on it as though angry. He put his right hand over his left, interlaced his fingers and rested his right cheek on the back of his left hand.[^bukh482][^musl573] Another report names the prayer as *ʿishāʾ*.[^s7.137]
+Once, after praying only two *rakʿahs* of one of the two prayers of the later part of the day and giving the closing *salām*, he went to a piece of wood laid across the mosque, or a palm trunk at its *qiblah*, and leaned on it as though angry. He put his right hand over his left, interlaced his fingers and rested his right cheek on the back of his left hand.[^bukh482][^musl573] The prayer is named in some reports as *ẓuhr* and in others as *ʿaṣr*,[^musl573] and in another as *ʿishāʾ*.[^s7.137]
 
 ## Expressions of address
 
@@ -78,7 +78,7 @@ When a man asked which charity has the greatest reward, he answered: "By your fa
 
 ## Parables
 
-Ibn ʿUmar said that he retained a thousand parables from the Messenger of Allāh ﷺ.[^s7.141] Some of them were drawn with what lay at hand. In a report with trustworthy narrators from Abū Saʿīd al-Khudrī, he planted a stake in front of him, another beside it and a third far off, and explained: "This is man, this is his term of life and this is his hope. He reaches for the hope, and the term snatches him away short of it."[^s7.141] When Abū Razīn al-ʿUqaylī asked how Allāh brings the dead to life, he asked whether the man had passed some of his land when it was barren and again when it was green, and said: "So is the raising."[^s7.141]
+Ibn ʿUmar said that he retained a thousand parables from the Messenger of Allāh ﷺ.[^s7.141] In a report with trustworthy narrators from Abū Saʿīd al-Khudrī, the Prophet ﷺ planted a stake in front of him, another beside it and a third far off, and explained: "This is man, this is his term of life and this is his hope. He reaches for the hope, and the term snatches him away short of it."[^s7.141] When Abū Razīn al-ʿUqaylī asked how Allāh brings the dead to life, he asked whether the man had passed some of his land when it was barren and again when it was green, and said: "So is the raising."[^s7.141]
 
 Walking out in winter as the leaves were falling, he told Abū Dharr that when a Muslim prays seeking the face of Allāh, his sins fall from him as the leaves fall from a tree, in a report with trustworthy narrators.[^s7.141] In a report with a good chain from Ibn Masʿūd, he likened provision to a walled garden whose ground is easy around the gate and rough and soft underfoot around the wall: whoever comes by the gate gets all of it safely, while whoever comes by the wall struggles and receives only what Allāh has eased for him.[^s7.141]
 
@@ -90,13 +90,13 @@ Al-Nawawī, al-Ṭabarī, al-Ṭībī and Abū al-Ḥasan b. al-Ḍaḥḥāk he
 
 Al-Kirmānī disputed that *sūr*, *sanah* and *kikh* are foreign words: the first may be common to both languages, the second may be *ḥasanah* ("beautiful") with its beginning dropped, and the third imitates a sound. Ibn al-Munayyir replied concerning the third that the Prophet ﷺ addressed the child as one addresses a foreigner, in words he would understand and that one man would not say to another. Al-Ḥāfiẓ held that this answers the other two as well, and that dropping the first part of a word is not a known usage.[^s7.134]
 
-On "*ashkanb dard*", neither Ibn al-Mulaqqin nor al-Suyūṭī took up its soundness in their notes on *Sunan Ibn Mājah*, and Ibn al-Athīr's *al-Nihāyah* does not mention it. Ibn al-Jawzī said that it came by an unknown route turning on Layth b. Sulaym, who became confused at the end of his life. Ibn al-Iṣbahānī argued that Abū Hurayrah was not Persian and that the speaker would then be Abū Hurayrah with Mujāhid, who was; [[al-Ṣāliḥī]] found this self-contradictory.[^s7.134]
+On "*ashkanb dard*", neither Ibn al-Mulaqqin nor al-Suyūṭī took up its soundness in their notes on *Sunan Ibn Mājah*, and Ibn al-Athīr's *al-Nihāyah* does not mention it. Ibn al-Jawzī said that it came by an unknown route turning on Layth b. Sulaym, who became confused at the end of his life. Ibn al-Iṣbahānī argued that the Persian words were not addressed to Abū Hurayrah, who was not Persian: the one speaking it would be Abū Hurayrah, with Mujāhid, who was; [[al-Ṣāliḥī]] found this self-contradictory.[^s7.134]
 
 ### Interlacing the fingers
 
 [[Kaʿb b. ʿUjrah]] ﵁ said that one who has performed ablution and set out for the mosque should not interlace his hands, for he is in prayer; in another report, the Prophet ﷺ found him doing so in the mosque and forbade it while he was waiting for the prayer.[^s7.139] Al-Ḥāfiẓ Ibn Ḥajar held that the ḥadīth of Abū Mūsā shows interlacing to be allowed without restriction, and that of Abū Hurayrah that it is allowed in the mosque.[^s7.139] Ibn al-Munayyir saw no conflict, since what is forbidden is doing it idly, while al-Ismāʿīlī limited the prohibition to one who is praying or heading to prayer. It is said that it was disliked for one waiting to pray because it brings on sleep, or because it resembles the form of disagreement.[^s7.139]
 
-Mughulṭāy noted the claim that these ḥadīths are opposed by the prohibition. Ibn Baṭṭāl held the ḥadīth of the prohibition to equal them in soundness. Most hold the prohibition to be particular to prayer; Mālik said that there is no harm in interlacing in the mosque and that it is disliked only in prayer, while Ibn ʿUmar and his son Sālim allowed it and did it in prayer.[^s7.139] Mughulṭāy concluded that there is no opposition, because the prohibition concerns doing it in prayer or on the way to it, and the Prophet ﷺ was doing neither.[^s7.139][^s7.140]
+Mughulṭāy noted the claim that these ḥadīths are opposed by the prohibition. Ibn Baṭṭāl held the ḥadīth of the prohibition to equal them in soundness. Most hold the prohibition to be particular to prayer; it is related that Mālik said that there is no harm in interlacing in the mosque and that it is disliked only in prayer.[^s7.139] Ibn ʿUmar and his son Sālim allowed interlacing and did it in prayer.[^s7.139] Mughulṭāy concluded that there is no opposition, because the prohibition concerns doing it in prayer or on the way to it, and the Prophet ﷺ was doing neither.[^s7.139][^s7.140]
 
 ## References
 
