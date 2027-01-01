@@ -5065,3 +5065,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I2.363.07 — «وابن عمر وفي أوله سنة أربع» is garbled as printed; reading taken: the one who died of the spear wound is Ibn ʿUmar, not applied to Rāfiʿ
 - 2027-01-01 · ledger · I2.364.04 — «تركت القطيفة» looks like a misprint; reading taken: *qaṭīfah* as printed, no other word supplied
 - 2027-01-01 · fix · I 2:364 — «فهذا شبه» after Yaḥyā b. Bukayr's 73 looks like a misprint (perhaps «أشبه»), and the same page calls the Muʿāwiyah date relied upon; reading taken: 73 reported as Ibn Bukayr's date, no preference added
+
+## ʿUqbah b. ʿĀmir al-Juhanī
+- 2027-01-01 · ledger · I4.429.07 — *al-Iṣābah* gives the report of his pledge on the hijrah from Ṣaḥīḥ Muslim, but a search for its words found it in neither Ṣaḥīḥ; reading taken: ledgered as *al-Iṣābah*'s, not to be cited to Muslim
+- 2027-01-01 · ledger · I4.430.02 — the page does not mark whether the year 47 is still Abū ʿUmar al-Kindī's; reading taken: the year given with the account, no speaker named for it
