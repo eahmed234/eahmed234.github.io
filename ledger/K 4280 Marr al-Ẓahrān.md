@@ -32,3 +32,11 @@
 ### K4280.06 · matn · plain
 > فجعلت القبائل تمر مع النبي صلى الله عليه وآله وسلم، تمر كتيبة كتيبة على أبي سفيان
 (Same report:) the tribes began to pass with the Prophet ﷺ, passing Abū Sufyān troop by troop.
+
+### K490.01 · matn · plain
+> كان ينزل في المسيل الذي في أدنى مر الظهران، قبل المدينة، حين يهبط من الصفراوات
+(From ʿAbdullāh b. ʿUmar:) the Prophet ﷺ used to halt in the watercourse at the nearer end of Marr al-Ẓahrān, on the Madīnah side, when he came down from al-Ṣafrawāt.
+
+### K490.02 · matn · plain
+> ينزل في بطن ذلك المسيل عن يسار الطريق، وأنت ذاهب إلى مكة، ليس بين منزل رسول الله صلى الله عليه وآله وسلم وبين الطريق إلا رمية بحجر
+(Same report:) he halted in the bed of that watercourse, on the left of the road as one goes to Makkah, with only a stone's throw between his halting place and the road.
