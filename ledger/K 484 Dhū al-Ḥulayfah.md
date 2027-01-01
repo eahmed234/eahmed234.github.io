@@ -2,7 +2,7 @@
 
 - pages read: K 2, 4, 6, 8, 166, 484, 960, 1514, 1532, 1533, 1535, 1538, 1541, 1542, 1546, 1552, 1553, 1561, 1562, 1609, 1691, 1692, 1697, 1730, 1805, 1825, 2573, 2865, 5851, 5930, 7345; M 1188, 1243, 1257, 1346. M 881, 1177, 1186, 1187, 1189, 1190, 1193, 1211, 1213, 1218 were printed and searched for the place, the tree, al-Baydāʾ and the halting-place; 1186, 1187 and 1218 were read where those occur. K 484, 1532, 1533, 1535, 7345 and M 1188, 1243, 1257, 1346 are beyond the editors' numbers (found by their words or next to those). Per number: `review/Dhū al-Ḥulayfah.sahihayn.md`.
 - taḥqīq: Muslim's printed commentary is entered only where it places or identifies something (M1186.03, M1186.04, M1188.02, M1257.05, M1257.06, M1346.03).
-- feeds: Dhū al-Ḥulayfah
+- feeds: Dhū al-Ḥulayfah, al-Baydāʾ
 - skipped: chains of narrators; wordings already entered in other ledgers (K1514, K1541, K1546, K1553, K1691, K2865, M1181, M1183, M1186.01–02, M1187, M1210, M1218.03–09, K1524).
 - unsettled: none beyond the notes inside entries.
 

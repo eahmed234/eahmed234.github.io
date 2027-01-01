@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 1000, 1080–1083, 1089, 1111, 1112, 1546–1548, 1551, 1655, 1656, 1804, 2593, 4297, 4299; Muslim nos. 683, 690–694, 696, 700, 701, 704–706, 2323 (the numbers the editors' notes of the chapter's pages give; those not about his journeys are listed in `review/Safar al-Nabī.sahihayn.md`).
 - taḥqīq: editors' notes of Muslim nos. 690, 700.
-- feeds: Safar al-Nabī
+- feeds: Safar al-Nabī, al-Baydāʾ
 - skipped: isnāds; repeated chains and wordings in Muslim that add nothing; in no. 705 the reports of combining at Madīnah or with no journey stated; in no. 706 the rest of the account of the spring of Tabūk after the combined prayers.
 - unsettled: none. (M691.01, miles or farsakhs, and M694.04, eight years or six, are the narrators' own doubts, entered as *khilāf*.)
 

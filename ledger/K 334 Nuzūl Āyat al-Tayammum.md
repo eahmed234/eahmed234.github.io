@@ -2,7 +2,7 @@
 
 - pages read: K 334, 336, 3672, 3773, 4583, 4607, 4608, 5164, 5882, 6844; M 367 (both reports and the editors' notes).
 - taḥqīq: M 367, editors' notes (the two places; the necklace; the meaning of *tayammum* and of *halakat*).
-- feeds: Nuzūl Āyat al-Tayammum
+- feeds: Nuzūl Āyat al-Tayammum, al-Baydāʾ
 - skipped: isnāds; the chapter headings and Qurʾān words printed after K 336, 4583 and 4608.
 - unsettled: M367.01 («حاضرتي», evidently «خاصرتي»).
 

@@ -5300,3 +5300,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S7.397.20 — «سواء بن الحارث أو المحارب بن خصفة» can be an alternative to the man's name or to his tribe; reading taken: the note gives Banū Murrah and Sawāʾ b. al-Ḥārith and leaves out al-Muḥārib b. Khaṣafah
 - 2027-01-01 · fix · S 7:397 (S7.397.20) — same point, replacing the verify reading; reading taken: as printed, "Sawāʾ b. al-Ḥārith or al-Muḥārib b. Khaṣafah", the man still given as of Banū Murrah
 - 2027-01-01 · fix · I 1:683 (I1.683.04) — «رجلان من الأنصار» is followed only by singulars; reading taken: "an Anṣārī sent with him", note unchanged
+
+## al-Baydāʾ
+
+- 2027-01-01 · rewrite · S3.201.21 — «بظاهر البيداء» on the way to the second pledge is glossed only as «المفازة» (3:209), so it may not be this place; reading taken: left out of the note
