@@ -9,6 +9,13 @@
 - 2027-01-01 · ledger · S7.135.04 — the gloss of «أبلي وأخلقي» has dropped out, running into «كخ كخ»; reading taken: only the latter glossed
 - 2027-01-01 · ledger · S7.137.07 — «وروى مسلم أيضا قال: شبك بيدي أبو القاسم» names no Companion; reading taken: narrator left unnamed
 - 2027-01-01 · ledger · S7.143.05 — the answer opens «أمك، وأبيك»; reading taken: «أمك» left unrendered
+## Hadāyā al-Nabī
+- 2027-01-01 · rewrite · S9.25.05 — «وصححه ابن سعد» after al-Tirmidhī may be a slip; reading taken: no grader named for the report of Anas
+- 2027-01-01 · rewrite · S9.28.01, S9.31.08 — «البدر» (also «البدر دومة») is not explained; reading taken: the giver is not named
+- 2027-01-01 · rewrite · K3161.02 — the pronouns do not say who clothed whom and who wrote; reading taken: left impersonal, with Muslim's wording (via S9.28.10) beside it
+- 2027-01-01 · rewrite · S9.31.14 — unclear whether the judgement "stronger than the former" is still al-Ḥāfiẓ's; reading taken: no speaker named
+- 2027-01-01 · fix · S9.34.04 — *Subul* prints «عمرو بن ثعلبة»; al-Bukhārī 923 has a like report from «عمرو بن تغلب»; reading taken: the narrator is not named
+- 2027-01-01 · fix · S9.26.12 — «وزود» does not read clearly (perhaps «وذودا», some camels); reading taken: only the valley is mentioned
 
 ## Banū Bakr b. ʿAbd Manāt
 - 2026-12-25 · rewrite · S5.201.83 — Suhayl b. ʿAmr's words are addressed to «نوفل بن الحرث» as printed, amid an account of Nawfal b. Muʿāwiyah; reading taken: the exchange is left out
@@ -4456,6 +4463,18 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · K2894.04 — the report has ʿUbādah marry her after the dream (so also K2877.05, M1912.11), while K2788.01 has her already his wife at it; reading taken: each entry keeps its report's wording; a note states the marriage and no order of the two
 - 2026-12-25 · verify · B11.309.22, B10.228.21 — Ibn Kathīr says the scholars mention no year but 27, while he himself reports Ibn Jarīr, after al-Wāqidī, putting the conquest of Cyprus, in which she died, under 28; reading taken: both years kept, the verdict given as his
 - 2026-12-25 · fix · I 8:376 / I8.376.09 — after «فلعل», «وهي أختها» may be a second possibility or a plain statement; reading taken: nickname and sisterhood both given as tentative («or»), with the writers of reports who state it firmly
+
+## Hadāyā al-Nabī
+- 2027-01-01 · ledger · S9.25.05 — «والترمذي وصححه ابن سعد» may be a slip for «وصححه، وابن سعد»; reading taken: kept as printed, a note should name no grader
+- 2027-01-01 · ledger · S9.27.04 — «الحجاج بن غلاط» as printed; reading taken: al-Ḥajjāj b. Ghilāṭ
+- 2027-01-01 · ledger · S9.27.06 — the heading prints «جرة» over reports of gifts of many kinds; reading taken: rendered as printed, "a jar"
+- 2027-01-01 · ledger · S9.28.01, S9.31.08 — «البدر» as the giver of the silk garment, not explained on the page; reading taken: "al-Badr" as printed, the giver not identified
+- 2027-01-01 · ledger · K3161.02 — «وكساه بردا، وكتب له ببحرهم» does not name who clothed and who wrote; reading taken: "he clothed him … and wrote for him", neither named
+- 2027-01-01 · ledger · S9.29.02 — «رده الهدية لأمير» may be a slip for «لأمر»; reading taken: "his returning a gift", the word left out
+- 2027-01-01 · ledger · S9.29.03 — «بالأبراء» as printed; reading taken: al-Abrāʾ, not corrected
+- 2027-01-01 · ledger · S9.31.14, S9.32.02 — unclear where al-Ḥāfiẓ Ibn Ḥajar's words end in the first *tanbīh*; reading taken: the later verdicts are stated with no speaker named
+- 2027-01-01 · ledger · S9.34.02 — the heading on admonishing one who returned a gift has no report under it; reading taken: heading only
+- 2027-01-01 · ledger · S9.34.04 — the report of ʿAmr b. Thaʿlabah breaks off at «فبلغه»; reading taken: left incomplete, nothing supplied
 
 ## Shujāʿ b. Wahb
 - 2026-12-25 · ledger · I3.256.01 — the nasab has «كبير» where the editors' note at *Subul* 6:77 (S6.77.33) prints «كثير»; reading taken: Kabīr, as printed in *al-Iṣābah*
