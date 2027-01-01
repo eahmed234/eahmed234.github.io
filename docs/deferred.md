@@ -5065,3 +5065,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I2.363.07 — «وابن عمر وفي أوله سنة أربع» is garbled as printed; reading taken: the one who died of the spear wound is Ibn ʿUmar, not applied to Rāfiʿ
 - 2027-01-01 · ledger · I2.364.04 — «تركت القطيفة» looks like a misprint; reading taken: *qaṭīfah* as printed, no other word supplied
 - 2027-01-01 · fix · I 2:364 — «فهذا شبه» after Yaḥyā b. Bukayr's 73 looks like a misprint (perhaps «أشبه»), and the same page calls the Muʿāwiyah date relied upon; reading taken: 73 reported as Ibn Bukayr's date, no preference added
+
+## Abū Wāqid al-Laythī
+- 2027-01-01 · rewrite · I7.371.04 — al-Wāqidī's death in 68 at 75 does not put his birth after Badr (figures perhaps misprinted); reading taken: the report is said to have been set against his presence at Badr, the inference not repeated
+- 2027-01-01 · rewrite · I7.371.12 — unclear where Ibn ʿAsākir's words end; reading taken: the verdict given with no speaker named
+- 2027-01-01 · rewrite · S 5:314 — the Dhāt Anwāṭ report is printed as from «أبي قتادة الحارث بن مالك», with wording close to the words *al-Iṣābah* 7:370 gives Abū Wāqid; reading taken: the report is not attributed to him, only the words *al-Iṣābah* quotes
