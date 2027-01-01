@@ -5288,3 +5288,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S5.39.10 / S5.39.11 — the matn calls the rider on the red camel a man of Banū Ḍamrah, the editors' note names al-Jadd b. Qays (al-Anṣārī at 5:49); reading taken: the matn in the narrative, the identification given as the editors', not reconciled
 - 2027-01-01 · rewrite · M 2520, editor's note — «غفار هو ابن مليل بن ضمرة بن بكر»: whether this Ḍamrah b. Bakr is the forefather of Banū Ḍamrah b. ʿAbd Manāt (4:14) is not said; reading taken: Banū Ghifār not presented as a branch of Banū Ḍamrah
 - 2027-01-01 · verify · M2780.93 / S 5:39 — Muslim's second report calls the man of the red camel a bedouin, *Subul* (Abū Saʿīd) a man of Banū Ḍamrah of the coast; reading taken: Muslim's account first, then "he is also described as a man of Banū Ḍamrah"
+
+## Banū ʿĀmir b. Ṣaʿṣaʿah
+- 2027-01-01 · verify · S4.332.06, S6.66.01, M677.03 — Maʿūnah is a water of Banū ʿĀmir, Biʾr Maʿūnah is placed in the lands of Hudhayl, and an editor of Muslim puts it in the land of Banū Sulaym; reading taken: all three reported, not reconciled
+- 2027-01-01 · verify · S6.64.07–08 — whether the delegation of twenty-five is the delegation of ʿĀmir b. al-Ṭufayl, and «فيه نظر» is al-Ṣāliḥī's or al-Ḥāfiẓ's; reading taken: told as "another report", the objection to al-Dhahabī stated without a speaker
