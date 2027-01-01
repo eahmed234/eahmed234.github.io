@@ -5244,3 +5244,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · B 9:425–436 — the chapter narrates al-Aswad's rising and killing, before the Prophet's ﷺ death, while *al-Bidāyah* is ruled for what follows it (pages from 8:79); reading taken: used, as the finished notes Muʿādh b. Jabal and Khālid b. Saʿīd do
 - 2027-01-01 · rewrite · I5.405.02 / B9.436.05 — whether the Prophet ﷺ died after the news reached Madīnah or that morning; reading taken: he told of the killing on its night, and the arrival of the news to Abū Bakr told with both reports
 - 2027-01-01 · verify · S3.378.01 — whether «ويقال» (al-Nuʿmān killed by al-Aswad) is al-Wāqidī's or al-Ṣāliḥī's; reading taken: the narrower one, footnoted as in al-Wāqidī's account and kept "it is said"
+
+## ʿAmr b. Luḥayy
+- 2027-01-01 · ledger · S2.177.07 — whether «عمرو بن ربيعة» with the familiar of the jinn is ʿAmr b. Luḥayy; the page does not say so; reading taken: the name kept as printed
+- 2027-01-01 · ledger · S2.177.11 — where Ibn Isḥāq's words, opened with «ويزعمون», end (through the *talbiyah* on 2:178); reading taken: the passage kept as his, marked as reported
+- 2027-01-01 · ledger · S2.178.06 — the sentence on Yaghūth repeats Kalb and seems to have lost words; reading taken: only that the people of Jurash of Madhḥij took Yaghūth
