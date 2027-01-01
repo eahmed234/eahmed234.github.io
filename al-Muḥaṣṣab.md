@@ -54,7 +54,7 @@ While they were stopped at al-Muḥaṣṣab, [[ʿĀʾishah bint Abī Bakr|ʿĀ�
 
 ## Other events
 
-[[Abū Juḥayfah]] ﵁ came to the Prophet ﷺ while he was at al-Abṭaḥ in a red leather tent.[^musl503] It was midday, and he prayed Ẓuhr and ʿAṣr there, each of two *rakʿah*s.[^bukh3566] Abū Juḥayfah also relates that the Prophet ﷺ asked who they were, and when they said "[[Banū ʿĀmir b. Ṣaʿṣaʿah|Banū ʿĀmir]]", he said: "Welcome, you are of me."[^s6.364]
+[[Abū Juḥayfah]] ﵁ came to the Prophet ﷺ while he was at al-Abṭaḥ in a red leather tent.[^musl503] It was midday, and he prayed Ẓuhr and ʿAṣr there, each of two *rakʿah*s.[^bukh3566] Abū Juḥayfah also relates that the Prophet ﷺ asked who they were, and when they said "[[Banū ʿĀmir b. Ṣaʿṣaʿah|Banū ʿĀmir]]", he said: "Welcome, you are of me."[^s6.364] The narrators of this report are those of the *Ṣaḥīḥ* except al-Ḥajjāj b. Arṭāh, who is a *mudallis*.[^s6.364]
 
 The Prophet ﷺ once raced his black horse against the horses of the Muslims at al-Muḥaṣṣab. His horse came first, and, pleased with it, he said: "It is a sea."[^s7.394]
 
@@ -72,7 +72,7 @@ Whether *al-taḥṣīb*, the halt at al-Muḥaṣṣab, is a sunnah was dispute
 
 **The house of Umm Hāniʾ.** It is also reported that at the Conquest the Prophet ﷺ alighted at the house of [[Umm Hāniʾ bint Abī Ṭālib|Umm Hāniʾ]] ﵂. Al-Ṣāliḥī sees no conflict with his stopping at al-Muḥaṣṣab: he stayed in her house only long enough to wash and pray, then returned to where his tent had been pitched by Shiʿb Abī Ṭālib, the place where Quraysh had besieged the Muslims before the [[al-Hijrah ilā al-Madīnah|hijrah]].[^s5.268]
 
-**Where he met ʿĀʾishah.** In one report from her, the Prophet ﷺ met her on the road, one of them going up and the other coming down,[^bukh1762] which conflicts with the report that he waited for her at al-Muḥaṣṣab. It has been answered that, if the former report is sound, its correct wording is that he met her as she was going up from Makkah and he was coming down to it for the farewell *ṭawāf*, after she had finished her ʿumrah.[^s8.484]
+**Where he met ʿĀʾishah.** In one report from her, the Prophet ﷺ met her on the road, one of them going up and the other coming down,[^bukh1762] which conflicts with the report that he waited for her at al-Muḥaṣṣab. It has been answered that, if the former report has been accurately preserved from her, its correct wording is that he met her as she was going up from Makkah and he was coming down to it for the farewell *ṭawāf*, after she had finished her ʿumrah.[^s8.484]
 
 ## References
 
