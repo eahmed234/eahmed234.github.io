@@ -5087,3 +5087,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I8.437.11 — «ذكر الإسناد» is perhaps «الإسعاد»; reading taken: as printed, nothing drawn from it
 - 2027-01-01 · ledger · I8.438.02 — «أو عاصم», «مولاة أبي عطية», «بورسه» look garbled; reading taken: as printed; a note should say only that ʿAlī used to take the midday rest at Umm ʿAṭiyyah's
 - 2027-01-01 · ledger · I8.438.05 — «عطية القيظي، قالت» looks garbled; reading taken: as printed, and the circumciser's entry (no. 12172) is not identified with Umm ʿAṭiyyah beyond Abū Mūsā allowing it
+## Wāthilah b. al-Asqaʿ
+- 2027-01-01 · ledger · I6.462.05 — «ووهم البخاري في ذلك» is unclear in what «ذلك» refers to and how «وهم» is read; reading taken: a note reports neither reading
+- 2027-01-01 · ledger · I6.462.12 — «ابن مائة وخمس وستين سنة» is probably a misprint; reading taken: the year 83 without the age
+- 2027-01-01 · ledger · I6.462.14 — «ثمان وسبعين» sits uneasily with his having been at Tabūk; reading taken: kept as printed and marked as possibly a misprint
+- 2027-01-01 · rewrite · I6.462.14 — the age 78 at death in 85 cannot be squared with his presence at Tabūk; reading taken: the note gives the year 85 without an age
+- 2027-01-01 · fix · I 6:462 — the blind audit asks for the remark on al-Bukhārī after the list of kunyahs; it reads two ways; reading taken: unchanged, the kunyahs other than al-Wāqidī's stay qualified and neither reading is reported
+- 2027-01-01 · fix · I6.462.15 — «وهو آخر من مات بدمشق من الصحابة» may be al-Wāqidī's or Ibn Ḥajar's; reading taken: the note attributes it to al-Wāqidī
