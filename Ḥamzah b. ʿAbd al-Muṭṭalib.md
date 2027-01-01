@@ -69,7 +69,7 @@ When the verse «وأنذر عشيرتك الأقربين» ("And warn your clos
 
 ## Madīnah and the first expeditions
 
-Ḥamzah emigrated with the Prophet ﷺ,[^i2.105] who made a [[al-Muʾākhāh|brotherhood]] between him and [[Zayd b. Ḥārithah]] ﵁.[^s3.363]
+Ḥamzah emigrated with the Prophet ﷺ.[^i2.105] The Prophet ﷺ had made a [[al-Muʾākhāh|brotherhood]] between him and [[Zayd b. Ḥārithah]] ﵁ among the [[al-Muhājirūn|Muhājirūn]] before the Hijrah, and in a report of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] he paired them after arriving in Madīnah too.[^s3.363]
 
 In Ramaḍān, seven months after the [[al-Hijrah ilā al-Madīnah|Hijrah]], he led thirty men to [[Sariyyat Ḥamzah b. ʿAbd al-Muṭṭalib ilā Sayf al-Baḥr|Sayf al-Baḥr]] to intercept a caravan of Quraysh coming from Syria. A white banner was tied for him, carried by his ally [[Abū Marthad al-Ghanawī|Abū Marthad]] Kannāz b. al-Ḥuṣayn ﵁. Majdī b. ʿAmr came between the two sides; Abū Jahl, who was with the caravan, went on to [[Makkah al-Mukarramah|Makkah]], and Ḥamzah returned to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.11] This is said to have been the first banner tied in Islam.[^i2.106]
 
