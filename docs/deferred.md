@@ -4755,3 +4755,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · K1342.01 — «لم يقارف»: Fulayḥ says "I think he means sin" (K 1342); reading taken: given only as Fulayḥ's supposition
 - 2027-01-01 · verify · S8.352.09 — the editors' weak grading (8:352 n. 7) is given for al-Ṭabarānī's route, while the matn cites Isḥāq; reading taken: al-Sāʾib's report given without a grading
 - 2027-01-01 · fix · S 8:352 n. 7 — the blind audit asked for the caveat; the page does not settle whether the weak narrator is in Isḥāq's chain too; reading taken: the note says al-Ṭabarānī's transmission of the report has a weak narrator (replaces the reading in the line above); ledger has no entry for this grading
+## Hady al-Nabī fī al-Asmāʾ wal-Kunā
+- 2027-01-01 · ledger · S9.358.07 — «ومسلم عن سعد وابن أبي شيبة»: what «عن سعد» stands for is unclear; reading taken: left out, the report given from Ibn ʿAbbās
+- 2027-01-01 · ledger · S9.358.09 — the end of Zaynab bint Abī Salamah's report («فقلت لها: اسمي …») is garbled; reading taken: not rendered
+- 2027-01-01 · ledger · S9.359.03 — both al-Ḥasan and al-Ḥusayn are first named Jaʿfar, likely a slip; reading taken: as printed
+- 2027-01-01 · ledger · S9.359.04 — the slave's name is printed «أحرم», perhaps a misprint; reading taken: "Aḥram", as printed
+- 2027-01-01 · ledger · S9.360.10 — the slave-woman's objection seems to have dropped out before ʿUmar's answer; reading taken: only what is printed
+- 2027-01-01 · ledger · S9.360.13 — the man called al-Ḥubāb is printed as ʿAbdullāh b. Ubayy, perhaps his son is meant; reading taken: as printed
+- 2027-01-01 · ledger · S9.361.06 — «أبو الحكم بن هانئ بن يزيد», though 9:362 makes Abū al-Ḥakam the kunya of Hāniʾ himself; reading taken: as printed, the note to follow 9:362
+- 2027-01-01 · ledger · S9.361.14 — the Prophet ﷺ "saw … «صياحا»" in al-Zubayr's house, likely a misprint; reading taken: what he saw is not stated
+- 2027-01-01 · ledger · S9.361.19 — «أمة ولدت غلاما من أبي طلحة», likely «أمه»; reading taken: the woman is not described
+- 2027-01-01 · ledger · S9.362.15 — «فجاء إلى النبي» looks garbled; reading taken: who came to whom is not stated
