@@ -74,13 +74,13 @@ When the Prophet ﷺ returned from [[Ghazwat Tabūk|Tabūk]] in 9 AH, thirteen m
 
 ## The seller of al-Murtajiz
 
-The Bedouin from whom the Prophet ﷺ bought his horse [[Dawābb al-Nabī|al-Murtajiz]], and concerning which [[Khuzaymah b. Thābit]] ﵁ testified in the Prophet's ﷺ favour, was of Banū Murrah. His name is given as Sawāʾ b. al-Ḥārith.[^s7.397]
+The Bedouin from whom the Prophet ﷺ bought his horse [[Dawābb al-Nabī|al-Murtajiz]], and concerning which [[Khuzaymah b. Thābit]] ﵁ testified in the Prophet's ﷺ favour, was of Banū Murrah. His name is given as Sawāʾ b. al-Ḥārith or al-Muḥārib b. Khaṣafah.[^s7.397]
 
 ## Disputes
 
 The raid in which Usāmah killed the man is disputed. Ibn Isḥāq, in Yūnus's transmission, and al-Wāqidī place the killing in Ghālib's raid of Ṣafar 8 AH,[^s6.140][^s6.141] while [[Ibn Saʿd]] places it in Ghālib's expedition to [[Sariyyat al-Mayfaʿah|al-Mayfaʿah]] in Ramaḍān 7 AH, which was sent against Banū ʿUwāl and Banū ʿAbd b. Thaʿlabah.[^s6.133] A report of [[Ibn Isḥāq]] in his *Maghāzī* is also cited for Ramaḍān 7 AH: Ghālib was sent to the land of Banū Murrah, where Usāmah killed Mirdās b. Nahīk, an ally of theirs from Banū al-Ḥuraqah.[^s6.193]
 
-Al-Bukhārī's chapter title, on the sending of Usāmah to [[Sariyyat al-Ḥuraqāt|al-Ḥuraqāt]], appears to make Usāmah the commander of the force, though it has been answered that the title need not mean this. One commentator judges [[al-Bukhārī]]'s view the stronger, indeed the correct one.[^s6.193]
+Al-Bukhārī's chapter title, on the sending of Usāmah to [[Sariyyat al-Ḥuraqāt|al-Ḥuraqāt]], appears to make Usāmah the commander of the force, though it has been answered that the title need not mean this. Some commentators have held the account of the authorities on the *maghāzī*, which differs from the apparent sense of the title, to be the sound one; it has also been said that perhaps following [[al-Bukhārī]] is preferable, indeed correct.[^s6.193]
 
 ## References
 
