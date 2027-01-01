@@ -4908,3 +4908,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S3.407.15 — the editors' takhrīj prints «مسلم (١٣٢٧)» where the report is no. 1700 in the numbering used here; reading taken: as printed, the report to be cited from Muslim 1700
 - 2027-01-01 · rewrite · M1700.01–05 — al-Barāʾ's report speaks of one flogged and blackened Jew only, not of a man and a woman, though *Subul* 3:406 names al-Barāʾ among the sources of its account; reading taken: given as al-Barāʾ's own report of one man, without saying it is or is not a separate occasion
 - 2027-01-01 · verify · S3.407.10 — «أما والله يا أبا القاسم إنهم ليعرفون…» follows a «وفي رواية» variant and it is not marked whether it continues the young man's speech; reading taken: given as words addressed to the Prophet ﷺ, no speaker named
+
+## ʿUmayr b. Abī Waqqāṣ
+- 2027-01-01 · ledger · I4.603.76 — the narrator is printed «سعيد» where the speaker calls ʿUmayr «أخي» (ʿUmayr's brother in the entry is Saʿd); reading taken: "his brother", not named
+- 2027-01-01 · rewrite · S4.75.91 — age "sixteen or seventeen" at 4:75 against "sixteen" at 4:23 and I 4:603; reading taken: both given
+- 2027-01-01 · rewrite · S4.75 — the list of Badr martyrs does not clearly mark which names are Muhājirūn; reading taken: the old `muhajir` tag removed and no emigration stated
