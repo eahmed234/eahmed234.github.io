@@ -5094,3 +5094,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · I6.462.14 — the age 78 at death in 85 cannot be squared with his presence at Tabūk; reading taken: the note gives the year 85 without an age
 - 2027-01-01 · fix · I 6:462 — the blind audit asks for the remark on al-Bukhārī after the list of kunyahs; it reads two ways; reading taken: unchanged, the kunyahs other than al-Wāqidī's stay qualified and neither reading is reported
 - 2027-01-01 · fix · I6.462.15 — «وهو آخر من مات بدمشق من الصحابة» may be al-Wāqidī's or Ibn Ḥajar's; reading taken: the note attributes it to al-Wāqidī
+
+## ʿAbdullāh b. Mughaffal
+- 2027-01-01 · ledger · I4.207.01 — it is not clear which name each «وقيل» in the lineage replaces; reading taken: the alternatives are kept in the order printed
+- 2027-01-01 · ledger · I4.207.03 — «من مشاهير الصحابة» follows the names of the sons Saʿīd and Ziyād and may be misplaced; reading taken: the two are named as children, the phrase is applied to no one
+- 2027-01-01 · ledger · I4.207.10 — «ومات سنة إحدى وستين» follows Abū Barzah's prayer; whose death it is and who says so is unclear; reading taken: the entry records that it then gives 61, without a speaker
