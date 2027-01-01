@@ -58,6 +58,6 @@ The report from Anas that names Aws and Khawlah was narrated with a connected ch
 
 [^i1.302]: *al-Iṣābah*, no. 342 (1:302).
 [^i1.303]: *al-Iṣābah*, no. 342 (1:303).
-[^i8.114]: *al-Iṣābah*, no. 11118 (8:114), from Aḥmad, by way of Ibn Isḥāq.
+[^i8.114]: *al-Iṣābah*, nos. 11117–11118 (8:114); the account of the *ẓihār* in no. 11118 is from Aḥmad, by way of Ibn Isḥāq.
 [^i8.115]: *al-Iṣābah*, no. 11118 (8:115).
 [^s9.190]: *Subul al-Hudā*, 9:190, from Abū Dāwūd and Aḥmad.
