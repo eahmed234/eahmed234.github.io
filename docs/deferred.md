@@ -5185,3 +5185,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Mundhir b. Sāwā
 - 2027-01-01 · ledger · I6.170.09 — *al-Iṣābah* 6:170 prints «أبو جعفر الطبراني» as the authority for al-Mundhir's death near that of the Prophet ﷺ; reading taken: kept as printed, no correction
+
+## Ṭuʿaymah b. ʿAdī
+- 2027-01-01 · fix · K 4072, I 1:570 — al-Bukhārī prints «طعيمة بن عدي بن الخيار», while *al-Iṣābah* gives the line of Ṭuʿaymah's brother's son as «جبير بن مطعم بن عدي بن نوفل بن عبد مناف», with no al-Khiyār; reading taken: the note calls him Ṭuʿaymah b. ʿAdī, without "b. al-Khiyār", and the `lineage` field is removed

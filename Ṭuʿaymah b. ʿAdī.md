@@ -4,7 +4,6 @@ arabic: طعيمة بن عدي
 aliases:
   - "Tuayma ibn Adi"
 type: person
-lineage: "Ṭuʿaymah b. ʿAdī b. al-Khiyār"
 tribe: "[[Quraysh]]"
 clan: "Banū Nawfal b. ʿAbd Manāf"
 siblings: "Muṭʿim"
@@ -22,7 +21,7 @@ primary_source: "Ṣaḥīḥ al-Bukhārī, no. 4072; [[Subul al-Hudā war-Rash�
 
 *The noble of Quraysh slain at Badr, for whose death Ḥamzah was killed at Uḥud*
 
-Ṭuʿaymah b. ʿAdī b. al-Khiyār was one of the nobles of [[Quraysh]], of Banū Nawfal b. ʿAbd Manāf.[^bukh4072][^s3.231] He was killed at [[Ghazwat Badr al-Kubrā|Badr]], and his nephew [[Jubayr b. Muṭʿim]] later offered [[Waḥshī b. Ḥarb|Waḥshī]] his freedom if he killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ in revenge.[^bukh4072]
+Ṭuʿaymah b. ʿAdī was one of the nobles of [[Quraysh]], of Banū Nawfal b. ʿAbd Manāf.[^bukh4072][^s3.231] He was killed at [[Ghazwat Badr al-Kubrā|Badr]], and his nephew [[Jubayr b. Muṭʿim]] later offered [[Waḥshī b. Ḥarb|Waḥshī]] his freedom if he killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ in revenge.[^bukh4072]
 
 ## Opposition to the Prophet ﷺ
 
