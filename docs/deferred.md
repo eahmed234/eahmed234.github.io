@@ -4989,3 +4989,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Thawbān
 - 2027-01-01 · ledger · I1.528.02 — it is not clear whether «قاله ابن سعد وغيره» (1:528) covers the whole account of his purchase, service, move and death or only its last sentence; reading taken: attached to the move and death
 - 2027-01-01 · ledger · I1.528.04 — «فقلت: أنا من أهل البيت» has no question mark; reading taken: rendered as a question, since the answer is «نعم» (changed by fix)
+## ʿUwaym b. Sāʿidah
+- 2027-01-01 · ledger · I4.620.04 — «كان ممن شهد العقبة وبدرا وأحدا والمغازي» follows «قال ابن إسحاق» and it is not clear whether it is still Ibn Isḥāq's; reading taken: stated with no speaker named
+- 2027-01-01 · ledger · I4.620.09 — whose words «فأما عويم فهو الذي بلغنا» are (al-Zuhrī's or ʿUrwah's continuation, or Ibn Ḥajar's); reading taken: "it has reached us", no speaker named
