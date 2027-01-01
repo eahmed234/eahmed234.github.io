@@ -1995,6 +1995,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · S11.382.01 — «البخاري» is printed for al-Najjārī; reading taken: nisbah left out of the rendering
 - 2026-12-23 · ledger · S11.383.02 — «فإني لو أضع القلم على أذني» is garbled; reading taken: "I had the pen at my ear", not to be quoted
 - 2026-12-23 · ledger · S11.383.05 — the death years on 11:383 (56 in one sentence; 54, 53, 55 … 40, 45, 41, 43 in another) disagree with each other and with I 2:492; reading taken: each as printed, the majority view 45 (I2.492.11, B11.171.01) to lead
+- 2027-01-01 · fix · I2.492.08 — «المحفوظون» in Ibn ʿAbbās's words can be read more than one way (those preserved, or those who retained); reading taken: "the *maḥfūẓūn* among Muḥammad's Companions", untranslated
 
 ## al-Zubayr b. ʿAbd al-Muṭṭalib
 - 2026-12-23 · ledger · S11.82.06 — al-Zubayr's kunyah is printed «أبا الحارث» here and Abū al-Ṭāhir at I 2:457; reading taken: each as printed
