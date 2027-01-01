@@ -1,5 +1,15 @@
 # Deferred points
 
+## Kalām al-Nabī
+- 2027-01-01 · ledger · S7.130.03 — the light seen between his teeth is attributed to «البخاري» and Ibn al-Jawzī with no work named; reading taken: as printed, not presented as a Ṣaḥīḥ report
+- 2027-01-01 · ledger · S7.133.05 — Umm Khālid's report opens «قالت: قال:»; reading taken: her words, as in K 3071
+- 2027-01-01 · ledger · S7.134.02 — the sequel to al-Ismāʿīlī's words is garbled; reading taken: only "a word in Persian and Arabic"
+- 2027-01-01 · ledger · S7.134.10 — «من طريق لا يعرف مدارها» is awkward; reading taken: a route not known, turning on Layth b. Sulaym
+- 2027-01-01 · ledger · S7.134.11 — «ليس له» in Ibn al-Iṣbahānī's words is defective; reading taken: left unrendered
+- 2027-01-01 · ledger · S7.135.04 — the gloss of «أبلي وأخلقي» has dropped out, running into «كخ كخ»; reading taken: only the latter glossed
+- 2027-01-01 · ledger · S7.137.07 — «وروى مسلم أيضا قال: شبك بيدي أبو القاسم» names no Companion; reading taken: narrator left unnamed
+- 2027-01-01 · ledger · S7.143.05 — the answer opens «أمك، وأبيك»; reading taken: «أمك» left unrendered
+
 ## Banū Bakr b. ʿAbd Manāt
 - 2026-12-25 · rewrite · S5.201.83 — Suhayl b. ʿAmr's words are addressed to «نوفل بن الحرث» as printed, amid an account of Nawfal b. Muʿāwiyah; reading taken: the exchange is left out
 - 2026-12-25 · rewrite · S5.220.71–72 — al-ʿAbbās calls the contingent of Layth, Ḍamrah and Saʿd b. Bakr "Banū Bakr"; no cited page gives Ḍamrah's descent from Bakr b. ʿAbd Manāt; reading taken: the incident is told as printed and only al-Dīl and Layth are listed as branches
@@ -4797,3 +4807,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S7.346.06 — «سبع» but six things are named; reading taken: "speaks of seven things and names" the six
 - 2027-01-01 · verify · S7.348.06 — the Prophet's ﷺ answer; reading taken in the note: "he himself had been ordered", no one named as giving the order
 - 2027-01-01 · verify · S7.353.02–04 — unclear whether al-Bayhaqī's words run past the first answer; reading taken (after the blind audit): the numbered answers opened by «قال البيهقي» are given to al-Bayhaqī as his arguments
+
+## Kalām al-Nabī
+- 2027-01-01 · rewrite · S7.130.03 — the light between the teeth is ascribed to «البخاري» with no work named, and is not among the Ṣaḥīḥ numbers read; reading taken: reported from Ibn ʿAbbās, al-Bukhārī not named
+- 2027-01-01 · rewrite · S7.137.07, M2789.01 — *Subul* ascribes «شبك بيدي أبو القاسم» to Muslim with no Companion named; Muslim as read has "took my hand"; reading taken: Muslim's wording given first, the interlacing as "another wording" without attribution to Muslim
+- 2027-01-01 · fix · S7.137.02 — «فليشهد بجنبيه مضجعا» looks like a misprint, and no ruling covers it; reading taken: as printed, "let him witness with his sides a bed in the Fire"
+- 2027-01-01 · fix · M 573 — ledger has no entry for the wordings naming the prayer as ẓuhr or ʿaṣr; reading taken: the note gives ẓuhr, ʿaṣr and ʿishāʾ
+- 2027-01-01 · fix · S 7:140 — ledger has no entry for «زاد غيره: أو بسيف أو بثوب أو غير ذلك» (S7.140.04 stops before it); reading taken: the note adds that a sword, garment or other thing is also used
