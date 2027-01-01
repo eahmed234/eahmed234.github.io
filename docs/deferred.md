@@ -5275,3 +5275,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Banū Murrah
 - 2027-01-01 · rewrite · I1.682.01 — al-Ḥārith b. ʿAwf b. Abī Ḥārithah is printed «المزني», though the entry reports him heading Banū Murrah and *Subul* 4:364 calls him al-Murrī; reading taken: no nisbah given
 - 2027-01-01 · rewrite · I1.683.04 — the print says two men of the Anṣār were sent with al-Ḥārith, then speaks of one killed; reading taken: "an Anṣārī sent with him was killed", no number of those sent
+- 2027-01-01 · verify · S6.194.12 — «فأحرقوهم بالسهام» does not name who burned whom; reading taken: many of Murrah were "burned", since the nickname al-Ḥuraqah is explained by it
+- 2027-01-01 · verify · S7.397.20 — «سواء بن الحارث أو المحارب بن خصفة» can be an alternative to the man's name or to his tribe; reading taken: the note gives Banū Murrah and Sawāʾ b. al-Ḥārith and leaves out al-Muḥārib b. Khaṣafah

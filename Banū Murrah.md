@@ -34,7 +34,7 @@ Their line runs Murrah b. ʿAwf b. Saʿd b. Dhubyān b. Baghīḍ b. Rayth b. Gh
 
 In their delegation to the Prophet ﷺ they claimed kinship with him, saying that they were of the sons of [[Luʾayy b. Ghālib]].[^s6.410]
 
-The [[Juhaynah]] clan of al-Ḥuraqāt took its name from al-Ḥuraqah, who was so called, according to Ibn al-Kalbī, after a battle with Murrah b. ʿAwf in which many of them were "burned" with arrows.[^s6.194]
+The [[Juhaynah]] clan of al-Ḥuraqāt took its name from al-Ḥuraqah, who was so called, according to Ibn al-Kalbī, after a battle with Murrah b. ʿAwf in which many of Murrah were "burned" with arrows.[^s6.194]
 
 ## Al-Ḥārith b. ʿAwf
 
@@ -48,9 +48,9 @@ When [[ʿUyaynah b. Ḥiṣn]] returned to his family from [[Ghazwat Khaybar|Kha
 
 The Jews went to Ghaṭafān and called them to war against the Prophet ﷺ, promising them, according to [[al-Wāqidī]], a year's dates of [[Khaybar]] for their help. Banū Murrah came out four hundred strong under al-Ḥārith.[^s4.364]
 
-When [[Banū Qurayẓah]] broke their covenant, the Prophet ﷺ sent for ʿUyaynah and al-Ḥārith, the leaders of Ghaṭafān, who came with ten of their people. He proposed a third of the dates of Madīnah if they would withdraw with their followers; they asked for half, then accepted the third, and a sheet was brought to write the peace.[^s4.376] [[Saʿd b. Muʿādh]] said that they would give them nothing but the sword, the Prophet ﷺ left the matter to him, and Saʿd wiped out the writing.[^s4.377] In a shorter account from [[Abū Hurayrah]], al-Ḥārith demanded half the dates under threat of filling Madīnah with horse and foot; when the Saʿds whom the Prophet ﷺ consulted refused, he said, "You have broken faith, O Muḥammad."[^s4.377]
+When [[Banū Qurayẓah]] broke their covenant, the Prophet ﷺ sent for ʿUyaynah and al-Ḥārith, the leaders of Ghaṭafān, who came with ten of their people. He proposed a third of the dates of Madīnah if they would withdraw with their followers; they asked for half, then accepted the third, and a sheet was brought to write the peace. The Prophet ﷺ then consulted [[Saʿd b. Muʿādh]] and [[Saʿd b. ʿUbādah]].[^s4.376] Saʿd b. Muʿādh said that they would give them nothing but the sword, the Prophet ﷺ left the matter to him, and Saʿd wiped out the writing.[^s4.377] In a shorter account from [[Abū Hurayrah]], al-Ḥārith demanded half the dates under threat of filling Madīnah with horse and foot; when the Saʿds whom the Prophet ﷺ consulted refused, al-Ḥārith said, "You have broken faith, O Muḥammad."[^s4.377]
 
-Al-Ḥārith was among the chiefs of Ghaṭafān when the leaders of the confederates went out together to attack across the trench.[^s4.377] In the end [[Quraysh]] and Ghaṭafān were set against one another through [[Nuʿaym b. Masʿūd]], and Allāh sent the wind upon them.[^s4.386]
+Al-Ḥārith was among the chiefs of Ghaṭafān when the leaders of the confederates went out together to attack across the trench.[^s4.377] In the end, through [[Nuʿaym b. Masʿūd]], [[Quraysh]] and Ghaṭafān on one side and Banū Qurayẓah on the other lost hope of each other's help, and Allāh sent the wind upon the confederates.[^s4.386]
 
 ## The expeditions against them
 
@@ -60,9 +60,9 @@ In Shaʿbān 7 AH the Prophet ﷺ sent [[Bashīr b. Saʿd]] with thirty men [[Sa
 
 ### Ghālib b. ʿAbdillāh
 
-When the news reached him, the Prophet ﷺ made [[al-Zubayr b. al-ʿAwwām]] ready with two hundred men to go where Bashīr's companions had fallen. Ghālib b. ʿAbdillāh al-Laythī then returned victorious from another expedition, and the Prophet ﷺ told al-Zubayr to stay and sent Ghālib with two hundred men, among them [[Usāmah b. Zayd]], in Ṣafar 8 AH. Ghālib came upon the settlement at night; its men came out and fought for a while and were put to the sword.[^s6.140] The Muslims drove off camels, sheep and children.[^s6.141]
+When news of what had befallen Bashīr reached him, the Prophet ﷺ made [[al-Zubayr b. al-ʿAwwām]] ready with two hundred men to go where Bashīr's companions had fallen. Ghālib b. ʿAbdillāh al-Laythī then returned victorious from another expedition, and the Prophet ﷺ told al-Zubayr to stay and sent Ghālib with two hundred men, among them [[Usāmah b. Zayd]], in Ṣafar 8 AH. Ghālib came upon the settlement at night; its men came out and fought for a while and were put to the sword.[^s6.140] The Muslims drove off camels, sheep and children.[^s6.141]
 
-In this raid Usāmah pursued a man who said "There is no god but Allāh" as he drew near, and killed him; the commander rebuked him severely.[^s6.141] According to [[Ibn Isḥāq]], Ghālib was sent to the land of Banū Murrah, where Usāmah killed Mirdās b. Nahīk, an ally of theirs from Banū al-Ḥuraqah.[^s6.193]
+In this raid Usāmah pursued a man who, when Usāmah drew near him, said "There is no god but Allāh", and Usāmah killed him; the commander rebuked Usāmah severely.[^s6.141]
 
 ## Muʾtah
 
@@ -74,11 +74,13 @@ When the Prophet ﷺ returned from [[Ghazwat Tabūk|Tabūk]] in 9 AH, thirteen m
 
 ## The seller of al-Murtajiz
 
-The Bedouin from whom the Prophet ﷺ bought his horse [[Dawābb al-Nabī|al-Murtajiz]], and concerning which [[Khuzaymah b. Thābit]] ﵁ testified for him, was of Banū Murrah. His name is given as Sawāʾ b. al-Ḥārith or al-Muḥārib b. Khaṣafah.[^s7.397]
+The Bedouin from whom the Prophet ﷺ bought his horse [[Dawābb al-Nabī|al-Murtajiz]], and concerning which [[Khuzaymah b. Thābit]] ﵁ testified in the Prophet's ﷺ favour, was of Banū Murrah. His name is given as Sawāʾ b. al-Ḥārith.[^s7.397]
 
 ## Disputes
 
-Where Usāmah killed the man is disputed. Ibn Isḥāq, in Yūnus's transmission, and al-Wāqidī place it in Ghālib's raid of Ṣafar 8 AH,[^s6.140][^s6.141] while [[Ibn Saʿd]] places it in Ghālib's expedition to [[Sariyyat al-Mayfaʿah|al-Mayfaʿah]] in Ramaḍān 7 AH, which was sent against Banū ʿUwāl and Banū ʿAbd b. Thaʿlabah.[^s6.133] Al-Bukhārī's chapter title, on the sending of Usāmah to [[Sariyyat al-Ḥuraqāt|al-Ḥuraqāt]], appears to make Usāmah the commander of the force, though it has been answered that the title need not mean this.[^s6.193]
+The raid in which Usāmah killed the man is disputed. Ibn Isḥāq, in Yūnus's transmission, and al-Wāqidī place the killing in Ghālib's raid of Ṣafar 8 AH,[^s6.140][^s6.141] while [[Ibn Saʿd]] places it in Ghālib's expedition to [[Sariyyat al-Mayfaʿah|al-Mayfaʿah]] in Ramaḍān 7 AH, which was sent against Banū ʿUwāl and Banū ʿAbd b. Thaʿlabah.[^s6.133] A report of [[Ibn Isḥāq]] in his *Maghāzī* is also cited for Ramaḍān 7 AH: Ghālib was sent to the land of Banū Murrah, where Usāmah killed Mirdās b. Nahīk, an ally of theirs from Banū al-Ḥuraqah.[^s6.193]
+
+Al-Bukhārī's chapter title, on the sending of Usāmah to [[Sariyyat al-Ḥuraqāt|al-Ḥuraqāt]], appears to make Usāmah the commander of the force, though it has been answered that the title need not mean this. One commentator judges [[al-Bukhārī]]'s view the stronger, indeed the correct one.[^s6.193]
 
 ## References
 
