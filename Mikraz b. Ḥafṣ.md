@@ -29,7 +29,7 @@ He was Mikraz b. Ḥafṣ b. al-Akhyaf b. ʿAlqamah b. ʿAbd al-Ḥārith b. Mun
 
 ## Blood feud with Banū Bakr
 
-A man of [[Banū Bakr b. ʿAbd Manāt]] killed a handsome son of Mikraz's father in revenge for blood that Banū Bakr claimed from Quraysh. The matter was discussed and peace was made, but Mikraz afterwards fell upon ʿĀmir b. Yazīd, the chief of Banū Bakr, unawares and killed him, which estranged [[Banū Kinānah|Kinānah]]. When Quraysh were about to set out for Badr, [[ʿUtbah b. Rabīʿah]] asked how they could leave [[Makkah al-Mukarramah|Makkah]] with Kinānah behind them, whom they could not trust with their children.[^s5.74] Mikraz is also the subject of a story in which he killed ʿĀmir b. al-Mulawwaḥ after ʿĀmir had killed one of Mikraz's kinsmen.[^i6.164]
+A man of [[Banū Bakr b. ʿAbd Manāt]] killed a handsome son of Mikraz's father in revenge for blood that Banū Bakr claimed from Quraysh. Quraysh spoke of the matter and peace was made, but Mikraz afterwards fell upon ʿĀmir b. Yazīd, the chief of Banū Bakr, unawares and killed him, which estranged [[Banū Kinānah|Kinānah]]. When Quraysh were about to set out for Badr, [[ʿUtbah b. Rabīʿah]] asked how they could leave [[Makkah al-Mukarramah|Makkah]] with Kinānah behind them, whom they could not trust with their children.[^s5.74] Mikraz is also the subject of a story in which he killed ʿĀmir b. al-Mulawwaḥ after ʿĀmir had killed one of Mikraz's kinsmen.[^i6.164]
 
 ## Ransom of Suhayl b. ʿAmr
 
@@ -37,13 +37,13 @@ Suhayl b. ʿAmr was taken captive at Badr, and Mikraz came to Madīnah to ransom
 
 ## Al-Ḥudaybiyah
 
-During the negotiations at [[al-Ḥudaybiyah]], Mikraz asked Quraysh to let him go to the Prophet ﷺ, and they agreed. When he came into sight, the Prophet ﷺ said: "This is Mikraz, and he is a wicked man."[^bukh2731] In another wording he called him a treacherous man. While Mikraz was still speaking with the Prophet ﷺ, Suhayl b. ʿAmr arrived.[^bukh2731] In another report Mikraz went back to his companions with the Prophet's ﷺ answer.[^s5.46]
+During the negotiations at [[al-Ḥudaybiyah]], Mikraz asked Quraysh to let him go to the Prophet ﷺ, and they agreed. When he came into sight, the Prophet ﷺ said: "This is Mikraz, and he is a wicked man."[^bukh2731] In another wording he called him a treacherous man.[^s5.46] While Mikraz was still speaking with the Prophet ﷺ, Suhayl b. ʿAmr arrived.[^bukh2731] In another report Mikraz went back to his companions with the Prophet's ﷺ answer.[^s5.46]
 
-While [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ was in Makkah as the Prophet's ﷺ messenger, Quraysh sent fifty men by night under Mikraz to circle the Muslim camp in the hope of striking someone or catching them off guard.[^s5.47] [[Muḥammad b. Maslamah]] ﵁, who had the guard that night, seized the men and brought them to the Prophet ﷺ, but Mikraz escaped and told his companions.[^s5.47][^s5.48]
+While [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ was in Makkah as the Prophet's ﷺ messenger, Quraysh sent fifty men by night under Mikraz to go round the Prophet ﷺ in the hope of striking one of his men or catching them off guard.[^s5.47] [[Muḥammad b. Maslamah]] ﵁, who had the guard that night, seized the men and brought them to the Prophet ﷺ, but Mikraz escaped and told his companions, and the Prophet's ﷺ saying that he was a treacherous man was borne out.[^s5.47][^s5.48]
 
 Quraysh then sent Suhayl, [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]] and Mikraz.[^s5.48] When they saw how quickly the Muslims came to pledge allegiance and made ready for war, their fear grew and they hastened to a settlement.[^s5.51] Once ʿUthmān had returned, the three went back and told Quraysh what they had seen. Quraysh agreed on a truce and sent them again, instructing Suhayl to make a settlement on condition that the Prophet ﷺ not enter Makkah that year.[^s5.51][^s5.52]
 
-Suhayl demanded the return of his son [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁, who had come to the Muslims in fetters, and refused the Prophet's ﷺ request to exempt him. Mikraz said: "Rather, we have granted him to you."[^bukh2731] He and Ḥuwayṭib took Abū Jandal into a tent and gave him protection, and his father left off him.[^s5.55] Mikraz, still a polytheist, was among the witnesses to the treaty.[^s5.56]
+Suhayl demanded the return of his son [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁, who had come to the Muslims in fetters, and refused the Prophet's ﷺ request to exempt him. Mikraz said: "Rather, we have granted him to you."[^bukh2731] He and Ḥuwayṭib took Abū Jandal into a tent and gave him protection, and his father left off him.[^s5.55] Mikraz, a polytheist, was among the witnesses to the treaty.[^s5.56]
 
 ## ʿUmrat al-Qaḍāʾ
 
@@ -53,11 +53,13 @@ When the Prophet ﷺ came for [[ʿUmrat al-Qaḍāʾ]] and sent the weapons ahea
 
 **Whether he became Muslim.** Ibn Ḥibbān listed him among the Companions, saying that "it is said" he had companionship; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] had not seen this from anyone else. Al-Marzubānī described him as *jāhilī*, which Ibn Ḥajar takes to mean that he did not become Muslim, since al-Marzubānī himself mentioned that he lived into the time of Islam.[^i6.163]
 
-**The Prophet's ﷺ description of him.** It has been found difficult that the Prophet ﷺ called him wicked or treacherous when he showed no open wickedness at al-Ḥudaybiyah and even granted protection to Abū Jandal. The answer given is that Mikraz was known for treachery, as in his killing of ʿĀmir b. Yazīd, and had meant to attack the Muslims by night at al-Ḥudaybiyah; it is as if the Prophet ﷺ was pointing to this.[^s5.74]
+**The Prophet's ﷺ description of him.** It has been found difficult that the Prophet ﷺ called him wicked or treacherous when he showed no open wickedness at al-Ḥudaybiyah and even granted protection to Abū Jandal for the Prophet's ﷺ sake. The answer given is that Mikraz was known for treachery, as in his killing of ʿĀmir b. Yazīd, and had meant to attack the Muslims by night at al-Ḥudaybiyah; it is as if the Prophet ﷺ was pointing to this.[^s5.74]
 
 **Command at Rābigh.** In the [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|expedition of ʿUbaydah b. al-Ḥārith]], [[al-Wāqidī]] holds it sound that [[Abū Sufyān b. Ḥarb|Abū Sufyān]] led the polytheists; it is also said that Mikraz led them, or [[ʿIkrimah b. Abī Jahl]].[^s6.13]
 
-**A captive called Mikraz.** At al-Ḥudaybiyah, ʿĀmir, the uncle of [[Salamah b. al-Akwaʿ]] ﵁, led to the Prophet ﷺ a polytheist called Mikraz, of al-ʿAbalāt, on an armoured horse, and the Prophet ﷺ pardoned him with the others brought in.[^musl1807] The report gives no father's name, so it does not show that this was Mikraz b. Ḥafṣ of [[Banū ʿĀmir b. Luʾayy]].
+## A captive of the same name
+
+At al-Ḥudaybiyah, ʿĀmir, the uncle of [[Salamah b. al-Akwaʿ]] ﵁, led to the Prophet ﷺ a polytheist of al-ʿAbalāt who was also called Mikraz, on an armoured horse, and the Prophet ﷺ pardoned him with the others brought in.[^musl1807]
 
 ## References
 
