@@ -33,7 +33,7 @@ battles:
   - "[[Ghazwat Ḥunayn|Ḥunayn]]"
   - "[[Ghazwat al-Ṭāʾif|al-Ṭāʾif]]"
   - al-Yarmūk
-death_hijri: "31, 32 or 34 AH (reports differ)"
+death_hijri: "Disputed: 31, 32 or 34 AH, or placed after six or nine (years) of ʿUthmān's caliphate, or at its end"
 primary_source: "*al-Iṣābah*, no. 4066 (3:332–335)"
 ---
 
@@ -124,7 +124,7 @@ The Prophet ﷺ sent him with [[al-Mughīrah b. Shuʿbah]] ﵁ to demolish [[al-
 
 Since the Muslims would not look at him or sit with him, he asked the Prophet ﷺ for three things, and the Prophet ﷺ agreed to each: to marry to him Umm Ḥabībah, "the finest and most beautiful of the Arabs"; to make Muʿāwiyah a scribe before him; and to give him a command, so that he might fight the unbelievers as he had fought the Muslims.[^musl2501] Once, in Umm Ḥabībah's house, he joked with the Prophet ﷺ that as soon as he had left him alone, the Arabs had left him alone too; the Prophet ﷺ laughed and said: "You say that, Abū Ḥanẓalah!"[^i3.334] The Prophet ﷺ sent him a gift of *ʿajwah* dates and asked him for a gift of *adam*, which he sent.[^i3.333]
 
-It is reported that when he saw people following at the Prophet's ﷺ heels he envied him and thought of mustering a host against him again. The Prophet ﷺ struck him on the chest and said: "Then Allāh would disgrace you." He asked Allāh's forgiveness, saying that he had not uttered it; in another version he added that he had not been certain until that hour that he was the Messenger of Allāh.[^i3.333] In another report he wondered within himself by what Muḥammad ﷺ overcame them; the Prophet ﷺ struck him on the back and said, "By Allāh he overcomes you," and he testified that he was the Messenger of Allāh.[^i3.334]
+It is reported that when he saw people following at the Prophet's ﷺ heels he envied him and thought of mustering a host against him again. The Prophet ﷺ struck him on the chest and said: "Then Allāh would disgrace you." He asked Allāh's forgiveness, saying that he had not uttered it; in another version he added that he had not been certain until that hour that he was the Messenger of Allāh.[^i3.333] In another report he wondered within himself by what Muḥammad ﷺ overcame them; the Prophet ﷺ struck him on the back and said, "Through Allāh he overcomes you," and he testified that he was the Messenger of Allāh.[^i3.334]
 
 He transmitted from the Prophet ﷺ, and [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], Qays b. Ḥāzim and his son Muʿāwiyah transmitted from him.[^i3.333]
 
@@ -144,7 +144,7 @@ He died in the caliphate of ʿUthmān; the year and his age are disputed.[^i3.33
 
 **His companions.** In the report of Ibn ʿAbbās, and with Ibn Isḥāq and al-Wāqidī, Ḥakīm and Budayl went back; Ibn ʿUqbah, and al-Wāqidī elsewhere, say that they did not, and that al-ʿAbbās brought them to the Prophet ﷺ.[^s5.216]
 
-**al-Yarmūk.** A report from [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]] has him watching with elders of Quraysh and lamenting whenever the Romans gave way. Ibn Ḥajar considers it unlikely beside the report of his call for Allāh's help, which he judges sounder.[^i3.334]
+**al-Yarmūk.** A report from [[ʿAbdullāh b. al-Zubayr|Ibn al-Zubayr]] has him on a hill among elders of Quraysh, lamenting whenever the Romans gave way. Ibn Ḥajar considers it unlikely beside the report of his call for Allāh's help, which he judges sounder.[^i3.334]
 
 **His death.** ʿAlī b. al-Madīnī says that he died when six had passed of ʿUthmān's caliphate, al-Haytham when nine had passed, and al-Zubayr at its end. Al-Madāʾinī gives the year 34; it is also said that he died in 31 or in 32. It is said that he lived ninety-three years; al-Wāqidī says eighty-eight, and other figures are given.[^i3.335]
 
