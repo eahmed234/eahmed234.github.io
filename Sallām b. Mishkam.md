@@ -14,7 +14,7 @@ tags:
   - person
   - jewish
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (4:174, 318–323; 5:134–138; 8:407; 11:212)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (4:174, 318–323; 5:134–135, 138; 8:407; 11:212)"
 ---
 
 # Sallām b. Mishkam (سلام بن مشكم)
@@ -37,13 +37,13 @@ Afterwards Sallām said that he had disliked what they had done. Expecting an or
 
 [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] then sent word to Banū al-Naḍīr not to leave their homes, promising them support,[^s4.320] and Ḥuyayy decided to tell the Prophet ﷺ that they would not go. Sallām told him that he was deluding himself, and that were it not that Ḥuyayy's judgement would be thought foolish, he would part from him with those of the Jews who obeyed him. He said that they all knew that Muḥammad ﷺ was the Messenger of Allāh and that his description was with them, but that they had not followed him, out of envy that prophethood had left the sons of Hārūn. He urged that they accept the safety offered and leave, returning to their fruit in its season.[^s4.320]
 
-He argued that their honour among their people rested on their wealth, and that if they stood a siege, the terms then open to them would no longer be accepted.[^s4.321] Ibn Ubayy's word, he said, was worth nothing: [[Kaʿb b. Asad]] had refused to let [[Banū Qurayẓah]] break their covenant, and Ibn Ubayy had made a like promise to his allies of [[Banū Qaynuqāʿ]] and then stayed at home while they were besieged. When Ḥuyayy insisted on enmity and war, Sallām answered that this meant exile, the loss of their wealth and honour, the capture of their children and the killing of their fighting men.[^s4.321]
+He argued that their honour among their people rested on their wealth and deeds, and that if they stood even a single day of siege, the terms then open to them would no longer be accepted.[^s4.321] Ibn Ubayy's word, he said, was worth nothing: [[Kaʿb b. Asad]] had refused to let [[Banū Qurayẓah]] break their covenant, and Ibn Ubayy had made a like promise to his allies of [[Banū Qaynuqāʿ]] and then stayed at home while they were besieged. When Ḥuyayy insisted on enmity and war, Sallām answered that this meant exile, the loss of their wealth and honour, the capture of their children and the killing of their fighting men.[^s4.321]
 
-During the siege, when Ibn Ubayy had not come, Sallām and Kinānah b. Ṣuwayrāʾ kept asking Ḥuyayy where the promised help was.[^s4.322] When the Muslims cut down the palms, Sallām lamented to Ḥuyayy the loss of trees that took thirty years to bear.[^s4.323] Ḥuyayy at length offered to leave on the terms first asked of him, but the Prophet ﷺ would no longer accept them: they might take what their camels could carry, except their arms. Sallām urged Ḥuyayy to accept before he had to accept something worse: the capture of their children and the killing of their fighters along with the loss of their wealth, which was the lighter loss. Ḥuyayy refused for a day or two.[^s4.323]
+During the siege, when Ibn Ubayy had not come, Sallām and Kinānah b. Ṣuwayrāʾ kept asking Ḥuyayy where the promised help was.[^s4.322] When the Muslims cut down the palms, Sallām lamented to Ḥuyayy the loss of trees that took thirty years to bear.[^s4.323] Ḥuyayy at length offered to leave on the terms first asked of him, but the Prophet ﷺ would no longer accept them: they might take what their camels could carry, except their arms. Sallām urged Ḥuyayy to accept before he had to accept something worse: the capture of their children and the killing of their fighters along with the loss of their wealth, which was the lighter loss. Ḥuyayy refused for a day or two. The Jews then surrendered on the terms that they could take what their camels carried, except their arms.[^s4.323]
 
 ## A saying reported from him
 
-After [[Ghazwat Khaybar|Khaybar]], al-Ḥārith b. ʿAwf told [[ʿUyaynah b. Ḥiṣn]] that the Jews used to say that Muḥammad ﷺ would prevail from East to West. He swore that he had heard Sallām, whom he called [[Abū Rāfiʿ]], say that they envied Muḥammad ﷺ for prophethood, since it had gone out from the sons of Hārūn.[^s5.138]
+After [[Ghazwat Khaybar|Khaybar]], al-Ḥārith b. ʿAwf told [[ʿUyaynah b. Ḥiṣn]] that the Jews used to say that Muḥammad ﷺ would prevail from East to West. He swore that he had heard Sallām, whom he called Abū Rāfiʿ, say that they envied Muḥammad ﷺ for prophethood, since it had gone out from the sons of Hārūn.[^s5.138]
 
 ## Wives and property
 
