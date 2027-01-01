@@ -4700,3 +4700,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S8.380.01 — whether the words "I heard the Messenger of Allāh ﷺ" are al-Lajlāj's; reading taken: given as the end of the father's words
 - 2027-01-01 · ledger · S8.381.11 — «فحثا عليه», perhaps «فجثا» ("knelt"); reading taken: "threw earth on it", as printed
 - 2027-01-01 · ledger · S8.382.06 — a list of narrators with no report after it; reading taken: no report attributed to them
+- 2027-01-01 · ledger · K1342.01 — «لم يقارف»: Fulayḥ says "I think he means sin" (K 1342); reading taken: given only as Fulayḥ's supposition
