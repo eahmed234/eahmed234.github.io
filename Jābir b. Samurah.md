@@ -65,7 +65,7 @@ Jābir reported that the people of al-Kūfah complained of Saʿd to [[ʿUmar b. 
 
 Ibn Ḥibbān and Ibn Manjawayh said that it was Samurah who died in al-Kūfah during the rule of ʿAbd al-Malik. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] cites a note in [[al-Dhahabī]]'s hand that the one who died in ʿAbd al-Malik's rule was his son Jābir, and that Samurah died earlier.[^i3.149]
 
-The lineage has Riʾāb in Jābir's own entry[^i1.542] and Zabāb in his father's.[^i3.149]
+In Jābir's own entry the lineage runs from Ḥujayr to Riʾāb, Ḥabīb and then Suwāʾah;[^i1.542][^i1.543] in his father's it runs from Ḥujayr to Zabāb and then to Suwāʾah.[^i3.149]
 
 ## References
 
