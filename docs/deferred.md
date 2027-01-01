@@ -4683,3 +4683,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I4.94.04 — «أمة أشعرية» is printed where «أمه» (his mother) is expected; reading taken: his mother was an Ashʿarī woman
 - 2026-12-25 · verify · B10.649.52, B10.226.52 — al-Andalus is credited to ʿAbdullāh in his obituary, but 10:226 has ʿUthmān send two other commanders there; reading taken: both stated, the first as "counted among his deeds"
 - 2026-12-25 · fix · B 10:225, B10.225.51 — the print does not mark where al-Wāqidī's and Abū Maʿshar's words end, before or after «وكان أخا عثمان لأمه»; reading taken: the kinship through the mother is stated with no speaker named
+
+## Asmāʾ al-Nabī
+- 2027-01-01 · ledger · S1.405.09 — «فيه لبس من لفظ النبي» is perhaps a misprint for «ليس»; reading taken: "confusion (labs)", as printed
+- 2027-01-01 · ledger · S1.410.04 — «الكناني ثم الليثي» and ʿAbdān's "first to be so named" follow an Awsī lineage, as if a name had dropped out; reading taken: the words are given without saying whom they describe
+- 2027-01-01 · ledger · S1.411.03 — «محمد الأسدي» is vocalised as al-Usayyidī (the verse has «الأسيدي»); reading taken: al-Usayyidī, with the print noted
+- 2027-01-01 · ledger · S1.411.07 — «ومحمد بن مسلمة هو محمد بن الحارث» looks garbled; reading taken: as printed, not to be used in the note
