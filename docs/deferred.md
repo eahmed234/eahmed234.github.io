@@ -5300,3 +5300,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S7.397.20 — «سواء بن الحارث أو المحارب بن خصفة» can be an alternative to the man's name or to his tribe; reading taken: the note gives Banū Murrah and Sawāʾ b. al-Ḥārith and leaves out al-Muḥārib b. Khaṣafah
 - 2027-01-01 · fix · S 7:397 (S7.397.20) — same point, replacing the verify reading; reading taken: as printed, "Sawāʾ b. al-Ḥārith or al-Muḥārib b. Khaṣafah", the man still given as of Banū Murrah
 - 2027-01-01 · fix · I 1:683 (I1.683.04) — «رجلان من الأنصار» is followed only by singulars; reading taken: "an Anṣārī sent with him", note unchanged
+
+## Sarif
+- 2027-01-01 · rewrite · K2370.02 — «حمى السرف والربذة» is vocalised al-Saraf, with the article; whether it is Sarif is not said; reading taken: left out of the note
+- 2027-01-01 · verify · I8.322.12 — «بعد أن أحل من عمرته بالتنعيم» can put al-Tanʿīm with leaving iḥrām or with the consummation; reading taken: the note keeps the Arabic order, "after he had come out of the iḥrām of his ʿumrah, at al-Tanʿīm"
