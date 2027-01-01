@@ -4452,6 +4452,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.27.04 — «الحجاج بن غلاط» as printed; reading taken: al-Ḥajjāj b. Ghilāṭ
 - 2027-01-01 · ledger · S9.27.06 — the heading prints «جرة» over reports of gifts of many kinds; reading taken: rendered as printed, "a jar"
 - 2027-01-01 · ledger · S9.28.01, S9.31.08 — «البدر» as the giver of the silk garment, not explained on the page; reading taken: "al-Badr" as printed, the giver not identified
+- 2027-01-01 · ledger · K3161.02 — «وكساه بردا، وكتب له ببحرهم» does not name who clothed and who wrote; reading taken: "he clothed him … and wrote for him", neither named
 - 2027-01-01 · ledger · S9.29.02 — «رده الهدية لأمير» may be a slip for «لأمر»; reading taken: "his returning a gift", the word left out
 - 2027-01-01 · ledger · S9.29.03 — «بالأبراء» as printed; reading taken: al-Abrāʾ, not corrected
 - 2027-01-01 · ledger · S9.31.14, S9.32.02 — unclear where al-Ḥāfiẓ Ibn Ḥajar's words end in the first *tanbīh*; reading taken: the later verdicts are stated with no speaker named
