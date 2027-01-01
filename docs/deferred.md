@@ -5015,3 +5015,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · B12.185.01 — the «عمارة بن حزم» whose head was sent to ʿAbd al-Malik cannot be the man killed at al-Yamāmah, and the page does not identify him; reading taken: not used in the note
 ## Kulthūm b. al-Hidm
 - 2027-01-01 · ledger · I5.462.05 — «لأن منزله كان منزل العرب» (variant «العراب», n. 2) is possibly a slip for «العزاب»; reading taken: printed word noted, not to be used from this page
+## Khubayb b. Isāf
+- 2027-01-01 · rewrite · I2.224.02 — the lineage is printed «بن الحارث بن الخزرج بن الأوس الأنصاريّ والأوسيّ», though he is called of Banū al-Ḥārith b. al-Khazraj (S3.266.01, S6.46.10); reading taken: lineage stopped at al-Khazraj, "al-Awsī" not used
+- 2027-01-01 · rewrite · I2.225.53 — «فمال سيفه فتفل عليه» may be a misprint; reading taken: "struck", the part that was hurt not named

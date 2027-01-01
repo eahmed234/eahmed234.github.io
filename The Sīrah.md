@@ -436,7 +436,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Faḍālah b. ʿUbayd]] ﵁ — entry in preparation
 - [[Sahl b. Ḥunayf]] ﵁ — Anṣārī of al-Aws who stood firm at Uḥud[^i3.166]
 - [[Khārijah b. Zayd]] ﵁ — Anṣārī of Badr who was killed on the day of Uḥud[^i2.190]
-- [[Khubayb b. Isāf]] ﵁ — entry in preparation
+- [[Khubayb b. Isāf]] ﵁ — the Anṣārī who accepted Islam as the Prophet ﷺ set out for Badr
 - [[Zayd b. Khārijah]] ﵁ — Anṣārī of Badr known for having spoken after his death[^b9.58]
 - [[ʿUtbān b. Mālik]] ﵁ — prayer leader of Banū Sālim in whose house the Prophet ﷺ prayed[^bukh425]
 - [[al-Barāʾ b. ʿĀzib]] ﵁ — Anṣārī[^i1.411] who went on fifteen campaigns with the Prophet ﷺ[^bukh4472]
