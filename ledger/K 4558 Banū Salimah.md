@@ -2,7 +2,7 @@
 
 - pages read: K 2, 3, 655, 656, 1343, 2699, 2911, 2997, 3846, 4037, 4042, 4059, 4558, 6184; M 664, 665; S 3:273 (the Ṣaḥīḥayn pass of Banū Salimah).
 - taḥqīq: none ledgered.
-- feeds: Banū Salimah
+- feeds: Banū Salimah, Jabbār b. Ṣakhr
 - skipped: the isnād; Mujāhid's gloss in K 655–656; M 664 (does not name Banū Salimah); everything on S 3:273 not about them.
 - unsettled: none.
 
