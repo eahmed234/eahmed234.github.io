@@ -5322,3 +5322,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Wafd al-Dāriyyīn
 - 2027-01-01 · rewrite · S6.334.03 — «وأبو هند، والطيب ابنا ذر، وهو عبد الله بن رزين» leaves unclear whom «وهو» names, and the chapter says ten men but nine names are counted here; reading taken: the printed order kept ("the two sons of Dharr, who is ʿAbdullāh b. Razīn"), ten given as the total, the named introduced as "among them"
+
+## Wafd Banī ʿUdhrah
+- 2027-01-01 · ledger · S6.382.03 — the matn prints «رملة بنت الحديث», likely a misprint (other pages have «بنت الحدث» / «بنت الحارث»); reading taken: "the house of Ramlah"
+- 2027-01-01 · ledger · S6.382.16 — «وأن تشهدوا الصلوات» may be a slip; reading taken: "that you attend the prayers", as printed
+- 2027-01-01 · ledger · S6.382.19 — «امرأة كاهنة قريش والعرب يتحاكمون إليها» can be parsed two ways; reading taken: a woman soothsayer to whom Quraysh and the Arabs take their disputes
