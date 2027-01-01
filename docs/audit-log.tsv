@@ -1058,3 +1058,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2027-01-01 05:29	Abān b. Saʿīd	1	62	0	0	-	-	-	clean
 2027-01-01 05:31	Abū Wāqid al-Laythī	1	66	0	3	2	0	1	fixed
 2027-01-01 05:32	al-Miswar b. Makhramah	1	82	0	0	-	-	-	clean
+2027-01-01 05:31	Umm ʿAṭiyyah	1	58	1	1	2	0	0	fixed, re-audit
+2027-01-01 05:32	Umm ʿAṭiyyah	2	60	0	1	1	0	0	passed, fixed

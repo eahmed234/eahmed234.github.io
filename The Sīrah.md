@@ -497,7 +497,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — Companion whom the Prophet ﷺ sent to estimate the date harvest of Madīnah[^i5.278]
 - [[Qays b. Saʿd b. ʿUbādah]] ﵁ — Companion who was to the Prophet ﷺ as a chief of police to a commander[^bukh7155]
 - [[Umm Sulaym bint Milḥān]] ﵂ — mother of Anas ﵁ and wife of Abū Ṭalḥah ﵁, whose acceptance of Islam was her dower[^i8.409]
-- [[Umm ʿAṭiyyah]] ﵂ — entry in preparation
+- [[Umm ʿAṭiyyah]] ﵂ — Companion who narrated the washing of the Prophet's ﷺ daughter[^bukh1253] and went on seven campaigns with him[^musl1812]
 - [[Khawlah bint Ḥakīm]] ﵂ — wife of ʿUthmān b. Maẓʿūn ﵁ who carried the proposals for ʿĀʾishah and Sawdah ﵄[^i8.116][^s11.165][^s11.166]
 - [[Khawlah bint Thaʿlabah]] ﵂ — the woman who disputed with the Prophet ﷺ concerning her husband[^i8.114][^i8.115]
 - [[Umm Ḥarām bint Milḥān]] ﵂ — aunt of Anas ﵁ for whom the Prophet ﷺ prayed that she be among those campaigning by sea[^bukh2788]
@@ -1590,3 +1590,5 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i8.115]: *al-Iṣābah*, no. 11118 (8:115).
 [^bukh4519]: *Ṣaḥīḥ al-Bukhārī*, no. 4519.
 [^i3.469]: *al-Iṣābah*, no. 4399 (3:469).
+[^bukh1253]: *Ṣaḥīḥ al-Bukhārī*, no. 1253.
+[^musl1812]: *Ṣaḥīḥ Muslim*, no. 1812.

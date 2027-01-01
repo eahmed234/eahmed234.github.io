@@ -5082,3 +5082,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · fix · I 7:371 — neither "born after Badr" (al-Wāqidī's 68 at 75) nor "twelve at Badr" (died at 75) follows from the figures as printed; reading taken: the second report is left out, Abū Ḥassān's statement kept
 - 2027-01-01 · fix · S 8:159 n. 2 — ledger has no entry for the editors' reference of the Ibn Mājah report to Abū Qatādah; reading taken: stated in the note as the editors' (taḥqīq), beside the matn's Abū Wāqid
 - 2027-01-01 · rewrite · S 5:314 — the Dhāt Anwāṭ report is printed as from «أبي قتادة الحارث بن مالك», with wording close to the words *al-Iṣābah* 7:370 gives Abū Wāqid; reading taken: the report is not attributed to him, only the words *al-Iṣābah* quotes
+## Umm ʿAṭiyyah
+- 2027-01-01 · ledger · I8.437.06 — «غسل آنية النبي» is likely a misprint for «ابنة»; reading taken: kept as printed in the ledger; the washing is to be told from the Ṣaḥīḥayn reports, without "vessels"
+- 2027-01-01 · ledger · I8.437.11 — «ذكر الإسناد» is perhaps «الإسعاد»; reading taken: as printed, nothing drawn from it
+- 2027-01-01 · ledger · I8.438.02 — «أو عاصم», «مولاة أبي عطية», «بورسه» look garbled; reading taken: as printed; a note should say only that ʿAlī used to take the midday rest at Umm ʿAṭiyyah's
+- 2027-01-01 · ledger · I8.438.05 — «عطية القيظي، قالت» looks garbled; reading taken: as printed, and the circumciser's entry (no. 12172) is not identified with Umm ʿAṭiyyah beyond Abū Mūsā allowing it
