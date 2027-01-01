@@ -22,7 +22,7 @@ battles:
   - "[[Ghazwat Khaybar]]"
   - "[[Fatḥ Makkah]]"
   - "[[Ghazwat Tabūk]]"
-death_hijri: "57, 59 or 60 (disputed)"
+death_hijri: "57, 59, 60 or 61 (disputed)"
 death_place: Basra
 primary_source: "*al-Iṣābah*, 4:206–207 (no. 4988)"
 ---
@@ -34,7 +34,7 @@ primary_source: "*al-Iṣābah*, 4:206–207 (no. 4988)"
 
 ## Name and family
 
-He was ʿAbdullāh b. Mughaffal b. ʿAbd Ghanm (or, it is said, ʿAbd Nuhm) b. ʿAfīf b. Asḥam[^i4.206] b. Rabīʿah b. ʿAdī b. Thaʿlabah b. Dhuʾayb (or Duwayd) b. Saʿd b. ʿAddāʾ b. ʿUthmān b. ʿAmr b. Udd b. Ṭābikhah, of [[Muzaynah]]. His *kunyah* was Abū Saʿīd and Abū Ziyād, and he had several children, among them Saʿīd and Ziyād.[^i4.207] [[ʿAbdullāh Dhū al-Bijādayn]] ﵁ was his paternal uncle.[^i4.139]
+He was ʿAbdullāh b. Mughaffal b. ʿAbd Ghanm (or, it is said, ʿAbd Nuhm) b. ʿAfīf b. Asḥam[^i4.206] b. Rabīʿah b. ʿAdī (another form is also given at this point) b. Thaʿlabah b. Dhuʾayb (or Duwayd) b. Saʿd b. ʿAddāʾ b. ʿUthmān b. ʿAmr b. Udd b. Ṭābikhah, of [[Muzaynah]]. His *kunyah* was Abū Saʿīd and Abū Ziyād, and he had several children, among them Saʿīd and Ziyād.[^i4.207] [[ʿAbdullāh Dhū al-Bijādayn]] ﵁ was his paternal uncle.[^i4.139]
 
 ## Al-Ḥudaybiyah
 
@@ -46,7 +46,7 @@ While the Muslims were besieging a fortress of [[Ghazwat Khaybar|Khaybar]], some
 
 ## The conquest of Makkah
 
-Ibn Mughaffal saw the Messenger of Allāh ﷺ on the day of the [[Fatḥ Makkah|conquest of Makkah]] on his she-camel, reciting Sūrat al-Fatḥ with *tarjīʿ* (a repeating of the voice in the throat).[^bukh4281][^musl794b] It was a gentle recitation.[^bukh5047] Muʿāwiyah b. Qurrah, who reported this from him, said that were he not afraid that people would crowd round him, he would imitate the recitation for them; Ibn Mughaffal himself recited with *tarjīʿ*,[^musl794] and imitated the Prophet's ﷺ manner by drawing out the voice, like "ā ā ā".[^musl794b] The ḥadīth of Anas and of Ibn Mughaffal have been judged the soundest on the description of the Prophet's ﷺ [[Tilāwat al-Nabī|recitation]], and his report of *tarjīʿ* has been held better established than the report that the Prophet ﷺ did not do it.[^s8.504]
+Ibn Mughaffal saw the Messenger of Allāh ﷺ on the day of the [[Fatḥ Makkah|conquest of Makkah]] on his she-camel, reciting Sūrat al-Fatḥ with *tarjīʿ* (a repeating of the voice in the throat).[^bukh4281][^musl794b] It was a gentle recitation.[^bukh5047] Muʿāwiyah b. Qurrah, who reported this from him, said that were he not afraid that people would crowd round him, he would imitate the recitation for them; Ibn Mughaffal himself recited with *tarjīʿ*,[^musl794] and imitated the Prophet's ﷺ manner by drawing out the voice, like "ā ā ā".[^musl794b] The ḥadīth of Anas and of Ibn Mughaffal have been judged the soundest on the description of the Prophet's ﷺ [[Tilāwat al-Nabī|recitation]], and his report of *tarjīʿ* has been held better established than the report that the Prophet ﷺ did not do it, though the two can also be reconciled: each narrator reported what he heard.[^s8.504]
 
 ## Tabūk
 
