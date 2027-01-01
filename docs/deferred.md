@@ -4902,3 +4902,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S2.206.08 — the gharīb entry is garbled and glosses a word not in the chapter's text; reading taken: gloss recorded only, not to be used in the note
 ## al-Rujūm ʿinda al-Mabʿath
 - 2027-01-01 · rewrite · S2.205.14 — «وفي هذا نظر» does not say which of the preceding words it objects to; reading taken: placed after al-Qurṭubī's second statement (missiles from the Prophet's ﷺ birth)
+## Shammās b. ʿUthmān
+- 2027-01-01 · ledger · I3.288.08 — «ثم أنشدها لزوج أخته أبي سنان بن حريث، ومن طريق الضحاك بن عثمان» does not say which attribution al-Ḍaḥḥāk's route supports; reading taken: the verses are also cited as Abū Sinān b. Ḥurayth's, and the route is reported without assigning it
+- 2027-01-01 · ledger · I3.288.09 — the speaker of «فقال: ما شبهته يومئذ إلا بالجنة» (and of the added report) is not named; reading taken: "he said", no speaker named
