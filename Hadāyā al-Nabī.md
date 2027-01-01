@@ -28,7 +28,7 @@ He said: "If I were invited to a foreleg or a trotter I would answer, and if a f
 
 ## What people brought him
 
-Anas ﵁ once caught a hare that people had chased at Marr al-Ẓahrān and took it to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁, who slaughtered it and sent its two thighs to the Prophet ﷺ. He accepted them and ate of it.[^bukh2572]
+Anas ﵁ once caught a hare that people had chased at Marr al-Ẓahrān and took it to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁, who slaughtered it and sent its two thighs to the Prophet ﷺ. He accepted them. Asked whether the Prophet ﷺ ate of the hare, the narrator said that he did, and afterwards said only that he accepted it.[^bukh2572]
 
 ʿAbdullāh b. Busr ﵁ said that his mother (in one wording, his sister) used to send him with gifts, which the Prophet ﷺ accepted. Once his mother sent him with a bunch of grapes and he ate it before delivering it. She asked whether ʿAbdullāh had brought it, and the Prophet ﷺ said no; afterwards, whenever he saw the boy he would say, "*Ghudar, ghudar*" ("you breaker of trust"). In another wording he passed his hand over the boy's head and said, "O *ghudar*!"[^s9.25] ʿAbdullāh b. Sarjis ﵁ likewise said that his sister would sometimes send him with something, and it was accepted from him.[^s9.26]
 
@@ -54,7 +54,7 @@ In a report with a weak chain, al-Ḥajjāj b. Ghilāṭ al-Sulamī gave him his
 
 [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that [[Kisrā]], [[Hiraql|Qayṣar]] and the kings sent gifts to the Messenger of Allāh ﷺ and he accepted them.[^s9.27] Kisrā gave him a jar of *mann* (a honey that comes down from the sky of itself), and he gave his Companions a piece each from it.[^s9.27][^s9.32] He gave [[Jābir b. ʿAbdillāh|Jābir]] ﵁ a second piece, explaining that it was for the daughters of ʿAbdullāh, Jābir's sisters.[^s9.27] The king of Dhū Yazan also gave him a jar of *mann*, which he accepted.[^s9.28]
 
-[[al-Muqawqis|Al-Muqawqis]], king of the Copts, gave him a kohl container of Syrian wood, a mirror and a comb, and a drinking bowl of glass. The ruler of the Copts also gave him two sisters as slave girls and a mule, which he used to ride in [[al-Madīnah al-Munawwarah|Madīnah]]. One of the two he took for himself, and she bore him Ibrāhīm; the other he gave to [[Ḥassān b. Thābit]] ﵁, and she bore him Muḥammad.[^s9.28] Al-Muqawqis's gift is also given as [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂ and the mule.[^s9.31]
+[[al-Muqawqis|Al-Muqawqis]], king of the Copts, gave him a kohl container of Syrian wood, a mirror and a comb, and a drinking bowl of glass. The ruler of the Copts also gave him two sisters as slave girls and a mule, which he used to ride in [[al-Madīnah al-Munawwarah|Madīnah]]. One of the two he took for himself, and she bore him Ibrāhīm; the other he gave to [[Ḥassān b. Thābit]] ﵁, and she bore him Muḥammad.[^s9.28] Among al-Muqawqis's gifts to him was [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂.[^s9.31]
 
 During the expedition of [[Ghazwat Tabūk|Tabūk]], the king of Aylah, a town on the sea coast, gave him a white she-mule, and a cloak was given and a document written concerning their sea.[^bukh3161][^s9.33] In another wording the messenger of the ruler of Aylah came with a letter and a white mule, and the Prophet ﷺ wrote to him and gave him a cloak. Yuḥannā b. Ruʾbah gave him a white mule.[^s9.28]
 
@@ -94,11 +94,11 @@ When he married [[Umm Salamah]] ﵂, he told her that he had sent the Negus a ga
 
 ## Refusals and acceptances reconciled
 
-His refusing ʿIyāḍ's gift while accepting those of other unbelievers has been explained in several ways. Al-Khaṭṭābī held that the report of the refusal seems to be abrogated, since he accepted gifts from more than one polytheist. It has been said that he returned the gift to vex the giver and so move him to Islām; or because a giver gains a place in the heart, and it is not permissible that he should incline to a polytheist. On another view there is no contradiction, since al-Muqawqis and the like were People of the Book and not polytheists. It has also been said that the acceptance applies to People of the Book and the refusal to idol worshippers.[^s9.31]
+His refusing ʿIyāḍ's gift while accepting those of other unbelievers has been explained in several ways. Al-Khaṭṭābī held that the report of the refusal seems to be abrogated, since he accepted gifts from more than one polytheist. It has been said that he returned the gift to vex the giver and so move him to Islām. It has also been said that he returned it because a giver gains a place in the heart, and it is not permissible that he should incline to a polytheist; this does not conflict with his accepting the gifts of al-Muqawqis and the like, who were People of the Book and not polytheists. It has further been said that the acceptance applies to People of the Book and the refusal to idol worshippers.[^s9.31]
 
 Al-Bayhaqī said that the refusal may indicate prohibition or only avoidance of what is better avoided, and that the reports of acceptance are sounder and more numerous. Al-Ṭabarī held that he refused what was given to him in particular and accepted what was given to the Muslims, but [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] objects that some of the evidence for permission concerns gifts made to him in particular. Another explanation, judged stronger than al-Ṭabarī's, is that he refused one who sought affection and alliance by his gift and accepted from one whom he hoped to win over to Islām.[^s9.31]
 
-Three further views have been judged weak: that accepting was peculiar to him, being forbidden to other rulers; that the reports of acceptance abrogate the prohibition; and that the prohibition abrogates them. Neither abrogation nor a special rule for him is established by mere possibility.[^s9.32]
+Three views have been judged weak: that accepting was peculiar to him, being forbidden to other rulers; that the reports of acceptance abrogate the prohibition, which is the position of al-Khaṭṭābī above;[^s9.31] and that the prohibition abrogates them. Neither abrogation nor a special rule for him is established by mere possibility.[^s9.32]
 
 ## References
 
