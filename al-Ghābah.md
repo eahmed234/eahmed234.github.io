@@ -4,14 +4,14 @@ arabic: الغابة
 aliases:
   - "al-Ghaba"
 type: place
-location: "Below [[al-Madīnah al-Munawwarah|Madīnah]]"
+location: "Near [[al-Madīnah al-Munawwarah|Madīnah]]"
 primary_events:
   - "[[Ghazwat Dhī Qarad]]"
 tags:
   - place
   - medina
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (5:95–99); Ṣaḥīḥ al-Bukhārī, nos. 377, 917, 3041"
+primary_source: "[[Subul al-Hudā war-Rashād]] (5:95–107); Ṣaḥīḥ al-Bukhārī, nos. 377, 917, 3041"
 ---
 
 # al-Ghābah (الغابة)
@@ -26,11 +26,15 @@ Al-Ghābah is described as a valley below Madīnah,[^s6.188] at the lowest part 
 
 ## The Prophet's ﷺ milch camels
 
-The Prophet ﷺ had twenty milch camels, which supplied his household; two skins of milk were brought to him every evening.[^s7.407] [[Umm Salamah]] ﵂ said that most of their living came from these camels at al-Ghābah, which he had shared out among his wives.[^s7.407] They had been grazing at al-Bayḍāʾ and short of it, on the road to [[Khaybar]], and when the land there became barren they were brought nearer, to al-Ghābah, to feed on its tamarisks and go among the trees. The herdsman came back with their milk every night at sunset.[^s5.95]
+The Prophet ﷺ had twenty milch camels, which supplied his household; two skins of milk were brought to him every evening.[^s7.407] [[Umm Salamah]] ﵂ said that their living, or most of it, came from milch camels at al-Ghābah, which he had shared out among his wives.[^s7.407] His camels had been grazing at al-Bayḍāʾ and short of it as far as the mountain, on the road to [[Khaybar]], and when the land there became barren they were brought nearer, to al-Ghābah, to feed on its tamarisks and go among the trees. The herdsman came back with their milk every night at sunset.[^s5.95]
 
 ## The raid and the expedition of Dhū Qarad
 
-[[ʿUyaynah b. Ḥiṣn]] raided the camels with horsemen of [[Ghaṭafān]],[^s5.95] killed the herdsman and captured the herdsman's wife.[^i2.337] [[Salamah b. al-Akwaʿ]] ﵁ had left Madīnah towards al-Ghābah, and at the pass of al-Ghābah a slave boy of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ told him that the Prophet's ﷺ milch camels had been taken by Ghaṭafān and [[Banū Fazārah|Fazārah]]. Salamah raised the alarm, pursued the raiders and recovered the camels.[^bukh3041] In another report the camels were grazing at Dhū Qarad.[^bukh4194][^musl1806] The [[Ghazwat Dhī Qarad|expedition]] that followed is placed by [[al-Bukhārī]] after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], three before [[Ghazwat Khaybar|Khaybar]], and by [[Ibn Isḥāq]], [[al-Wāqidī]] and [[Ibn Saʿd]] in the year six, before al-Ḥudaybiyah.[^s5.106]
+[[ʿUyaynah b. Ḥiṣn]] raided the camels with horsemen of [[Ghaṭafān]].[^s5.95] The raiders killed the herdsman, Dharr, son of [[Abū Dharr al-Ghifārī|Abū Dharr]], and captured the herdsman's wife.[^i2.337] The head of the raiders is also named as ʿAbd al-Raḥmān b. ʿUyaynah; the two reports are reconciled by both men having been present as chiefs among them.[^s5.107]
+
+[[Salamah b. al-Akwaʿ]] ﵁ had left Madīnah towards al-Ghābah, and at the pass of al-Ghābah a slave boy of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ told him that the Prophet's ﷺ milch camels had been taken by Ghaṭafān and [[Banū Fazārah|Fazārah]]. Salamah raised the alarm, pursued the raiders and recovered the camels.[^bukh3041] In another report the camels were grazing at Dhū Qarad.[^bukh4194][^musl1806] [[Ibn Isḥāq]], [[Ibn Saʿd]] and others say that only ten of the milch camels were recovered, but Salamah's report is the one relied upon, its chain being sound.[^s5.107]
+
+The [[Ghazwat Dhī Qarad|expedition]] that followed is placed by [[al-Bukhārī]] after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], three nights before [[Ghazwat Khaybar|Khaybar]], and by Ibn Isḥāq, [[al-Wāqidī]] and Ibn Saʿd in the year six, before al-Ḥudaybiyah. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged what is in the *Ṣaḥīḥ* sounder than what the historians of the *Sīrah* mention, and also allowed that the camels may have been raided twice, once before al-Ḥudaybiyah and once after it.[^s5.106]
 
 ## The pulpit
 
@@ -42,11 +46,15 @@ According to Ibn Isḥāq, a man of Banū Jusham came and settled with his peopl
 
 Al-Wāqidī counts Ibn Abī Ḥadrad's expedition and that of [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ to Khaḍirah as one, whereas *al-ʿUyūn* treats them as two.[^s6.187]
 
+## News of the Prophet's ﷺ death
+
+Abū Dhuʾayb al-Hudhalī related that news reached him that the Prophet ﷺ was ill, and that a voice in his sleep then told him that the Prophet ﷺ had been taken. He rode for Madīnah, and at al-Ghābah he took an omen from the birds, which told him of the death.[^s12.269]
+
 ## Property at al-Ghābah
 
-[[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ gave property at al-Ghābah as a charitable endowment and charged her brother [[ʿAbdullāh b. ʿUmar|ʿAbdullāh]] ﵁ with it.[^i8.86][^s11.186]
+[[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ gave property at al-Ghābah as a charitable endowment, and charged her brother [[ʿAbdullāh b. ʿUmar|ʿAbdullāh]] ﵁ with what [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ had charged her with.[^i8.86][^s11.186]
 
-[[al-Zubayr b. al-ʿAwwām|Al-Zubayr]] ﵁ had bought al-Ghābah for a hundred and seventy thousand. It was among the lands he left when he was killed. His son [[ʿAbdullāh b. al-Zubayr|ʿAbdullāh]] ﵁ asked those with a claim on al-Zubayr to meet him there, and he sold it for one million six hundred thousand.[^bukh3129]
+[[al-Zubayr b. al-ʿAwwām|Al-Zubayr]] ﵁ had bought al-Ghābah for a hundred and seventy thousand. It was among the lands he left when he was killed. His son [[ʿAbdullāh b. al-Zubayr|ʿAbdullāh]] ﵁ sold it for one million six hundred thousand, then asked those with a claim on al-Zubayr to meet him there.[^bukh3129]
 
 ## References
 
@@ -61,7 +69,7 @@ Al-Wāqidī counts Ibn Abī Ḥadrad's expedition and that of [[Abū Qatādah al
 [^bukh3129]: *Ṣaḥīḥ al-Bukhārī*, no. 3129.
 [^bukh4194]: *Ṣaḥīḥ al-Bukhārī*, no. 4194.
 [^musl1806]: *Ṣaḥīḥ Muslim*, no. 1806.
-[^i2.337]: *al-Iṣābah*, no. 2438 (2:337).
+[^i2.337]: *al-Iṣābah*, no. 2438 (2:336–337), from al-Dimyāṭī.
 [^i8.86]: *al-Iṣābah*, no. 11053 (8:86), from Abū ʿUmar.
 [^s5.95]: *Subul al-Hudā*, 5:95.
 [^s5.106]: *Subul al-Hudā*, 5:106.
@@ -71,7 +79,8 @@ Al-Wāqidī counts Ibn Abī Ḥadrad's expedition and that of [[Abū Qatādah al
 [^s6.186]: *Subul al-Hudā*, 6:186.
 [^s6.187]: *Subul al-Hudā*, 6:187.
 [^s6.188]: *Subul al-Hudā*, 6:188.
-[^s7.407]: *Subul al-Hudā*, 7:407, from Ibn Saʿd.
+[^s7.407]: *Subul al-Hudā*, 7:407.
 [^s7.409]: *Subul al-Hudā*, 7:409.
 [^s11.104]: *Subul al-Hudā*, 11:104, from al-Nawawī, from al-Ḥāzimī.
 [^s11.186]: *Subul al-Hudā*, 11:186.
+[^s12.269]: *Subul al-Hudā*, 12:269, from Ibn ʿAsākir.

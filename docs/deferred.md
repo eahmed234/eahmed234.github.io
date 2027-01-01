@@ -5300,3 +5300,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S7.397.20 — «سواء بن الحارث أو المحارب بن خصفة» can be an alternative to the man's name or to his tribe; reading taken: the note gives Banū Murrah and Sawāʾ b. al-Ḥārith and leaves out al-Muḥārib b. Khaṣafah
 - 2027-01-01 · fix · S 7:397 (S7.397.20) — same point, replacing the verify reading; reading taken: as printed, "Sawāʾ b. al-Ḥārith or al-Muḥārib b. Khaṣafah", the man still given as of Banū Murrah
 - 2027-01-01 · fix · I 1:683 (I1.683.04) — «رجلان من الأنصار» is followed only by singulars; reading taken: "an Anṣārī sent with him", note unchanged
+
+## al-Ghābah
+- 2027-01-01 · verify · I2.337.01 / S 5:95 — al-Iṣābah has the herdsman's wife captured; Subul 5:95 «وكانت معه امرأته وثلاثة نفر فنجوا» may mean she escaped with the three; reading taken: captured, as al-Iṣābah states it
+- 2027-01-01 · verify · S5.106.04 — «قبل خيبر بثلاث» prints no unit; reading taken: three nights, as in Salamah's report on the same page
