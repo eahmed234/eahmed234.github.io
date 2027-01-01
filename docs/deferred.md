@@ -5118,3 +5118,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · I2.455.10 — as above; reading taken in the note: the address «أبا عباس», the remark on his roughness and his reply are left out; the lost sight is read as al-Zibriqān's
 - 2027-01-01 · rewrite · I4.69.06 — who «تفضل» at the water Thunyān and who complained is unclear; reading taken: a complaint about his water came before ʿUmar, no complainant named
 - 2027-01-01 · rewrite · I2.455.09, .12 — al-Zibriqān lived into Muʿāwiyah's caliphate, yet al-Kawkabī has a delegation to ʿAbd al-Malik; reading taken: both reported, ʿAbd al-Malik not called caliph
+
+## al-Nuʿmān b. Muqarrin
+- 2027-01-01 · ledger · I6.357.12 — how far «ذكر ذلك ابن سعد» reaches back into the words quoted from Ibn ʿAbd al-Barr; reading taken: Ibn Saʿd is recorded only after the death year, as printed
+- 2027-01-01 · ledger · I6.358.02 — «وهذا يعرف بالنعمان بن مقرن» may mean the man or the report; reading taken: rendered "this is known as al-Nuʿmān b. Muqarrin", neither named
+- 2027-01-01 · rewrite · I6.357.09, M1731.01 — the narrator is «مسلم بن الهيضم» in al-Iṣābah and «مسلم بن هيصم» in Muslim; reading taken: each written as its page prints it
+- 2027-01-01 · fix · K 3160 — «ربما أشهدك الله مثلها» may mean that Allāh many a time let him witness such a thing, or that Allāh perhaps did; reading taken: "Allāh had let him witness the like of this", with neither frequency nor doubt
