@@ -4701,3 +4701,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S8.381.11 — «فحثا عليه», perhaps «فجثا» ("knelt"); reading taken: "threw earth on it", as printed
 - 2027-01-01 · ledger · S8.382.06 — a list of narrators with no report after it; reading taken: no report attributed to them
 - 2027-01-01 · ledger · K1342.01 — «لم يقارف»: Fulayḥ says "I think he means sin" (K 1342); reading taken: given only as Fulayḥ's supposition
+- 2027-01-01 · verify · S8.352.09 — the editors' weak grading (8:352 n. 7) is given for al-Ṭabarānī's route, while the matn cites Isḥāq; reading taken: al-Sāʾib's report given without a grading
