@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 3809, 4582, 4959, 4960, 5047, 5050; Muslim nos. 794, 800 (also al-Bukhārī nos. 2, 3, read and not used: they are about the coming of the revelation).
 - taḥqīq: Muslim no. 794, editor's note on *tarjīʿ*.
-- feeds: Tilāwat al-Nabī
+- feeds: Tilāwat al-Nabī, ʿAbdullāh b. Mughaffal
 - skipped: isnāds; in al-Bukhārī no. 4582 the words on other verses printed after the report; in Muslim no. 794 the reports of the man reciting al-Kahf (not about the Prophet's ﷺ recitation) and the editor's note on the rulings of reciting with melodies and on a word of the al-Kahf report.
 - unsettled: none.
 

@@ -569,7 +569,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Mundhir b. Sāwā]] — entry in preparation
 - [[al-Sāʾib b. Yazīd]] ﵁ — entry in preparation
 - [[Maʿqil b. Yasār]] ﵁ — Companion who held a branch from the Prophet's ﷺ head at the Pledge of al-Riḍwān[^musl1858]
-- [[ʿAbdullāh b. Mughaffal]] ﵁ — entry in preparation
+- [[ʿAbdullāh b. Mughaffal]] ﵁ — al-Muzanī, of the Pledge of the Tree and the weepers of Tabūk
 - [[al-Nuʿmān b. Muqarrin]] ﵁ — entry in preparation
 - [[Budayl b. Warqāʾ al-Khuzāʿī]] ﵁ — man of Khuzāʿah who carried messages between the Prophet ﷺ and Quraysh at al-Ḥudaybiyah[^bukh2731]
 - [[ʿImrān b. Ḥuṣayn]] ﵁ — bearer of the banner of Khuzāʿah at the Conquest, whom the angels used to greet[^i4.585]

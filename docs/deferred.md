@@ -5124,3 +5124,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I6.358.02 — «وهذا يعرف بالنعمان بن مقرن» may mean the man or the report; reading taken: rendered "this is known as al-Nuʿmān b. Muqarrin", neither named
 - 2027-01-01 · rewrite · I6.357.09, M1731.01 — the narrator is «مسلم بن الهيضم» in al-Iṣābah and «مسلم بن هيصم» in Muslim; reading taken: each written as its page prints it
 - 2027-01-01 · fix · K 3160 — «ربما أشهدك الله مثلها» may mean that Allāh many a time let him witness such a thing, or that Allāh perhaps did; reading taken: "Allāh had let him witness the like of this", with neither frequency nor doubt
+
+## ʿAbdullāh b. Mughaffal
+- 2027-01-01 · ledger · I4.207.01 — it is not clear which name each «وقيل» in the lineage replaces; reading taken: the alternatives are kept in the order printed
+- 2027-01-01 · ledger · I4.207.03 — «من مشاهير الصحابة» follows the names of the sons Saʿīd and Ziyād and may be misplaced; reading taken: the two are named as children, the phrase is applied to no one
+- 2027-01-01 · ledger · I4.207.10 — «ومات سنة إحدى وستين» follows Abū Barzah's prayer; whose death it is and who says so is unclear; reading taken: the entry records that it then gives 61, without a speaker
+- 2027-01-01 · verify · S5.439.81 — *Subul* 5:439 prints «إني لأجد الرهط», apparently for «أحد»; reading taken: Ibn Mughaffal said he was one of the group named in al-Tawbah 9:92
+- 2027-01-01 · fix · I 4:206–207 — «ربيعة بن عدي، وقيل عدي بن ثعلبة»: the second form is printed like the first, so what differs is unclear; reading taken: the note says another form is also given at ʿAdī, without spelling it
