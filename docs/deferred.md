@@ -5035,3 +5035,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S11.368.12 — chapter heading on sending ʿUqbah b. ʿAmr to Ṣanʿāʾ, text empty, not clearly the same man; reading taken: left out of the note
 - 2027-01-01 · verify · B10.680.01 — the year 39 comes from where the notice stands (deaths of 39), not from its text; reading taken: "records his death among those of the year 39"
 - 2027-01-01 · fix · S 11:11 — print «أبي جعفر بن محمد بن علي بن الحسين», probably a stray «بن», no ruling; reading taken: "a saying of Abū Jaʿfar", no nasab
+
+## Abū Burdah b. Niyār
+- 2027-01-01 · ledger · I7.32.09 — it is not clear whether «ثم قيل: إنه مات سنة إحدى…» is still Abū ʿUmar's after «قال أبو عمر»; reading taken: "it is said", no speaker named
+- 2027-01-01 · rewrite · S6.79 — Abū Burdah is listed among the ten sent to Dhū al-Qaṣṣah, and the report says those who remained were killed and Muḥammad b. Maslamah lay wounded, against his death in Muʿāwiyah's caliphate (I7.32.08); reading taken: his being sent and the surrounding of the party, nothing on the outcome for the men
+- 2027-01-01 · verify · I7.31.03 — «كذا ذكر المزي عن ابن معين» may cover both reported names (Mālik b. Hubayrah, al-Ḥārith b. ʿAmr) or only the second; reading taken: al-Mizzī's report from Ibn Maʿīn is attached to al-Ḥārith b. ʿAmr only
+- 2027-01-01 · fix · S6.79 — ledger has no entry for the outcome at Dhū al-Qaṣṣah (the exchange of shots, «فقتلوا من بقي», Muḥammad b. Maslamah wounded); supersedes the rewrite line on S6.79 above; reading taken: the outcome given of the party as the page has it, nothing said of Abū Burdah's own fate
