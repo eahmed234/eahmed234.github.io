@@ -55,12 +55,13 @@ In Madīnah, according to [[al-Wāqidī]], the Prophet ﷺ [[al-Muʾākhāh|pair
 
 Ṭulayb fought at Badr.[^s11.87] Al-Wāqidī names him among those present; [[Ibn Saʿd]] held that al-Wāqidī alone did so, but Ibn Mandah also reported it, from [[Mūsā b. ʿUqbah]].[^i3.439]
 
-He was martyred at Ajnādayn,[^i3.439] or, it is said, at al-Yarmūk.[^s11.87] No narration is transmitted from him.[^i3.439]
+He was martyred at Ajnādayn,[^i3.439] or, it is said, at al-Yarmūk.[^s11.87] In the dating of Ibn Isḥāq and al-Wāqidī, the battle of Ajnādayn was fought on Saturday, with three nights remaining of Jumādā al-Ūlā, 13 AH.[^b9.601][^b9.603] No narration is transmitted from Ṭulayb.[^i3.439]
 
 ## References
 
 - *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr.
 
 [^i3.439]: *al-Iṣābah*, no. 4307 (3:439), with reports from Ibn Isḥāq, Mūsā b. ʿUqbah, al-Zubayr, al-Balādhurī, Ibn Abī Ḥātim and al-Ḥākim.
 [^i3.440]: *al-Iṣābah*, no. 4307 (3:440).
@@ -72,3 +73,5 @@ He was martyred at Ajnādayn,[^i3.439] or, it is said, at al-Yarmūk.[^s11.87] N
 [^s6.34]: *Subul al-Hudā*, 6:34.
 [^s11.86]: *Subul al-Hudā*, 11:86.
 [^s11.87]: *Subul al-Hudā*, 11:87, with the report of al-Wāqidī.
+[^b9.601]: *al-Bidāyah*, 9:601.
+[^b9.603]: *al-Bidāyah*, 9:603.
