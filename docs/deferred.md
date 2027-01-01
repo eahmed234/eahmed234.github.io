@@ -5065,3 +5065,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I2.363.07 — «وابن عمر وفي أوله سنة أربع» is garbled as printed; reading taken: the one who died of the spear wound is Ibn ʿUmar, not applied to Rāfiʿ
 - 2027-01-01 · ledger · I2.364.04 — «تركت القطيفة» looks like a misprint; reading taken: *qaṭīfah* as printed, no other word supplied
 - 2027-01-01 · fix · I 2:364 — «فهذا شبه» after Yaḥyā b. Bukayr's 73 looks like a misprint (perhaps «أشبه»), and the same page calls the Muʿāwiyah date relied upon; reading taken: 73 reported as Ibn Bukayr's date, no preference added
+
+## Wāthilah b. al-Asqaʿ
+- 2027-01-01 · ledger · I6.462.05 — «ووهم البخاري في ذلك» is unclear in what «ذلك» refers to and how «وهم» is read; reading taken: a note reports neither reading
+- 2027-01-01 · ledger · I6.462.12 — «ابن مائة وخمس وستين سنة» is probably a misprint; reading taken: the year 83 without the age
+- 2027-01-01 · ledger · I6.462.14 — «ثمان وسبعين» sits uneasily with his having been at Tabūk; reading taken: kept as printed and marked as possibly a misprint
