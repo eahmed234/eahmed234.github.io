@@ -8,6 +8,30 @@
 
 ## Ṣaḥīḥayn
 
+### K1762.01 · matn · plain
+> فلقيته مصعدا على أهل مكة، وأنا منهبطة، أو أنا مصعدة وهو منهبط
+(ʿĀʾishah) I met him going up to the people of Makkah while I was coming down, or I was going up and he was coming down.
+
+### K1768.03 · matn · plain
+> قال خالد: لا أشك في العشاء، ويهجع هجعة، ويذكر ذلك عن النبي صلى الله عليه وآله وسلم
+Khālid said: I have no doubt about ʿIshāʾ; and he (Ibn ʿUmar) used to sleep a short sleep, and mentioned that of the Prophet ﷺ.
+
+### K1788.03 · matn · plain
+> ثم افرغا من طوافكما، أنتظركما ها هنا
+(He said:) "Then finish your ṭawāf; I shall wait for you both here."
+
+### M1309.02 · matn · plain
+> فأين صلى العصر يوم النفر؟ قال: بالأبطح. ثم قال: افعل ما يفعل أمراؤك
+(ʿAbd al-ʿAzīz b. Rufayʿ asked Anas b. Mālik:) "Where did he pray ʿAṣr on the day of departure?" He said: "At al-Abṭaḥ." Then he said: "Do as your commanders do."
+
+### M1309.03 · taḥqīq · gloss
+> وأصل الخيف كل ما انحدر من الجبل وارتفع عن المسيل
+The root meaning of *khayf* is whatever slopes down from the mountain and rises above the watercourse.
+
+### M1313.02 · matn · plain
+> وكان على ثقل النبي صلى الله عليه وآله وسلم
+He (Abū Rāfiʿ) was in charge of the Prophet's ﷺ baggage.
+
 ### K1756.01 · matn · plain
 > أن النبي صلى الله عليه وآله وسلم صلى الظهر والعصر، والمغرب والعشاء، ثم رقد رقدة بالمحصب، ثم ركب إلى البيت فطاف به
 (Anas) The Prophet ﷺ prayed Ẓuhr, ʿAṣr, Maghrib and ʿIshāʾ, then slept a sleep at al-Muḥaṣṣab, then rode to the House and performed the ṭawāf of it.
