@@ -5271,3 +5271,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S2.177.07 — whether «عمرو بن ربيعة» with the familiar of the jinn is ʿAmr b. Luḥayy; the page does not say so; reading taken: the name kept as printed
 - 2027-01-01 · ledger · S2.177.11 — where Ibn Isḥāq's words, opened with «ويزعمون», end (through the *talbiyah* on 2:178); reading taken: the passage kept as his, marked as reported
 - 2027-01-01 · ledger · S2.178.06 — the sentence on Yaghūth repeats Kalb and seems to have lost words; reading taken: only that the people of Jurash of Madhḥij took Yaghūth
+
+## Banū Murrah
+- 2027-01-01 · rewrite · I1.682.01 — al-Ḥārith b. ʿAwf b. Abī Ḥārithah is printed «المزني», though the entry reports him heading Banū Murrah and *Subul* 4:364 calls him al-Murrī; reading taken: no nisbah given
+- 2027-01-01 · rewrite · I1.683.04 — the print says two men of the Anṣār were sent with al-Ḥārith, then speaks of one killed; reading taken: "an Anṣārī sent with him was killed", no number of those sent
