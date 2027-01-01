@@ -4855,3 +4855,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S12.130.01 — «وهو ضعيف» may judge the report on sun-heated water or only ʿĀmir's route; reading taken: "a weak report"
 - 2027-01-01 · verify · S12.169.08 — al-Māzarī's words may end before «وليست هي المؤثرة»; reading taken: the sentence on the spirit names no one
 - 2027-01-01 · verify · S12.168.06 — ʿĀmir's account of the cure and that of Muḥammad and al-Zuhrī are run together on the page; reading taken: the rebuke and washing are given as "another version of the account", without saying where that version ends
+
+## al-Ṣalāh ʿalā al-Nabī
+
+- 2027-01-01 · ledger · S12.410.05 — the print has «رواه البخاري في أبي العالية», likely for «عن»; reading taken: al-Bukhārī transmitted it from Abū al-ʿĀliyah
+- 2027-01-01 · ledger · S12.411.11 — whether «قال ابن حزم وأبو بكر الرازي وغيرهما» belongs to the view before it or the words after; reading taken: they said the view before (obligatory once in a lifetime)
+- 2027-01-01 · ledger · S12.412.10 — the passage from Sahl b. Muḥammad has gaps; reading taken: not to be used, S12.415.03 gives the point whole
