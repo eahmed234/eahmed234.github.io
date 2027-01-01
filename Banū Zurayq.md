@@ -29,7 +29,7 @@ Banū Zurayq were a clan of [[al-Khazraj]], not of [[al-Aws]],[^i2.370] descende
 
 Rāfiʿ b. Mālik b. al-ʿAjlān b. ʿAmr b. ʿĀmir b. Zurayq was present at al-ʿAqabah and was one of the *nuqabāʾ*.[^i2.369] In one report of [[Ibn Isḥāq]] he was among six men of al-Khazraj who met the Prophet ﷺ there and accepted Islam, and Ibn al-Kalbī calls him the first of the [[al-Anṣār|Anṣār]] to do so.[^s3.194][^s3.195] According to Saʿd b. ʿAbd al-Ḥamīd he was the first of the Khazraj to accept Islam.[^i2.369] [[Mūsā b. ʿUqbah]] reports that there were eight at that meeting, among them Dhakwān b. ʿAbd Qays of Banū Zurayq.[^s3.195]
 
-Dhakwān was among the twelve men who came the following year and gave [[Bayʿat al-ʿAqabah al-Ūlā|the first pledge of al-ʿAqabah]].[^s3.197] At [[Bayʿat al-ʿAqabah al-Thāniyah|the later pledge]] the Prophet ﷺ asked for twelve *naqībs* to be over their people, and Rāfiʿ was named *naqīb* of Banū Zurayq.[^s3.204]
+Dhakwān was among the twelve men who came the following year and gave [[Bayʿat al-ʿAqabah al-Ūlā|the pledge]] at al-ʿAqabah.[^s3.197] At [[Bayʿat al-ʿAqabah al-Thāniyah|the later pledge]] the Prophet ﷺ asked for twelve *naqībs* to be over their people, and Rāfiʿ was named *naqīb* of Banū Zurayq.[^s3.204]
 
 It is reported that when Rāfiʿ met the Prophet ﷺ at al-ʿAqabah, the Prophet ﷺ gave him what had been revealed to him in the ten years past. Rāfiʿ took it to Madīnah, gathered his people and recited it to them on the site of the mosque of Banū Zurayq, and the Prophet ﷺ marvelled at the straightness of its *qiblah*. Rāfiʿ is also said to have been the first to bring Sūrat Yūsuf to Madīnah.[^i2.370]
 
@@ -45,7 +45,7 @@ It is said that a man of Banū Zurayq named Sufyān married Ḥasanah, who bore 
 
 The Prophet ﷺ raced horses that had not been trained lean from Thaniyyat al-Wadāʿ to the mosque of Banū Zurayq, and [[ʿAbdullāh b. ʿUmar]] ﵄ was among the riders.[^bukh420][^musl1870] In one version Ibn ʿUmar came in first, and his horse leapt with him up to the mosque.[^musl1870] The distance was about a mile.[^s7.393]
 
-During [[Ghazwat al-Khandaq|the Trench]], the wives of the Prophet ﷺ who were not taking turns to stay with him were in a fort of [[Banū Ḥārithah]]. It is also said that they were in al-Nasr, a fort among Banū Zurayq.[^s4.367] When Salamah b. Ṣakhr, who had pronounced *ẓihār* against his wife, had to feed sixty poor people in expiation and had nothing, the Prophet ﷺ sent him to the man in charge of the *ṣadaqah* (alms) of Banū Zurayq for a *wasq* of dates.[^s9.190][^s9.191]
+During [[Ghazwat al-Khandaq|the Trench]], the wives of the Prophet ﷺ who were not taking turns to stay with him were in a fort of [[Banū Ḥārithah]]. It is also said that they were in al-Nasr, a fort among Banū Zurayq.[^s4.367] When Salamah b. Ṣakhr, who had pronounced *ẓihār* against his wife, had to feed sixty poor people in expiation and had nothing, the Prophet ﷺ sent him to the man in charge of the *ṣadaqah* (alms) of Banū Zurayq to have it handed over to him, then to feed sixty poor people with a *wasq* of dates from it and keep the rest for himself and his family.[^s9.190][^s9.191]
 
 ## Labīd b. al-Aʿṣam
 
