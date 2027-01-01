@@ -1,5 +1,8 @@
 # Deferred points
 
+## Marḥab al-Yahūdī
+- 2027-01-01 · rewrite · I6.36.03 — the print has «محمد بن مسلمة» as struck by Marḥab's stone, though the sequel and the entry point to Maḥmūd; reading taken: "the man it struck", no name
+
 ## ʿUmar b. Abī Salamah
 - 2027-01-01 · ledger · I4.487.03 / I8.404.12 — born in al-Ḥabashah «في السنة الثانية» (of what is not said) or earlier, against Ibn Isḥāq's account placing his birth after the move to Madīnah; reading taken: both reported, "the second year" kept as printed, no year tag or birth year
 - 2027-01-01 · ledger · I4.487.10 — whether «ووهم من قال: إنه قتل فيها» is al-Zubayr b. Bakkār's or Ibn Ḥajar's; reading taken: stated as a mistake, no one named
