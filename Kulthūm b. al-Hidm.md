@@ -52,6 +52,6 @@ Kulthūm is reported to have been the first of the Companions of the Messenger o
 [^i5.462]: *al-Iṣābah*, no. 7459 (5:462), from Mūsā b. ʿUqbah and others, al-Wāqidī, al-Ṭabarī and Ibn Qutaybah.
 [^i6.334]: *al-Iṣābah*, no. 8711 (6:334), from ʿUmar b. Shabbah.
 [^s3.266]: *Subul al-Hudā*, 3:266.
-[^s3.267]: *Subul al-Hudā*, 3:267, including reports from al-Zubayr b. Bakkār.
+[^s3.267]: *Subul al-Hudā*, 3:267, including a report from al-Zubayr b. Bakkār.
 [^s12.52]: *Subul al-Hudā*, 12:52.
 [^s12.53]: *Subul al-Hudā*, 12:53, from Ibn Jarīr.
