@@ -5327,3 +5327,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Wafd Azd Shanūʾah
 - 2027-01-01 · rewrite · S6.262.03–04 — the subject of «فحباهم وأكرمهم» is not named, nor whom «عنده» refers to (Farwah b. ʿAmr is the nearest antecedent); reading taken: they lodged with Farwah, were honoured and stayed ten days, no host named for either
 - 2027-01-01 · rewrite · S6.262.15 — «بذلم» is printed, apparently a misprint; reading taken: only that the people of Jurash call the mountain Kashar
+- 2027-01-01 · verify · S 6:262 — «روى ابن سعد» opens the account and «قال ابن سعد» resumes before the Jurash delegation, so whose words lie between can be read two ways; reading taken: the footnote attributes to Ibn Saʿd only the arrival and the coming of the Jurash delegation
