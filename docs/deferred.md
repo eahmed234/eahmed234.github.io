@@ -4868,3 +4868,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.335.03 — the wording explaining «العين» is terse («شفر الحوراء»); reading taken: eyelashes like a vulture's wing
 - 2027-01-01 · ledger · S9.336.08 — who «وأخرجا» are is not clear; reading taken: "both", collectors unnamed
 - 2027-01-01 · ledger · S9.337.08 — «أبي بريد بن أبي مريم» may be a misprint; reading taken: as printed
+- 2027-01-01 · verify · S9.153.03 — it is not clear whether «اقرأوا إن شئتم وظل ممدود» is the Prophet's ﷺ word or the narrator's; reading taken: "to which are joined the words", no speaker named
