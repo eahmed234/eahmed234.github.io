@@ -17,7 +17,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:314–315)"
 
 *The delegations of Juʿfī to the Prophet ﷺ*
 
-Two reports tell of [[ʿĀm al-Wufūd|delegations]] of Juʿfī to the Prophet ﷺ. In one, Qays b. Salamah and Salamah b. Yazīd accepted Islam, then went away refusing to follow him after being told that their dead mother was in the Fire. In the other, Abū Sabrah came with his two sons, they accepted Islam, and he was granted a valley in Yemen.[^s6.314][^s6.315] Neither report is dated.[^s6.314][^s6.315]
+Two reports tell of [[ʿĀm al-Wufūd|delegations]] of Juʿfī to the Prophet ﷺ. In one, Qays b. Salamah and Salamah b. Yazīd accepted Islam, then went away refusing to follow him after being told that their dead mother was in the Fire; on the road they seized camels of the ṣadaqah from one of the Companions, and he cursed them. In the other, Abū Sabrah came with his two sons, they accepted Islam, and a request for a valley in Yemen was granted.[^s6.314][^s6.315]
 
 ## Qays b. Salamah and Salamah b. Yazīd
 
@@ -37,7 +37,7 @@ Abū Sabrah complained of a growth on the back of his hand that kept him from ho
 
 ## The report about the mother
 
-On the words "And my mother is with your mother", [[al-Ṣāliḥī]] refers to his discussion in the chapter on the death of [[Āminah bint Wahb|Āminah]], the mother of the Messenger of Allāh ﷺ, and judges the isnād utterly weak.[^s6.315]
+The words "And my mother is with your mother" are treated in connection with the death of [[Āminah bint Wahb|Āminah]], the mother of the Messenger of Allāh ﷺ. [[al-Ṣāliḥī]]'s verdict on them is that the isnād is utterly weak.[^s6.315]
 
 ## References
 
