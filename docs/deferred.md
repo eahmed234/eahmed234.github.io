@@ -4913,3 +4913,18 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I5.323.09 — *al-Iṣābah*'s quotation of al-Bukhārī has «عبيد الله بن عمر», al-Bukhārī 4011 has «عبد الله»; reading taken: each as printed, al-Bukhārī leads
 - 2027-01-01 · ledger · I5.324.11 — «فغاضب عمر قدامة وهجره»: which of the two shunned the other is not plain; reading taken: they were at odds and one shunned the other
 - 2027-01-01 · rewrite · B 10:110 — al-Jārūd's obituary says ʿUmar removed Qudāmah from «اليمن», apparently a slip for al-Baḥrayn; reading taken: the passage is not used
+## Tafsīr al-Nabī
+- 2027-01-01 · ledger · S9.145.03 — «عدي بن حيان» may be a misprint; reading taken: as printed, ʿAdī b. Ḥayyān
+- 2027-01-01 · ledger · S9.147.01 — «هم قوم هذا» does not say who "this one" is; reading taken: no one named
+- 2027-01-01 · ledger · S9.148.07 — Ibn ʿUmar's wording gives «الحسنى» twice; reading taken: rendered as printed
+- 2027-01-01 · ledger · S9.148.09 — «جابر بن عبد الله بن وثاب» may be a misprint; reading taken: as printed
+- 2027-01-01 · ledger · S9.153.04 — «كما بين السماء» appears to lack «والأرض»; reading taken: not supplied
+- 2027-01-01 · ledger · S9.154.09 — the narrator of «وروى عن زيد بن أسلم» is not named; reading taken: left unnamed
+- 2027-01-01 · ledger · S9.329.01 — ʿIyāḍ al-Ashʿarī's report on 5:54 breaks off before the Prophet's ﷺ words; reading taken: no explanation supplied
+- 2027-01-01 · ledger · S9.333.11 — «فمات بالرملة» is printed inside the quoted saying; reading taken: the narrator's words
+- 2027-01-01 · ledger · S9.334.02 — Abū Sūrah, nephew of Ayyūb, is printed as asking the Prophet ﷺ himself; reading taken: as printed
+- 2027-01-01 · ledger · S9.335.03 — the wording explaining «العين» is terse («شفر الحوراء»); reading taken: eyelashes like a vulture's wing
+- 2027-01-01 · ledger · S9.336.08 — who «وأخرجا» are is not clear; reading taken: "both", collectors unnamed
+- 2027-01-01 · ledger · S9.337.08 — «أبي بريد بن أبي مريم» may be a misprint; reading taken: as printed
+- 2027-01-01 · verify · S9.153.03 — it is not clear whether «اقرأوا إن شئتم وظل ممدود» is the Prophet's ﷺ word or the narrator's; reading taken: "to which are joined the words", no speaker named
+- 2027-01-01 · verify · S9.330.01 — it is not clear whether «فساخ الجبل، وخر موسى صعقا» is part of the Prophet's ﷺ words or the narrator's; reading taken: told as what happened, not as his saying
