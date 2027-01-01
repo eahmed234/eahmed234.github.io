@@ -121,7 +121,7 @@ When he wished to sleep in a state of *janābah*, he washed his private part and
 
 ## Differences and their reconciliation
 
-**Facing the qiblah.** Besides the prohibition reported by Salmān,[^musl262] Ibn ʿUmar said that from the roof of [[Ḥafṣah bint ʿUmar|Ḥafṣah]]'s house he saw the Prophet ﷺ relieving himself with his back to the qiblah, facing al-Shām.[^bukh148] Jābir said that the Prophet ﷺ had forbidden facing the qiblah while urinating, and that he saw him facing it a year before his death.[^s8.13]
+**Facing the qiblah.** Besides the prohibition reported by Salmān,[^musl262] there are reports on facing the qiblah or turning the back to it in buildings.[^s8.13] Ibn ʿUmar said that from the roof of [[Ḥafṣah bint ʿUmar|Ḥafṣah]]'s house he saw the Prophet ﷺ relieving himself with his back to the qiblah, facing al-Shām.[^bukh148] Jābir said that the Prophet ﷺ had forbidden facing the qiblah while urinating, and that he saw him facing it a year before his death.[^s8.13]
 
 **Urinating standing.** One explanation of Ḥudhayfah's report is that it showed the act to be permitted; it is also said that the reason was a pain at the back of his knee, or that he did it as a cure.[^s8.19] A report from Abū Hurayrah gives a wound behind the knee as the reason;[^s8.14] al-Ḥākim held it sound, but [[al-Dhahabī]] objected that one of its narrators had been declared weak.[^s8.14n] ʿĀʾishah's denial is taken to refer to standing as a habit, since he did it several times out of necessity.[^s8.19]
 

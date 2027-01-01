@@ -4695,3 +4695,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S8.63.01 — «فانتبه» (he woke) reads oddly in Umm Hāniʾ's report; reading taken: rendered as printed, so a note should omit the word
 - 2027-01-01 · ledger · S8.66.09 — «فأخذ أثر شعرة فبلها» is unclear; reading taken: rendered word for word, so a note should say no more than that he saw a spot the water had missed and wetted a hair's trace
 - 2027-01-01 · ledger · S8.67.10 — tanbīh 4 opens «لا يتيمم عند إرادة النوم», which sits oddly with what follows; reading taken: quoted as printed, so a note should draw no rule from it
+- 2027-01-01 · fix · S 8:13 — ledger has no entry for the heading «في استقبال القبلة واستدبارها في البنيان»; reading taken: the note says there are reports on facing the qiblah or turning the back to it in buildings, and draws no reconciliation from it
