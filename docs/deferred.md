@@ -5357,3 +5357,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S6.307.03, S6.88.11 — the delegation is placed in the truce before Khaybar, the expedition that followed it in Jumādā al-Ākhirah of year 6; reading taken: both reported with the *Zād al-Maʿād* remark (S6.89.25), no year tag
 - 2027-01-01 · rewrite · S 6:307, 6:88, 6:90 — the raiders' clan is printed «الضليع» at 6:307 and «الصليع» at 6:88 and 6:90; reading taken: "al-Ḍulayʿ", as at 6:307
 - 2027-01-01 · verify · S 6:90 — the gloss vocalises «عوض» with a ḍād, while 6:88 and 6:307 print «عوص»; reading taken: "ʿAwṣ", as in the narrative
+
+## Wafd Jarm
+- 2027-01-01 · ledger · S6.309.11 — the print has «فانطلق بأبي»; reading taken: "my father went off"
+- 2027-01-01 · ledger · S6.309.18 — «قميصا من معقد البحرين» is not glossed on the page; reading taken: "a shirt of maʿqid al-Baḥrayn", left transliterated
