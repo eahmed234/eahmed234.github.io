@@ -1112,3 +1112,4 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2027-01-01 07:00	Dhū al-Majāz	1	52	0	0	-	-	-	clean
 2027-01-01 07:03	al-Khandamah	1	56	0	0	-	-	-	clean
 2027-01-01 07:05	Sarif	1	47	0	1	1	0	0	fixed
+2027-01-01 07:19	al-Yamāmah	1	62	2	1	2	0	1	fixed, re-audit

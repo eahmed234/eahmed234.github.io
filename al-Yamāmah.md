@@ -54,9 +54,11 @@ When the people of al-Yamāmah apostatised, Thumāmah held firm to Islam and lef
 
 ## The Battle of al-Yamāmah
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent [[ʿIkrimah b. Abī Jahl]] and [[Shuraḥbīl b. Ḥasanah]] against Musaylimah, but they could not withstand Banū Ḥanīfah. He then sent [[Khālid b. al-Walīd]] to fight them at al-Yamāmah, with [[Thābit b. Qays]] over the [[al-Anṣār|Anṣār]].[^b9.465] Musaylimah was killed on the day of al-Yamāmah.[^b9.159] [[Waḥshī b. Ḥarb|Waḥshī]] pierced him with his javelin, and a man of the Anṣār struck him on the head with a sword.[^bukh4072]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent [[ʿIkrimah b. Abī Jahl]] and [[Shuraḥbīl b. Ḥasanah]] against Musaylimah, but they could not withstand Banū Ḥanīfah. He then sent [[Khālid b. al-Walīd]] to fight them at al-Yamāmah, with [[Thābit b. Qays]] over the [[al-Anṣār|Anṣār]].[^b9.465] Allāh gave the Muslims victory and the unbelievers fled. They were driven into the Garden of Death, and the Muslims broke into it until they reached Musaylimah,[^b9.469] who was killed on the day of al-Yamāmah.[^b9.159] [[Waḥshī b. Ḥarb|Waḥshī]] pierced him with his javelin, and a man of the Anṣār struck him on the head with a sword.[^bukh4072]
 
-Thābit b. Qays, carrying the banner of the Anṣār, stood firm until he was killed.[^b9.468] Others of the Muslims killed that day included [[Zayd b. al-Khaṭṭāb]], who had their banner,[^i2.500] [[Abū Ḥudhayfah b. ʿUtbah]] and [[ʿAbbād b. Bishr]],[^b9.502] and [[Sālim Mawlā Abī Ḥudhayfah|Sālim, the *mawlā* of Abū Ḥudhayfah]] ﵃.[^s11.333] The losses led [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] to urge Abū Bakr to have the Qurʾān collected, for fear that much of it would be lost if its reciters went on being killed in battle. Abū Bakr charged [[Zayd b. Thābit]] ﵁ with the task.[^bukh4679]
+Nearly ten thousand of the enemy were killed in the garden and on the battlefield, or, it is said, twenty-one thousand, and six hundred of the Muslims, or, it is said, five hundred.[^b9.470] The Muslim dead are also put at four hundred and fifty, among them bearers of the Qurʾān and Companions.[^b9.502] Thābit b. Qays, carrying the banner of the Anṣār, stood firm until he was killed.[^b9.468] Others of the Muslims killed that day included [[Zayd b. al-Khaṭṭāb]], who had their banner,[^i2.500] [[Abū Ḥudhayfah b. ʿUtbah]] and [[ʿAbbād b. Bishr]],[^b9.502] and [[Sālim Mawlā Abī Ḥudhayfah|Sālim, the *mawlā* of Abū Ḥudhayfah]] ﵃.[^s11.333] The losses led [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] to urge Abū Bakr to have the Qurʾān collected, for fear that much of it would be lost if its reciters went on being killed in battle. Abū Bakr charged [[Zayd b. Thābit]] ﵁ with the task.[^bukh4679]
+
+Khālid made peace with Banū Ḥanīfah, treating with Mujjāʿah b. Murārah on their behalf, on terms of the gold and silver, the armour, the horses and half the slaves. He then called them to Islam, and all of them accepted it and returned to the truth.[^b9.471]
 
 ## The date of the battle
 
@@ -98,6 +100,9 @@ Khalīfah b. Khayyāṭ, Muḥammad b. Jarīr and many early authorities placed 
 [^b9.159]: *al-Bidāyah wa-l-Nihāyah*, 9:159.
 [^b9.465]: *al-Bidāyah wa-l-Nihāyah*, 9:465.
 [^b9.468]: *al-Bidāyah wa-l-Nihāyah*, 9:468.
+[^b9.469]: *al-Bidāyah wa-l-Nihāyah*, 9:469.
+[^b9.470]: *al-Bidāyah wa-l-Nihāyah*, 9:470.
+[^b9.471]: *al-Bidāyah wa-l-Nihāyah*, 9:471.
 [^b9.472]: *al-Bidāyah wa-l-Nihāyah*, 9:472.
 [^b9.502]: *al-Bidāyah wa-l-Nihāyah*, 9:502.
 [^b9.510]: *al-Bidāyah wa-l-Nihāyah*, 9:510.
