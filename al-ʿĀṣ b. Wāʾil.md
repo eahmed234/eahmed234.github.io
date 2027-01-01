@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:462); Ṣaḥīḥ al-Bukhār
 
 *Man of Banū Sahm of Quraysh, and one of those in Makkah who mocked the Prophet ﷺ*
 
-Al-ʿĀṣ b. Wāʾil al-Sahmī, Abū ʿAmr, was one of those of [[Quraysh]] who mocked the Messenger of Allāh ﷺ.[^bukh3864][^i4.165][^s2.460][^s2.462] Qurʾān was sent down about him when he refused to pay [[Khabbāb b. al-Aratt]] ﵁ a debt unless Khabbāb disbelieved in Muḥammad ﷺ.[^bukh2091] He gave [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ his protection when ʿUmar accepted Islam,[^bukh3865] but himself died an idolater.[^s2.374]
+Al-ʿĀṣ b. Wāʾil al-Sahmī, Abū ʿAmr, was one of those of [[Quraysh]] who mocked the Messenger of Allāh ﷺ.[^bukh3864][^s2.374][^s2.460][^s2.462] Qurʾān was sent down about him when he refused to pay [[Khabbāb b. al-Aratt]] ﵁ a debt unless Khabbāb disbelieved in Muḥammad ﷺ.[^bukh2091] He gave [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ his protection when ʿUmar accepted Islam,[^bukh3865] but himself died an idolater.[^s2.374]
 
 ## Lineage and family
 
@@ -35,17 +35,17 @@ He was al-ʿĀṣ b. Wāʾil b. Hāshim b. Suʿayd b. Sahm b. ʿAmr b. Huṣay�
 
 ## The man of Zubayd
 
-Al-ʿĀṣ was a man of standing and honour in [[Makkah al-Mukarramah|Makkah]]. A man of Zubayd brought merchandise to the town; al-ʿĀṣ bought it and then withheld what he owed for it. The man appealed against him to the clans of al-Aḥlāf (ʿAbd al-Dār, Makhzūm, Jumaḥ and Sahm), who refused to help him and drove him off. He then climbed [[Jabal Abū Qubays|Abū Qubays]] at sunrise, while Quraysh sat around the Kaʿbah, and cried out his wrong in verse. [[al-Zubayr b. ʿAbd al-Muṭṭalib]] took up the matter, and Hāshim, Zuhrah and Taym made a pact to stand with the wronged until his due was restored. This was [[Ḥilf al-Fuḍūl]], at which the Prophet ﷺ was present. Its members then went to al-ʿĀṣ, took the goods from him and handed them back to the man.[^s2.154]
+Al-ʿĀṣ was a man of standing and honour in [[Makkah al-Mukarramah|Makkah]]. A man of Zubayd brought merchandise to the town; al-ʿĀṣ bought it and then withheld what he owed for it. The man appealed against him to the clans of al-Aḥlāf (ʿAbd al-Dār, Makhzūm, Jumaḥ and Sahm), who refused to help him and rebuked him. He then climbed [[Jabal Abū Qubays|Abū Qubays]] at sunrise, while Quraysh sat around the Kaʿbah, and cried out his wrong in verse. [[al-Zubayr b. ʿAbd al-Muṭṭalib]] took up the matter, and Hāshim, Zuhrah and Taym made a pact to stand with the wronged until his due was restored. This was [[Ḥilf al-Fuḍūl]], at which the Prophet ﷺ was present. Its members then went to al-ʿĀṣ, took the goods from him and handed them back to the man.[^s2.154]
 
 ## Opposition to the Prophet ﷺ
 
 Al-ʿĀṣ was among the polytheists who gathered and asked the Messenger of Allāh ﷺ for a sign, that he split the moon for them if he was truthful. When [[Inshiqāq al-Qamar|the moon was split]] they said that Muḥammad had bewitched their eyes.[^s9.430]
 
-With al-Aswad b. al-Muṭṭalib, [[al-Walīd b. al-Mughīrah]] and [[Umayyah b. Khalaf]], he accosted the Prophet ﷺ as he was circling the Kaʿbah. They offered him wealth and whatever women he wished to marry if he would stop reviling their gods, and proposed that he worship their gods for a year and they worship his God for a year. Allāh then sent down [[Sūrat al-Kāfirūn]].[^s2.425]
+With al-Aswad b. al-Muṭṭalib, [[al-Walīd b. al-Mughīrah]] and [[Umayyah b. Khalaf]], he accosted the Prophet ﷺ as he was circling the Kaʿbah. They offered him wealth and whatever women he wished to marry if he would stop reviling their gods; if he would not, they proposed that he worship their gods for a year and they worship his God for a year. Allāh then sent down [[Sūrat al-Kāfirūn]].[^s2.425]
 
 ### Khabbāb's debt
 
-Khabbāb was a smith in the Jāhiliyyah, and al-ʿĀṣ owed him a debt.[^bukh2091] In another report Khabbāb had made swords for him.[^s2.462] When Khabbāb came to ask for payment, al-ʿĀṣ said: "I will not give you until you disbelieve in Muḥammad ﷺ." Khabbāb answered that he would not disbelieve until Allāh caused al-ʿĀṣ to die and he was then raised. Al-ʿĀṣ said: "Leave me until I die and am raised, for I shall be given wealth and children, and I will pay you."[^bukh2091][^bukh2425] In Muslim's report he asked, "And am I to be raised after death?"[^musl2795] There then came down the verses of [[Sūrat Maryam]], "Have you seen him who disbelieved in Our signs and said, 'I shall surely be given wealth and children'?"[^bukh2091][^musl2795]
+Khabbāb was a smith in the Jāhiliyyah, and al-ʿĀṣ owed him a debt.[^bukh2091] In another report Khabbāb had made swords, or a sword, for him.[^s2.462] When Khabbāb came to ask for payment, al-ʿĀṣ said: "I will not give you until you disbelieve in Muḥammad ﷺ." Khabbāb answered that he would not disbelieve until Allāh caused al-ʿĀṣ to die and he was then raised. Al-ʿĀṣ said: "Leave me until I die and am raised, for I shall be given wealth and children, and I will pay you."[^bukh2091][^bukh2425] In Muslim's report he asked, "And am I to be raised after death?"[^musl2795] In another he added: "By Allāh, you and your companion, Khabbāb, will not be more favoured with Allāh than I, nor have a greater share."[^s2.462] There then came down the verses of [[Sūrat Maryam]], "Have you seen him who disbelieved in Our signs and said, 'I shall surely be given wealth and children'?"[^bukh2091][^musl2795]
 
 ### Al-Kawthar
 
@@ -63,7 +63,7 @@ After [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ had left the protection of Ibn al
 
 ## Death
 
-Al-ʿĀṣ is listed fifth among the [[al-Mustahziʾūn|mockers]] against whom Allāh sufficed His Messenger ﷺ.[^s2.460][^s2.462] He was riding a donkey (or, it is said, a white she-mule) towards [[al-Ṭāʾif]]. In one of the ravines the animal lay down with him on a *shibriqah*, a thorny plant; a thorn struck his leg, which swelled until it was like a camel's neck, and he died.[^s2.462] It is also reported, with a weak chain, that when the animal lay down with him he was stung and died on the spot.[^s2.462] The year is not recorded.
+Al-ʿĀṣ was one of the [[al-Mustahziʾūn|mockers]] against whom Allāh sufficed His Messenger ﷺ.[^s2.460][^s2.462] He was riding a donkey (or, it is said, a white she-mule) towards [[al-Ṭāʾif]]. In one of the ravines the animal lay down with him on a *shibriqah*, a thorny plant; a thorn struck his leg, which swelled until it was like a camel's neck, and he died.[^s2.462] In a report graded sound, the thorn entered the hollow of his foot and killed him.[^s10.254] It is also reported, with a weak chain, that when the animal lay down with him he was stung and died on the spot.[^s2.462]
 
 ## Disputes
 
@@ -84,13 +84,14 @@ Al-ʿĀṣ is listed fifth among the [[al-Mustahziʾūn|mockers]] against whom A
 [^bukh3865]: *Ṣaḥīḥ al-Bukhārī*, no. 3865.
 [^musl2795]: *Ṣaḥīḥ Muslim*, no. 2795.
 [^s2.154]: *Subul al-Hudā*, 2:154.
-[^s2.374]: *Subul al-Hudā*, 2:374.
+[^s2.374]: *Subul al-Hudā*, 2:374, from Ibn Isḥāq, with a sound chain from Ibn ʿUmar.
 [^s2.411]: *Subul al-Hudā*, 2:411, from Ibn Isḥāq, from al-Qāsim b. Muḥammad.
 [^s2.425]: *Subul al-Hudā*, 2:425, from Ibn Jarīr, Ibn Abī Ḥātim, al-Ṭabarānī and others.
 [^s2.460]: *Subul al-Hudā*, 2:460.
-[^s2.462]: *Subul al-Hudā*, 2:462: the account of the thorn from al-Balādhurī, that of the sting from Abū Nuʿaym; the swords in a report from al-Bukhārī, Muslim and Ibn Isḥāq.
+[^s2.462]: *Subul al-Hudā*, 2:462: the account of the thorn from al-Balādhurī, that of the sting from Abū Nuʿaym; the swords and the oath in a report from al-Bukhārī, Muslim and Ibn Isḥāq.
 [^s6.167]: *Subul al-Hudā*, 6:167.
 [^s9.430]: *Subul al-Hudā*, 9:430, from Ibn ʿAbbās, in Abū Nuʿaym.
+[^s10.254]: *Subul al-Hudā*, 10:254, from Ibn ʿAbbās, in Abū Nuʿaym and al-Bayhaqī; graded sound by al-Ḍiyāʾ in *al-Mukhtārah*.
 [^s10.476]: *Subul al-Hudā*, 10:476.
 [^s10.477]: *Subul al-Hudā*, 10:477, the saying from Ibn Isḥāq and Ibn ʿUqbah, from Yazīd b. Rūmān.
 [^s11.19]: *Subul al-Hudā*, 11:19, from Yūnus b. Bukayr, from Muḥammad b. ʿAlī b. al-Ḥusayn.
