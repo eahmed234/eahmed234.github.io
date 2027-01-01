@@ -5319,3 +5319,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Yamāmah
 - 2027-01-01 · fix · I 5:273 — «وأقطعه أرضا بالبحرين» (al-Baghawī, subject unstated) beside Ibn al-Sakan's grant in al-Yamāmah; whether a rival account or a second grant is not said; reading taken: the note gives the grant in al-Yamāmah and adds that Furāt is also reported to have been granted land in al-Baḥrayn, naming no grantor for the second
+
+## Wafd Judhām
+- 2027-01-01 · ledger · S6.307.05 — the document prints «يدعوهم إلى رسوله» with no mention of Allāh before it; reading taken: "calling them to His Messenger", as printed
+- 2027-01-01 · ledger · S6.307.17 — «وعلمه أم الكتاب» does not say whether Diḥyah taught Ḥassān or the reverse; reading taken: neither is named as teacher
+- 2027-01-01 · ledger · S6.307.22 — «بكراع الغميم» beside Wādī Madār on the side of the Ḥarrah may be a misprint, and the last sentence's division is unclear; reading taken: as printed
