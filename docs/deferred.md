@@ -4746,4 +4746,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S7.352.01 — «وسائر جسده أهلة», perhaps «أهله»; reading taken: who coated the rest of the body is not stated
 - 2027-01-01 · verify · S7.346.06 — «سبع» but six things are named; reading taken: "speaks of seven things and names" the six
 - 2027-01-01 · verify · S7.348.06 — the Prophet's ﷺ answer; reading taken in the note: "he himself had been ordered", no one named as giving the order
-- 2027-01-01 · verify · S7.353.02–04 — unclear whether al-Bayhaqī's words run past the first answer; reading taken: only the weakness of Muslim al-Mulāʾī is given to al-Bayhaqī, the other answers name no speaker
+- 2027-01-01 · verify · S7.353.02–04 — unclear whether al-Bayhaqī's words run past the first answer; reading taken (after the blind audit): the numbered answers opened by «قال البيهقي» are given to al-Bayhaqī as his arguments
