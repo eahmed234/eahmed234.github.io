@@ -4902,3 +4902,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S2.206.08 — the gharīb entry is garbled and glosses a word not in the chapter's text; reading taken: gloss recorded only, not to be used in the note
 ## al-Rujūm ʿinda al-Mabʿath
 - 2027-01-01 · rewrite · S2.205.14 — «وفي هذا نظر» does not say which of the preceding words it objects to; reading taken: placed after al-Qurṭubī's second statement (missiles from the Prophet's ﷺ birth)
+
+## Rajm al-Yahūdiyyayn
+- 2027-01-01 · ledger · S3.407.03 — «قال: صدق محمد» names no speaker (al-Bukhārī 3635 and 6841 have «قالوا»); reading taken: "He said", no speaker named
+- 2027-01-01 · ledger · S3.407.15 — the editors' takhrīj prints «مسلم (١٣٢٧)» where the report is no. 1700 in the numbering used here; reading taken: as printed, the report to be cited from Muslim 1700
+- 2027-01-01 · rewrite · M1700.01–05 — al-Barāʾ's report speaks of one flogged and blackened Jew only, not of a man and a woman, though *Subul* 3:406 names al-Barāʾ among the sources of its account; reading taken: given as al-Barāʾ's own report of one man, without saying it is or is not a separate occasion
+- 2027-01-01 · verify · S3.407.10 — «أما والله يا أبا القاسم إنهم ليعرفون…» follows a «وفي رواية» variant and it is not marked whether it continues the young man's speech; reading taken: given as words addressed to the Prophet ﷺ, no speaker named
