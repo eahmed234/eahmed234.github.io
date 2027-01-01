@@ -63,11 +63,11 @@ The Prophet ﷺ said: "The best of our horsemen today was [[Abū Qatādah al-An�
 
 ## Khaybar
 
-Three nights later they set out for [[Ghazwat Khaybar|Khaybar]].[^musl1807] There ʿĀmir fought a duel with Marḥab, his own sword came back upon him, and he died of the wound. Hearing people say that ʿĀmir's deeds were void because he had killed himself, Salamah came to the Prophet ﷺ weeping, and the Prophet ﷺ answered that whoever said so was wrong and that ʿĀmir had his reward twice.[^musl1807] In another report it was on the way back that the Prophet ﷺ, seeing Salamah pale, asked what was wrong, and said that ʿĀmir had two rewards and had striven and fought in the way of Allāh.[^bukh6148] At Khaybar the Prophet ﷺ also sent Salamah to fetch [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, whose eyes were sore, and Salamah led him to him.[^musl1807] Salamah himself was struck on the shin at [[Khaybar]]; the Prophet ﷺ blew on the wound three times, and it never troubled him again, though its mark remained.[^bukh4206]
+Three nights later they set out for [[Ghazwat Khaybar|Khaybar]].[^musl1807] There ʿĀmir fought a duel with Marḥab, his own sword came back upon him, and he died of the wound. Hearing people say that ʿĀmir's deeds were void because he had killed himself, Salamah came to the Prophet ﷺ weeping, and the Prophet ﷺ answered that whoever said so was wrong and that ʿĀmir had his reward twice.[^musl1807] In another report it was on the way back that the Prophet ﷺ, seeing Salamah pale, asked what was wrong, and said that ʿĀmir had two rewards and had striven and fought.[^bukh6148] At Khaybar the Prophet ﷺ also sent Salamah to fetch [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, whose eyes were sore, and Salamah led him to him.[^musl1807] Salamah himself was struck on the shin at [[Khaybar]]; the Prophet ﷺ blew on the wound three times, and it never troubled him again, though its mark remained.[^bukh4206]
 
 ## Other campaigns
 
-Salamah fought in seven campaigns with the Prophet ﷺ, among them Khaybar, al-Ḥudaybiyah, [[Ghazwat Ḥunayn|Ḥunayn]] and Dhū Qarad,[^bukh4273] and in nine of the expeditions that the Prophet ﷺ sent out, one under [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and one under [[Usāmah b. Zayd|Usāmah]] ﵁,[^bukh4270] as well as under [[Zayd b. Ḥārithah|Ibn Ḥārithah]] ﵁.[^bukh4272]
+Salamah fought in seven campaigns with the Prophet ﷺ, among them Khaybar, al-Ḥudaybiyah, [[Ghazwat Ḥunayn|Ḥunayn]] and Dhū Qarad,[^bukh4273] and in nine of the expeditions that the Prophet ﷺ sent out, one under [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ and one under [[Usāmah b. Zayd|Usāmah]] ﵁,[^bukh4270] as well as under [[Zayd b. Ḥārithah|Ibn Ḥārithah]] ﵁.[^bukh4272][^i2.497]
 
 In the campaign against [[Banū Hawāzin|Hawāzin]] Salamah ran after a man who had made off on a red camel, seized the camel, struck off the man's head, and was given all his spoil.[^musl1754] In another report the man was a spy of the polytheists who came to the Prophet ﷺ while he was on a journey, and the Prophet ﷺ ordered that he be sought and killed.[^bukh3051][^s5.337] At [[Ḥunayn]] Salamah passed the Prophet ﷺ in flight, and the Prophet ﷺ, on his grey mule, said: "Ibn al-Akwaʿ has seen a fright."[^musl1777] The words "in flight" in his report describe Salamah, not the Prophet ﷺ.[^s5.348]
 
@@ -98,6 +98,7 @@ He stayed at al-Rabadhah until, some nights before he died, he came down to Mad�
 - al-Ṣāliḥī, *Subul al-Hudā war-Rashād*
 - Ibn Ḥajar, *al-Iṣābah fī Tamyīz al-Ṣaḥābah*
 
+[^i2.497]: *al-Iṣābah*, no. 2897 (2:497).
 [^i3.127]: *al-Iṣābah*, no. 3401 (3:127).
 [^i3.471]: *al-Iṣābah*, no. 4411 (3:471).
 [^i3.472]: *al-Iṣābah*, no. 4411 (3:472).
