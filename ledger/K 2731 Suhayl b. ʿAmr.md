@@ -36,6 +36,10 @@ Suhayl said: "By Allāh, if we knew you were the Messenger of Allāh we would no
 > وأبى سهيل أن يقاضي رسول الله صلى الله عليه وآله وسلم إلا على ذلك
 (al-Miswar and Marwān:) Suhayl refused to make terms with the Messenger of Allāh ﷺ except on that condition (the return of those who came).
 
+### K4180.02 · matn · plain
+> فرد رسول الله صلى الله عليه وآله وسلم أبا جندل بن سهيل يومئذ إلى أبيه سهيل بن عمرو
+(al-Miswar and Marwān:) the Messenger of Allāh ﷺ returned Abū Jandal b. Suhayl that day to his father Suhayl b. ʿAmr.
+
 ### M1784.01 · matn · plain
 > أن قريشا صالحوا النبي صلى الله عليه وآله وسلم. فيهم سهل بن عمرو
 (Anas:) Quraysh made a settlement with the Prophet ﷺ; among them was Suhayl b. ʿAmr.

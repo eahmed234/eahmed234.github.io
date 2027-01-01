@@ -971,3 +971,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2027-01-01 02:26	Banū Thaqīf	1	104	0	0	-	-	-	clean
 2027-01-01 02:27	Ḥunayn	1	58	0	0	-	-	-	clean
 2027-01-01 02:27	al-Barāʾ b. ʿĀzib	1	76	0	2	2	0	0	fixed
+2027-01-01 02:26	Suhayl b. ʿAmr	1	128	2	1	3	0	0	fixed, re-audit
+2027-01-01 02:27	Suhayl b. ʿAmr	2	125	0	0	-	-	-	passed
