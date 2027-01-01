@@ -47,7 +47,7 @@ The Prophet ﷺ put him in charge of the *ṣadaqāt* of his people.[^i2.455] He
 
 ## After the Prophet's death
 
-During the *riddah* al-Zibriqān paid the *ṣadaqāt* to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who confirmed him in his charge, and afterwards to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i2.455] He and [[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]] ﵁ brought the *ṣadaqāt* of their peoples to Abū Bakr, to strengthen him against the apostates, and this gave the two of them lasting honour among their peoples and others.[^b9.451] Verses of his speak of his faithfulness in paying the *zakāh* and of Qays b. ʿĀṣim and the camels of the Messenger ﷺ.[^i2.455]
+During the *riddah* al-Zibriqān paid the *ṣadaqāt* to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, who confirmed him in his charge, and afterwards to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i2.455] He and [[ʿAdī b. Ḥātim al-Ṭāʾī|ʿAdī b. Ḥātim]] ﵁ brought the *ṣadaqāt* of their peoples to Abū Bakr, to strengthen him against the apostates, and this gave the two of them lasting honour among their peoples and others.[^b9.451] Verses of his speak of his faithfulness in paying the *zakāh* and of Qays b. ʿĀṣim's interfering with the camels of the Messenger ﷺ.[^i2.455]
 
 [[Khālid b. al-Walīd]] ﵁ left him as his deputy over al-Anbār when he marched on ʿAyn al-Tamr.[^b9.528] A complaint about his water, called Thunyān, came before ʿUmar. Al-Zibriqān asked, "May I not withhold what I dug?" and ʿUmar replied that if he withheld his water from the wayfarer, he would never live alongside him in Najd.[^i4.69]
 
@@ -59,7 +59,7 @@ Al-Ḥuṭayʾah praised his new hosts without attacking al-Zibriqān until al-Z
 
 ## Later life
 
-Al-Zibriqān lived into the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i2.455] He lost his sight, and is counted among the nobles who went blind. After he had become blind he came in to Ziyād, who brought him near and seated him beside him.[^i2.455] It is also reported that he came in a delegation to ʿAbd al-Malik with twenty-five horses, gave the pedigree of each through its sires and dams, and swore a different oath over each one. ʿAbd al-Malik said that the variety of his oaths amazed him more than his knowledge of horses' pedigrees.[^i2.455]
+Al-Zibriqān lived into the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]].[^i2.455] He lost his sight, and is counted among the nobles who went blind. After he had become blind he came in to Ziyād, who brought him near and seated him beside him.[^i2.455] It is also reported that he came to ʿAbd al-Malik with twenty-five horses, gave the pedigree of each through its sires and dams, and swore a different oath over each one. ʿAbd al-Malik said that the variety of his oaths amazed him more than his knowledge of horses' pedigrees.[^i2.455]
 
 ## References
 
