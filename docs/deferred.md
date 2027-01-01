@@ -5324,3 +5324,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S6.343.13 — «ثم أمره … علينا: فكان يومنا», likely a slip for «يؤمنا»; reading taken: he was made commander over them, «فكان يومنا» left unrendered
 - 2027-01-01 · ledger · S6.344.04 — the page does not mark where the words quoted from *al-Nūr* end; reading taken: «ولا أعلمه صلى … إلا عليه» read as their continuation, and the later verdict on the Muslim ḥadīth left without a named speaker
 - 2027-01-01 · ledger · S6.344.06 — «حديث عبادة في مسلم», the print may intend another narrator's name; reading taken: "ʿUbādah", as printed
+- 2027-01-01 · rewrite · S6.344.06 — «حديث عبادة»; M 973 carries the reports naming Suhayl alone from ʿAbbād b. ʿAbdallāh b. al-Zubayr, from ʿĀʾishah; reading taken: the note names no narrator
