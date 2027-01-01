@@ -4973,3 +4973,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I7.325.04 — «أبو يعلى بن عطاء» is possibly Yaʿlā b. ʿAṭāʾ; reading taken: as printed
 - 2027-01-01 · ledger · I7.325.05 — «العقيلي … العقيلات» looks like al-ʿAbalī / al-ʿAbalāt; reading taken: as printed
 - 2027-01-01 · ledger · I7.325.07 — where al-Baghawī's words end; reading taken: the verdict on Ḥunayn/Jubayr is not attributed to al-Baghawī
+- 2027-01-01 · rewrite · I7.324.02 — whom «وهو قول الواقدي» covers; reading taken: both variant kunyahs given with no speaker named
