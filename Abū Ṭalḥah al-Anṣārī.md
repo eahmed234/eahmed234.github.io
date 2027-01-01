@@ -95,7 +95,7 @@ The year of his death is disputed. Al-Wāqidī, followed by Ibn Numayr, Yaḥyā
 
 A report tells of a man of the Anṣār called Abū Ṭalḥah who took in a guest and preferred him with his own food, and about whom was revealed "and they prefer others over themselves". Al-Khaṭīb held that this was not the husband of Umm Sulaym. Others stated firmly that it was he, and Ibn Ḥajar sees nothing against the incident having occurred early after [[Abū Hurayrah]] ﵁ came to Madīnah, before he knew most of its people.[^i7.194]
 
-Al-Ṣāliḥī holds his pairing in brotherhood with Abū ʿUbaydah to be sounder than what [[Ibn Isḥāq]] and Abū ʿUmar mention, the pairing of Abū ʿUbaydah with [[Saʿd b. Muʿādh]] ﵁, unless Abū ʿUbaydah was paired with both.[^s3.365]
+Al-Ṣāliḥī holds his pairing in brotherhood with Abū ʿUbaydah to be sounder than what [[Ibn Isḥāq]] and Abū ʿUmar mention, unless the Prophet ﷺ paired Abū ʿUbaydah and [[Saʿd b. Muʿādh]] ﵁.[^s3.365]
 
 ## Merits
 
