@@ -4911,6 +4911,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S12.130.01 — «وهو ضعيف» may judge the report on sun-heated water or only ʿĀmir's route; reading taken: "a weak report"
 - 2027-01-01 · verify · S12.169.08 — al-Māzarī's words may end before «وليست هي المؤثرة»; reading taken: the sentence on the spirit names no one
 - 2027-01-01 · verify · S12.168.06 — ʿĀmir's account of the cure and that of Muḥammad and al-Zuhrī are run together on the page; reading taken: the rebuke and washing are given as "another version of the account", without saying where that version ends
+- 2027-01-01 · fix · S12.130.01 — «وهو ضعيف» may judge only al-Dāraquṭnī's route from ʿĀmir; reading taken (replaces the verify line above): "its narration through ʿĀmir is weak"
 
 ## Raʿy al-Ghanam
 - 2027-01-01 · ledger · S2.157.12 — the print has «تأويل سعيد», though the interpretation discussed is that of Suwayd b. Saʿīd; reading taken: "the interpretation of Saʿīd", as printed
