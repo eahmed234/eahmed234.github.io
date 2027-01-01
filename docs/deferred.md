@@ -4865,3 +4865,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.39.05 — «البقيع» in Subul, «النقيع» in al-Bukhārī 2370; reading taken: each as printed
 - 2027-01-01 · ledger · S9.40.13 — gloss of «الحضر» printed «العدد»; reading taken: as printed, not to be used
 - 2027-01-01 · ledger · S9.41.02 / S9.41.03 — gharīb prints «العوزة» and «الغميم … رابع», against «العوذة» and «العميم» in the text; reading taken: as printed
+- 2027-01-01 · rewrite · S9.39.10 — the Tamīm al-Dārī document prints «وأخواته» (sisters, or a slip for brothers); reading taken: "brothers", as the ledger has it
+- 2027-01-01 · rewrite · S9.36.03 — the letter to Qays prints «زبيب خيران» (ledger reads Khaywān); reading taken: the place is not named in the note
