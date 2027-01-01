@@ -54,7 +54,7 @@ A man of [[Banū Tamīm]] related that in the sands of ʿĀlij he had sought ref
 
 ### The soothsayer Khaṭr
 
-It is narrated from Lahīb b. Mālik al-Lahabī that his people, alarmed by the falling stars, went to their soothsayer Khaṭr b. Mālik, who was over two hundred and eighty years old.[^s2.199] Before dawn the next day a great star shot down, and Khaṭr cried out in verse that the rebellious jinn had been barred from hearing for the sake of one to be sent with revelation and the Qurʾān. He advised his people to follow the best of the sons of men, who would be sent in Makkah, from Quraysh and the offspring of Hāshim.[^s2.200] He then fell unconscious, and on coming round said, "There is no god but Allāh." The Messenger of Allāh ﷺ said of him that he had spoken with something like prophethood and would be raised on the Day of Resurrection as a community on his own.[^s2.201]
+It is narrated from Lahīb b. Mālik al-Lahabī that his people, alarmed by the falling stars, went to their soothsayer Khaṭr b. Mālik, who was two hundred and eighty years old.[^s2.199] Before dawn the next day a great star shot down, and Khaṭr cried out in verse that the rebellious jinn had been barred from hearing for the sake of one to be sent with revelation and the Qurʾān. He advised his people to follow the best of the sons of men, who would be sent in Makkah, from Quraysh and the offspring of Hāshim.[^s2.200] He then fell unconscious, and on coming round said, "There is no god but Allāh." The Messenger of Allāh ﷺ said of him that he had spoken with something like prophethood and would be raised on the Day of Resurrection as a community on his own.[^s2.201]
 
 ## The Prophet's ﷺ explanation
 
