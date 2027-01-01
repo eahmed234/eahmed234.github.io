@@ -53,7 +53,7 @@ He was present at al-Ḥudaybiyah and at the [[Bayʿat al-Riḍwān|Pledge of al
 
 ### Dhāt al-Salāsil
 
-On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] al-Mughīrah told [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ that the Messenger of Allāh ﷺ had made him commander over them, and said of [[ʿAmr b. al-ʿĀṣ]]: "You have no command with him."[^i3.477]
+On the expedition of [[Sariyyat Dhāt al-Salāsil|Dhāt al-Salāsil]] al-Mughīrah told [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ that the Messenger of Allāh ﷺ had made him commander over them, and said of [[ʿAmr b. al-ʿĀṣ]]: "You have no command with him." Abū ʿUbaydah answered that the Messenger of Allāh ﷺ had ordered them to comply with one another, and that he would obey ʿAmr because of that word.[^i3.477]
 
 ### Tabūk
 
@@ -67,7 +67,7 @@ When he came to Najrān he was asked how the Qurʾān could say "O sister of Hā
 
 ### The demolition of al-Lāt
 
-When al-Mughīrah found the [[ʿĀm al-Wufūd|delegation]] of [[Wafd Thaqīf|Thaqīf]] approaching [[al-Madīnah al-Munawwarah|Madīnah]], he ran to give the Prophet ﷺ the good news. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ met him and adjured him to let him be the one to bring it.[^s6.296] Thaqīf asked to be excused from demolishing their idol with their own hands, and the Prophet ﷺ said that he would send Abū Sufyān and al-Mughīrah to demolish it.[^s6.226]
+When the [[ʿĀm al-Wufūd|delegation]] of [[Wafd Thaqīf|Thaqīf]] drew near [[al-Madīnah al-Munawwarah|Madīnah]] and halted at Qanāt, they found al-Mughīrah there, and he ran to give the Prophet ﷺ the good news. [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ met him and adjured him to let him be the one to bring it.[^s6.296] Thaqīf asked to be excused from demolishing their idol with their own hands, and the Prophet ﷺ said that he would send Abū Sufyān and al-Mughīrah to demolish it.[^s6.226]
 
 Near al-Ṭāʾif Abū Sufyān stayed behind at his property, and al-Mughīrah went in with ten-odd men. He told his companions that he would make them laugh at Thaqīf. He stood with a pickaxe while his kinsmen, the Banū Muʿattib, stood armed to shield him, for fear that he would be struck down as ʿUrwah had been.[^s6.226] After a blow with an axe he fell down senseless, kicking with his legs. The people of al-Ṭāʾif raised a single shout and rejoiced to see him fallen, saying that the idol would indeed defend itself.[^s6.226][^s6.227] He then leapt up, rebuked them, broke down the door and, with the men, levelled the building stone by stone. He dug up its foundation, and its ornaments, coverings, perfume, gold and silver were taken and brought to the Prophet ﷺ.[^s6.227]
 
@@ -108,7 +108,7 @@ He remained governor of al-Kūfah until he died there, in the year 50 according 
 - **Year of death.** The year 50 is that of most authorities, and al-Khaṭīb reported consensus on it.[^i6.157] Abū ʿUbayd gave 49, Ibn ʿAbd al-Barr 51, and it is also said 58.[^b11.221]
 - **His eye.** It was injured at al-Yarmūk; it is also said that he lost its sight by looking at an eclipsed sun.[^b11.221]
 - **His hair.** According to al-Ṭabarī he did not part his curly hair;[^i6.156] according to [[Ibn Saʿd]] he parted it into four locks.[^b11.222]
-- **The last to touch the Prophet ﷺ.** Al-Mughīrah said that he was the last.[^s12.338] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that it was [[Qutham b. al-ʿAbbās]] ﵁,[^s12.338] which al-Ḥākim held the soundest view. Ibn Kathīr rejected al-Mughīrah's claim on the ground that he was not present at the burial, but [[al-Ṣāliḥī]] objected that the preceding reports put this in question.[^s12.339] A report from al-Mughīrah that he threw an axe or a ring into the grave is weak because of its narrator Mujālid.[^s12.338]
+- **The last to touch the Prophet ﷺ.** Al-Mughīrah said that he was the last.[^s12.338] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that it was [[Qutham b. al-ʿAbbās]] ﵁,[^s12.338] which al-Ḥākim held the soundest view. Ibn Kathīr rejected al-Mughīrah's claim on the ground that he was not present at the burial, but [[al-Ṣāliḥī]] objected that the preceding reports put this in question.[^s12.339] A report from al-Mughīrah that he threw an axe or a ring into the grave is weak because of its narrator Mujālid,[^s12.338] whose standing is disputed.[^s12.339]
 - **The number of his wives.** ʿAbdullāh b. Nāfiʿ al-Ṣāʾigh put it at three hundred; others said a thousand, a hundred or eighty.[^b11.223]
 - **Successor at al-Baṣrah.** Another report says that ʿUmar appointed ʿAbd al-Raḥmān b. Sahl al-Anṣārī over al-Baṣrah after ʿUtbah's death.[^b10.403]
 - **An eclipse.** A report dates a solar eclipse in his time to Rajab of 59; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] corrects the year to 49.[^i6.158]
@@ -139,7 +139,7 @@ He remained governor of al-Kūfah until he died there, in the year 50 according 
 [^s12.298]: *Subul al-Hudā*, 12:298.
 [^s12.338]: *Subul al-Hudā*, 12:338, from Aḥmad, Ibn Saʿd, al-Bayhaqī and others; the editors grade the report through Mujālid weak (12:338 n. 5, taḥqīq).
 [^s12.339]: *Subul al-Hudā*, 12:339.
-[^i3.477]: *al-Iṣābah*, no. 4418 (3:477), from al-Shaʿbī with a sound chain.
+[^i3.477]: *al-Iṣābah*, no. 4418 (3:477), with a chain sound as far as al-Shaʿbī.
 [^i6.156]: *al-Iṣābah*, no. 8197 (6:156).
 [^i6.157]: *al-Iṣābah*, no. 8197 (6:157), from al-Ṭabarī, al-Baghawī, Ibn Ḥibbān and others.
 [^i6.158]: *al-Iṣābah*, no. 8197 (6:158).
