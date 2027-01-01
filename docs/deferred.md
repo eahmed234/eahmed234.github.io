@@ -5283,3 +5283,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S6.295.52 — revises the first line above: the sentence on the delegation's lineage narrated the source and is removed; reading taken: the delegation told as of "Banū Thaʿlabah", no lineage asserted
 - 2027-01-01 · fix · I1.588.01 — revises the first line above for Juʿāl: the page says «بني ثعلبة» without saying which, and 1:587 gives a Juʿāl b. Surāqah the nisbah al-Thaʿlabī beside al-Ḍamrī and al-Ghifārī; reading taken: Juʿāl left out of the note
 - 2027-01-01 · verify · S6.115, S6.133.02 — neither page says whether the Yasār of the ʿUraniyyīn (6:115) and Yasār the guide to al-Mayfaʿah (6:133, dated later) are one man; reading taken: both named as the pages have them, not identified
+
+## Banū Ḍamrah
+- 2027-01-01 · rewrite · S5.39.10 / S5.39.11 — the matn calls the rider on the red camel a man of Banū Ḍamrah, the editors' note names al-Jadd b. Qays (al-Anṣārī at 5:49); reading taken: the matn in the narrative, the identification given as the editors', not reconciled
+- 2027-01-01 · rewrite · M 2520, editor's note — «غفار هو ابن مليل بن ضمرة بن بكر»: whether this Ḍamrah b. Bakr is the forefather of Banū Ḍamrah b. ʿAbd Manāt (4:14) is not said; reading taken: Banū Ghifār not presented as a branch of Banū Ḍamrah
+- 2027-01-01 · verify · M2780.93 / S 5:39 — Muslim's second report calls the man of the red camel a bedouin, *Subul* (Abū Saʿīd) a man of Banū Ḍamrah of the coast; reading taken: Muslim's account first, then "he is also described as a man of Banū Ḍamrah"
