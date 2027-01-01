@@ -521,7 +521,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ḥuwayṭib b. ʿAbd al-ʿUzzā]] ﵁ — man of Quraysh at al-Ḥudaybiyah who accepted Islam at the Conquest[^s11.380]
 - [[ʿIkrimah b. Abī Jahl]] ﵁ — fierce opponent of the Prophet ﷺ who accepted Islam in the year of the Conquest[^i4.443]
 - [[ʿAttāb b. Asīd]] ﵁ — the Prophet's ﷺ governor over Makkah[^i4.356]
-- [[Abān b. Saʿīd]] ﵁ — entry in preparation
+- [[Abān b. Saʿīd]] ﵁ — gave ʿUthmān protection at al-Ḥudaybiyah; led an expedition towards Najd
 - [[Umm Ḥakīm bint al-Ḥārith]] ﵂ — wife of ʿIkrimah ﵁ who obtained safety for him at the Conquest of Makkah[^i8.380]
 - [[Umm Kulthūm bint ʿUqbah]] ﵂ — emigrant whom the Prophet ﷺ did not return to her family during the truce[^bukh2711]
 - [[Abū al-ʿĀṣ b. al-Rabīʿ]] ﵁ — husband of the Prophet's ﷺ daughter Zaynab ﵂, taken captive at Badr[^i7.207]
