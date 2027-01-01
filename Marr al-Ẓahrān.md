@@ -33,6 +33,8 @@ It is reported that a monk from the people of al-Shām named ʿAyṣ lived at Ma
 
 On the Prophet's ﷺ journey of trade to al-Shām for [[Khadījah bint Khuwaylid|Khadījah]] ﵂, her servant Maysarah proposed at Marr al-Ẓahrān that the Prophet ﷺ go ahead and tell her what had happened, and he rode on to Makkah.[^s2.159]
 
+ʿAbdullāh b. Ṭāriq, one of the men of the expedition of [[Sariyyat al-Rajīʿ|al-Rajīʿ]],[^s6.39] was buried at Marr al-Ẓahrān according to one account. In the *Ṣaḥīḥ*'s version he refused to go with his captors, and they dragged him and killed him.[^s6.41] [[Ibn Isḥāq]] relates that he had surrendered, and that at al-Ẓahrān he freed his hand from his bonds and took his sword; his captors drew back, stoned him to death and buried him there.[^s6.41] Al-Ẓahrān here is Marr al-Ẓahrān.[^s6.51]
+
 On the march of [[Quraysh]] to [[Ghazwat al-Khandaq|al-Khandaq]], seven hundred men of [[Banū Sulaym]] under Sufyān b. ʿAbd Shams met them at Marr al-Ẓahrān.[^s4.364]
 
 When the Prophet ﷺ left [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he halted at Marr al-Ẓahrān and then at [[ʿUsfān]]. Their provisions ran out, and the people complained of hunger.[^s5.58]
@@ -61,9 +63,9 @@ According to a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] with a sound
 
 ### Before the Prophet ﷺ
 
-ʿUmar recognised Abū Sufyān behind al-ʿAbbās and asked the Prophet ﷺ to let him strike off his head, but al-ʿAbbās said that he had given him protection.[^s5.216] The Prophet ﷺ told al-ʿAbbās to take him to his quarters and bring him in the morning. When he was brought, Abū Sufyān acknowledged that there is no god but Allāh but said that he still had some hesitation about the Prophet's messengership; al-ʿAbbās urged him to accept Islam before his head was struck off, and he testified.[^s5.217] Ibn ʿUqbah and al-Wāqidī elsewhere appear to say that he made the testimony without anyone putting it to him.[^s5.217] In their account Abū Sufyān and his companions stayed with the Prophet ﷺ most of the night; Budayl and Ḥakīm testified, while Abū Sufyān asked to put it off.[^s5.216]
+ʿUmar recognised Abū Sufyān behind al-ʿAbbās and asked the Prophet ﷺ to let him strike off his head, but al-ʿAbbās said that he had given him protection.[^s5.216] The Prophet ﷺ told al-ʿAbbās to take him to his quarters and bring him in the morning. When he was brought, Abū Sufyān acknowledged that there is no god but Allāh but said that he still had some hesitation about the Prophet's messengership; al-ʿAbbās urged him to accept Islam before his head was struck off, and he testified.[^s5.217] Ibn ʿUqbah and al-Wāqidī elsewhere appear to say that he made the testimony without anyone putting it to him.[^s5.217] In their account Abū Sufyān and his companions stayed with the Prophet ﷺ most of the night and testified that there is no god but Allāh. When the Prophet ﷺ told them to testify also that he is the Messenger of Allāh, Budayl and Ḥakīm did so, while Abū Sufyān asked to put it off.[^s5.216]
 
-Al-ʿAbbās asked the Prophet ﷺ to grant Abū Sufyān something, as he had a regard for honour, and the Prophet ﷺ said: "Whoever enters the house of Abū Sufyān is safe." Safety was also given to whoever entered the house of Ḥakīm, shut his door or entered the mosque.[^s5.218]
+Al-ʿAbbās asked the Prophet ﷺ to grant Abū Sufyān something, as he had a regard for honour; in another report it was [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ who remarked that Abū Sufyān loved renown. The Prophet ﷺ said: "Whoever enters the house of Abū Sufyān is safe." Safety was also given to whoever entered the house of Ḥakīm, shut his door or entered the mosque.[^s5.218]
 
 ### The review of the army
 
@@ -73,7 +75,7 @@ When he set out, the Prophet ﷺ told al-ʿAbbās to hold Abū Sufyān at Ḥa�
 
 [[Jābir b. ʿAbdillāh|Jābir]] ﵁ related that they were with the Messenger of Allāh ﷺ at Marr al-Ẓahrān gathering *kabāth*, the fruit of the *arāk* tree. He told them to take the black ones, as they were the best. He was asked whether he had herded sheep, and he said: "Yes; and is there any prophet who has not herded them?"[^bukh5453][^s7.207]
 
-[[Anas b. Mālik|Anas]] ﵁ started a hare at Marr al-Ẓahrān, caught it after others had tired of the chase and took it to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]], who slaughtered it and sent its haunch or thighs to the Messenger of Allāh ﷺ.[^bukh2572] He accepted it.[^musl1953]
+[[Anas b. Mālik|Anas]] ﵁ started a hare at Marr al-Ẓahrān, caught it after others had tired of the chase and took it to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]], who slaughtered it and sent its thighs to the Messenger of Allāh ﷺ.[^bukh2572] He accepted it.[^musl1953]
 
 [[Khawwāt b. Jubayr]] ﵁ halted there with the Prophet ﷺ and, coming out of his tent, saw some women talking. He put on a fine suit and sat with them. The Prophet ﷺ came out and asked what made him sit with them, and Khawwāt, in awe of him, said that a camel of his had strayed and that he was looking for a hobble for it. The Prophet ﷺ later asked him what had become of the camel's straying.[^s7.115][^i2.292]
 
@@ -111,6 +113,8 @@ On the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] he was at Marr al-Ẓahrān o
 [^s5.282]: *Subul al-Hudā*, 5:282.
 [^s5.406]: *Subul al-Hudā*, 5:406, from al-Wāqidī and Ibn Saʿd.
 [^s5.407]: *Subul al-Hudā*, 5:407, from al-Wāqidī and Ibn Saʿd.
+[^s6.39]: *Subul al-Hudā*, 6:39.
+[^s6.41]: *Subul al-Hudā*, 6:41.
 [^s6.51]: *Subul al-Hudā*, 6:51.
 [^s7.115]: *Subul al-Hudā*, 7:115.
 [^s7.207]: *Subul al-Hudā*, 7:207.
