@@ -5103,3 +5103,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S 7:70 — the sandal that hurt the Prophet's ﷺ shin on the way to al-Jiʿrānah (al-Wāqidī) names only «أبو رهم», without nisbah; reading taken: left out of the note
 - 2027-01-01 · rewrite · I7.119.08 — the defective sentence on *al-Adab al-Mufrad*, Ibn Ḥibbān and al-Ṭabarānī; reading taken: left out of the note
 - 2027-01-01 · verify · S 5:189 — «ويقال: عويف بن الأضبط» after al-Balādhurī's view may be al-Balādhurī's words or al-Ṣāliḥī's; reading taken: "it is also said", no speaker named
+
+## Qays b. ʿĀṣim
+- 2027-01-01 · ledger · I5.367.02 — the nasab is printed «بن منقر بن خالد», while the editors' n. 2 gives «بن خالد بن منقر» from other works; reading taken: the printed order kept, the variant entered as taḥqīq
+- 2027-01-01 · ledger · I5.367.09 — the sense of «لأدعن عدتها قليلا» is unclear, the rest of the ḥadīth not being quoted; reading taken: rendered literally, "I will surely leave their number small"
+- 2027-01-01 · rewrite · S6.399.01 — the report of Ghālib b. Abjar in the chapter on Qays b. ʿĀṣim («ذكرت قيس») reads as speaking of the tribe Qays; reading taken: not used in the note
+- 2027-01-01 · verify · B11.177.02 — al-Aḥnaf is asked about *ḥilm* but the page prints «اختلفنا إليه في الحكم», perhaps a misprint; reading taken: as printed, "for judgment (al-ḥukm)"
