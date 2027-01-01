@@ -5154,3 +5154,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I5.501.04 — the speaker of «قال: وكان عمره» (al-ʿAskarī or al-Marzubānī) is not clear; reading taken: no speaker named
 - 2027-01-01 · ledger · I5.501.08 — «وهو القائل القصيدة» may or may not still be Abū ʿUmar's words; reading taken: «وهو» is Labīd, and the clause is not attributed to Abū ʿUmar
 - 2027-01-01 · ledger · I5.502.11 — «فلما أخذ لبيد عطاء آخر حتى مات» does not parse, apparently for «فما أخذ»; reading taken: not to be used in a note
+- 2027-01-01 · verify · I5.503.11 — the editors' «والأصح أن هذا لابنته» is followed by a different verse («طويل الباع»), so which verse they judge to be the daughter's is not clear; reading taken: the note gives only Ibn al-Sikkīt's ascription to Labīd of the verse in the text

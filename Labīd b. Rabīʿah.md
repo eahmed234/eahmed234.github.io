@@ -18,7 +18,7 @@ tags:
   - wufud
   - hunayn
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (5:500–504, no. 7557); [[Subul al-Hudā war-Rashād]] (2:367; 5:400; 6:401); Ṣaḥīḥ al-Bukhārī, no. 3841; Ṣaḥīḥ Muslim, no. 2256"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (5:500–504, no. 7557); [[Subul al-Hudā war-Rashād]] (2:367; 5:395–396, 400; 6:401); Ṣaḥīḥ al-Bukhārī, no. 3841; Ṣaḥīḥ Muslim, no. 2256"
 ---
 
 # Labīd b. Rabīʿah (لبيد بن ربيعة)
@@ -39,39 +39,37 @@ Before his Islam, Labīd was reciting to an assembly of [[Quraysh]] when [[ʿUth
 
 ## Islam
 
-Ibn Abī Khaythamah said that Labīd accepted Islam and that his Islam was good.[^i5.503] When drought bore hard on [[Muḍar b. Nizār|Muḍar]] through the Prophet's ﷺ supplication, a [[ʿĀm al-Wufūd|delegation]] of Qays came to him with Labīd among them, and Labīd recited verses that began, "We have come to you, O best of all creation, that you may have mercy on us in the hardship we have met."[^i5.502]
+Labīd accepted Islam, and his Islam was good.[^i5.503] When drought bore hard on [[Muḍar b. Nizār|Muḍar]] through the Prophet's ﷺ supplication, a delegation of Qays came to him with Labīd among them, and Labīd recited verses that began, "We have come to you, O best of all creation, that you may have mercy on us in the hardship we have met."[^i5.502]
 
 After [[Ghazwat Ḥunayn|Ḥunayn]] he is named among [[al-Muʾallafah Qulūbuhum|those whose hearts were to be won]] with gifts from the spoils, as Labīd b. Rabīʿah al-ʿĀmirī.[^s5.395][^s5.396][^s5.400]
 
-He came to the Prophet ﷺ in the delegation of Banū Kilāb, thirteen men, in the year 9 AH.[^s6.401][^i5.503] Among them was Jabbār b. Sulmā, a friend of [[Kaʿb b. Mālik]] ﵁. The Prophet ﷺ lodged them in the house of Ramlah bint al-Ḥadath, and Kaʿb welcomed them and took them to him. They greeted him with the greeting of Islam and told him that al-Ḍaḥḥāk b. Sufyān had gone among them with the Book of Allāh and the Prophet's Sunnah and called them to Allāh, that they had answered, and that he had taken the *ṣadaqah* (alms due) from their rich and given it to their poor.[^s6.401]
+He came to the Prophet ﷺ in the [[ʿĀm al-Wufūd|delegation]] of Banū Kilāb, thirteen men, in the year 9 AH.[^s6.401][^i5.503] Among them was Jabbār b. Sulmā, a friend of [[Kaʿb b. Mālik]] ﵁. The Prophet ﷺ lodged them in the house of Ramlah bint al-Ḥadath, and Kaʿb welcomed them and took them to him. They greeted him with the greeting of Islam and told him that al-Ḍaḥḥāk b. Sufyān had gone among them with the Book of Allāh and the Prophet's Sunnah and called them to Allāh, that they had answered, and that he had taken the *ṣadaqah* (alms due) from their rich and given it to their poor.[^s6.401]
 
 ## His word in the Ḥadīth
 
-The Prophet's ﷺ praise of the line is reported by [[Abū Hurayrah]] ﵁.[^bukh3841] In another narration the words are "The most poetic word the Arabs have spoken is the word of Labīd", and in another "The truest verse the poets have said".[^musl2256] It is also reported that the Prophet ﷺ said it on the pulpit.[^i5.503]
+[[Abū Hurayrah]] ﵁ narrated the Prophet's ﷺ praise of the line.[^bukh3841] In another narration the words are "The most poetic word the Arabs have spoken is the word of Labīd", and in another "The truest verse the poets have said".[^musl2256] It is also reported that the Prophet ﷺ said it on the pulpit.[^i5.503]
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ quoted another line of his: "Gone are those in whose shelter one could live, and I remain among successors like the skin of a mangy camel." She said, "May Allāh have mercy on Labīd," and wondered what he would have said had he lived to her time. ʿUrwah, who transmitted this from her, said the same of her.[^i5.503]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ quoted another line of his: "Gone are those in whose shelter one could live, and I remain among successors like the skin of a mangy camel." She said, "May Allāh have mercy on Labīd," and asked how it would be had he lived to her time. ʿUrwah, who transmitted this from her, said the same of her.[^i5.503]
 
 ## Later life and death
 
-After accepting Islam, Labīd returned to the lands of his people and then settled in al-Kūfah, while his sons went into the desert.[^i5.501] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ wrote to his governor there to ask Labīd and al-Aghlab al-ʿIjlī what poetry they had composed in Islam. Labīd answered, "Allāh has given me in place of poetry [[Sūrat al-Baqarah]] and [[Sūrat Āl ʿImrān|Āl ʿImrān]]," and ʿUmar increased his stipend.[^i5.500]
+After accepting Islam, Labīd returned to the lands of his people and then settled in al-Kūfah; his sons went into the desert.[^i5.501] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ wrote to his governor there to ask Labīd and al-Aghlab al-ʿIjlī what poetry they had composed in Islam. Labīd answered, "Allāh has given me in place of poetry [[Sūrat al-Baqarah]] and [[Sūrat Āl ʿImrān|Āl ʿImrān]]," and ʿUmar increased his stipend.[^i5.500]
 
-He had vowed on accepting Islam that the east wind (*al-ṣabā*) would never blow without his giving food. It once blew while [[al-Walīd b. ʿUqbah]] governed al-Kūfah and Labīd was destitute, and he asked his daughter to compose some verse; she did so, calling on al-Walīd.[^i5.503]
+He had vowed on accepting Islam that the east wind (*al-ṣabā*) would never blow without his giving food, and he had refrained from composing poetry. The wind once blew while [[al-Walīd b. ʿUqbah]] governed al-Kūfah and Labīd was destitute, and he asked his daughter to compose some verse; she did so, calling on al-Walīd.[^i5.503] Ibn al-Sikkīt ascribed that verse to Labīd himself.[^i5.503n]
 
-When [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ wrote to Ziyād to set the people's stipends at two thousand, Labīd's stood at two thousand five hundred. Ziyād asked him what the addition was for. Labīd told him to join it to the rest, since it would not be long before all of it was Ziyād's. Ziyād then paid him in full, as he did for no one else.[^i5.502]
+When [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ wrote to Ziyād to set the people's stipends at two thousand, Labīd's stood at two thousand five hundred. Ziyād asked him what the addition was for. Labīd told him to join the rest to the addition, since it would not be long before all of it was Ziyād's. Ziyād then paid him in full, as he did for no one else.[^i5.502]
 
-He died in al-Kūfah in 41 AH, when Muʿāwiyah entered the city at the time of the peace made by [[al-Ḥasan b. ʿAlī]] ﵁.[^i5.501]
+He died in al-Kūfah in 41 AH, when Muʿāwiyah entered the city at the time of the peace made by [[al-Ḥasan b. ʿAlī]] ﵁. Another view places his death in the year sixty-odd.[^i5.501]
 
 ## His poetry
 
-Among the admired lines of his poetry is "Lie to the soul when you speak to it; truthfulness with the soul belittles hope."[^i5.503] The poet al-Farazdaq once heard a man reciting a line of Labīd on torrents laying bare the ruins of a camp like writings renewed by pens. He got down from his mule and prostrated, saying that he knew the prostration of poetry as others knew the prostration of the Qurʾān.[^i5.504]
+Among the admired lines of his poetry is "Lie to the soul when you speak to it; truthfulness with the soul belittles hope."[^i5.503] Al-Farazdaq once heard a man reciting a line of Labīd on torrents laying bare the ruins of a camp like writings renewed by pens. He got down from his mule and prostrated, saying that he knew the prostration of poetry as others knew the prostration of the Qurʾān.[^i5.504]
 
 ## Disputed points
 
-**Poetry in Islam.** It is said that he composed only a single verse after becoming a Muslim: either "Nothing reproaches a sensible man like his own self, and a righteous companion sets a man right", or "Praise be to Allāh that my term did not come to me until I had put on a garment of Islam."[^i5.501] Abū ʿUmar held that the second is not Labīd's but Qaradah b. Nufāthah's. He also held that the poem praised by the Prophet ﷺ was composed in Islam, since it speaks of each man learning what he strove for when all is laid open before Allāh.[^i5.501] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this: the verse shows only a belief in the resurrection such as some people of the Jāhiliyyah held, among them Quss b. Sāʿidah and Zayd b. ʿAmr, and the story of ʿUthmān b. Maẓʿūn shows that the poem came before Labīd's Islam. He allows that Labīd may have added the verse on the reckoning after accepting Islam, and that those who say he composed no poetry in Islam meant no whole poem.[^i5.502]
+**Poetry in Islam.** It is said that he composed only a single verse after becoming a Muslim: either "Nothing reproaches a sensible man like his own self, and a righteous companion sets a man right", or "Praise be to Allāh that my term did not come to me until I had put on a garment of Islam."[^i5.501] Abū ʿUmar held that the second is not Labīd's but Qaradah b. Nufāthah's. He also held that the poem praised by the Prophet ﷺ was composed in Islam, since it speaks of each man learning what he strove for when all is laid open before Allāh.[^i5.501] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answers that this does not follow: the verse shows a belief in the resurrection such as some people of understanding in the Jāhiliyyah held, among them Quss b. Sāʿidah and [[Zayd b. ʿAmr b. Nufayl|Zayd b. ʿAmr]], and the story of ʿUthmān b. Maẓʿūn shows that the poem came before Labīd's Islam. He allows that Labīd may have added the verse on the reckoning after accepting Islam, and that those who say he composed no poetry in Islam meant no whole poem.[^i5.502]
 
-As for the verse his daughter composed for al-Walīd, the editors of *al-Iṣābah* judge it the sounder view that it is hers.[^i5.503n]
-
-**Age and year of death.** His age is given as 120 years,[^i5.502] 130, 140 or 160 years.[^i5.503] It is also given as 145 years, ninety in the Jāhiliyyah and fifty-five in Islam.[^i5.501] Ibn Ḥajar considers the fifty-five an error and the right figure thirty and a year or two more, unless it rests on his having died in the year sixty-odd, which is one of the views.[^i5.501]
+**Age.** His age is given as 120 years,[^i5.502] 130, 140 or 160 years.[^i5.503] It is also given as 145 years, ninety in the Jāhiliyyah and fifty-five in Islam.[^i5.501] Ibn Ḥajar considers the fifty-five an error and the right figure thirty and a year or two more, unless it rests on his having died in the year sixty-odd.[^i5.501]
 
 ## References
 
