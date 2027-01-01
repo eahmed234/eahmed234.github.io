@@ -4858,3 +4858,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Raʿy al-Ghanam
 - 2027-01-01 · ledger · S2.157.12 — the print has «تأويل سعيد», though the interpretation discussed is that of Suwayd b. Saʿīd; reading taken: "the interpretation of Saʿīd", as printed
+
+## al-Rujūm ʿinda al-Mabʿath
+- 2027-01-01 · ledger · S2.197.05 — «يحرق جنبه وجهة يده» is unclear; reading taken: "burns his side and … his hand", the middle word not rendered
+- 2027-01-01 · ledger · S2.197.11 — the print has «حدست السماء»; reading taken: "the sky was guarded" («حرست», as in the parallel at 2:206)
+- 2027-01-01 · ledger · S2.197.06 — «ابن عمرو» with no fuller name; reading taken: "Ibn ʿAmr", as printed
+- 2027-01-01 · ledger · S2.198.06 — «عيد ياليل» for «عبد ياليل»; reading taken: ʿAbd Yālīl
+- 2027-01-01 · ledger · S2.203.02 — speaker of «ثم قال» unclear (also S2.203.03); reading taken: "he said", no speaker named
+- 2027-01-01 · ledger · S2.204.06 — the page does not mark where al-Ḥāfiẓ's answer ends; reading taken: it runs to the end of the third tanbīh
+- 2027-01-01 · ledger · S2.206.06 — «أن الشهب كانت يرمى بها، وليس كذلك» seems to lack a «لم»; reading taken: "the apparent sense of the report is not so, given Muslim's ḥadīth", the sense of the report not restated
+- 2027-01-01 · ledger · S2.206.08 — the gharīb entry is garbled and glosses a word not in the chapter's text; reading taken: gloss recorded only, not to be used in the note
