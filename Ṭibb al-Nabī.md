@@ -10,7 +10,7 @@ tags:
   - topic
   - shamail
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (12:95–99, 118–132, 146–148, 165–170); Ṣaḥīḥ al-Bukhārī, nos. 5678, 5680, 5684, 5688, 5738–5740, 6412; Ṣaḥīḥ Muslim, nos. 2186, 2188, 2195, 2197, 2198, 2204, 2215, 2216"
+primary_source: "[[Subul al-Hudā war-Rashād]] (12:95–99, 118–132, 146–148, 165–170); Ṣaḥīḥ al-Bukhārī, nos. 5678, 5680, 5684, 5688, 5707, 5723, 5728, 5735, 5737–5740, 6412; Ṣaḥīḥ Muslim, nos. 2186, 2188, 2195, 2197, 2198, 2204, 2215, 2216"
 ---
 
 # Ṭibb al-Nabī (طب النبي ﷺ)
@@ -55,6 +55,8 @@ In drinking, he forbade drinking while standing, and [[Anas b. Mālik|Anas]] ﵁
 
 He said: "Cover the vessel and tie the waterskin, for there is a night in the year in which a pestilence descends," and some of it falls into whatever is left uncovered or untied.[^s12.127] It is said that the night falls in the last month of the Roman year.[^s12.130] Whoever sleeps with the smell of grease on his hand and is harmed, he said, has only himself to blame.[^s12.127] He said not to pluck the hair in the nose but to trim it.[^s12.126] "Beware of a house called the bath-house," he said; when he was told that it removes dirt and benefits the sick, he answered that whoever enters it should cover himself.[^s12.122]
 
+"If you hear of the plague in a land," he said, "do not enter it; and if it breaks out in a land while you are in it, do not leave it."[^bukh5728] He also said: "There is no contagion, no evil omen, no *hāmah* and no *ṣafar*; and flee from the leper as you flee from the lion."[^bukh5707]
+
 ## Diet
 
 Diet (*ḥimyah*), abstaining from what harms, is of two kinds: that of the healthy, from what brings on illness, and that of the sick, from what increases it.[^s12.130] Umm al-Mundhir bint Qays ﵂ related that the Prophet ﷺ came to her with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who was recovering from an illness, and ate from bunches of dates hanging there. When ʿAlī rose to eat, he told him repeatedly that he was convalescing, until ʿAlī stopped. She then brought barley and chard, and the Prophet ﷺ said: "Take of this, for it is more beneficial for you."[^s12.129]
@@ -63,7 +65,7 @@ Diet (*ḥimyah*), abstaining from what harms, is of two kinds: that of the heal
 
 *Talbīnah* is a soup of flour or bran.[^musl2216b] When a death occurred in ʿĀʾishah's family, she had it cooked and poured over *tharīd* for those who remained, because she had heard him say: "*Talbīnah* gives rest to the heart of the sick person and takes away some of the grief."[^musl2216]
 
-He is also reported to have disliked seven parts of a sheep (the gall bladder, bladder, vulva, penis, testicles, glands and blood), in a report with a weak narrator,[^s12.123] and the kidneys because of their nearness to urine.[^s12.123] He forbade engaging a foolish woman as a wet-nurse, in a report with a sound chain,[^s12.129] and another with a fair chain says that "suckling changes natures".[^s12.129]
+He is also reported to have disliked seven parts of a sheep (the gall bladder, bladder, vulva, penis, testicles, glands and blood), in a report with a weak narrator,[^s12.123] and the kidneys because of their nearness to urine.[^s12.123] He forbade engaging a foolish woman as a wet-nurse, in a *mursal* report with a sound chain,[^s12.129] and another with a fair chain says that "suckling changes natures".[^s12.129]
 
 ## Remedies
 
@@ -79,6 +81,10 @@ A man told the Prophet ﷺ that his brother had a complaint of the belly, and wa
 
 He said that on the night of his [[al-Isrāʾ wal-Miʿrāj|Night Journey]], the angels told him to use cupping.[^s12.146] When someone complained of his head he would tell him to be cupped, and when someone complained of his foot, to dye it with henna.[^s12.147] Abū Ṭaybah cupped him. [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] came in, and he was asked what this was; he answered that cupping was the best treatment they had.[^s12.146] Samurah b. Jundab ﵁ related that the Prophet ﷺ called a cupper, who used cups of horn and made cuts with the tip of a blade. A Bedouin who did not know the practice was alarmed that he let the man cut his skin, and was given the same answer.[^s12.146][^s12.147]
 
+### Fever
+
+"Fever is from the raging heat of Hell," he said, "so put it out with water."[^bukh5723]
+
 ## The fly
 
 Abū Hurayrah reported: "When a fly falls into the vessel of one of you, let him dip it wholly and then throw it out, for in one of its wings is a cure and in the other a disease." In one wording, the fly guards itself with the wing that carries the disease.[^s12.130] None of the reports says which wing holds the cure; one scholar, having watched the fly guard itself with its left wing, concluded that it is in the right.[^s12.131] Another report, with a passable chain, says that a fly lives mostly forty nights and that all flies are in the Fire except the bee.[^s12.131]
@@ -90,6 +96,8 @@ Abū Hurayrah reported: "When a fly falls into the vessel of one of you, let him
 ### Incantation
 
 He commanded ʿĀʾishah to seek incantation against the evil eye.[^bukh5738][^musl2195] Seeing a girl with a discolouration (*safʿah*) on her face in Umm Salamah's house, he said: "Seek incantation for her, for she has the glance."[^bukh5739][^musl2197] He asked [[Asmāʾ bint ʿUmays]] ﵂ why his brother's sons were thin; she said that the evil eye was quick to affect them, and he told her to treat them with incantation.[^musl2198] [[ʿUbādah b. al-Ṣāmit|ʿUbādah]] ﵁ had treated the "sting of the evil eye" with an incantation before Islam; the Prophet ﷺ asked to hear it and said there was no harm in using it.[^s12.167] [[Jibrīl]] treated the Prophet ﷺ in illness with the words: "In the name of Allāh I treat you, from everything that harms you, from the evil of every soul or envious eye; may Allāh heal you."[^musl2186]
+
+In the illness of which he died, the Prophet ﷺ used to blow over himself with *al-Muʿawwidhāt*; when he grew heavy, ʿĀʾishah blew over him with them and wiped him with his own hand for its blessing.[^bukh5735] One of his Companions recited *al-Fātiḥah*, for some sheep, over a man who had been stung, and the man recovered.[^bukh5737] When the others objected to taking a wage for the Book of Allāh, the Prophet ﷺ said: "The thing you have most right to take a wage for is the Book of Allāh."[^bukh5737]
 
 ### Washing
 
@@ -115,6 +123,11 @@ Al-Māzarī said that the majority took the report on the reality of the evil ey
 [^bukh5680]: *Ṣaḥīḥ al-Bukhārī*, no. 5680.
 [^bukh5684]: *Ṣaḥīḥ al-Bukhārī*, no. 5684.
 [^bukh5688]: *Ṣaḥīḥ al-Bukhārī*, no. 5688; the explanation of the two words is Ibn Shihāb's.
+[^bukh5707]: *Ṣaḥīḥ al-Bukhārī*, no. 5707.
+[^bukh5723]: *Ṣaḥīḥ al-Bukhārī*, no. 5723.
+[^bukh5728]: *Ṣaḥīḥ al-Bukhārī*, no. 5728.
+[^bukh5735]: *Ṣaḥīḥ al-Bukhārī*, no. 5735.
+[^bukh5737]: *Ṣaḥīḥ al-Bukhārī*, no. 5737.
 [^bukh5738]: *Ṣaḥīḥ al-Bukhārī*, no. 5738.
 [^bukh5739]: *Ṣaḥīḥ al-Bukhārī*, no. 5739.
 [^bukh5740]: *Ṣaḥīḥ al-Bukhārī*, no. 5740.
