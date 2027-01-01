@@ -5185,3 +5185,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Mundhir b. Sāwā
 - 2027-01-01 · ledger · I6.170.09 — *al-Iṣābah* 6:170 prints «أبو جعفر الطبراني» as the authority for al-Mundhir's death near that of the Prophet ﷺ; reading taken: kept as printed, no correction
+
+## Abū al-Bakhtarī b. Hishām
+- 2027-01-01 · ledger · S4.49.62 — whether the explanation of the prohibition is part of the report from Ibn Isḥāq or al-Ṣāliḥī's own; reading taken: no speaker named for it
+- 2027-01-01 · ledger · S4.49.71 — how far Ibn ʿUqbah's words extend; reading taken: the sword report is kept inside his statement
+- 2027-01-01 · ledger · I1.221.01 — *al-Iṣābah* gives his name as «العاص بن هاشم», against «بن هشام» by which he is known; reading taken: kept as printed, "al-ʿĀṣ b. Hāshim"
