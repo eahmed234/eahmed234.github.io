@@ -5087,3 +5087,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I8.437.11 — «ذكر الإسناد» is perhaps «الإسعاد»; reading taken: as printed, nothing drawn from it
 - 2027-01-01 · ledger · I8.438.02 — «أو عاصم», «مولاة أبي عطية», «بورسه» look garbled; reading taken: as printed; a note should say only that ʿAlī used to take the midday rest at Umm ʿAṭiyyah's
 - 2027-01-01 · ledger · I8.438.05 — «عطية القيظي، قالت» looks garbled; reading taken: as printed, and the circumciser's entry (no. 12172) is not identified with Umm ʿAṭiyyah beyond Abū Mūsā allowing it
+
+## al-Nuʿmān b. Muqarrin
+- 2027-01-01 · ledger · I6.357.12 — how far «ذكر ذلك ابن سعد» reaches back into the words quoted from Ibn ʿAbd al-Barr; reading taken: Ibn Saʿd is recorded only after the death year, as printed
+- 2027-01-01 · ledger · I6.358.02 — «وهذا يعرف بالنعمان بن مقرن» may mean the man or the report; reading taken: rendered "this is known as al-Nuʿmān b. Muqarrin", neither named
