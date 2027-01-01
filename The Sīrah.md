@@ -622,7 +622,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Kisrā]] — title of the kings of Persia, one of whom tore up the Prophet's ﷺ letter[^s5.493][^s11.361]
 - [[Bādhān]] — entry in preparation
 - [[al-Muqawqis]] — ruler of Alexandria who answered the Prophet's ﷺ letter with gifts[^i6.296][^s11.348]
-- [[al-Ḥārith b. Abī Shamir]] — entry in preparation
+- [[al-Ḥārith b. Abī Shamir]] — king of al-Balqāʾ, to whom the Prophet ﷺ wrote
 - [[Hawdhah b. ʿAlī]] — entry in preparation
 - [[ʿAmr b. Luḥayy]] — entry in preparation
 

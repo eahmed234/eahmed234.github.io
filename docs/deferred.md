@@ -5244,3 +5244,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · B 9:425–436 — the chapter narrates al-Aswad's rising and killing, before the Prophet's ﷺ death, while *al-Bidāyah* is ruled for what follows it (pages from 8:79); reading taken: used, as the finished notes Muʿādh b. Jabal and Khālid b. Saʿīd do
 - 2027-01-01 · rewrite · I5.405.02 / B9.436.05 — whether the Prophet ﷺ died after the news reached Madīnah or that morning; reading taken: he told of the killing on its night, and the arrival of the news to Abū Bakr told with both reports
 - 2027-01-01 · verify · S3.378.01 — whether «ويقال» (al-Nuʿmān killed by al-Aswad) is al-Wāqidī's or al-Ṣāliḥī's; reading taken: the narrower one, footnoted as in al-Wāqidī's account and kept "it is said"
+
+## al-Ḥārith b. Abī Shamir
+- 2027-01-01 · rewrite · S5.501.02 — «جبلة بن الأيهم، وهو الحرث بن أبي شمر» equates two men the letter chapter and *al-Bidāyah* 11:263 keep apart, and the letter to Kaʿb is of the time of Tabūk while al-Ḥārith is said to have died in the year of the Conquest (11:359); reading taken: the gloss quoted as printed among the disputed points, not reconciled
