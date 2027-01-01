@@ -5188,3 +5188,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Ṭuʿaymah b. ʿAdī
 - 2027-01-01 · fix · K 4072, I 1:570 — al-Bukhārī prints «طعيمة بن عدي بن الخيار», while *al-Iṣābah* gives the line of Ṭuʿaymah's brother's son as «جبير بن مطعم بن عدي بن نوفل بن عبد مناف», with no al-Khiyār; reading taken: the note calls him Ṭuʿaymah b. ʿAdī, without "b. al-Khiyār", and the `lineage` field is removed
+
+## ʿAmr b. ʿAbd Wudd
+- 2027-01-01 · ledger · S4.378.22 — the page does not show where the words al-Balādhurī reports («ويقال: إن عليا لم يجرح قط») end; reading taken: only that sentence is his, and the striking of ʿAmr's shoulder is the narrative resuming
+- 2027-01-01 · ledger · S4.379.03 — «درعه» follows ʿAlī's approach and the owner is not named; reading taken: the coat of mail of the man ʿAlī did not strip (ʿAmr)
