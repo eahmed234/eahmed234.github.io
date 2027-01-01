@@ -4862,3 +4862,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.148.09 — «جابر بن عبد الله بن وثاب» may be a misprint; reading taken: as printed
 - 2027-01-01 · ledger · S9.153.04 — «كما بين السماء» appears to lack «والأرض»; reading taken: not supplied
 - 2027-01-01 · ledger · S9.154.09 — the narrator of «وروى عن زيد بن أسلم» is not named; reading taken: left unnamed
+- 2027-01-01 · ledger · S9.329.01 — ʿIyāḍ al-Ashʿarī's report on 5:54 breaks off before the Prophet's ﷺ words; reading taken: no explanation supplied
+- 2027-01-01 · ledger · S9.333.11 — «فمات بالرملة» is printed inside the quoted saying; reading taken: the narrator's words
+- 2027-01-01 · ledger · S9.334.02 — Abū Sūrah, nephew of Ayyūb, is printed as asking the Prophet ﷺ himself; reading taken: as printed
+- 2027-01-01 · ledger · S9.335.03 — the wording explaining «العين» is terse («شفر الحوراء»); reading taken: eyelashes like a vulture's wing
+- 2027-01-01 · ledger · S9.336.08 — who «وأخرجا» are is not clear; reading taken: "both", collectors unnamed
+- 2027-01-01 · ledger · S9.337.08 — «أبي بريد بن أبي مريم» may be a misprint; reading taken: as printed
