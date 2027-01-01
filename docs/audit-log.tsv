@@ -1118,3 +1118,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2027-01-01 07:08	Marr al-Ẓahrān	2	85	0	1	1	0	0	passed, fixed
 2027-01-01 07:15	al-Baydāʾ	1	52	1	1	2	0	0	fixed, re-audit
 2027-01-01 07:16	al-Baydāʾ	2	58	0	0	-	-	-	passed
+2027-01-01 07:18	al-Ghābah	1	54	1	1	2	0	0	fixed, re-audit
+2027-01-01 07:19	al-Ghābah	2	58	1	1	-	-	-	held

@@ -5312,3 +5312,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 - 2027-01-01 · rewrite · S3.201.21 — «بظاهر البيداء» on the way to the second pledge is glossed only as «المفازة» (3:209), so it may not be this place; reading taken: left out of the note
 - 2027-01-01 · verify · S8.458.03 — «قال» (three *ihlāl*s, the last on al-Baydāʾ) has no antecedent on the page; reading taken: added as "another account", no speaker named
+
+## al-Ghābah
+- 2027-01-01 · verify · I2.337.01 / S 5:95 — al-Iṣābah has the herdsman's wife captured; Subul 5:95 «وكانت معه امرأته وثلاثة نفر فنجوا» may mean she escaped with the three; reading taken: captured, as al-Iṣābah states it
+- 2027-01-01 · verify · S5.106.04 — «قبل خيبر بثلاث» prints no unit; reading taken: three nights, as in Salamah's report on the same page

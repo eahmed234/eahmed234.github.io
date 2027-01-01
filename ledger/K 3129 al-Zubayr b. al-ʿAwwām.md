@@ -2,7 +2,7 @@
 
 - pages read: K 3129 (4:87–88), 3717, 3718, 3719, 3720, 3721 (5:21–22); M 2414, 2415, 2416, 2417, 2418 (4:1879–1881)
 - taḥqīq: Muslim's editor's notes on 2415 and 2416 (glosses of *ḥawārī* and *uṭum*)
-- feeds: al-Zubayr b. al-ʿAwwām
+- feeds: al-Zubayr b. al-ʿAwwām, al-Ghābah
 - skipped: chains; M 2414 (names only Ṭalḥah and Saʿd); the editor's notes on pronunciation, on Ḥirāʾ and on the words of Qurʾān 3:172
 - unsettled: (1) K3129.05, whose are the «تسعة بنين وتسع بنات» (al-Zubayr's or ʿAbdullāh's) is not marked. (2) K3129.02–.03, the wording of the bequest of a third.
 
