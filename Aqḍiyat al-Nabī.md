@@ -83,7 +83,7 @@ Barīrah's husband was a slave named Mughīth. When she was freed the Prophet �
 
 ### Ẓihār
 
-[[Khawlah bint Thaʿlabah]], also said to be bint Mālik b. Thaʿlabah, complained to him that her husband Aws b. al-Ṣāmit had pronounced *ẓihār* against her, and did not leave until the verse came down: "Allāh has heard the words of her who disputes with you about her husband". He told her that Aws should free a slave. When she said that he could not, the Prophet ﷺ said that he should fast two consecutive months, and when she said that he was an old man unable to fast, that he should feed sixty poor people. As Aws had nothing to give, the Prophet ﷺ helped him with a basket of dates, Khawlah added another, and he told her to feed the poor with them and go back to her husband.[^s9.190] Salamah b. Ṣakhr, who had pronounced *ẓihār* for the month of Ramaḍān and then broke it, was told to free a slave and answered that he owned no neck but his own; told to fast two consecutive months, he replied that it was fasting that had brought this on him. The Prophet ﷺ sent him to the collector of the alms of Banū Zurayq for dates, to feed sixty poor people and keep the rest for his family.[^s9.190][^s9.191]
+[[Khawlah bint Thaʿlabah]], also said to be bint Mālik b. Thaʿlabah, complained to him that her husband Aws b. al-Ṣāmit had pronounced *ẓihār* against her, and did not leave until the verse came down: "Allāh has heard the words of her who disputes with you about her husband". He told her that Aws should free a slave. When she said that he could not, the Prophet ﷺ said that he should fast two consecutive months, and when she said that he was an old man unable to fast, that he should feed sixty poor people. As Aws had nothing to give, the Prophet ﷺ helped him with a basket of dates, Khawlah added another, and he told her to feed the poor with them and go back to her husband.[^s9.190] Salamah b. Ṣakhr, who had pronounced *ẓihār* for the month of Ramaḍān and then broke it, was told to free a slave and answered that he owned no neck but his own; told to fast two consecutive months, he replied that it was fasting that had brought this on him. The Prophet ﷺ sent him to the collector of the alms of [[Banū Zurayq]] for dates, to feed sixty poor people and keep the rest for his family.[^s9.190][^s9.191]
 
 ### Liʿān
 
@@ -131,7 +131,7 @@ He set the blood-money for injuries: a hundred camels for a nose cut off, fifty 
 - **The thief who stole a fifth time.** In a report from Jābir the Prophet ﷺ ordered a thief killed on the fifth offence. It has been said that this report is not sound, and likewise the other reports on killing a thief.[^s9.206]
 - **The value of the shield.** A thief's hand was cut off for a shield worth three dirhams;[^bukh6798][^musl1686] another report gives five.[^s9.205]
 - **The punishment for wine.** Ibn ʿAbbās is reported as saying that the Prophet ﷺ gave no ruling of a fixed *ḥadd* for wine.[^s9.210] In other reports he struck a drinker forty times with two sandals,[^s9.208] or had one flogged about forty times with a palm branch.[^s9.209]
-- **Stoning and Sūrat al-Nūr.** ʿAbdullāh b. Abī Awfā ﵁, asked whether the Prophet ﷺ stoned before or after [[Sūrat al-Nūr]] was revealed, said that he did not know.[^bukh6813]
+- **Stoning and Sūrat al-Nūr.** [[ʿAbdullāh b. Abī Awfā]] ﵁, asked whether the Prophet ﷺ stoned before or after [[Sūrat al-Nūr]] was revealed, said that he did not know.[^bukh6813]
 
 ## References
 

@@ -54,7 +54,7 @@ In a drought, as Jalhamah b. ʿArfaṭah related, Quraysh were proposing to turn
 
 [[ʿAbdullāh b. ʿUmar]] ﵄ would recite it, and recalled it as he watched the Prophet ﷺ pray for rain.[^bukh1008][^bukh1009]
 
-Abū Ṭālib also related that at Dhū al-Majāz, a place one *farsakh* from [[ʿArafāt|ʿArafah]],[^s2.138] he was overtaken by thirst and complained to his nephew, who struck the ground with his heel, and water appeared for him to drink.[^s2.137] In another report it was with his staff that he struck the ground.[^i7.203]
+Abū Ṭālib also related that at [[Dhū al-Majāz]], a place one *farsakh* from [[ʿArafāt|ʿArafah]],[^s2.138] he was overtaken by thirst and complained to his nephew, who struck the ground with his heel, and water appeared for him to drink.[^s2.137] In another report it was with his staff that he struck the ground.[^i7.203]
 
 ## Protector in Makkah
 [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ was brought up away from his father's house from a time of severe dearth: Abū Ṭālib had many dependants, and the Prophet ﷺ took ʿAlī into his household while [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ took Jaʿfar.[^s2.301] When ʿAlī accepted Islam he concealed it for fear of his father. Abū Ṭālib one day came upon the two at prayer and asked about their religion. He said that he could not leave the religion of his fathers, but that nothing his nephew disliked would reach him as long as he lived.[^s2.301] ʿAlī related that when called to Islam his father answered that there was no harm in what was said, but that his backside would never be raised above him.[^s2.302]
@@ -66,7 +66,7 @@ Abū Ṭālib stood by his nephew as the latter preached openly. Nobles of Quray
 
 In an account from ʿAqīl, when Quraysh complained that the Prophet ﷺ had harmed them, Abū Ṭālib asked him to stop; he answered, pointing to the sun, that he was no more able to leave his message, and Abū Ṭālib said that his nephew had never lied.[^i7.197] Ibn Ḥajar graded its chain sound.[^i7.197b]
 
-Quraysh next offered him ʿUmārah b. al-Walīd to adopt as a son in exchange for his nephew, whom they meant to kill. He refused: they would have him feed their son while he gave them his own to be killed.[^s2.327] When [[al-Muṭʿim b. ʿAdī]] told him that his people had dealt fairly with him, he denied it and accused al-Muṭʿim of siding against him, then attacked in verse those who had forsaken him.[^s2.327] He called [[Banū Hāshim]] and [[Banū al-Muṭṭalib]] to join him in defending the Prophet ﷺ; all answered him except [[Abū Lahab]], and he praised them for it.[^s2.328]
+Quraysh next offered him [[ʿUmārah b. al-Walīd]] to adopt as a son in exchange for his nephew, whom they meant to kill. He refused: they would have him feed their son while he gave them his own to be killed.[^s2.327] When [[al-Muṭʿim b. ʿAdī]] told him that his people had dealt fairly with him, he denied it and accused al-Muṭʿim of siding against him, then attacked in verse those who had forsaken him.[^s2.327] He called [[Banū Hāshim]] and [[Banū al-Muṭṭalib]] to join him in defending the Prophet ﷺ; all answered him except [[Abū Lahab]], and he praised them for it.[^s2.328]
 
 He also protected Abū Salamah ﵁. When men of [[Banū Makhzūm]] asked what business he had shielding their kinsman as he shielded Muḥammad, he answered that Abū Salamah had sought his protection and was his sister's son, and that if he did not protect his sister's son he would not protect his brother's son.[^s2.367][^s2.368]
 

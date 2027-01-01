@@ -47,7 +47,7 @@ He was one of those who broke the idols of Banū Salimah.[^i4.14] He attended al
 
 ### Against Abū Rāfiʿ
 
-ʿAbdullāh was one of the party of Banū Salimah, under ʿAbdullāh b. ʿAtīk, that [[Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ|went to kill]] [[Abū Rāfiʿ]] b. Abī al-Ḥuqayq.[^s6.102] In the account of [[al-Barāʾ b. ʿĀzib]], it is Ibn ʿAtīk who kills him.[^bukh4039] In another account the party struck Abū Rāfiʿ with their swords, and ʿAbdullāh drove his sword through his belly.[^s6.104] Each of them then claimed to have killed him. The Prophet ﷺ asked for their swords, looked at ʿAbdullāh's and said, "This one killed him; I see on it the trace of food."[^s6.105]
+ʿAbdullāh was one of the party of Banū Salimah, under [[ʿAbdullāh b. ʿAtīk]], that [[Sariyyat ʿAbdillāh b. ʿAtīk ilā Abī Rāfiʿ|went to kill]] [[Abū Rāfiʿ]] b. Abī al-Ḥuqayq.[^s6.102] In the account of [[al-Barāʾ b. ʿĀzib]], it is Ibn ʿAtīk who kills him.[^bukh4039] In another account the party struck Abū Rāfiʿ with their swords, and ʿAbdullāh drove his sword through his belly.[^s6.104] Each of them then claimed to have killed him. The Prophet ﷺ asked for their swords, looked at ʿAbdullāh's and said, "This one killed him; I see on it the trace of food."[^s6.105]
 
 ### Against the chief at ʿUranah
 

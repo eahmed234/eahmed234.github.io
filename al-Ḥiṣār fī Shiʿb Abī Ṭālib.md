@@ -47,7 +47,7 @@ The Shiʿb meant here is that of Banū Hāshim. It was a camping place of theirs
 
 Quraysh cut the two clans off from the markets, and hastened to buy up any food or goods before they could.[^s2.377] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ recalled that a man would go out with money and find no one to sell to him, until those who perished had perished.[^s2.377] Nothing reached them except secretly, from those of Quraysh who wished to keep their ties with them.[^s2.378]
 
-[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] once met [[Ḥakīm b. Ḥizām]], whose boy was carrying wheat to Ḥakīm's aunt [[Khadījah bint Khuwaylid|Khadījah]] ﵂, who was in the Shiʿb with the Prophet ﷺ. He seized Ḥakīm and would not let the food pass. Abū al-Bakhtarī b. Hishām, who died an unbeliever, objected that it was her own food; when the two had abused each other, he struck Abū Jahl with a camel's jawbone, wounded his head and trampled him.[^s2.378]
+[[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] once met [[Ḥakīm b. Ḥizām]], whose boy was carrying wheat to Ḥakīm's aunt [[Khadījah bint Khuwaylid|Khadījah]] ﵂, who was in the Shiʿb with the Prophet ﷺ. He seized Ḥakīm and would not let the food pass. [[Abū al-Bakhtarī b. Hishām]], who died an unbeliever, objected that it was her own food; when the two had abused each other, he struck Abū Jahl with a camel's jawbone, wounded his head and trampled him.[^s2.378]
 
 Throughout this time Abū Ṭālib would have the Messenger of Allāh ﷺ go to his bed each night, where anyone plotting against him would see him. When people slept, he had one of his sons, brothers or cousins lie in the Prophet's ﷺ bed, while the Prophet ﷺ slept in one of theirs.[^s2.378]
 
@@ -65,7 +65,7 @@ Of those who rose against the document, none did better than Hishām b. ʿAmr b.
 
 Hishām went to Zuhayr b. Abī Umayyah ﵁, whose mother was ʿĀtikah bint ʿAbd al-Muṭṭalib, and asked whether he was content to eat, dress and marry while his maternal uncles could neither trade nor marry. Zuhayr said that with one more man he would act to annul the document, and Hishām offered himself. Hishām then went in turn to [[al-Muṭʿim b. ʿAdī]], Abū al-Bakhtarī and Zamʿah b. al-Aswad and drew them in.[^s2.413] According to al-Zubayr b. Abī Bakr, it was Suhayl b. Bayḍāʾ al-Fihrī who went round to them, and [[Ibn Saʿd]] added ʿAdī b. Qays to the group. Hishām, Zuhayr, Suhayl and ʿAdī later accepted Islam.[^s2.414]
 
-They met by night at Khaṭm al-Ḥajūn in the upper part of Makkah and pledged to have the document annulled, Zuhayr undertaking to speak first. In the morning Zuhayr circled the House and then addressed the people, asking whether they were to eat and be clothed while Banū Hāshim perished, and swearing that he would not sit down until the unjust document was torn up. Abū Jahl, at the side of the mosque, said that he lied and that it would not be torn, but Zamʿah, Abū al-Bakhtarī, al-Muṭʿim and Hishām each disowned it. Abū Jahl said that the matter had been settled by night somewhere else. Abū Ṭālib was sitting at the side of the mosque. Al-Muṭʿim went to tear the document and found that the termite had eaten it all except the words «باسمك اللهم» ("In Your name, O Allāh").[^s2.414] Abū Ṭālib then praised in verse the men who had annulled it.[^s2.414][^s2.415]
+They met by night at Khaṭm [[al-Ḥajūn]] in the upper part of Makkah and pledged to have the document annulled, Zuhayr undertaking to speak first. In the morning Zuhayr circled the House and then addressed the people, asking whether they were to eat and be clothed while Banū Hāshim perished, and swearing that he would not sit down until the unjust document was torn up. Abū Jahl, at the side of the mosque, said that he lied and that it would not be torn, but Zamʿah, Abū al-Bakhtarī, al-Muṭʿim and Hishām each disowned it. Abū Jahl said that the matter had been settled by night somewhere else. Abū Ṭālib was sitting at the side of the mosque. Al-Muṭʿim went to tear the document and found that the termite had eaten it all except the words «باسمك اللهم» ("In Your name, O Allāh").[^s2.414] Abū Ṭālib then praised in verse the men who had annulled it.[^s2.414][^s2.415]
 
 In another report, at the end of three years men of Banū ʿAbd Manāf and Banū Quṣayy, and others of Quraysh born of women of Banū Hāshim, blamed one another, saw that they had severed kinship, and resolved that night to annul what they had pledged.[^s10.59]
 
@@ -75,7 +75,7 @@ The Prophet ﷺ and his Companions came out, lived, and mixed with people.[^s10.
 
 ## The Prophet's later mention of the oath
 
-The Prophet ﷺ later announced that he would halt at Khayf Banī Kinānah, that is al-Muḥaṣṣab, «حيث تقاسموا على الكفر» ("where they swore together upon unbelief").[^bukh1590] *Al-khayf* means the valley.[^bukh3058] The editor of *Ṣaḥīḥ Muslim* takes this to be the ravine to which they agreed to expel the Prophet ﷺ and the two clans.[^musl1314b]
+The Prophet ﷺ later announced that he would halt at Khayf Banī Kinānah, that is [[al-Muḥaṣṣab]], «حيث تقاسموا على الكفر» ("where they swore together upon unbelief").[^bukh1590] *Al-khayf* means the valley.[^bukh3058] The editor of *Ṣaḥīḥ Muslim* takes this to be the ravine to which they agreed to expel the Prophet ﷺ and the two clans.[^musl1314b]
 
 ## Points of difference
 

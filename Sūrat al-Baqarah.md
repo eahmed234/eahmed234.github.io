@@ -64,11 +64,11 @@ When the new moon of Dhū al-Qaʿdah of the year 7 appeared, the month in which 
 
 [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ said that the command to spend in the path of Allāh and not to throw oneself into ruin (2:195) came down about spending.[^bukh4516]
 
-Kaʿb b. ʿUjrah ﵁ was carried to the Prophet ﷺ with lice falling over his face. Finding that Kaʿb had no sheep, the Prophet ﷺ told him to shave his head and to fast three days or feed six poor persons, half a *ṣāʿ* each. Kaʿb said that the verse of ransom (2:196) came down about him in particular and applies to all.[^bukh4517]
+[[Kaʿb b. ʿUjrah]] ﵁ was carried to the Prophet ﷺ with lice falling over his face. Finding that Kaʿb had no sheep, the Prophet ﷺ told him to shave his head and to fast three days or feed six poor persons, half a *ṣāʿ* each. Kaʿb said that the verse of ransom (2:196) came down about him in particular and applies to all.[^bukh4517]
 
 The people of Yemen used to make the pilgrimage without provisions, saying that they were those who put their trust in Allāh, and when they came to Makkah they begged from the people. Then Allāh sent down «Take provision, and the best provision is piety» (2:197).[^bukh1523]
 
-[[ʿUkāẓ]], Majannah and Dhū al-Majāz were markets in the Jāhiliyyah, and people held it sinful to trade in the pilgrimage seasons; then came down «There is no blame on you in seeking bounty from your Lord» (2:198).[^bukh4519]
+[[ʿUkāẓ]], Majannah and [[Dhū al-Majāz]] were markets in the Jāhiliyyah, and people held it sinful to trade in the pilgrimage seasons; then came down «There is no blame on you in seeking bounty from your Lord» (2:198).[^bukh4519]
 
 [[Quraysh]] and those who followed their religion, called the Ḥums, used to stand at al-Muzdalifah while the other Arabs stood at [[ʿArafāt]]. With Islam, Allāh commanded the Prophet ﷺ to go to ʿArafāt, stand there and press on from it, as in «Then press on from where the people press on» (2:199).[^bukh4520]
 

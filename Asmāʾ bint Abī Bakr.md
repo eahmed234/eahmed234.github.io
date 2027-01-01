@@ -70,7 +70,7 @@ When an abscess came out on her neck and she feared it, he told her to put her h
 
 ### Pilgrimage
 
-On a journey on which they had entered *iḥrām*, the Prophet ﷺ told those who had a sacrificial animal to remain in it and those who had none to leave it. Asmāʾ had none and left it, while al-Zubayr had one and did not.[^musl1236] Whenever she passed al-Ḥajūn she would ask Allāh's blessing on Muḥammad and recall that they had halted there with him, lightly laden, with few mounts and little provision, and that she, ʿĀʾishah, al-Zubayr and others had made *ʿumrah*.[^bukh1796]
+On a journey on which they had entered *iḥrām*, the Prophet ﷺ told those who had a sacrificial animal to remain in it and those who had none to leave it. Asmāʾ had none and left it, while al-Zubayr had one and did not.[^musl1236] Whenever she passed [[al-Ḥajūn]] she would ask Allāh's blessing on Muḥammad and recall that they had halted there with him, lightly laden, with few mounts and little provision, and that she, ʿĀʾishah, al-Zubayr and others had made *ʿumrah*.[^bukh1796]
 
 At al-Muzdalifah on the night of Jamʿ she waited until the moon had set, threw at the *jamrah* and then prayed the dawn prayer in her lodging; when her freedman ʿAbdullāh remarked that they had come in the dark, she replied that the Messenger of Allāh ﷺ had given leave to the women.[^bukh1679]
 

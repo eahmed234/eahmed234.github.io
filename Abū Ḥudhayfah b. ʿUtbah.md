@@ -32,7 +32,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (7:74
 
 *An early Muslim of Quraysh who fought at Badr and died a martyr at al-Yamāmah*
 
-Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf al-Qurashī al-ʿAbshamī ﵁ was among the first forerunners to Islam. He made both emigrations and prayed toward both qiblahs.[^i7.74] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] with the Prophet ﷺ and had adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁, who is known as his *mawlā*.[^bukh5088][^i3.11] He was killed on the day of al-Yamāmah.[^i7.74]
+Abū Ḥudhayfah b. ʿUtbah b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf al-Qurashī al-ʿAbshamī ﵁ was among the first forerunners to Islam. He made both emigrations and prayed toward both qiblahs.[^i7.74] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] with the Prophet ﷺ and had adopted [[Sālim Mawlā Abī Ḥudhayfah|Sālim]] ﵁, who is known as his *mawlā*.[^bukh5088][^i3.11] He was killed on the day of [[al-Yamāmah]].[^i7.74]
 
 ## Name and family
 

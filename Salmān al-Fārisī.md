@@ -75,7 +75,7 @@ At [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]], when the Prophet ﷺ consulted his Com
 
 [[Abū Sufyān b. Ḥarb|Abū Sufyān]] once came upon Salmān, [[Ṣuhayb b. Sinān|Ṣuhayb]] and [[Bilāl b. Rabāḥ|Bilāl]] ﵃ among a group, who said, "By Allāh, the swords of Allāh have not taken their due from the neck of the enemy of Allāh." [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ said, "Do you say this to the elder of [[Quraysh]] and their chief?" He then told the Prophet ﷺ, who said, "Abū Bakr, perhaps you have angered them. If you have angered them, you have angered your Lord." Abū Bakr went back and asked, "Brothers, have I angered you?" They answered, "No. May Allāh forgive you, brother."[^musl2504] This took place while Abū Sufyān was still an unbeliever, during the truce after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^musl2504b]
 
-The Prophet ﷺ is also reported to have said that Allāh loves four of his Companions, Salmān among them.[^i3.119] Salmān was a scholar and an ascetic.[^i3.119] Companions who narrated from him include [[Anas b. Mālik|Anas]], Kaʿb b. ʿUjrah, Ibn ʿAbbās and Abū Saʿīd ﵃; among the Successors who did so were Abū ʿUthmān al-Nahdī, Ṭāriq b. Shihāb and Saʿīd b. Wahb.[^i3.119]
+The Prophet ﷺ is also reported to have said that Allāh loves four of his Companions, Salmān among them.[^i3.119] Salmān was a scholar and an ascetic.[^i3.119] Companions who narrated from him include [[Anas b. Mālik|Anas]], [[Kaʿb b. ʿUjrah]], Ibn ʿAbbās and Abū Saʿīd ﵃; among the Successors who did so were Abū ʿUthmān al-Nahdī, Ṭāriq b. Shihāb and Saʿīd b. Wahb.[^i3.119]
 
 ## After the Prophet's death
 

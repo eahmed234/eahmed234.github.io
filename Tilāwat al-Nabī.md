@@ -37,7 +37,7 @@ According to a report from Anas, his recitation when he rose at night was a *zam
 
 ## *Tarjīʿ*
 
-In the year of the [[Fatḥ Makkah|conquest of Makkah]], ʿAbdullāh b. Mughaffal ﵁ saw him on his she-camel reciting [[Sūrat al-Fatḥ]] with *tarjīʿ*.[^bukh4281][^musl794] In another report the recitation was gentle, and the animal was going along with him.[^bukh5047] Muʿāwiyah b. Qurrah, who narrated this from Ibn Mughaffal, said that but for the fear that people would gather round him, he would imitate the recitation for his listeners.[^musl794]
+In the year of the [[Fatḥ Makkah|conquest of Makkah]], [[ʿAbdullāh b. Mughaffal]] ﵁ saw him on his she-camel reciting [[Sūrat al-Fatḥ]] with *tarjīʿ*.[^bukh4281][^musl794] In another report the recitation was gentle, and the animal was going along with him.[^bukh5047] Muʿāwiyah b. Qurrah, who narrated this from Ibn Mughaffal, said that but for the fear that people would gather round him, he would imitate the recitation for his listeners.[^musl794]
 
 *Tarjīʿ* is the repeating of the voice in the throat. Ibn Mughaffal imitated it by drawing out the voice, as "ā ā ā".[^musl794b] Umm Hāniʾ also reported that she heard the Prophet ﷺ doing *tarjīʿ* of the Qurʾān while she lay on her bed.[^s8.501b]
 

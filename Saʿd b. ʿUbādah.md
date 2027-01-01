@@ -120,7 +120,7 @@ The Prophet ﷺ said: "May Allāh reward the Anṣār well on our behalf, especi
 
 Saʿd said that if he saw a man with his wife, he would strike him with the edge of the sword. The Prophet ﷺ said: "Do you wonder at Saʿd's jealousy? I am more jealous than he, and Allāh is more jealous than I."[^bukh6846] In another report Saʿd, told that four witnesses were required, said that he would hasten to the man with his sword before that, and the Prophet ﷺ said: "Listen to what your chief says."[^musl1498]
 
-He is named among six of the Anṣār who collected the Qurʾān in the Prophet's ﷺ time.[^s11.330] Among his books was found the report that the Prophet ﷺ ordered ʿUmārah b. Ḥazm to judge by an oath together with a witness.[^s11.326]
+He is named among six of the Anṣār who collected the Qurʾān in the Prophet's ﷺ time.[^s11.330] Among his books was found the report that the Prophet ﷺ ordered [[ʿUmārah b. Ḥazm]] to judge by an oath together with a witness.[^s11.326]
 
 ## The Saqīfah
 

@@ -23,7 +23,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:297–298; 8:58–59; 12:60�
 
 *The coming down of the concession of purification with clean earth, on a journey where ʿĀʾishah's necklace was lost*[^bukh334][^s8.58]
 
-The verse of tayammum was sent down on one of the journeys of the Prophet ﷺ, when a necklace of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was lost and the search for it held the people where they had no water.[^bukh334] She named the place as al-Baydāʾ or Dhāt al-Jaysh.[^bukh334] Morning came with no water, Allāh sent down the verse, and they performed *tayammum*,[^bukh334] a word that in the language means making for something.[^musl367b] Which journey it was, and in what year, is disputed.[^s12.60][^s12.61]
+The verse of tayammum was sent down on one of the journeys of the Prophet ﷺ, when a necklace of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was lost and the search for it held the people where they had no water.[^bukh334] She named the place as [[al-Baydāʾ]] or Dhāt al-Jaysh.[^bukh334] Morning came with no water, Allāh sent down the verse, and they performed *tayammum*,[^bukh334] a word that in the language means making for something.[^musl367b] Which journey it was, and in what year, is disputed.[^s12.60][^s12.61]
 
 ## The lost necklace
 

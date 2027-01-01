@@ -50,7 +50,7 @@ At [[Bayʿat al-ʿAqabah al-Thāniyah|the second pledge of al-ʿAqabah]] two of 
 
 [[Abū Salamah]] was staying in their village at Qubāʾ when [[Umm Salamah]] ﵂ came to join him; [[ʿUthmān b. Ṭalḥah]], then a polytheist, escorted her until the village was in sight.[^s3.224]
 
-The Prophet ﷺ alighted among Banū ʿAmr b. ʿAwf on a Monday in Rabīʿ al-Awwal.[^bukh3906] He lodged with Kulthūm b. al-Hidm, who is said to have been a polytheist at the time. According to another view he lodged with Saʿd b. Khaythamah; Razīn considered the first view sounder and al-Ḥākim more likely. A further account is that he stayed with Kulthūm and used to go out to sit with the people in the house of Saʿd, who was unmarried.[^s3.266] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ joined him at Qubāʾ and also lodged with Kulthūm.[^s3.267]
+The Prophet ﷺ alighted among Banū ʿAmr b. ʿAwf on a Monday in Rabīʿ al-Awwal.[^bukh3906] He lodged with [[Kulthūm b. al-Hidm]], who is said to have been a polytheist at the time. According to another view he lodged with Saʿd b. Khaythamah; Razīn considered the first view sounder and al-Ḥākim more likely. A further account is that he stayed with Kulthūm and used to go out to sit with the people in the house of Saʿd, who was unmarried.[^s3.266] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ joined him at Qubāʾ and also lodged with Kulthūm.[^s3.267]
 
 [[ʿAbdullāh b. Salām]] ﵁ heard of the arrival while working at the top of a palm tree,[^s3.379] and [[Ḥuyayy b. Akhṭab]] and his brother Abū Yāsir went to the Prophet ﷺ there before daylight.[^s3.377]
 
@@ -70,7 +70,7 @@ A quarrel broke out among the clan at Qubāʾ,[^bukh1218] and they fought until 
 
 Saʿd b. Khaythamah and Mubashshir b. ʿAbd al-Mundhir ﵄, both of the clan, were killed at [[Ghazwat Badr al-Kubrā|Badr]].[^s4.75] At [[Ghazwat Uḥud|Uḥud]] the Prophet ﷺ put [[ʿAbdullāh b. Jubayr]] ﵁, also one of them, in command of the fifty archers.[^s4.190]
 
-During the siege of [[Ghazwat al-Khandaq|the Trench]], twenty men of the clan, among them Abū Lubābah, ʿUwaym b. Sāʿidah and Maʿn b. ʿAdī ﵃, had gone out from their fort to bury one of their dead when they came upon camels carrying fodder that [[Ḥuyayy b. Akhṭab]] had arranged for [[Quraysh]]. They attacked the convoy and it was taken to the Prophet ﷺ, and the people of the Trench ate from it.[^s4.382] When the alarm was raised for [[Ghazwat Dhī Qarad|Dhū Qarad]], it reached Banū ʿAmr b. ʿAwf, and reinforcements came on horse, foot and camel.[^s5.101]
+During the siege of [[Ghazwat al-Khandaq|the Trench]], twenty men of the clan, among them Abū Lubābah, [[ʿUwaym b. Sāʿidah]] and Maʿn b. ʿAdī ﵃, had gone out from their fort to bury one of their dead when they came upon camels carrying fodder that [[Ḥuyayy b. Akhṭab]] had arranged for [[Quraysh]]. They attacked the convoy and it was taken to the Prophet ﷺ, and the people of the Trench ate from it.[^s4.382] When the alarm was raised for [[Ghazwat Dhī Qarad|Dhū Qarad]], it reached Banū ʿAmr b. ʿAwf, and reinforcements came on horse, foot and camel.[^s5.101]
 
 Those listed as killed at [[Ghazwat Khaybar|Khaybar]] include two men of the clan: Aws b. Jubayr, who fell at the fort of Nāʿim, and Aws b. Fāyid, whose father's name is also given as Fātik or al-Fākih.[^s5.145] On the day of the [[Fatḥ Makkah|Conquest]] their banner was with Abū Lubābah.[^i7.290]
 

@@ -39,7 +39,7 @@ When [[Quṣayy b. Kilāb|Quṣayy]] took charge of the House and of the affairs
 
 ## Ḥilf al-Fuḍūl
 
-Twenty years before the Prophet's ﷺ mission, a man of Zubayd was refused payment for his goods by al-ʿĀṣ b. Wāʾil al-Sahmī. [[al-Zubayr b. ʿAbd al-Muṭṭalib]] took up the matter, and [[Banū Hāshim|Hāshim]], [[Banū Zuhrah|Zuhrah]] and Taym gathered in the house of [[ʿAbdullāh b. Judʿān]], who made food for them. They swore to be one hand with the wronged against the wrongdoer until his due was given to him, and then took the man's goods back from al-ʿĀṣ.[^s2.154] The Prophet ﷺ later said that he had witnessed a pact in that house for which he would not like to have red camels, and that if he were called to it in Islam he would respond.[^s2.154]
+Twenty years before the Prophet's ﷺ mission, a man of Zubayd was refused payment for his goods by [[al-ʿĀṣ b. Wāʾil]] al-Sahmī. [[al-Zubayr b. ʿAbd al-Muṭṭalib]] took up the matter, and [[Banū Hāshim|Hāshim]], [[Banū Zuhrah|Zuhrah]] and Taym gathered in the house of [[ʿAbdullāh b. Judʿān]], who made food for them. They swore to be one hand with the wronged against the wrongdoer until his due was given to him, and then took the man's goods back from al-ʿĀṣ.[^s2.154] The Prophet ﷺ later said that he had witnessed a pact in that house for which he would not like to have red camels, and that if he were called to it in Islam he would respond.[^s2.154]
 
 Ibn Judʿān was himself of Banū Taym, a well-known man of Quraysh who died before Islam. His grandfather was ʿAmr b. Kaʿb b. Saʿd b. Taym, at whom his line meets that of Abū Bakr.[^i4.34] [[Ṣuhayb b. Sinān|Ṣuhayb al-Rūmī]] ﵁, one of the early Muslims, was his *mawlā*.[^s2.312]
 

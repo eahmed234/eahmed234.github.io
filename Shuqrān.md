@@ -43,7 +43,7 @@ At [[Ghazwat Banī al-Muṣṭaliq|al-Muraysīʿ]] the Prophet ﷺ put him in ch
 
 ## The Prophet's ﷺ illness and burial
 
-According to one report, when the Prophet ﷺ in his final illness was taken round his wives' houses, he was carried in a cloth whose four corners were held by four of his freedmen: Abū Muwayhibah, Shuqrān, Thawbān and [[Abū Rāfiʿ]] ﵁.[^s12.237]
+According to one report, when the Prophet ﷺ in his final illness was taken round his wives' houses, he was carried in a cloth whose four corners were held by four of his freedmen: [[Abū Muwayhibah]], Shuqrān, [[Thawbān]] and [[Abū Rāfiʿ]] ﵁.[^s12.237]
 
 After the Prophet's ﷺ death Shuqrān was among those present at the washing and the burial.[^i3.284] In one report the Prophet ﷺ was washed by [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[al-Faḍl b. al-ʿAbbās|al-Faḍl]] ﵁, [[Usāmah b. Zayd]] ﵁ and Shuqrān, with [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, Usāmah and Shuqrān pouring the water.[^s12.323] In a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, Usāmah and Ṣāliḥ, the Prophet's ﷺ freedman, poured the water.[^s12.324]
 

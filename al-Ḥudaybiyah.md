@@ -36,7 +36,7 @@ As the Prophet ﷺ approached al-Ḥudaybiyah, at a pass, his she-camel [[Dawāb
 
 The people drew the well of al-Ḥudaybiyah dry. The Prophet ﷺ sat on its edge, called for a vessel of water, performed ablution, rinsed his mouth, supplicated and poured the water into the well. Before long it supplied them and their mounts with as much as they wished.[^bukh4150] In another report he drew an arrow from his quiver and had it fixed in the water, which then welled up.[^s5.40] The man who went down with the arrow was Nājiyah b. al-Aʿjam; it is also said that he was Nājiyah b. Jundab,[^s5.40] and [[al-Barāʾ b. ʿĀzib|al-Barāʾ]] ﵁ is reported to have said that it was he himself.[^s5.41] On another occasion that day the people were thirsty, and [[Muʿjizāt al-Nabī|water gushed from between]] the Prophet's ﷺ fingers when he put his hand in a small vessel.[^bukh4152][^s5.42]
 
-One night in the year of al-Ḥudaybiyah rain fell, and after the dawn prayer the Prophet ﷺ told the people that Allāh had said that some of His servants had become believers in Him and some unbelievers: whoever ascribed the rain to Allāh's mercy, provision and bounty believed in Him, and whoever ascribed it to a star believed in the star.[^bukh4147] On the day of al-Ḥudaybiyah a light rain fell, and the Prophet's ﷺ crier told the people to pray in their lodgings.[^s5.42] It was at al-Ḥudaybiyah too that the Prophet ﷺ saw Kaʿb b. ʿUjrah ﵁ in *iḥrām* with lice falling over his face[^musl1201] and told him to shave his head; the verse on the ransom owed by one who has an ailment of the head was revealed about him.[^bukh1815]
+One night in the year of al-Ḥudaybiyah rain fell, and after the dawn prayer the Prophet ﷺ told the people that Allāh had said that some of His servants had become believers in Him and some unbelievers: whoever ascribed the rain to Allāh's mercy, provision and bounty believed in Him, and whoever ascribed it to a star believed in the star.[^bukh4147] On the day of al-Ḥudaybiyah a light rain fell, and the Prophet's ﷺ crier told the people to pray in their lodgings.[^s5.42] It was at al-Ḥudaybiyah too that the Prophet ﷺ saw [[Kaʿb b. ʿUjrah]] ﵁ in *iḥrām* with lice falling over his face[^musl1201] and told him to shave his head; the verse on the ransom owed by one who has an ailment of the head was revealed about him.[^bukh1815]
 
 ## The Pledge and the settlement
 
@@ -48,7 +48,7 @@ The settlement was then made with Quraysh, whose negotiator was [[Suhayl b. ʿAm
 
 ## The sacrifice and the departure
 
-The Prophet ﷺ slaughtered his camels at al-Ḥudaybiyah, where he had been held back, and had his head shaved there; some of the Muslims shaved and some shortened their hair.[^s5.57] He stayed at al-Ḥudaybiyah nineteen days, or, it is said, twenty nights.[^s5.57] On leaving he halted at Marr al-Ẓahrān and then at [[ʿUsfān]].[^s5.58] [[Sūrat al-Fatḥ]] was revealed to him between Makkah and Madīnah,[^s5.115] and [[Anas b. Mālik|Anas]] ﵁ explained the "clear victory" with which it opens as al-Ḥudaybiyah.[^bukh4834]
+The Prophet ﷺ slaughtered his camels at al-Ḥudaybiyah, where he had been held back, and had his head shaved there; some of the Muslims shaved and some shortened their hair.[^s5.57] He stayed at al-Ḥudaybiyah nineteen days, or, it is said, twenty nights.[^s5.57] On leaving he halted at [[Marr al-Ẓahrān]] and then at [[ʿUsfān]].[^s5.58] [[Sūrat al-Fatḥ]] was revealed to him between Makkah and Madīnah,[^s5.115] and [[Anas b. Mālik|Anas]] ﵁ explained the "clear victory" with which it opens as al-Ḥudaybiyah.[^bukh4834]
 
 ## The tree
 

@@ -15,7 +15,7 @@ primary_source: "*Subul al-Hudā*, 6:326–328"
 # Wafd Banī Ḥanīfah (وفد بني حنيفة ومسيلمة الكذاب)
 *The delegation of Banū Ḥanīfah, with Musaylimah the Liar, to the Prophet ﷺ*
 
-The [[ʿĀm al-Wufūd|delegation]] of [[Banū Ḥanīfah]] came to the Messenger of Allāh ﷺ with [[Musaylimah al-Kadhdhāb|Musaylimah b. Ḥabīb]], called the Liar (*al-Kadhdhāb*), among them.[^s6.326] Musaylimah came to [[al-Madīnah al-Munawwarah|Madīnah]] with many of his people and said that he would follow Muḥammad ﷺ if he were given the affair after him. The Prophet ﷺ refused him even a piece of palm branch.[^bukh3620][^musl2273] Back in al-Yamāmah, Musaylimah claimed to be a prophet and a partner in the affair.[^s6.326]
+The [[ʿĀm al-Wufūd|delegation]] of [[Banū Ḥanīfah]] came to the Messenger of Allāh ﷺ with [[Musaylimah al-Kadhdhāb|Musaylimah b. Ḥabīb]], called the Liar (*al-Kadhdhāb*), among them.[^s6.326] Musaylimah came to [[al-Madīnah al-Munawwarah|Madīnah]] with many of his people and said that he would follow Muḥammad ﷺ if he were given the affair after him. The Prophet ﷺ refused him even a piece of palm branch.[^bukh3620][^musl2273] Back in [[al-Yamāmah]], Musaylimah claimed to be a prophet and a partner in the affair.[^s6.326]
 
 ## Arrival
 The delegation lodged in the house of a woman of the [[al-Anṣār|Anṣār]] from [[Banū al-Najjār]].[^s6.326] She was Ramlah bint al-Ḥadath, whose house was among [[Banū Qurayẓah]]. The forefather of the clan of Ḥanīfah was Ḥanīfah b. Lujaym b. Ṣaʿb.[^s6.328]

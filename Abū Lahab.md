@@ -99,7 +99,7 @@ Durrah accepted Islam, was married to al-Ḥārith b. Nawfal b. al-Ḥārith b. 
 
 **His kunyah.** He was called Abū Lahab for his good looks. The Qurʾān uses the kunyah because he was known by it rather than by his name, and it is also said that this was because it is not fitting for the Qurʾān to call a person the servant of other than Allāh.[^s2.464]
 
-**Who followed the Prophet ﷺ.** One report names Abū Jahl as the man behind the Prophet ﷺ at Dhū al-Majāz. [[Ibn Kathīr]] holds that the preserved report is Abū Lahab, and that "Abū Jahl" may be a mistake, or the two may have taken turns. Al-Ṣāliḥī considers this the apparent view.[^s2.452]
+**Who followed the Prophet ﷺ.** One report names Abū Jahl as the man behind the Prophet ﷺ at [[Dhū al-Majāz]]. [[Ibn Kathīr]] holds that the preserved report is Abū Lahab, and that "Abū Jahl" may be a mistake, or the two may have taken turns. Al-Ṣāliḥī considers this the apparent view.[^s2.452]
 
 **The prostration at al-Najm.** Abū Ḥayyān names Abū Lahab as the exception when all who heard, believers and polytheists, prostrated with the Prophet ﷺ at al-Najm, the first sūrah he recited aloud in the Ḥaram. Al-Ṣāliḥī finds the mention of him there strange. Al-Bukhārī and Muslim report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] that all the people prostrated except one man, who took a handful of dust and prostrated on it: [[Umayyah b. Khalaf]].[^s3.23]
 

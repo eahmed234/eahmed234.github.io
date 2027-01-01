@@ -40,7 +40,7 @@ He was with the Prophet ﷺ in [[Makkah al-Mukarramah|Makkah]] and then emigrate
 
 ## The expedition to Baṭn Rābigh
 
-In Shawwāl of the first year, ʿUbaydah led sixty or eighty riders of the Muhājirūn, none of them an Anṣārī, to [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|Baṭn Rābigh]].[^s6.13] Another report has the Prophet ﷺ send him with sixty men after reaching [[Ghazwat al-Abwāʾ|al-Abwāʾ]], which would place the expedition in the second year.[^s6.13] His banner was white and was carried by [[Misṭaḥ b. Uthāthah]] ﵁. He met [[Abū Sufyān b. Ḥarb]] with two hundred men, though Mikraz b. Ḥafṣ and [[ʿIkrimah b. Abī Jahl]] are also named as their commander. The two sides shot at one another without drawing swords, and [[Saʿd b. Abī Waqqāṣ]] ﵁ shot the first arrow in Islam.[^s6.13]
+In Shawwāl of the first year, ʿUbaydah led sixty or eighty riders of the Muhājirūn, none of them an Anṣārī, to [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|Baṭn Rābigh]].[^s6.13] Another report has the Prophet ﷺ send him with sixty men after reaching [[Ghazwat al-Abwāʾ|al-Abwāʾ]], which would place the expedition in the second year.[^s6.13] His banner was white and was carried by [[Misṭaḥ b. Uthāthah]] ﵁. He met [[Abū Sufyān b. Ḥarb]] with two hundred men, though [[Mikraz b. Ḥafṣ]] and [[ʿIkrimah b. Abī Jahl]] are also named as their commander. The two sides shot at one another without drawing swords, and [[Saʿd b. Abī Waqqāṣ]] ﵁ shot the first arrow in Islam.[^s6.13]
 
 ## Badr
 

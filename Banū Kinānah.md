@@ -30,17 +30,17 @@ Among the branches of Kinānah were [[Banū Bakr b. ʿAbd Manāt]],[^s4.22] Ban�
 
 ## Before the mission
 
-[[Ḥarb al-Fijār]] broke out when al-Barrāḍ b. Qays of Banū Ḍamrah killed ʿUrwah al-Raḥḥāl in the sacred month. Quraysh and those of Kinānah who were with them fought Qays ʿAylān. Ḥarb b. Umayyah was the chief of Quraysh and Kinānah, and the war ended in a peace with [[Banū Hawāzin|Hawāzin]] to which Kinānah agreed.[^s2.152]
+[[Ḥarb al-Fijār]] broke out when al-Barrāḍ b. Qays of [[Banū Ḍamrah]] killed ʿUrwah al-Raḥḥāl in the sacred month. Quraysh and those of Kinānah who were with them fought Qays ʿAylān. Ḥarb b. Umayyah was the chief of Quraysh and Kinānah, and the war ended in a peace with [[Banū Hawāzin|Hawāzin]] to which Kinānah agreed.[^s2.152]
 
 ## In the life of the Prophet ﷺ
 
 ### The boycott
 
-Banū Kinānah made a sworn alliance with Quraysh against Banū Hāshim, that they would not trade with them or shelter them. During his Pilgrimage the Prophet ﷺ said that they would camp the next day at al-Muḥaṣṣab, the Khayf of Banū Kinānah, where Quraysh had sworn together upon unbelief.[^bukh3058] (See [[al-Ḥiṣār fī Shiʿb Abī Ṭālib]].)
+Banū Kinānah made a sworn alliance with Quraysh against Banū Hāshim, that they would not trade with them or shelter them. During his Pilgrimage the Prophet ﷺ said that they would camp the next day at [[al-Muḥaṣṣab]], the Khayf of Banū Kinānah, where Quraysh had sworn together upon unbelief.[^bukh3058] (See [[al-Ḥiṣār fī Shiʿb Abī Ṭālib]].)
 
 ### The first campaigns and Badr
 
-On the campaign of [[Ghazwat al-Abwāʾ|al-Abwāʾ]] in the second year of the [[al-Hijrah ilā al-Madīnah|Hijrah]], the Prophet ﷺ made a truce with Banū Ḍamrah: neither side would raid the other, and Banū Ḍamrah would not help an enemy against him. Their chief concluded it, named as Makhshī b. ʿAmr, or on another view ʿUmārah b. Makhshī. The Prophet ﷺ wrote them a document securing their lives and property and promising them help against any who attacked them, unless they fought against the religion of Allāh; they in turn were to answer when he called on them for help.[^s4.14] On the campaign of [[Ghazwat al-ʿUshayrah|al-ʿUshayrah]] he made a truce with Banū Mudlij and their allies from Banū Ḍamrah.[^s4.17]
+On the campaign of [[Ghazwat al-Abwāʾ|al-Abwāʾ]] in the second year of the [[al-Hijrah ilā al-Madīnah|Hijrah]], the Prophet ﷺ made a truce with Banū Ḍamrah: neither side would raid the other, and Banū Ḍamrah would not help an enemy against him. Their chief concluded it, named as Makhshī b. ʿAmr, or on another view ʿUmārah b. Makhshī. The Prophet ﷺ wrote them a document securing their lives and property and promising them help against any who attacked them, unless they fought against the religion of Allāh; they in turn were to answer when he called on them for help.[^s4.14] On the campaign of [[Ghazwat al-ʿUshayrah|al-ʿUshayrah]] he made a truce with [[Banū Mudlij]] and their allies from Banū Ḍamrah.[^s4.17]
 
 When Quraysh were setting out for [[Ghazwat Badr al-Kubrā|Badr]], they remembered the blood between them and Banū Bakr, and feared being attacked from behind. [[Iblīs]] appeared to them in the form of [[Surāqah b. Mālik b. Juʿshum]], one of the nobles of Banū Kinānah, and offered them his protection against Kinānah.[^s4.22]
 
@@ -62,9 +62,9 @@ He went back and told Quraysh that he had not made his alliance with them to bar
 
 At [[al-Ḥudaybiyah]], Banū Bakr entered into alliance with Quraysh and [[Banū Khuzāʿah]] with the Prophet ﷺ.[^s5.200][^s5.201] A night raid by Banū Bakr on Khuzāʿah, led by Nawfal b. Muʿāwiyah al-Diʾlī and secretly helped by men of Quraysh, was the cause of the [[Fatḥ Makkah|Conquest of Makkah]].[^s5.200][^s5.201] When Abū Sufyān came to [[al-Madīnah al-Munawwarah|Madīnah]] to repair the truce, [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ told him that he was the chief of Banū Kinānah and might declare protection between the people. He did so, and Quraysh told him on his return that it was worthless.[^s5.206][^s5.207][^s5.208]
 
-In the army that marched on [[Makkah al-Mukarramah|Makkah]], a contingent of Kinānah, from Banū Layth, Ḍamrah and Saʿd b. Bakr, numbered two hundred, and Abū Wāqid al-Laythī carried its banner. Told by [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ that they were Banū Bakr, Abū Sufyān called them people of ill omen, on whose account Muḥammad had marched against Quraysh.[^s5.220]
+In the army that marched on [[Makkah al-Mukarramah|Makkah]], a contingent of Kinānah, from Banū Layth, Ḍamrah and Saʿd b. Bakr, numbered two hundred, and [[Abū Wāqid al-Laythī]] carried its banner. Told by [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁ that they were Banū Bakr, Abū Sufyān called them people of ill omen, on whose account Muḥammad had marched against Quraysh.[^s5.220]
 
-On the day of the Conquest, men of Banū Bakr joined the force that [[Ṣafwān b. Umayyah]], [[ʿIkrimah b. Abī Jahl]] and [[Suhayl b. ʿAmr]] gathered at al-Khandamah to fight the Prophet ﷺ. The gathered force barred [[Khālid b. al-Walīd]] from entering Makkah and shot arrows at his men; he fought them, and they were routed.[^s5.227][^s5.228]
+On the day of the Conquest, men of Banū Bakr joined the force that [[Ṣafwān b. Umayyah]], [[ʿIkrimah b. Abī Jahl]] and [[Suhayl b. ʿAmr]] gathered at [[al-Khandamah]] to fight the Prophet ﷺ. The gathered force barred [[Khālid b. al-Walīd]] from entering Makkah and shot arrows at his men; he fought them, and they were routed.[^s5.227][^s5.228]
 
 In his address on the day of the Conquest, the Prophet ﷺ told the Muslims to hold back their weapons, excepting Khuzāʿah, who might use theirs against Banū Bakr from the forenoon of that day until the ʿaṣr prayer. After that he told Khuzāʿah too to hold back their weapons.[^s5.243]
 
@@ -74,7 +74,7 @@ In Shawwāl of the year 8, after taking Makkah, the Prophet ﷺ sent [[Khālid b
 
 ## Delegation
 
-Wāthilah b. al-Asqaʿ al-Laythī came to the Prophet ﷺ in Madīnah as he was preparing for [[Tabūk]] and gave him the pledge. His father swore never to speak to him again, but his sister accepted Islam. He then caught up with the Prophet ﷺ and was present at [[Ghazwat Tabūk|Tabūk]].[^s6.402]
+[[Wāthilah b. al-Asqaʿ]] al-Laythī came to the Prophet ﷺ in Madīnah as he was preparing for [[Tabūk]] and gave him the pledge. His father swore never to speak to him again, but his sister accepted Islam. He then caught up with the Prophet ﷺ and was present at [[Ghazwat Tabūk|Tabūk]].[^s6.402]
 
 ## References
 

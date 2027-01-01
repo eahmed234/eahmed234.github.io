@@ -78,7 +78,7 @@ When he reached a gathering, he sat where it ended, and he told others to do the
 
 Qaylah bint Makhramah ﵂ saw him sitting *al-qurfuṣāʾ*,[^s7.152] explained as sitting in *iḥtibāʾ* with the arms round the shins.[^s7.155] Ḥanẓalah b. Khudhaym saw him sitting cross-legged, and after the dawn prayer he would sit cross-legged in his place until the sun had risen well.[^s7.152] When he sat talking, he often raised his eyes to the sky.[^s7.153]
 
-[[Ubayy b. Kaʿb]] ﵁ said that he sat in *iḥtibāʾ* and did not recline.[^s7.153] Others saw him reclining: [[Ṣafwān b. ʿAssāl]] came to him while he reclined on a red cloak, Jābir b. Samurah ﵁ saw him leaning on a cushion on his left side, and ʿĀʾishah saw him on a cushion that had images on it. [[Khabbāb b. al-Aratt|Khabbāb]] ﵁ came to him as he rested his head on a mantle in the shade of the Kaʿbah.[^s7.153] He sometimes reclined on his left and sometimes on his right, and when weakness required it, he leaned on his Companions on going out.[^s7.156] He was also seen lying on his back in the mosque with one leg over the other.[^s7.154]
+[[Ubayy b. Kaʿb]] ﵁ said that he sat in *iḥtibāʾ* and did not recline.[^s7.153] Others saw him reclining: [[Ṣafwān b. ʿAssāl]] came to him while he reclined on a red cloak, [[Jābir b. Samurah]] ﵁ saw him leaning on a cushion on his left side, and ʿĀʾishah saw him on a cushion that had images on it. [[Khabbāb b. al-Aratt|Khabbāb]] ﵁ came to him as he rested his head on a mantle in the shade of the Kaʿbah.[^s7.153] He sometimes reclined on his left and sometimes on his right, and when weakness required it, he leaned on his Companions on going out.[^s7.156] He was also seen lying on his back in the mosque with one leg over the other.[^s7.154]
 
 ### Among his Companions
 

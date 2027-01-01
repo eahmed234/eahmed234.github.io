@@ -50,7 +50,7 @@ In another account [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ proposed to her among a g
 
 ## The story of al-Jassāsah
 
-After her waiting period she heard the Prophet's ﷺ crier calling the people to gather for prayer, and she prayed in the mosque in the row of women behind the men. He then sat on the pulpit and told them that Tamīm al-Dārī, a Christian who had come, pledged allegiance and accepted Islam, had given him an account that agreed with what he had been telling them about the Dajjāl. In it Tamīm and his fellow voyagers were cast upon an island, where a hairy beast calling itself al-Jassāsah sent them to a chained man, who said that he was al-Masīḥ, the Dajjāl. In other reports those who sailed were cousins of Tamīm, or people of his tribe.[^musl2942]
+After her waiting period she heard the Prophet's ﷺ crier calling the people to gather for prayer, and she prayed in the mosque in the row of women behind the men. He then sat on the pulpit and told them that [[Tamīm al-Dārī]], a Christian who had come, pledged allegiance and accepted Islam, had given him an account that agreed with what he had been telling them about the Dajjāl. In it Tamīm and his fellow voyagers were cast upon an island, where a hairy beast calling itself al-Jassāsah sent them to a chained man, who said that he was al-Masīḥ, the Dajjāl. In other reports those who sailed were cousins of Tamīm, or people of his tribe.[^musl2942]
 
 Fāṭimah alone narrated the story at full length, though parts of it are also found in the ḥadīth of Jābir and others.[^i8.276][^i8.277] Al-Shaʿbī heard it from her when she came to al-Kūfah to her brother, who was its governor.[^i8.276]
 

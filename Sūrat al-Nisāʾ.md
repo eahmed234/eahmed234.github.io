@@ -81,7 +81,7 @@ Verse 4:94 orders those who go out in the way of Allāh to verify, and not to te
 
 - A party that included [[al-Miqdād b. ʿAmr|al-Miqdād]] ﵁ found a man of much property who declared that there is no god but Allāh, and al-Miqdād killed him. The Prophet ﷺ asked how he would fare with that declaration on the morrow, and the verse came down.[^s6.233]
 - A man of [[Banū Sulaym]] driving sheep greeted some Companions, who took the greeting for a mere shield, killed him and brought the sheep to the Prophet ﷺ.[^s6.233][^s6.234]
-- ʿAbdullāh b. Abī Ḥadrad said that during [[Sariyyat Baṭn Iḍam]], ʿĀmir b. al-Aḍbaṭ greeted the party with the greeting of Islam, and Muḥallim b. Jaththāmah killed him over something that had been between them and took his camel and goods; the verse came down concerning the party.[^s6.190]
+- [[ʿAbdullāh b. Abī Ḥadrad]] said that during [[Sariyyat Baṭn Iḍam]], ʿĀmir b. al-Aḍbaṭ greeted the party with the greeting of Islam, and Muḥallim b. Jaththāmah killed him over something that had been between them and took his camel and goods; the verse came down concerning the party.[^s6.190]
 - In a report from [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]], the Prophet ﷺ refused to ask forgiveness for Muḥallim, who then died and was cast out by the earth after burial. The Prophet ﷺ said that the earth accepts worse men, but that Allāh wished to admonish them; the body was covered with stones on a mountain, and the verse came down.[^s6.234]
 
 ## Prayer in travel, danger and cold

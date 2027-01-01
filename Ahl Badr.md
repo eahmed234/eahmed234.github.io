@@ -50,7 +50,7 @@ Some who did not reach the field were given a share with them. It is said that t
 
 ## Martyrs
 
-The Muslims martyred at Badr are named as [[ʿUbaydah b. al-Ḥārith]], ʿUmayr b. Abī Waqqāṣ, [[ʿUmayr b. al-Ḥumām]] ﵁ of [[Banū Salimah]], [[Saʿd b. Khaythamah]], Dhū al-Shimālayn b. ʿAbd ʿAmr al-Khuzāʿī, Mubashshir b. ʿAbd al-Mundhir, ʿĀqil b. al-Bukayr al-Laythī, Mihjaʿ the *mawlā* of ʿUmar, Ṣafwān b. Bayḍāʾ al-Fihrī, Yazīd b. al-Ḥārith, Rāfiʿ b. al-Muʿallā, Ḥārithah b. Surāqah, and ʿAwf and [[Muʿawwidh b. ʿAfrāʾ|Muʿawwidh]], the sons of ʿAfrāʾ ﵃. Eight of the martyrs were of the Anṣār, six from al-Khazraj and two from al-Aws.[^s4.75] A report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁, with trustworthy narrators, speaks of eighteen Companions killed that day, whose souls are in Paradise in green birds.[^s4.75]
+The Muslims martyred at Badr are named as [[ʿUbaydah b. al-Ḥārith]], [[ʿUmayr b. Abī Waqqāṣ]], [[ʿUmayr b. al-Ḥumām]] ﵁ of [[Banū Salimah]], [[Saʿd b. Khaythamah]], Dhū al-Shimālayn b. ʿAbd ʿAmr al-Khuzāʿī, Mubashshir b. ʿAbd al-Mundhir, ʿĀqil b. al-Bukayr al-Laythī, Mihjaʿ the *mawlā* of ʿUmar, Ṣafwān b. Bayḍāʾ al-Fihrī, Yazīd b. al-Ḥārith, Rāfiʿ b. al-Muʿallā, [[Ḥārithah b. Surāqah]], and ʿAwf and [[Muʿawwidh b. ʿAfrāʾ|Muʿawwidh]], the sons of ʿAfrāʾ ﵃. Eight of the martyrs were of the Anṣār, six from al-Khazraj and two from al-Aws.[^s4.75] A report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁, with trustworthy narrators, speaks of eighteen Companions killed that day, whose souls are in Paradise in green birds.[^s4.75]
 
 Ḥārithah was still a youth when he was struck. When his mother asked about his place, the Prophet ﷺ told her that there were many gardens and that he was in the Paradise of al-Firdaws.[^bukh3982]
 

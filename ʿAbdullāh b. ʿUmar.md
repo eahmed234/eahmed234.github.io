@@ -106,7 +106,7 @@ His wife Ṣafiyyah bint Abī ʿUbayd al-Thaqafiyyah[^i8.218] married him, accor
 
 ## Death
 
-He died at Makkah.[^b12.237] Saʿīd b. Jubayr was with him at Minā when the point of a spear struck the hollow of his foot and it stuck to the stirrup. When al-Ḥajjāj visited him and asked who had struck him, Ibn ʿUmar answered that it was al-Ḥajjāj, who had had arms carried on a day on which they were not to be carried and had had them brought into the Ḥaram.[^bukh966][^bukh967] It is said that when al-Ḥajjāj came in to him during his illness, he closed his eyes and did not answer him.[^b12.237] He was buried at al-Muḥaṣṣab and was the last of the Companions to die at Makkah.[^b12.237]
+He died at Makkah.[^b12.237] Saʿīd b. Jubayr was with him at Minā when the point of a spear struck the hollow of his foot and it stuck to the stirrup. When al-Ḥajjāj visited him and asked who had struck him, Ibn ʿUmar answered that it was al-Ḥajjāj, who had had arms carried on a day on which they were not to be carried and had had them brought into the Ḥaram.[^bukh966][^bukh967] It is said that when al-Ḥajjāj came in to him during his illness, he closed his eyes and did not answer him.[^b12.237] He was buried at [[al-Muḥaṣṣab]] and was the last of the Companions to die at Makkah.[^b12.237]
 
 ## Disputed points
 

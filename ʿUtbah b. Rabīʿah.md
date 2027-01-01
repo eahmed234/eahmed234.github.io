@@ -40,7 +40,7 @@ primary_source: "*Subul al-Hudā*, 2:335–337 and 4:31–36"
 
 [[Asʿad b. Zurārah]] ﵁ and Dhakwān b. ʿAbd al-Qays once set out for [[Makkah al-Mukarramah|Makkah]] to have ʿUtbah judge which of them had precedence.[^i1.208] Umayyah b. Abī al-Ṣalt questioned Abū Sufyān about him, and Abū Sufyān answered that ʿUtbah's standing had only grown with age. Umayyah said that he had found in his books that a prophet would be sent from "this *ḥarrah* of ours", and had learned from studying with people of knowledge that the prophet was of Banū ʿAbd Manāf. He had seen no one fit for this among them but ʿUtbah; on learning ʿUtbah's age he knew that he was not the one, since ʿUtbah had passed forty without receiving revelation.[^s2.190]
 
-He was the maternal uncle of Shammās b. ʿUthmān of Makhzūm. When a handsome deacon (*shammās*) came to Makkah and people marvelled at him, ʿUtbah said he would bring them a handsomer one and brought his sister's son, who was thereafter called Shammās.[^s2.400]
+He was the maternal uncle of [[Shammās b. ʿUthmān]] of Makhzūm. When a handsome deacon (*shammās*) came to Makkah and people marvelled at him, ʿUtbah said he would bring them a handsomer one and brought his sister's son, who was thereafter called Shammās.[^s2.400]
 
 ## Opposition to the Prophet ﷺ
 
@@ -76,7 +76,7 @@ When two captured water-carriers named ʿUtbah and other nobles as being with th
 
 ### His counsel
 
-Ḥakīm b. Ḥizām came to ʿUtbah as the elder and chief of Quraysh and asked him to lead the people back, taking on himself the matter of his slain ally ʿAmr b. al-Ḥaḍramī. ʿUtbah agreed to pay the blood-money and for the property taken, and sent Ḥakīm to Abū Jahl, the one man he feared would divide the people. He then told Quraysh that they would gain nothing by fighting Muḥammad and his Companions, for if they won, each would have to look at a man who had killed one of his kin. They should go home and leave him to the rest of the Arabs. "Bind it on my head today," he said (that is, lay the shame on me), "and say: ʿUtbah has turned coward."[^s4.32][^s4.141]
+Ḥakīm b. Ḥizām came to ʿUtbah as the elder and chief of Quraysh and asked him to lead the people back, taking on himself the matter of his slain ally [[ʿAmr b. al-Ḥaḍramī]]. ʿUtbah agreed to pay the blood-money and for the property taken, and sent Ḥakīm to Abū Jahl, the one man he feared would divide the people. He then told Quraysh that they would gain nothing by fighting Muḥammad and his Companions, for if they won, each would have to look at a man who had killed one of his kin. They should go home and leave him to the rest of the Arabs. "Bind it on my head today," he said (that is, lay the shame on me), "and say: ʿUtbah has turned coward."[^s4.32][^s4.141]
 
 Abū Jahl answered that ʿUtbah's lung had swelled, a phrase for cowardice, and that he was afraid for his son, who was among the Muslims. He then stirred up ʿĀmir b. al-Ḥaḍramī, who raised the cry for ʿAmr. War flared and ʿUtbah's counsel came to nothing.[^s4.32][^s4.142] ʿUtbah retorted that Abū Jahl, whom he called "the one who dyes his backside yellow", would learn whose lung had swelled. He looked for a helmet, but none in the army would fit his large head, so he wound a cloak round it.[^s4.33] He was also among those polytheists who, seeing how few the Muslims were, said that their religion had deluded them.[^s4.33]
 

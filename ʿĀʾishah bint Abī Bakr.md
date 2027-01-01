@@ -79,7 +79,7 @@ On the road to [[Ghazwat Badr al-Kubrā|Badr]], as she related, a man caught up 
 
 ## The verse of tayammum
 
-On one journey a necklace that ʿĀʾishah had borrowed from [[Asmāʾ bint Abī Bakr|her sister Asmāʾ]] was lost.[^bukh3773] It broke at al-Baydāʾ or Dhāt al-Jaysh, and the Prophet ﷺ and the people stayed to search for it where there was no water. In the morning Allāh sent down the verse of *[[Nuzūl Āyat al-Tayammum|tayammum]]*, and [[Usayd b. Ḥuḍayr]] ﵁ said, "This is not the first of your blessings, family of Abū Bakr."[^bukh4607] In another report Usayd told her that nothing had ever befallen her but Allāh made for her a way out of it and a blessing for the Muslims.[^bukh3773] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] placed the loss at al-Abwāʾ.[^s11.169]
+On one journey a necklace that ʿĀʾishah had borrowed from [[Asmāʾ bint Abī Bakr|her sister Asmāʾ]] was lost.[^bukh3773] It broke at [[al-Baydāʾ]] or Dhāt al-Jaysh, and the Prophet ﷺ and the people stayed to search for it where there was no water. In the morning Allāh sent down the verse of *[[Nuzūl Āyat al-Tayammum|tayammum]]*, and [[Usayd b. Ḥuḍayr]] ﵁ said, "This is not the first of your blessings, family of Abū Bakr."[^bukh4607] In another report Usayd told her that nothing had ever befallen her but Allāh made for her a way out of it and a blessing for the Muslims.[^bukh3773] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] placed the loss at al-Abwāʾ.[^s11.169]
 
 ## The slander
 

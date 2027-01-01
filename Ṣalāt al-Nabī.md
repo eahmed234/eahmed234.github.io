@@ -77,7 +77,7 @@ He also taught, as he taught a sūrah of the Qurʾān, a supplication seeking re
 
 ## Night prayer
 
-Abū Wāqid al-Laythī said that his prayer was the lightest when he led people and the longest when he prayed by himself.[^s8.158] [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ prayed with him one night and expected him to bow after a hundred verses of al-Baqarah, but he went on through al-Nisāʾ and Āl ʿImrān, reciting unhurriedly. His bowing was about as long as his standing, and his prostration near to it.[^musl772] [[ʿAbdullāh b. Masʿūd]] ﵁ said that he stood so long one night that he thought of sitting down and leaving him.[^bukh1135][^s8.158]
+[[Abū Wāqid al-Laythī]] said that his prayer was the lightest when he led people and the longest when he prayed by himself.[^s8.158] [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ prayed with him one night and expected him to bow after a hundred verses of al-Baqarah, but he went on through al-Nisāʾ and Āl ʿImrān, reciting unhurriedly. His bowing was about as long as his standing, and his prostration near to it.[^musl772] [[ʿAbdullāh b. Masʿūd]] ﵁ said that he stood so long one night that he thought of sitting down and leaving him.[^bukh1135][^s8.158]
 
 ## Qunūt
 
@@ -103,7 +103,7 @@ In his final illness [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ led the people. On
 
 Several reports say he said "In the name of Allāh, the Merciful, the Compassionate" aloud, a number of them through weak narrators.[^s8.118][^s8.118t] Anas reported that he, Abū Bakr and ʿUmar said it quietly, in a chain whose narrators are declared reliable.[^s8.119] In Shuʿbah's version of the report on *Āmīn* he lowered his voice with it; [[al-Bukhārī]] judged that version mistaken.[^s8.120]
 
-A report from ʿAlī counts placing the palm below the navel among the sunnahs of prayer; its chain has a narrator declared weak.[^s8.154] A report of al-Barāʾ that he raised his hands only at the opening was graded unsound by Abū Dāwūd. Ibn Khuzaymah held that raising them at other points is soundly established from the Prophet ﷺ and the Companions.[^s8.155] A report of Wāʾil b. Ḥujr has him raising them when he prostrated as well,[^s8.155] which Ibn ʿUmar's report excludes.[^bukh735] Wāʾil also said that he put his knees down before his hands in going down to prostrate; Ibn ʿUmar is reported to have said the reverse.[^s8.142]
+A report from ʿAlī counts placing the palm below the navel among the sunnahs of prayer; its chain has a narrator declared weak.[^s8.154] A report of al-Barāʾ that he raised his hands only at the opening was graded unsound by Abū Dāwūd. Ibn Khuzaymah held that raising them at other points is soundly established from the Prophet ﷺ and the Companions.[^s8.155] A report of [[Wāʾil b. Ḥujr]] has him raising them when he prostrated as well,[^s8.155] which Ibn ʿUmar's report excludes.[^bukh735] Wāʾil also said that he put his knees down before his hands in going down to prostrate; Ibn ʿUmar is reported to have said the reverse.[^s8.142]
 
 Al-Nawawī held that the near-equality that al-Barāʾ described, of bowing, prostration, the sitting between prostrations and the standing after bowing, applies to some occasions, since long standing is established.[^s8.155] Ibn al-Qayyim understood it as proportion: when he lengthened the standing he lengthened the bowing and prostration, and when he shortened it he shortened them.[^s8.156]
 

@@ -103,7 +103,7 @@ It is reported that the Prophet ﷺ said that Abū Jahl was being punished until
 
 **His state when Ibn Masʿūd came.** The report that the two struck him until he *barada* is explained as meaning that he died, that he slackened, or that he was at the point of death. Al-Qāḍī preferred the other reading, *baraka* ("fell"), since Abū Jahl spoke to Ibn Masʿūd.[^s4.151]
 
-**Dhū al-Majāz.** One report names Abū Jahl as the man who threw dust on the Prophet ﷺ at Dhū al-Majāz. [[Ibn Kathīr]] held that the preserved report names [[Abū Lahab]], and that "Abū Jahl" may be a mistake, or the two may have taken turns; [[al-Ṣāliḥī]] judged the latter the apparent view.[^s2.452]
+**Dhū al-Majāz.** One report names Abū Jahl as the man who threw dust on the Prophet ﷺ at [[Dhū al-Majāz]]. [[Ibn Kathīr]] held that the preserved report names [[Abū Lahab]], and that "Abū Jahl" may be a mistake, or the two may have taken turns; [[al-Ṣāliḥī]] judged the latter the apparent view.[^s2.452]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*

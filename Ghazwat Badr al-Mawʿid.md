@@ -48,7 +48,7 @@ The Messenger of Allāh ﷺ went out with fifteen hundred, among whom were a num
 
 The Muslims took trade goods with them to Badr and made a great profit; [[ʿUthmān b. ʿAffān]] ﵁ said: "I made a dinar of profit for each dinar." They reached Badr on the night of the new moon of Dhū al-Qaʿdah; the market stood on the morning of the new moon, and they stayed eight days while it stood. The Messenger of Allāh ﷺ stayed at Badr waiting for Abū Sufyān for his appointment.[^s4.338]
 
-Makhshī b. ʿAmr al-Ḍamrī, who had made a truce with him on behalf of Banū Ḍamrah at the expedition of [[Ghazwat al-Abwāʾ|Waddān]], came to him. The Companions were the majority of the people of the season, and Makhshī said: "O Muḥammad, we had been told that none of you remained; I know of you only as the people of the season." The Messenger of Allāh ﷺ said: "And if you wish, besides that, we will revoke what there is between us and you." He answered: "No, by Allāh, we have no need of that; rather, we hold back our hands from you and hold fast to your alliance."[^s4.338]
+Makhshī b. ʿAmr al-Ḍamrī, who had made a truce with him on behalf of [[Banū Ḍamrah]] at the expedition of [[Ghazwat al-Abwāʾ|Waddān]], came to him. The Companions were the majority of the people of the season, and Makhshī said: "O Muḥammad, we had been told that none of you remained; I know of you only as the people of the season." The Messenger of Allāh ﷺ said: "And if you wish, besides that, we will revoke what there is between us and you." He answered: "No, by Allāh, we have no need of that; rather, we hold back our hands from you and hold fast to your alliance."[^s4.338]
 
 ## Abū Sufyān's turning back
 

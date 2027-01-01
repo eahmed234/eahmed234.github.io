@@ -92,7 +92,7 @@ In the boy's seventh year his eyes became badly inflamed and treatment in Makkah
 
 ## Death
 
-ʿAbd al-Muṭṭalib charged [[Abū Ṭālib]] with the care of the boy, because Abū Ṭālib and ʿAbdullāh had the same mother. The Prophet's ﷺ age at his grandfather's death is disputed: eight years; eight years, a month and ten days; nine; ten; or six. Asked whether he remembered the death of ʿAbd al-Muṭṭalib, he is reported to have answered that he did, being then eight; and Umm Ayman related that he wept behind the bier. ʿAbd al-Muṭṭalib was buried at al-Ḥajūn.[^s2.135] His own age is given as 85,[^s1.267] or as 110, 82, 144, 95 or 120, the last of which [[al-Wāqidī]] held not to be established.[^s2.135] The Arabs came to date events from his death.[^s1.278]
+ʿAbd al-Muṭṭalib charged [[Abū Ṭālib]] with the care of the boy, because Abū Ṭālib and ʿAbdullāh had the same mother. The Prophet's ﷺ age at his grandfather's death is disputed: eight years; eight years, a month and ten days; nine; ten; or six. Asked whether he remembered the death of ʿAbd al-Muṭṭalib, he is reported to have answered that he did, being then eight; and Umm Ayman related that he wept behind the bier. ʿAbd al-Muṭṭalib was buried at [[al-Ḥajūn]].[^s2.135] His own age is given as 85,[^s1.267] or as 110, 82, 144, 95 or 120, the last of which [[al-Wāqidī]] held not to be established.[^s2.135] The Arabs came to date events from his death.[^s1.278]
 
 ## Wives and children
 

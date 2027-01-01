@@ -89,7 +89,7 @@ When [[Umm Salamah]]'s ﵂ nursing of her daughter Zaynab was keeping the Prophe
 
 ## After the Prophet ﷺ
 
-ʿAmmār was present at al-Yamāmah, where his ear was cut off.[^i4.473] ʿUmar appointed him governor of al-Kūfah, sending Ibn Masʿūd to teach, and wrote to its people that the two were among the nobles of the Companions of Muḥammad ﷺ and that they should follow them.[^i4.201][^i4.473] During the unrest against [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, the Egyptians hoped for help from no one except Muḥammad b. Abī Bakr, Muḥammad b. Jaʿfar and ʿAmmār.[^b10.285]
+ʿAmmār was present at [[al-Yamāmah]], where his ear was cut off.[^i4.473] ʿUmar appointed him governor of al-Kūfah, sending Ibn Masʿūd to teach, and wrote to its people that the two were among the nobles of the Companions of Muḥammad ﷺ and that they should follow them.[^i4.201][^i4.473] During the unrest against [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, the Egyptians hoped for help from no one except Muḥammad b. Abī Bakr, Muḥammad b. Jaʿfar and ʿAmmār.[^b10.285]
 
 When Ṭalḥah, al-Zubayr and ʿĀʾishah ﵃ went to al-Baṣrah, ʿAlī sent ʿAmmār and [[al-Ḥasan b. ʿAlī|al-Ḥasan]] ﵄ to al-Kūfah to call its people out.[^bukh7100][^bukh3772] ʿAmmār told them from the pulpit that he knew ʿĀʾishah was the Prophet's ﷺ wife in this world and the next, but that Allāh was testing them whether they would follow Him or her.[^bukh7100][^bukh3772] Abū Mūsā and Abū Masʿūd told him that nothing he had done since becoming a Muslim was more disliked by them than his haste in this matter; he answered that nothing they had done was more disliked by him than their slowness.[^bukh7102]
 

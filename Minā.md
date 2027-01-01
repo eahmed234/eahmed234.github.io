@@ -68,7 +68,7 @@ On the following days, when the sun had passed the meridian, he walked to the *j
 In the middle of these days he addressed the people again from his she-camel.[^s8.482] [[Sūrat al-Naṣr]] was revealed to him at Minā at that time, and he knew that this was the farewell.[^s8.482][^s12.229] In the year 10 AH men of [[Wafd Tujīb|the delegation of Tujīb]] also met him at Minā.[^s6.285]
 
 ### Departure
-On the Day of Sacrifice, while at Minā, he said that they would camp the next day at Khayf Banī Kinānah, where Quraysh and Kinānah [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|had sworn together upon unbelief]], meaning al-Muḥaṣṣab.[^bukh1590][^musl1314] He did not hurry away after two days but completed the stoning of all three days of *tashrīq*, then set out on Tuesday after midday for al-Muḥaṣṣab.[^s8.483]
+On the Day of Sacrifice, while at Minā, he said that they would camp the next day at Khayf Banī Kinānah, where Quraysh and Kinānah [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|had sworn together upon unbelief]], meaning [[al-Muḥaṣṣab]].[^bukh1590][^musl1314] He did not hurry away after two days but completed the stoning of all three days of *tashrīq*, then set out on Tuesday after midday for al-Muḥaṣṣab.[^s8.483]
 
 ## Rulings and merits
 - **Shortened prayer.** The Prophet ﷺ prayed [[Safar al-Nabī|two units]] (*rakʿahs*) at Minā, in the Farewell Pilgrimage too, when the people were more numerous and secure than ever.[^bukh1656][^musl696] Abū Bakr, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] and, early in his caliphate, [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵃ did the same; ʿUthmān later prayed four.[^bukh1655][^musl694]

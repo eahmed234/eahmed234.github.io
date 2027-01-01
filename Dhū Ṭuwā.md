@@ -43,7 +43,7 @@ When [[Quraysh]] went out to protect their caravan before the battle of [[Ghazwa
 
 In the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], the Prophet's ﷺ scout [[Busr b. Sufyān al-Khuzāʿī|Bishr b. Sufyān]] ﵁ reported that Quraysh had halted at Dhū Ṭuwā, pledging to Allāh that he would never enter Makkah against them.[^s5.36]
 
-In the [[ʿUmrat al-Qaḍāʾ]], the Prophet ﷺ had the sacrificial animals sent ahead of him and held at Dhū Ṭuwā. When he reached it he halted on his mount, the Muslims around him, and then entered by the pass that brings one out over al-Ḥajūn.[^s5.191] He is also reported to have left [[Aws b. Khawlī]] ﵁ behind at Dhū Ṭuwā, to thwart any plot that Quraysh might make against him.[^i1.300]
+In the [[ʿUmrat al-Qaḍāʾ]], the Prophet ﷺ had the sacrificial animals sent ahead of him and held at Dhū Ṭuwā. When he reached it he halted on his mount, the Muslims around him, and then entered by the pass that brings one out over [[al-Ḥajūn]].[^s5.191] He is also reported to have left [[Aws b. Khawlī]] ﵁ behind at Dhū Ṭuwā, to thwart any plot that Quraysh might make against him.[^i1.300]
 
 ## The Conquest of Makkah
 

@@ -31,7 +31,7 @@ Muzaynah was the mother of ʿUthmān b. ʿAmr, and his descendants were ascribed
 
 ## Standing
 
-The Prophet ﷺ said that Juhaynah, Muzaynah, Aslam and Ghifār were better than [[Banū Tamīm]], [[Banū Asad]], Banū ʿAbdullāh b. [[Ghaṭafān]] and Banū ʿĀmir b. Ṣaʿṣaʿah.[^bukh3515] In another report, Aslam, Ghifār and some of Muzaynah and Juhaynah are better with Allāh, or on the Day of Resurrection, than Asad, Tamīm, [[Banū Hawāzin|Hawāzin]] and Ghaṭafān.[^bukh3523]
+The Prophet ﷺ said that Juhaynah, Muzaynah, Aslam and Ghifār were better than [[Banū Tamīm]], [[Banū Asad]], Banū ʿAbdullāh b. [[Ghaṭafān]] and [[Banū ʿĀmir b. Ṣaʿṣaʿah]].[^bukh3515] In another report, Aslam, Ghifār and some of Muzaynah and Juhaynah are better with Allāh, or on the Day of Resurrection, than Asad, Tamīm, [[Banū Hawāzin|Hawāzin]] and Ghaṭafān.[^bukh3523]
 
 [[al-Aqraʿ b. Ḥābis]] once said to the Prophet ﷺ that only the robbers of the pilgrims, from Aslam, Ghifār, Muzaynah and, as the narrator thought, Juhaynah, had pledged allegiance to him. The Prophet ﷺ asked him whether, if these were better than Banū Tamīm, Banū ʿĀmir, Asad and Ghaṭafān, those others had not failed and lost. Al-Aqraʿ agreed, and the Prophet ﷺ swore that they were indeed better than them.[^bukh3516]
 
@@ -39,7 +39,7 @@ The Prophet ﷺ said that Juhaynah, Muzaynah, Aslam and Ghifār were better than
 
 According to one account, the first delegation of Muḍar to come to the Prophet ﷺ was four hundred men of Muzaynah, in Rajab of the year 5. He granted them the standing of emigrants in their own abode, saying, "You are emigrants wherever you are, so return to your property", and they went back to their lands.[^s6.411] Al-Nuʿmān b. Muqarrin related that he came among four hundred of Muzaynah and Juhaynah. When they asked for provisions for the journey, the Prophet ﷺ told [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ to supply them. ʿUmar answered that he had only a remnant of dates, which he did not think would be of any use to them, but the Prophet ﷺ told him to go and provision them. The four hundred took what they needed, and it was as though not one date were missing.[^s6.411]
 
-In another account, Khuzāʿī b. ʿAbd Nuhm came with a number of Muzaynah and pledged allegiance on behalf of his people. Among the ten who came with him were Bilāl b. al-Ḥārith, al-Nuʿmān b. Muqarrin and ʿAmr b. ʿAwf. Khuzāʿī then went back to his people, did not find them as he had expected, and stayed there. The Prophet ﷺ asked [[Ḥassān b. Thābit]] ﵁ to mention him in verse without satirising him. After Ḥassān's verses Khuzāʿī appealed to his people, who said they would not refuse him; they accepted Islam and came to the Prophet ﷺ.[^s6.411][^s6.412]
+In another account, Khuzāʿī b. ʿAbd Nuhm came with a number of Muzaynah and pledged allegiance on behalf of his people. Among the ten who came with him were Bilāl b. al-Ḥārith, [[al-Nuʿmān b. Muqarrin]] and ʿAmr b. ʿAwf. Khuzāʿī then went back to his people, did not find them as he had expected, and stayed there. The Prophet ﷺ asked [[Ḥassān b. Thābit]] ﵁ to mention him in verse without satirising him. After Ḥassān's verses Khuzāʿī appealed to his people, who said they would not refuse him; they accepted Islam and came to the Prophet ﷺ.[^s6.411][^s6.412]
 
 The father of Muʿāwiyah b. Murrah related that he came to the Prophet ﷺ in a group from Muzaynah and that they pledged allegiance to him while his shirt was unbuttoned.[^s7.295]
 
@@ -63,7 +63,7 @@ A thousand of Muzaynah were with the Prophet ﷺ at [[Ghazwat Ḥunayn|Ḥunayn]
 
 ## Tabūk and after
 
-ʿAbdullāh b. Mughaffal of Muzaynah said that he was one of the "weepers" of [[Ghazwat Tabūk|Tabūk]], those of whom the Qurʾān speaks as having come to the Prophet ﷺ to be given mounts (al-Tawbah 9:92).[^s5.439] Some name ʿAbdullāh b. ʿAmr of Muzaynah among them in place of Ibn Mughaffal.[^s5.439] Some say that these "weepers" were the seven sons of Muqarrin, of Muzaynah.[^s5.439]
+[[ʿAbdullāh b. Mughaffal]] of Muzaynah said that he was one of the "weepers" of [[Ghazwat Tabūk|Tabūk]], those of whom the Qurʾān speaks as having come to the Prophet ﷺ to be given mounts (al-Tawbah 9:92).[^s5.439] Some name ʿAbdullāh b. ʿAmr of Muzaynah among them in place of Ibn Mughaffal.[^s5.439] Some say that these "weepers" were the seven sons of Muqarrin, of Muzaynah.[^s5.439]
 
 [[ʿAbdullāh Dhū al-Bijādayn]] of Muzaynah, who had lost his father as a child,[^s5.459] died at [[Tabūk]]. The Prophet ﷺ himself was in the grave as he was buried, and prayed, "O Allāh, I have come to the evening pleased with him, so be pleased with him."[^s5.460]
 
@@ -71,7 +71,7 @@ Forty men of Muzaynah were with Khālid b. al-Walīd on his expedition to Ukaydi
 
 ## Other members
 
-[[Maʿqil b. Yasār]] of Muzaynah accepted Islam before al-Ḥudaybiyah and was present at [[Bayʿat al-Riḍwān]].[^i6.146] The well-known poet [[Kaʿb b. Zuhayr]] was also of the tribe.[^i5.443] Abū Muwayhibah, listed among the freedmen of the Prophet ﷺ, was born among Muzaynah.[^s11.410] The well of [[Biʾr Rūmah|Rūmah]] belonged to a man of Muzaynah who sold its water, until [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ bought it and gave it in charity.[^s7.227] The chains of the reports of this all include [[al-Wāqidī]]. In another report, ʿUthmān, when besieged, said that he had dug Rūmah.[^s7.227]
+[[Maʿqil b. Yasār]] of Muzaynah accepted Islam before al-Ḥudaybiyah and was present at [[Bayʿat al-Riḍwān]].[^i6.146] The well-known poet [[Kaʿb b. Zuhayr]] was also of the tribe.[^i5.443] [[Abū Muwayhibah]], listed among the freedmen of the Prophet ﷺ, was born among Muzaynah.[^s11.410] The well of [[Biʾr Rūmah|Rūmah]] belonged to a man of Muzaynah who sold its water, until [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ bought it and gave it in charity.[^s7.227] The chains of the reports of this all include [[al-Wāqidī]]. In another report, ʿUthmān, when besieged, said that he had dug Rūmah.[^s7.227]
 
 ## References
 

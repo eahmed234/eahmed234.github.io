@@ -29,7 +29,7 @@ In [[Makkah al-Mukarramah|Makkah]] the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ 
 
 [[Jābir b. ʿAbdillāh]] ﵄ related that the Prophet ﷺ used to offer himself at the standing-place, saying: "Is there no man who will take me to his people? Quraysh have prevented me from conveying the word of my Lord."[^s2.451] ʿAlī ﵁ related that it was Allāh who commanded him to offer himself to the tribes.[^s2.453]
 
-He remained three years from the start of his prophethood in concealment, went public in the fourth, and called people to Islam for ten years. Each year he came to the season and followed the pilgrims to their halting places at [[ʿUkāẓ]], Majannah and Dhū al-Majāz, asking them to protect him so that he could convey his Lord's messages, with Paradise as their reward. He asked after the tribes and their camps one by one and told people: "Say there is no god but Allāh and you will prosper, rule the Arabs and have the non-Arabs submit to you; and if you believe you will be kings in Paradise."[^s2.451] These places were markets: ʿUkāẓ was near Makkah, and Dhū al-Majāz, held in the Jāhiliyyah, was a *farsakh* from [[ʿArafāt|ʿArafah]].[^s2.457]
+He remained three years from the start of his prophethood in concealment, went public in the fourth, and called people to Islam for ten years. Each year he came to the season and followed the pilgrims to their halting places at [[ʿUkāẓ]], Majannah and [[Dhū al-Majāz]], asking them to protect him so that he could convey his Lord's messages, with Paradise as their reward. He asked after the tribes and their camps one by one and told people: "Say there is no god but Allāh and you will prosper, rule the Arabs and have the non-Arabs submit to you; and if you believe you will be kings in Paradise."[^s2.451] These places were markets: ʿUkāẓ was near Makkah, and Dhū al-Majāz, held in the Jāhiliyyah, was a *farsakh* from [[ʿArafāt|ʿArafah]].[^s2.457]
 
 When he came back to Makkah from [[Riḥlat al-Ṭāʾif|al-Ṭāʾif]], his people were more opposed to him than ever, apart from a few oppressed believers. At the seasons he offered himself to the tribes, told them that he was a prophet sent by Allāh, and asked them to believe him and protect him until he had made clear what he had been sent with.[^s2.451]
 
@@ -41,9 +41,9 @@ At the market of Dhū al-Majāz, Ṭāriq b. ʿAbdullāh saw him in a red garmen
 
 ## The tribes he approached
 
-Among those to whom he offered himself were Kindah, [[Banū Kalb|Kalb]], Banū ʿĀmir b. Ṣaʿṣaʿah and [[Banū Ḥanīfah]]; none of the Arabs gave him an uglier answer than Banū Ḥanīfah.[^s2.452] Also named are Banū ʿAbs, Ghassān, Banū Muḥārib, [[Banū Fazārah|Fazārah]], Murrah, [[Banū Sulaym|Sulaym]], Naṣr b. Hawāzin, Thaʿlabah b. ʿUkābah, al-Ḥārith b. Kaʿb and ʿUdhrah, as well as Qays b. al-Khaṭīm.[^s2.453]
+Among those to whom he offered himself were Kindah, [[Banū Kalb|Kalb]], [[Banū ʿĀmir b. Ṣaʿṣaʿah]] and [[Banū Ḥanīfah]]; none of the Arabs gave him an uglier answer than Banū Ḥanīfah.[^s2.452] Also named are Banū ʿAbs, Ghassān, [[Banū Muḥārib]], [[Banū Fazārah|Fazārah]], Murrah, [[Banū Sulaym|Sulaym]], Naṣr b. Hawāzin, Thaʿlabah b. ʿUkābah, al-Ḥārith b. Kaʿb and ʿUdhrah, as well as Qays b. al-Khaṭīm.[^s2.453]
 
-ʿĀmir b. Salamah al-Ḥanafī, who accepted Islam late in the Prophet's ﷺ life, recalled that he came to them in three successive years at the three markets. They did not accept, and answered him roughly, but he bore with them. Back in Hajar, Hawdhah b. ʿAlī asked ʿĀmir for news of the season and, on hearing of him, said that his cause would prevail over that land and beyond it. By the third year the Prophet's ﷺ affair had grown and he was much spoken of.[^s2.453]
+ʿĀmir b. Salamah al-Ḥanafī, who accepted Islam late in the Prophet's ﷺ life, recalled that he came to them in three successive years at the three markets. They did not accept, and answered him roughly, but he bore with them. Back in Hajar, [[Hawdhah b. ʿAlī]] asked ʿĀmir for news of the season and, on hearing of him, said that his cause would prevail over that land and beyond it. By the third year the Prophet's ﷺ affair had grown and he was much spoken of.[^s2.453]
 
 ### Banū Shaybān
 

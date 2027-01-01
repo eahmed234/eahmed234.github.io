@@ -78,7 +78,7 @@ While the Muslims were digging on the day of [[Ghazwat al-Khandaq|the Trench]], 
 
 Jābir related that the Prophet ﷺ led the [[Ṣalāt al-Khawf|prayer of fear]] on the campaign of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]].[^bukh4125] Many signs occurred on that expedition, and he narrated most of them.[^s5.175]
 
-On the expedition against Banū Thaʿlabah his water-camel lagged until the people had gone on. The Prophet ﷺ blew into a cup of water, sprinkled it on the animal, prodded and struck it with a stick and told him to mount. It then vied with the Prophet's ﷺ own she-camel, and Jābir held it back out of bashfulness before him.[^s5.177] In another report, of an unnamed campaign, the Prophet ﷺ bought the camel from him for an *ūqiyyah*, had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ weigh it out generously at the mosque, and then told him, "Take your camel, and its price is yours."[^bukh2097] Jābir said that on "the night of the camel" the Prophet ﷺ asked forgiveness for him twenty-five times.[^i1.546]
+On the expedition against [[Banū Thaʿlabah]] his water-camel lagged until the people had gone on. The Prophet ﷺ blew into a cup of water, sprinkled it on the animal, prodded and struck it with a stick and told him to mount. It then vied with the Prophet's ﷺ own she-camel, and Jābir held it back out of bashfulness before him.[^s5.177] In another report, of an unnamed campaign, the Prophet ﷺ bought the camel from him for an *ūqiyyah*, had [[Bilāl b. Rabāḥ|Bilāl]] ﵁ weigh it out generously at the mosque, and then told him, "Take your camel, and its price is yours."[^bukh2097] Jābir said that on "the night of the camel" the Prophet ﷺ asked forgiveness for him twenty-five times.[^i1.546]
 
 ### Al-Ḥudaybiyah and Khaybar
 

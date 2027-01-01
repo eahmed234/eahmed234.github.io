@@ -93,7 +93,7 @@ The following are listed among them, with the gift where it is recorded.[^s5.396
 | Qays b. ʿAdī al-Sahmī | a hundred |
 | Qays b. Makhramah | |
 | Kaʿb b. al-Akhnas | |
-| Labīd b. Rabīʿah al-ʿĀmirī | |
+| [[Labīd b. Rabīʿah]] al-ʿĀmirī | |
 | [[Mālik b. ʿAwf al-Naṣrī]] | a hundred |
 | Makhramah b. Nawfal al-Zuhrī | fifty |
 | Muṭīʿ b. al-Aswad | |

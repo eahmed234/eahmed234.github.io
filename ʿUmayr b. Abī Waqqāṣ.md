@@ -44,7 +44,7 @@ The Prophet ﷺ did tell him to go back. ʿUmayr wept, and he allowed him to go.
 
 ## Death
 
-All agree that ʿUmayr was martyred at Badr.[^i4.602] He was sixteen years old;[^s4.23][^i4.603] according to another statement, sixteen or seventeen.[^s4.75] It is said that he was killed by ʿAmr b. ʿAbd Wudd al-ʿĀmirī, whom [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ later killed on the day of [[Ghazwat al-Khandaq|al-Khandaq]].[^i4.602] In one report his brother said that on the day ʿUmayr was killed he himself killed al-ʿĀṣ b. Saʿīd b. al-ʿĀṣ.[^i4.603]
+All agree that ʿUmayr was martyred at Badr.[^i4.602] He was sixteen years old;[^s4.23][^i4.603] according to another statement, sixteen or seventeen.[^s4.75] It is said that he was killed by [[ʿAmr b. ʿAbd Wudd]] al-ʿĀmirī, whom [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ later killed on the day of [[Ghazwat al-Khandaq|al-Khandaq]].[^i4.602] In one report his brother said that on the day ʿUmayr was killed he himself killed al-ʿĀṣ b. Saʿīd b. al-ʿĀṣ.[^i4.603]
 
 Ibn al-Sakan found no narration from him, because he accepted Islam and died so early.[^i4.602]
 

@@ -46,7 +46,7 @@ primary_source: "*al-Iṣābah*, no. 12182 (8:441–442)"
 
 *Umm ʿUmārah, who fought in defence of the Prophet ﷺ at Uḥud*
 
-**Umm ʿUmārah Nusaybah bint Kaʿb** ﵂ was a Companion of the [[al-Anṣār|Anṣār]], of Banū Māzin b. al-Najjār, who fought in defence of the Prophet ﷺ on the day of [[Ghazwat Uḥud|Uḥud]]. She had given the pledge at al-ʿAqabah and later fought at al-Yamāmah, where her hand was cut off.[^i8.441][^s4.201]
+**Umm ʿUmārah Nusaybah bint Kaʿb** ﵂ was a Companion of the [[al-Anṣār|Anṣār]], of Banū Māzin b. al-Najjār, who fought in defence of the Prophet ﷺ on the day of [[Ghazwat Uḥud|Uḥud]]. She had given the pledge at al-ʿAqabah and later fought at [[al-Yamāmah]], where her hand was cut off.[^i8.441][^s4.201]
 
 ## Name and family
 

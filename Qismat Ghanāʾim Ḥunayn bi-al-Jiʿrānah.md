@@ -79,11 +79,11 @@ al-Wāqidī reports that the Prophet ﷺ also wished to assign [[al-Baḥrayn]] 
 
 ## The ʿumrah and the return
 
-The Prophet ﷺ reached al-Jiʿrānah on the eve of Thursday, 5 Dhū al-Qaʿdah, and stayed thirteen nights. He ordered the remaining captives to be held at Majannah, near Marr al-Ẓahrān.[^s5.406] [[Ibn Kathīr]] holds it apparent that he kept back part of the spoils to win over Bedouin he might meet between Makkah and Madīnah.[^s5.406]
+The Prophet ﷺ reached al-Jiʿrānah on the eve of Thursday, 5 Dhū al-Qaʿdah, and stayed thirteen nights. He ordered the remaining captives to be held at Majannah, near [[Marr al-Ẓahrān]].[^s5.406] [[Ibn Kathīr]] holds it apparent that he kept back part of the spoils to win over Bedouin he might meet between Makkah and Madīnah.[^s5.406]
 
 On the eve of Wednesday, with twelve nights of Dhū al-Qaʿdah left, he entered *iḥrām* for an ʿumrah from the farther mosque below the valley. He went into Makkah, performed *ṭawāf* and *saʿy* on foot, shaved, and was back at al-Jiʿrānah the same night.[^s5.406] It was one of the four ʿumrahs of his life.[^musl1253]
 
-He left [[ʿAttāb b. Asīd]], then twenty-odd years old, in charge of Makkah, with [[Muʿādh b. Jabal]] ﵁ to teach the people the Qurʾān and the religion; al-Wāqidī and al-Ḥākim add Abū Mūsā al-Ashʿarī.[^s5.406][^s5.407] It is reported that he allowed ʿAttāb a dirham a day.[^s5.407] On Thursday he set out for Madīnah by way of Sarif and Marr al-Ẓahrān.[^s5.407] Abū ʿAmr al-Madanī asserts that he reached Madīnah on Friday with three days of the month left, after an absence of two months and sixteen days.[^s5.407]
+He left [[ʿAttāb b. Asīd]], then twenty-odd years old, in charge of Makkah, with [[Muʿādh b. Jabal]] ﵁ to teach the people the Qurʾān and the religion; al-Wāqidī and al-Ḥākim add Abū Mūsā al-Ashʿarī.[^s5.406][^s5.407] It is reported that he allowed ʿAttāb a dirham a day.[^s5.407] On Thursday he set out for Madīnah by way of [[Sarif]] and Marr al-Ẓahrān.[^s5.407] Abū ʿAmr al-Madanī asserts that he reached Madīnah on Friday with three days of the month left, after an absence of two months and sixteen days.[^s5.407]
 
 ## Disputes
 

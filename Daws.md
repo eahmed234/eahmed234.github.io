@@ -63,7 +63,7 @@ Al-Azd were asked who would carry their banner, and al-Ṭufayl named al-Nuʿmā
 
 ## Afterwards
 
-In the [[Ḥurūb al-Riddah|fighting against the apostates]], al-Ṭufayl marched with the Muslims to al-Yamāmah and was killed there.[^s6.337] Other reports place his death at al-Yarmūk or at Ajnādīn.[^i3.424]
+In the [[Ḥurūb al-Riddah|fighting against the apostates]], al-Ṭufayl marched with the Muslims to [[al-Yamāmah]] and was killed there.[^s6.337] Other reports place his death at al-Yarmūk or at Ajnādīn.[^i3.424]
 
 The Prophet ﷺ said that the Hour would not come until the buttocks of the women of Daws shook around Dhū al-Khalaṣah.[^bukh7116]
 

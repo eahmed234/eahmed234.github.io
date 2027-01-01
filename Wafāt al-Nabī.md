@@ -33,7 +33,7 @@ At the stoning on the Day of Sacrifice he told the people to take their rites fr
 
 Eight years after [[Ghazwat Uḥud|Uḥud]] he prayed over those who had been killed there, like one taking leave of the living and the dead. Afterwards he went up the pulpit. "I am going ahead of you," he said, "and I am a witness over you. Your meeting-place is the Pond. I do not fear that you will worship others beside Allāh; I fear that you will compete with one another for this world."[^bukh4042]
 
-One night he went out with his freedman Abū Muwayhibah to [[Jannat al-Baqīʿ|al-Baqīʿ]], commanded to ask forgiveness for the people buried there. He told him that he had been given the choice between the treasuries of this world, with life in it for ever and then Paradise, and the meeting with his Lord and Paradise. He had chosen the meeting with his Lord. The illness of which he died began the next morning.[^s12.233]
+One night he went out with his freedman [[Abū Muwayhibah]] to [[Jannat al-Baqīʿ|al-Baqīʿ]], commanded to ask forgiveness for the people buried there. He told him that he had been given the choice between the treasuries of this world, with life in it for ever and then Paradise, and the meeting with his Lord and Paradise. He had chosen the meeting with his Lord. The illness of which he died began the next morning.[^s12.233]
 
 ## The illness begins
 
@@ -180,7 +180,7 @@ When he had been buried Fāṭimah said to Anas, "Were you content to throw eart
 
 He left no dinar, dirham or slave, and nothing but his white mule, his weapons, and land that he had made a charity for the traveller.[^bukh2739][^bukh4461] His coat of mail was in pawn with a Jew for thirty *ṣāʿ* of barley.[^bukh2916] When Fāṭimah asked Abū Bakr for her inheritance, he told her that the Messenger of Allāh ﷺ had said, "We are not inherited from. What we leave is charity." She lived for six months after him.[^bukh3093]
 
-ʿAbdullāh b. Abī Awfā ﵄ said that he made no will, except that he bequeathed the Book of Allāh.[^bukh2740] When people said in front of ʿĀʾishah that he had made a bequest to ʿAlī, she asked who said so. She had been holding him against her chest when he sank down and died.[^bukh4459]
+[[ʿAbdullāh b. Abī Awfā]] ﵄ said that he made no will, except that he bequeathed the Book of Allāh.[^bukh2740] When people said in front of ʿĀʾishah that he had made a bequest to ʿAlī, she asked who said so. She had been holding him against her chest when he sank down and died.[^bukh4459]
 
 ## Date, age and disputed points
 

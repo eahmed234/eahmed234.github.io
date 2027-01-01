@@ -38,7 +38,7 @@ primary_source: "*al-Iṣābah*, no. 4515 (3:505–507)"
 
 ## Lineage and family
 
-He was ʿUbādah b. al-Ṣāmit b. Qays b. Aṣram b. Fihr b. Qays b. Thaʿlabah b. Ghanm b. Sālim b. ʿAwf b. ʿAmr b. ʿAwf b. al-Khazraj.[^i3.505][^i3.506] His mother was Qurrat al-ʿAyn bint ʿUbādah b. Naḍlah b. al-ʿAjlān.[^i3.506] His brother Aws b. al-Ṣāmit also witnessed Badr.[^b10.400] His sons included al-Walīd, ʿAbdullāh and Dāwud.[^i3.506]
+He was ʿUbādah b. al-Ṣāmit b. Qays b. Aṣram b. Fihr b. Qays b. Thaʿlabah b. Ghanm b. Sālim b. ʿAwf b. ʿAmr b. ʿAwf b. al-Khazraj.[^i3.505][^i3.506] His mother was Qurrat al-ʿAyn bint ʿUbādah b. Naḍlah b. al-ʿAjlān.[^i3.506] His brother [[Aws b. al-Ṣāmit]] also witnessed Badr.[^b10.400] His sons included al-Walīd, ʿAbdullāh and Dāwud.[^i3.506]
 
 His wife was [[Umm Ḥarām bint Milḥān]] ﵂.[^bukh2788][^bukh2894]
 
@@ -66,7 +66,7 @@ He is one of the narrators of the [[Sariyyat Sayf al-Baḥr (al-Khabaṭ)|expedi
 
 ## Knowledge and transmission
 
-ʿUbādah was among those who collected the Qurʾān in the Prophet's ﷺ time.[^i3.507] He related much from him. Those who related from ʿUbādah included the Companions [[Anas b. Mālik|Anas]] ﵁, [[Jābir b. ʿAbdillāh|Jābir]] and Faḍālah b. ʿUbayd, the Successors Abū Idrīs al-Khawlānī, Abū Muslim al-Khawlānī, al-Ṣunābiḥī and Jubayr b. Nufayr, and his own sons.[^i3.506] Junādah described him as having gained deep understanding of the religion of Allāh, in a report whose chain [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged sound.[^i3.507]
+ʿUbādah was among those who collected the Qurʾān in the Prophet's ﷺ time.[^i3.507] He related much from him. Those who related from ʿUbādah included the Companions [[Anas b. Mālik|Anas]] ﵁, [[Jābir b. ʿAbdillāh|Jābir]] and [[Faḍālah b. ʿUbayd]], the Successors Abū Idrīs al-Khawlānī, Abū Muslim al-Khawlānī, al-Ṣunābiḥī and Jubayr b. Nufayr, and his own sons.[^i3.506] Junādah described him as having gained deep understanding of the religion of Allāh, in a report whose chain [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged sound.[^i3.507]
 
 ## After the Prophet ﷺ
 

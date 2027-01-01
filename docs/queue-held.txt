@@ -1,2 +1,1 @@
 # note	date	reason — delete a line to let the queue try that note again
-Hady al-Nabī fī al-Janāʾiz	2027-01-01 07:50	2 major after the re-audit: GAP · MAJOR · The funeral prayer; GAP · MAJOR · The funeral prayer (review/Hady al-Nabī fī al-Janāʾiz.blind.md, .blind.1.md, .fixes.md)

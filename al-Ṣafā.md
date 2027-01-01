@@ -58,7 +58,7 @@ In a report with a good (*ḥasan*) chain, the Prophet ﷺ was on al-Ṣafā wit
 The Prophet ﷺ stayed in the house of al-Arqam by al-Ṣafā until the Muslim men numbered forty, the last of them [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, and they then went out.[^i1.197] It is reported that when ʿUmar set out to accept Islam, [[Khabbāb b. al-Aratt|Khabbāb]] ﵁ told him that the Prophet ﷺ was in his house by al-Ṣafā with a group of his Companions.[^s2.373]
 
 ## ʿUmrah and the Conquest
-In [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ went between al-Ṣafā and al-Marwah on his mount.[^s5.193] ʿAbdullāh b. Abī Awfā related that when the Prophet ﷺ performed *ʿumrah* and went between the two, his Companions screened him from the people of Makkah, so that no one would strike him.[^bukh4188]
+In [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ went between al-Ṣafā and al-Marwah on his mount.[^s5.193] [[ʿAbdullāh b. Abī Awfā]] related that when the Prophet ﷺ performed *ʿumrah* and went between the two, his Companions screened him from the people of Makkah, so that no one would strike him.[^bukh4188]
 
 On the day of the [[Fatḥ Makkah|Conquest of Makkah]] the Prophet ﷺ told the Anṣār to meet him at al-Ṣafā. When he had finished circling the House, he climbed al-Ṣafā until he could see it, raised his hands, praised Allāh and supplicated. The Anṣār came and surrounded the hill. Some of them had said that longing for his town and pity for his clan had taken hold of him; he told them that he had emigrated to Allāh and to them, and said: "My life is your life and my death is your death."[^musl1780]
 

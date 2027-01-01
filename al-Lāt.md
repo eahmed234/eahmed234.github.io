@@ -24,7 +24,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 **al-Lāt** was an idol of [[Banū Thaqīf|Thaqīf]] at [[al-Ṭāʾif]].[^musl1647b] Thaqīf, who also called it al-Rabbah, venerated its house there somewhat as the Kaʿbah is venerated.[^s1.217][^s6.226] It is also called al-Ṭāghiyah ("the idol").[^s6.227] After their [[Wafd Thaqīf|delegation]] accepted Islam, the Prophet ﷺ sent [[Abū Sufyān b. Ḥarb]] and [[al-Mughīrah b. Shuʿbah]] ﵄ to demolish it.[^s6.226]
 
 ## Name and place
-The Qurʾān names al-Lāt, with al-ʿUzzā and Manāt, in Sūrat al-Najm (53:19–20), which the Prophet ﷺ recited one day.[^s2.364] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ explained that al-Lāt was a man who used to mix *sawīq* for the pilgrims.[^bukh4859] It is also said that the idol stood at Nakhlah and was worshipped by [[Quraysh]].[^musl1647b] ʿAmr b. Luḥayy had told Quraysh and Kinānah that the Lord passed the winter at al-Ṭāʾif with al-Lāt and the summer with [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|al-ʿUzzā]].[^s6.196]
+The Qurʾān names al-Lāt, with al-ʿUzzā and Manāt, in Sūrat al-Najm (53:19–20), which the Prophet ﷺ recited one day.[^s2.364] [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ explained that al-Lāt was a man who used to mix *sawīq* for the pilgrims.[^bukh4859] It is also said that the idol stood at Nakhlah and was worshipped by [[Quraysh]].[^musl1647b] [[ʿAmr b. Luḥayy]] had told Quraysh and Kinānah that the Lord passed the winter at al-Ṭāʾif with al-Lāt and the summer with [[Sariyyat Khālid b. al-Walīd ilā al-ʿUzzā|al-ʿUzzā]].[^s6.196]
 
 When Abrahah passed al-Ṭāʾif on his march against [[Makkah al-Mukarramah|Makkah]], men of Thaqīf told him that their house, al-Lāt, was not the one he wanted, and sent Abū Righāl with him to show him the road to the House at Makkah.[^s1.217]
 

@@ -42,7 +42,7 @@ In Rabīʿ al-Awwal of the year 6 AH the Prophet ﷺ sent [[ʿUkkāshah b. Miḥ
 
 At Muʾtah, when the enemy drew near, [[Abū Hurayrah]] ﵁ saw numbers, arms, horses, silk and gold such as none could face.[^s6.148] Thābit told him: "You did not witness Badr with us: we were not given victory by numbers."[^i1.500][^s6.148]
 
-After Ibn Rawāḥah was killed, Thābit took the banner and said: "Company of Muslims, agree upon a man from among you." They answered that he should be the one, but he refused, and the people agreed on Khālid b. al-Walīd.[^s6.150] In a report from Abū al-Yasar al-Anṣārī ﵁, it was Abū al-Yasar who handed the banner to Thābit when Ibn Rawāḥah was struck; it was then passed to Khālid, and Thābit said to him: "You know more of fighting than I."[^s6.150-yasar]
+After Ibn Rawāḥah was killed, Thābit took the banner and said: "Company of Muslims, agree upon a man from among you." They answered that he should be the one, but he refused, and the people agreed on Khālid b. al-Walīd.[^s6.150] In a report from [[Abū al-Yasar]] al-Anṣārī ﵁, it was Abū al-Yasar who handed the banner to Thābit when Ibn Rawāḥah was struck; it was then passed to Khālid, and Thābit said to him: "You know more of fighting than I."[^s6.150-yasar]
 
 ## The mosque of harm
 

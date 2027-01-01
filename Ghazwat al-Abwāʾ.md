@@ -39,7 +39,7 @@ The Prophet ﷺ stayed in Madīnah for the rest of Rabīʿ al-Awwal, the month i
 
 The Prophet ﷺ made a truce with Banū Ḍamrah b. ʿAbd Manāt b. Kinānah, and their chief concluded it with him. [[Ibn Isḥāq]], [[Ibn Saʿd]] and Abū ʿUmar name Makhshī b. ʿAmr al-Ḍamrī in this connection, whereas Ibn al-Kalbī gives ʿUmārah b. Makhshī b. Khuwaylid b. ʿAbd Fahm b. Yaʿmur b. ʿAwf b. Jadī b. Ḍamrah. Al-Amīr Abū Naṣr, under *Jadī*, gives it so, and Ibn Ḥazm, in *al-Jamharah*, likewise says that he was ʿUmārah b. Makhshī — "and Allāh knows best".[^s4.14]
 
-The terms were that the Prophet ﷺ would not raid Banū Ḍamrah and they would not raid him, that they would not gather in large numbers against him, and that they would not help an enemy against him. He wrote a document between himself and them:[^s4.14]
+The terms were that the Prophet ﷺ would not raid [[Banū Ḍamrah]] and they would not raid him, that they would not gather in large numbers against him, and that they would not help an enemy against him. He wrote a document between himself and them:[^s4.14]
 
 > «بسم الله الرحمن الرحيم. هذا كتاب من محمد رسول الله لبني ضمرة بأنهم آمنون على أموالهم وأنفسهم، وأن لهم النصرة على من رامهم إلا أن يحاربوا في دين الله ما بل بحر صوفة. وأن النبي صلى الله عليه وآله وسلم إذا دعاهم لنصره أجابوه، عليهم بذلك ذمة الله وذمة رسوله، ولهم النصر على من بر منهم واتقى»
 

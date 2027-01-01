@@ -99,7 +99,7 @@ He died in Egypt,[^s11.365] and the sound view is that this was in 43 AH.[^i4.54
 ## Disputed points
 **The date of his Islam.** Besides Ṣafar of 8 AH, it is said that he accepted Islam between [[al-Ḥudaybiyah]] and [[Khaybar]].[^i4.538] It is also said to have been in the third year,[^s12.67] or in the fifth,[^s12.63][^s12.67] where al-Samhūdī also places it.[^s3.344]
 
-**His companion on the mission to al-Ḥabashah.** One account of the emigration pairs him with ʿUmārah b. al-Walīd.[^s2.389] Another pairs him with [[ʿAbdullāh b. Abī Rabīʿah]] and dates the mission after Badr.[^s4.73]
+**His companion on the mission to al-Ḥabashah.** One account of the emigration pairs him with [[ʿUmārah b. al-Walīd]].[^s2.389] Another pairs him with [[ʿAbdullāh b. Abī Rabīʿah]] and dates the mission after Badr.[^s4.73]
 
 **The year of his death and his age.** The sound view, affirmed by Ibn Yūnus and others, is 43 AH; a year earlier and a year later are also reported, and there are further views of six, eight or more years later.[^i4.540] The years 47, 48 and 51 are also given.[^b11.159][^b11.160] His age is given as about ninety, as ninety, as ninety-nine[^i4.540] and as about a hundred.[^s11.365] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that he outlived ʿUmar by twenty years and, from the report of his remembering ʿUmar's birth, which has a broken chain, reckons that he was apparently seven when ʿUmar was born.[^i4.540][^i4.541]
 

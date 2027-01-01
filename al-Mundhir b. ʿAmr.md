@@ -44,7 +44,7 @@ At the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]] he was among t
 
 ## Brotherhood and Badr
 
-In one account the Prophet ﷺ paired him [[al-Muʾākhāh|as a brother]] with [[Abū Dharr al-Ghifārī]] ﵁. Al-Wāqidī rejected this, since Abū Dharr came to [[al-Madīnah al-Munawwarah|Madīnah]] only after Badr and Uḥud, and held that al-Mundhir's pairing was with Ṭulayb b. ʿUmayr.[^s3.365] The objection has been answered on the ground that the pairing was not all made at one time: the Prophet ﷺ went on renewing it as people accepted Islam and came to Madīnah.[^s3.367][^s3.368]
+In one account the Prophet ﷺ paired him [[al-Muʾākhāh|as a brother]] with [[Abū Dharr al-Ghifārī]] ﵁. Al-Wāqidī rejected this, since Abū Dharr came to [[al-Madīnah al-Munawwarah|Madīnah]] only after Badr and Uḥud, and held that al-Mundhir's pairing was with [[Ṭulayb b. ʿUmayr]].[^s3.365] The objection has been answered on the ground that the pairing was not all made at one time: the Prophet ﷺ went on renewing it as people accepted Islam and came to Madīnah.[^s3.367][^s3.368]
 
 He fought among the Muslims at [[Ghazwat Badr al-Kubrā|Badr]].[^s4.119][^i6.171]
 

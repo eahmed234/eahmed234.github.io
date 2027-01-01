@@ -28,7 +28,7 @@ He said: "If I were invited to a foreleg or a trotter I would answer, and if a f
 
 ## What people brought him
 
-Anas ﵁ once caught a hare that people had chased at Marr al-Ẓahrān and took it to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁, who slaughtered it and sent its two thighs to the Prophet ﷺ. He accepted them. Asked whether the Prophet ﷺ ate of the hare, the narrator said that he did, and afterwards said only that he accepted it.[^bukh2572]
+Anas ﵁ once caught a hare that people had chased at [[Marr al-Ẓahrān]] and took it to [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁, who slaughtered it and sent its two thighs to the Prophet ﷺ. He accepted them. Asked whether the Prophet ﷺ ate of the hare, the narrator said that he did, and afterwards said only that he accepted it.[^bukh2572]
 
 ʿAbdullāh b. Busr ﵁ said that his mother (in one wording, his sister) used to send him with gifts, which the Prophet ﷺ accepted. Once his mother sent him with a bunch of grapes and he ate it before delivering it. She asked whether ʿAbdullāh had brought it, and the Prophet ﷺ said no; afterwards, whenever he saw the boy he would say, "*Ghudar, ghudar*" ("you breaker of trust"). In another wording he passed his hand over the boy's head and said, "O *ghudar*!"[^s9.25] ʿAbdullāh b. Sarjis ﵁ likewise said that his sister would sometimes send him with something, and it was accepted from him.[^s9.26]
 

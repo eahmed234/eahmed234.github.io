@@ -26,7 +26,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (3:25
 
 *The Prophet's ﷺ envoy to al-Ḥārith b. Abī Shamir*
 
-Shujāʿ b. Wahb al-Asadī ﵁, Abū Wahb, was an early Muslim and a veteran of [[Ghazwat Badr al-Kubrā|Badr]] who carried the Prophet's ﷺ letter to al-Ḥārith b. Abī Shamir al-Ghassānī, king of al-Balqāʾ, though it is also reported that the letter was for Jabalah b. al-Ayham. He also commanded a raid against a gathering of Hawāzin at al-Siyy, and was martyred at al-Yamāmah.[^i3.256][^s11.358][^s6.142]
+Shujāʿ b. Wahb al-Asadī ﵁, Abū Wahb, was an early Muslim and a veteran of [[Ghazwat Badr al-Kubrā|Badr]] who carried the Prophet's ﷺ letter to [[al-Ḥārith b. Abī Shamir]] al-Ghassānī, king of al-Balqāʾ, though it is also reported that the letter was for Jabalah b. al-Ayham. He also commanded a raid against a gathering of Hawāzin at al-Siyy, and was martyred at [[al-Yamāmah]].[^i3.256][^s11.358][^s6.142]
 
 ## Lineage and early Islam
 
@@ -54,7 +54,7 @@ Shujāʿ was martyred at al-Yamāmah, aged forty-odd.[^i3.256][^s11.358]
 
 ## Disputed points
 
-**The recipient of the letter.** Al-Wāqidī, [[Ibn Isḥāq]] and Ibn Ḥazm have Shujāʿ sent to al-Ḥārith b. Abī Shamir. [[Ibn Hishām]] names Jabalah b. al-Ayham instead, and Abū ʿUmar says that he was sent to both.[^s11.358] A report from Shujāʿ himself also says that the Prophet ﷺ sent him to Jabalah, and Ibn Mandah narrates the like from [[Buraydah b. al-Ḥuṣayb]]. Another, from al-Miswar b. Makhramah, names al-Mundhir b. al-Ḥārith b. Abī Shamir.[^i3.256] It is also said that he was sent to [[Hiraql]] with [[Diḥyah b. Khalīfah al-Kalbī|Diḥyah b. Khalīfah]].[^s11.358]
+**The recipient of the letter.** Al-Wāqidī, [[Ibn Isḥāq]] and Ibn Ḥazm have Shujāʿ sent to al-Ḥārith b. Abī Shamir. [[Ibn Hishām]] names Jabalah b. al-Ayham instead, and Abū ʿUmar says that he was sent to both.[^s11.358] A report from Shujāʿ himself also says that the Prophet ﷺ sent him to Jabalah, and Ibn Mandah narrates the like from [[Buraydah b. al-Ḥuṣayb]]. Another, from [[al-Miswar b. Makhramah]], names al-Mundhir b. al-Ḥārith b. Abī Shamir.[^i3.256] It is also said that he was sent to [[Hiraql]] with [[Diḥyah b. Khalīfah al-Kalbī|Diḥyah b. Khalīfah]].[^s11.358]
 
 **The scout at Ghamr Marzūq.** One copy of al-Ḥākim's *al-Iklīl* gives the scout's name as Sibāʿ b. Wahb. Al-Ṣāliḥī rejects this: the other copies have Shujāʿ b. Wahb, and there is no Companion named Sibāʿ b. Wahb.[^s6.77][^s6.78]
 

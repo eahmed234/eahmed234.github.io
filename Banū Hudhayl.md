@@ -37,7 +37,7 @@ Suwāʿ was one of the idols of the people of Nūḥ ﵊ that later came to the 
 
 Some men of Hudhayl told Tubbaʿ, as he was returning to his country, of a house of treasure at Makkah, intending that he should perish, for they knew what befell those who meant it harm.[^s1.223] When Abrahah's men seized the herds of [[Quraysh]] and others of Tihāmah, Quraysh, [[Banū Kinānah|Kinānah]], Hudhayl and others in the sanctuary thought of fighting him, but then saw that they had no power to do so.[^s1.217]
 
-In the Prophet's ﷺ childhood, a diviner at Dhū al-Majāz, a man of Hudhayl, saw him with [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] ﵂, cried out to Hudhayl and stirred people against him; he soon lost his reason and died an unbeliever.[^s1.388]
+In the Prophet's ﷺ childhood, a diviner at [[Dhū al-Majāz]], a man of Hudhayl, saw him with [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] ﵂, cried out to Hudhayl and stirred people against him; he soon lost his reason and died an unbeliever.[^s1.388]
 
 ## Sufyān b. Khālid
 The Prophet ﷺ learned that Sufyān b. Khālid b. Nubayḥ of Hudhayl, of the Liḥyān branch, who camped at ʿUranah and its neighbourhood, meant to gather forces against him. He sent [[ʿAbdullāh b. Unays al-Juhanī|ʿAbdullāh b. Unays]] ﵁ to kill him.[^s6.36] ʿAbdullāh did so and brought his head to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.37] ʿUranah is near [[ʿArafāt|ʿArafah]].[^s6.37]
@@ -58,7 +58,7 @@ The Prophet ﷺ grieved intensely for those killed at al-Rajīʿ. Giving out tha
 In another report, the Prophet ﷺ sent a force to Banū Liḥyān of Hudhayl and said that one of every two men should go out, the reward being shared between them.[^musl1896]
 
 ## The Conquest and after
-On the day of the [[Fatḥ Makkah|Conquest of Makkah]], some of Hudhayl joined the men of Quraysh and Banū Bakr who gathered in arms at al-Khandamah, swearing that Muḥammad ﷺ would never enter Makkah by force. [[Khālid b. al-Walīd]] ﵁ fought them; in one account twenty-four men of Quraysh and four of Hudhayl among them were killed. [[Ibn Isḥāq]] puts the dead of the polytheists at about twelve or thirteen in all.[^s5.228]
+On the day of the [[Fatḥ Makkah|Conquest of Makkah]], some of Hudhayl joined the men of Quraysh and Banū Bakr who gathered in arms at [[al-Khandamah]], swearing that Muḥammad ﷺ would never enter Makkah by force. [[Khālid b. al-Walīd]] ﵁ fought them; in one account twenty-four men of Quraysh and four of Hudhayl among them were killed. [[Ibn Isḥāq]] puts the dead of the polytheists at about twelve or thirteen in all.[^s5.228]
 
 In the year of the Conquest [[Banū Khuzāʿah|Khuzāʿah]] killed a man of Banū Layth in return for one of their own.[^bukh112] In another report, the day after the Conquest they killed a man of Hudhayl, a polytheist.[^s5.256] Junaydib b. al-Adlaʿ of Hudhayl, who had killed a man of Aslam in the Jāhiliyyah, entered Makkah the day after the Conquest, and [[Khirāsh b. Umayyah]] ﵁ stabbed him to death.[^s5.255][^s5.256] The Prophet ﷺ told Khuzāʿah to stop killing, said that he would pay the dead man's blood money, and reproached Khirāsh.[^s5.256]
 

@@ -44,7 +44,7 @@ It is related that a man of Kalb also bought [[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁
 
 ## Dealings with the Prophet ﷺ
 
-The Prophet ﷺ used to offer himself to the tribes of the Arabs at the seasonal gatherings.[^s2.451] Kalb were among those he approached, as were Kindah, Banū ʿĀmir b. Ṣaʿṣaʿah and [[Banū Ḥanīfah]].[^s2.452]
+The Prophet ﷺ used to offer himself to the tribes of the Arabs at the seasonal gatherings.[^s2.451] Kalb were among those he approached, as were Kindah, [[Banū ʿĀmir b. Ṣaʿṣaʿah]] and [[Banū Ḥanīfah]].[^s2.452]
 
 ### The expedition to Dūmat al-Jandal
 

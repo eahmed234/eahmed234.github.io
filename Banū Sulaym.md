@@ -47,7 +47,7 @@ In Ṣafar of the year 4 a party of the [[al-Anṣār|Anṣār]] known as the Qu
 
 ## The Trench
 
-Before the [[Ghazwat al-Khandaq|campaign of the Trench]] a party of Jews went to Sulaym, who promised to march with them when Quraysh did. Seven hundred of them joined Quraysh at Marr al-Ẓahrān under Sufyān b. ʿAbd Shams, the father of Abū al-Aʿwar al-Sulamī. The forces of Quraysh, Sulaym, Asad and Ghaṭafān that came to the Trench are given as ten thousand.[^s4.364]
+Before the [[Ghazwat al-Khandaq|campaign of the Trench]] a party of Jews went to Sulaym, who promised to march with them when Quraysh did. Seven hundred of them joined Quraysh at [[Marr al-Ẓahrān]] under Sufyān b. ʿAbd Shams, the father of Abū al-Aʿwar al-Sulamī. The forces of Quraysh, Sulaym, Asad and Ghaṭafān that came to the Trench are given as ten thousand.[^s4.364]
 
 ## Expeditions in the years 6 and 7
 
@@ -67,7 +67,7 @@ Another man of the tribe, Qudad b. ʿAmmār, came to Madīnah, accepted Islam an
 
 In the year of the Conquest Sulaym went out to meet the Prophet ﷺ at Qudayd, seven hundred strong, or, it is also said, a thousand. Among them were al-ʿAbbās b. Mirdās, Anas b. ʿAbbās and Rāshid b. ʿAbd Rabbih. They accepted Islam and asked him to place them in his vanguard, to make their banner red and their watchword *muqaddam* ("in front"), and he did so.[^s6.346] Another account has al-ʿAbbās b. Mirdās meet him at al-Mushallal with seven hundred of his people.[^i3.513]
 
-When the tribes passed before [[Abū Sufyān b. Ḥarb|Abū Sufyān]] battalion by battalion, Ghifār went by first, then [[Juhaynah]] and Saʿd b. Hudhaym, and then Sulaym.[^bukh4280] In another account [[Khālid b. al-Walīd]] ﵁, with Sulaym, was the first the Prophet ﷺ sent forward. They numbered a thousand or, it is said, nine hundred, with two banners, carried by al-ʿAbbās b. Mirdās and Khufāf b. Nudbah, and a standard carried by al-Ḥajjāj b. ʿIlāṭ. When Abū Sufyān was told who they were, he said: "What have I to do with Banū Sulaym!"[^s5.219]
+When the tribes passed before [[Abū Sufyān b. Ḥarb|Abū Sufyān]] battalion by battalion, Ghifār went by first, then [[Juhaynah]] and Saʿd b. Hudhaym, and then Sulaym.[^bukh4280] In another account [[Khālid b. al-Walīd]] ﵁, with Sulaym, was the first the Prophet ﷺ sent forward. They numbered a thousand or, it is said, nine hundred, with two banners, carried by al-ʿAbbās b. Mirdās and Khufāf b. Nudbah, and a standard carried by [[al-Ḥajjāj b. ʿIlāṭ]]. When Abū Sufyān was told who they were, he said: "What have I to do with Banū Sulaym!"[^s5.219]
 
 For the entry into Makkah, the Prophet ﷺ ordered Khālid to enter from Kadāʾ, in the upper part of the town.[^bukh4280] In another account Khālid was over the right wing, in which Sulaym were, and was ordered to enter from al-Līṭ, the lower part of the town.[^s5.227]
 

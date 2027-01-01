@@ -37,7 +37,7 @@ He was Ḥanẓalah b. Abī ʿĀmir b. Ṣayfī b. Mālik b. Umayyah b. Ḍubay�
 
 The Prophet ﷺ named the father *al-Fāsiq* (the transgressor). Abū ʿĀmir had gone to [[Makkah al-Mukarramah|Makkah]] with a band of men and urged [[Quraysh]] to war, and at Uḥud he was the first to open the fighting.[^s4.183][^s4.191] He later went to the land of al-Rūm and died there in the year 9 or, it is said, 10.[^i2.119] Ḥanẓalah asked the Prophet's ﷺ leave to kill his father, and was forbidden.[^i2.119h]
 
-In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Companions, Ḥanẓalah was paired with Shammās b. ʿUthmān.[^s3.366]
+In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Companions, Ḥanẓalah was paired with [[Shammās b. ʿUthmān]].[^s3.366]
 
 ## Marriage
 

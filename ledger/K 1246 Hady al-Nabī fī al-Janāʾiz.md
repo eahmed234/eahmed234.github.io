@@ -1,6 +1,6 @@
 # Hady al-Nabī fī al-Janāʾiz — *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
 
-- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1343, 1344, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315; M 916, 977 (added for gaps found by the blind audit) (each number in full, with the editors' notes).
+- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1343, 1344, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315; M 916, 977 (added for gaps found by the blind audit); K 1269, 1319, 2298, 6820; M 1696 (added after a later blind audit) (each number in full, with the editors' notes).
 - taḥqīq: editors' notes in Muslim on 964, 968 and 974; other word glosses left out.
 - feeds: Hady al-Nabī fī al-Janāʾiz, Faḍālah b. ʿUbayd
 - skipped: isnāds; chapter headings printed under a number; K 4, 5, 6, 6511 and M 662, 666, 669 (not about this subject).
@@ -304,3 +304,31 @@ The eyes of the Messenger of Allāh ﷺ shed tears, and he said:
 ### M2315.06 · matn · plain
 > تدمع العين ويحزن القلب. ولا نقول إلا ما يرضى ربنا. والله يا إبراهيم! إنا بك لمحزونون
 "The eye weeps and the heart grieves, and we say only what pleases our Lord. By Allāh, O Ibrāhīm, we are grieved for you."
+
+### K1269.01 · matn · plain
+> فأعطاه النبي صلى الله عليه وآله وسلم قميصه فقال: آذني أصلي عليه. فآذنه، فلما أراد أن يصلي عليه جذبه عمر رضي الله عنه فقال: أليس الله نهاك أن تصلي على المنافقين؟ فقال: أنا بين خيرتين
+On ʿAbdullāh b. Ubayy's death the Prophet ﷺ gave his shirt and said: "Tell me, so that I may pray over him." When he was about to pray, ʿUmar pulled him and said: "Has Allāh not forbidden you to pray over the hypocrites?" He said: "I have two choices."
+
+### K1269.02 · matn · plain
+> فصلى عليه، فنزلت: ﴿ولا تصل على أحد منهم مات أبدا﴾
+So he prayed over him, and then came down: "And never pray over any of them who dies."
+
+### K1319.01 · matn · plain
+> أتى على قبر منبوذ، فصفهم وكبر أربعا
+Ibn ʿAbbās: he ﷺ came to a grave set apart, drew them up in rows and said four *takbīr*s.
+
+### K2298.01 · matn · plain
+> فلما فتح الله عليه الفتوح، قال: أنا أولى بالمؤمنين من أنفسهم، فمن توفي من المؤمنين فترك دينا، فعلي قضاؤه، ومن ترك مالا فلورثته
+Abū Hurayrah: when Allāh opened the conquests to him he said: "I am nearer to the believers than their own selves; whoever of the believers dies and leaves a debt, its payment is on me; and whoever leaves property, it is for his heirs."
+
+### K6820.01 · matn · plain
+> فأمر به فرجم بالمصلى، فلما أذلقته الحجارة فر، فأدرك فرجم حتى مات، فقال له النبي صلى الله عليه وآله وسلم: خيرا، وصلى عليه
+Jābir, of a man of Aslam who confessed adultery: he was stoned at the prayer ground until he died; the Prophet ﷺ spoke well of him and prayed over him.
+
+### K6820.02 · matn · plain
+> لم يقل يونس وابن جريج، عن الزهري: فصلى عليه
+Yūnus and Ibn Jurayj, from al-Zuhrī, did not say "and he prayed over him".
+
+### M1696.01 · matn · plain
+> ثم أمر بها فرجمت. ثم صلى عليها. فقال له عمر: تصلي عليها؟ يا نبي الله! وقد زنت. فقال (لقد تابت توبة لو قسمت بين سبعين من أهل المدينة لوسعتهم
+ʿImrān b. Ḥuṣayn, of a woman of Juhaynah: she was stoned, then he prayed over her. ʿUmar said: "Do you pray over her, when she has committed adultery?" He said: "She has repented with a repentance that, divided among seventy of the people of Madīnah, would suffice them."

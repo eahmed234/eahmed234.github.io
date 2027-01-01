@@ -33,7 +33,7 @@ primary_source: "*al-Iṣābah*, no. 4605 (4:33–34), no. 2836 (2:475); *Subul 
 
 He was ʿAbdullāh b. Judʿān b. ʿAmr b. Kaʿb b. Saʿd b. Taym b. Murrah, of [[Banū Taym]]; his line meets that of [[Abū Bakr al-Ṣiddīq]] ﵁ at ʿAmr b. Kaʿb. ʿAlī b. Zayd b. Judʿān was one of his descendants.[^i4.34] His brother was ʿUmayr b. Judʿān.[^i5.235]
 
-Ḍubāʿah bint ʿĀmir, who had been widowed of Hawdhah b. ʿAlī al-Ḥanafī, became his wife. He did not please her, and she asked him for a divorce, which he gave; Hishām b. al-Mughīrah then married her, and she bore Hishām a son, Salamah.[^s11.234][^b8.224]
+Ḍubāʿah bint ʿĀmir, who had been widowed of [[Hawdhah b. ʿAlī]] al-Ḥanafī, became his wife. He did not please her, and she asked him for a divorce, which he gave; Hishām b. al-Mughīrah then married her, and she bore Hishām a son, Salamah.[^s11.234][^b8.224]
 
 The family of Masʿūd b. ʿAmr al-Qāriʾ were his allies. As he was dying they addressed him as Abū Musāḥiq, pointed out that he had no child and asked him to release them from the alliance; he did so, and they allied with Nawfal b. Uhayb of [[Banū Zuhrah]]. His son Zuhayr b. ʿAbdullāh, known as Abū Mulaykah, was born after his death, to a daughter of Abū Qays b. ʿAbd Manāf b. Zuhrah.[^i2.475]
 
@@ -43,7 +43,7 @@ He was famed among Quraysh for his generosity,[^i5.235] and Umayyah b. Abī al-�
 
 ## Ḥilf al-Fuḍūl
 
-The pact was concluded in Dhū al-Qaʿdah, twenty years before the Prophet's ﷺ mission. Its cause was that a merchant of Zabīd was refused what he was owed by al-ʿĀṣ b. Wāʾil al-Sahmī, and [[al-Zubayr b. ʿAbd al-Muṭṭalib]] took up his cause. [[Banū Hāshim|Hāshim]], Zuhrah and Taym gathered in the house of ʿAbdullāh b. Judʿān, who made food for them, and they pledged to stand with the wronged against the wrongdoer until his right was given to him.[^s2.154] The Prophet ﷺ said: «لقد شهدت في دار عبد الله بن جدعان حلفا ما أحب أن لي به حمر النعم ولو دعي به في الإسلام لأجبت» ("I witnessed in the house of ʿAbdullāh b. Judʿān a pact for which I would not like to have red camels; and if it were invoked in Islam I would respond").[^s2.154]
+The pact was concluded in Dhū al-Qaʿdah, twenty years before the Prophet's ﷺ mission. Its cause was that a merchant of Zabīd was refused what he was owed by [[al-ʿĀṣ b. Wāʾil]] al-Sahmī, and [[al-Zubayr b. ʿAbd al-Muṭṭalib]] took up his cause. [[Banū Hāshim|Hāshim]], Zuhrah and Taym gathered in the house of ʿAbdullāh b. Judʿān, who made food for them, and they pledged to stand with the wronged against the wrongdoer until his right was given to him.[^s2.154] The Prophet ﷺ said: «لقد شهدت في دار عبد الله بن جدعان حلفا ما أحب أن لي به حمر النعم ولو دعي به في الإسلام لأجبت» ("I witnessed in the house of ʿAbdullāh b. Judʿān a pact for which I would not like to have red camels; and if it were invoked in Islam I would respond").[^s2.154]
 
 ## Freed and dependent people
 

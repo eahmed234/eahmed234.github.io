@@ -56,7 +56,7 @@ The intercession has been questioned in view of Qurʾān 74:48, that the interce
 
 ## The death of Khadījah
 
-Khadījah ﵂ died before the Prophet's ﷺ emigration and before the prayer was made obligatory.[^s2.434] According to a report from [[Ḥakīm b. Ḥizām]], she died in the tenth year of the mission, after Banū Hāshim had come out of the Shiʿb, and was buried at al-Ḥajūn, in the upper part of Makkah; the Prophet ﷺ went down into her grave, the funeral prayer not having yet been prescribed.[^s2.434][^s2.416] She had been a truthful helper to him in Islam and he found rest with her. In the Jāhiliyyah she was called al-Ṭāhirah, the Pure.[^s2.434]
+Khadījah ﵂ died before the Prophet's ﷺ emigration and before the prayer was made obligatory.[^s2.434] According to a report from [[Ḥakīm b. Ḥizām]], she died in the tenth year of the mission, after Banū Hāshim had come out of the Shiʿb, and was buried at [[al-Ḥajūn]], in the upper part of Makkah; the Prophet ﷺ went down into her grave, the funeral prayer not having yet been prescribed.[^s2.434][^s2.416] She had been a truthful helper to him in Islam and he found rest with her. In the Jāhiliyyah she was called al-Ṭāhirah, the Pure.[^s2.434]
 
 ## Quraysh after Abū Ṭālib's death
 

@@ -59,7 +59,7 @@ At [[Ghazwat Uḥud|Uḥud]] he stood firm with the Messenger of Allāh ﷺ.[^s1
 
 ### Dhū al-Qaṣṣah
 
-In Rabīʿ al-Ākhir of the year 6 the Prophet ﷺ sent him with forty men to Dhū al-Qaṣṣah, after Banū Thaʿlabah, Anmār and Banū Muḥārib had resolved to raid the grazing herds of [[al-Madīnah al-Munawwarah|Madīnah]]. He fell on them at dawn; they fled into the mountains, and he took one man and drove off some of their livestock. The man accepted Islam and was released.[^s6.81] Abū ʿUbaydah was also sent on an expedition to [[Dūmat al-Jandal]].[^s6.94]
+In Rabīʿ al-Ākhir of the year 6 the Prophet ﷺ sent him with forty men to Dhū al-Qaṣṣah, after [[Banū Thaʿlabah]], Anmār and [[Banū Muḥārib]] had resolved to raid the grazing herds of [[al-Madīnah al-Munawwarah|Madīnah]]. He fell on them at dawn; they fled into the mountains, and he took one man and drove off some of their livestock. The man accepted Islam and was released.[^s6.81] Abū ʿUbaydah was also sent on an expedition to [[Dūmat al-Jandal]].[^s6.94]
 
 ### Al-Ḥudaybiyah and the Conquest of Makkah
 

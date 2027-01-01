@@ -51,7 +51,7 @@ The Prophet ﷺ said of the captives: "Had al-Muṭʿim b. ʿAdī been alive and
 
 ## Uḥud
 
-Ḥamzah ﵁ had killed Jubayr's uncle Ṭuʿaymah b. ʿAdī at Badr. Jubayr told his slave [[Waḥshī b. Ḥarb|Waḥshī]] that he would be free if he killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] in return for his uncle.[^bukh4072] Waḥshī was an Abyssinian who threw the javelin in the Abyssinian way, and Jubayr made this offer when Quraysh marched to [[Ghazwat Uḥud|Uḥud]]. Both later became Muslims.[^s4.183][^s4.216] At Uḥud Waḥshī killed Ḥamzah with his javelin.[^bukh4072]
+Ḥamzah ﵁ had killed Jubayr's uncle [[Ṭuʿaymah b. ʿAdī]] at Badr. Jubayr told his slave [[Waḥshī b. Ḥarb|Waḥshī]] that he would be free if he killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] in return for his uncle.[^bukh4072] Waḥshī was an Abyssinian who threw the javelin in the Abyssinian way, and Jubayr made this offer when Quraysh marched to [[Ghazwat Uḥud|Uḥud]]. Both later became Muslims.[^s4.183][^s4.216] At Uḥud Waḥshī killed Ḥamzah with his javelin.[^bukh4072]
 
 ## His Islam
 
@@ -77,7 +77,7 @@ Jubayr was the most learned man of Quraysh in the genealogy of Quraysh and of th
 
 In the year 21,[^b10.111] the people of al-Kūfah complained of [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁, who asked ʿUmar to relieve him. ʿUmar removed him and appointed Jubayr, ordering him to tell no one. [[al-Mughīrah b. Shuʿbah|Al-Mughīrah b. Shuʿbah]] ﵁ sent his wife to offer Jubayr's wife provisions for a journey. When she accepted, al-Mughīrah went to ʿUmar and wished him blessing on the man he had put in charge of al-Kūfah. ʿUmar then removed Jubayr and appointed al-Mughīrah.[^b10.127]
 
-Jubayr was among the few Companions who carried out the body of ʿUthmān.[^b10.325] He prayed over him, and ʿUthmān was buried by night in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.283] It is also said that the prayer was led by [[al-Zubayr b. al-ʿAwwām]] ﵁, Ḥakīm b. Ḥizām, Marwān b. al-Ḥakam or al-Miswar b. Makhramah,[^b10.325] or that no prayer was said over him.[^s11.283]
+Jubayr was among the few Companions who carried out the body of ʿUthmān.[^b10.325] He prayed over him, and ʿUthmān was buried by night in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.283] It is also said that the prayer was led by [[al-Zubayr b. al-ʿAwwām]] ﵁, Ḥakīm b. Ḥizām, Marwān b. al-Ḥakam or [[al-Miswar b. Makhramah]],[^b10.325] or that no prayer was said over him.[^s11.283]
 
 ## Death
 

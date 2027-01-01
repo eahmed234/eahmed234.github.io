@@ -32,7 +32,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 # Ghazwat Dhī Qarad (غزوة ذي قرد)
 *The expedition of Dhū Qarad, also called al-Ghābah*
 
-**Ghazwat Dhī Qarad**, also called the expedition of al-Ghābah, was the pursuit of horsemen of [[Ghaṭafān]] who had raided the milch camels of the [[Muḥammad b. ʻAbdullah|Messenger of Allāh]] ﷺ under [[ʿUyaynah b. Ḥiṣn]] al-Fazārī.[^s5.95] [[Salamah b. al-Akwaʿ]] ﵁ chased the raiders on foot and recovered camels from them before the Prophet ﷺ arrived with his Companions.[^bukh4194][^musl1806][^s5.98] The Prophet ﷺ stayed at the water of Dhū Qarad a day and a night and then returned to Madīnah.[^s5.102] It is disputed whether the expedition took place before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] or after it, shortly before [[Ghazwat Khaybar|Khaybar]].[^s5.106]
+**Ghazwat Dhī Qarad**, also called the expedition of [[al-Ghābah]], was the pursuit of horsemen of [[Ghaṭafān]] who had raided the milch camels of the [[Muḥammad b. ʻAbdullah|Messenger of Allāh]] ﷺ under [[ʿUyaynah b. Ḥiṣn]] al-Fazārī.[^s5.95] [[Salamah b. al-Akwaʿ]] ﵁ chased the raiders on foot and recovered camels from them before the Prophet ﷺ arrived with his Companions.[^bukh4194][^musl1806][^s5.98] The Prophet ﷺ stayed at the water of Dhū Qarad a day and a night and then returned to Madīnah.[^s5.102] It is disputed whether the expedition took place before [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] or after it, shortly before [[Ghazwat Khaybar|Khaybar]].[^s5.106]
 
 ## The raid
 
@@ -52,7 +52,7 @@ Late in the forenoon ʿUyaynah b. Badr al-Fazārī came to reinforce them, and r
 
 Salamah's cry of alarm reached the Prophet ﷺ, and the call was made, "Horsemen of Allāh, mount!"[^s5.96] The first horseman to reach him was [[al-Miqdād b. ʿAmr]] ﵁, followed by [[ʿAbbād b. Bishr]], [[Saʿd b. Zayd al-Ashhalī|Saʿd b. Zayd]], Usayd b. Ẓuhayr, [[Muḥraz b. Naḍlah]], Rabīʿah b. Aktham, [[ʿUkkāshah b. Miḥṣan]], Abū ʿAyyāsh al-Zuraqī and [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵃. The Prophet ﷺ put Saʿd b. Zayd in command and sent them after the raiders until he should join them with the people.[^s5.96][^s5.97] He also tied a banner for al-Miqdād on his spear and told him to go ahead until the horsemen joined him.[^s5.97]
 
-The Prophet ﷺ suggested that Abū ʿAyyāsh give his horse to a better horseman. Abū ʿAyyāsh replied that he was the best horseman of the people, but the horse had not run fifty cubits before it threw him.[^s5.97] Men of Banū Zurayq held that the horse was then given to Muʿādh b. Māʿiṣ, who made the eighth horseman, or to ʿĀʾidh b. Māʿiṣ. Some count Salamah among the eight and leave out Usayd.[^s5.98]
+The Prophet ﷺ suggested that Abū ʿAyyāsh give his horse to a better horseman. Abū ʿAyyāsh replied that he was the best horseman of the people, but the horse had not run fifty cubits before it threw him.[^s5.97] Men of [[Banū Zurayq]] held that the horse was then given to Muʿādh b. Māʿiṣ, who made the eighth horseman, or to ʿĀʾidh b. Māʿiṣ. Some count Salamah among the eight and leave out Usayd.[^s5.98]
 
 ### Muḥraz
 

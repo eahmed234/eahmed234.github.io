@@ -24,7 +24,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:342; 6:326–327; 11:358); �
 
 *The claimant to prophethood of al-Yamāmah*
 
-Musaylimah b. Ḥabīb al-Ḥanafī al-Yamāmī, called al-Kadhdhāb ("the Liar"), was a man of [[Banū Ḥanīfah]] who claimed to be a prophet in al-Yamāmah.[^b9.506][^s6.326] The Prophet ﷺ named him as one of two liars who would come out after him.[^bukh3621] He was killed when the Muslims fought Banū Ḥanīfah at al-Yamāmah after the Prophet's ﷺ death.[^bukh4072][^b9.465]
+Musaylimah b. Ḥabīb al-Ḥanafī al-Yamāmī, called al-Kadhdhāb ("the Liar"), was a man of [[Banū Ḥanīfah]] who claimed to be a prophet in [[al-Yamāmah]].[^b9.506][^s6.326] The Prophet ﷺ named him as one of two liars who would come out after him.[^bukh3621] He was killed when the Muslims fought Banū Ḥanīfah at al-Yamāmah after the Prophet's ﷺ death.[^bukh4072][^b9.465]
 
 ## The name al-Raḥmān
 
@@ -46,7 +46,7 @@ Musaylimah wrote: "From Musaylimah, messenger of Allāh, to Muḥammad, Messenge
 
 When Musaylimah's two messengers brought his letter, the Prophet ﷺ asked whether they said as Musaylimah did, and the answer was yes. He said: "By Allāh, were it not that messengers are not killed, I would strike your necks."[^s6.327] In the report of [[ʿAbdullāh b. Masʿūd]] ﵁ the two were Ibn al-Nawwāḥah and Ibn Uthāl, who testified that Musaylimah was the messenger of Allāh.[^s6.327] [[Thumāmah b. Uthāl]] is also reported to have come earlier as Musaylimah's envoy, intending to assassinate the Prophet ﷺ.[^s6.71]
 
-The Prophet ﷺ fought Musaylimah, al-Aswad and Ṭulayḥah by means of messengers.[^s11.374] He sent Ziyād b. Ḥanẓalah to Qays b. ʿĀṣim and al-Zibriqān b. Badr, so that they should help one another against them.[^s11.357]
+The Prophet ﷺ fought Musaylimah, al-Aswad and Ṭulayḥah by means of messengers.[^s11.374] He sent Ziyād b. Ḥanẓalah to [[Qays b. ʿĀṣim]] and [[al-Zibriqān b. Badr]], so that they should help one another against them.[^s11.357]
 
 ## After the Prophet's death
 

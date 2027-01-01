@@ -54,9 +54,9 @@ When the Prophet ﷺ conquered Makkah, he borrowed a sum of ten-odd thousand fro
 
 ## Under ʿUmar and death
 
-In the time of ʿUmar, ʿAbdullāh asked leave to go to al-Ḥabashah to look for his cousin ʿUmārah b. al-Walīd. On a journey to al-Najāshī with ʿAmr, ʿUmārah had been put under a spell by the king's sorceresses and had fled to live among the wild beasts in the mountains. After much inquiry ʿAbdullāh lay in wait for him on his way to water and seized him, reminding him of their kinship. ʿUmārah struggled, crying "Let me go, O Bujayr!", and ʿAbdullāh would not release him until he died in his hands.[^s2.393]
+In the time of ʿUmar, ʿAbdullāh asked leave to go to al-Ḥabashah to look for his cousin [[ʿUmārah b. al-Walīd]]. On a journey to al-Najāshī with ʿAmr, ʿUmārah had been put under a spell by the king's sorceresses and had fled to live among the wild beasts in the mountains. After much inquiry ʿAbdullāh lay in wait for him on his way to water and seized him, reminding him of their kinship. ʿUmārah struggled, crying "Let me go, O Bujayr!", and ʿAbdullāh would not release him until he died in his hands.[^s2.393]
 
-ʿAbdullāh governed al-Janad for ʿUmar.[^i4.69] According to one account, a quarrel between him and al-Zibriqān b. Badr over al-Zibriqān's water, called Thunyān, was brought before ʿUmar. Al-Zibriqān asked whether he might not withhold what he had dug, and ʿUmar answered: "If you withhold your water from the wayfarer, you shall never live alongside me in Najd."[^i4.69]
+ʿAbdullāh governed al-Janad for ʿUmar.[^i4.69] According to one account, a quarrel between him and [[al-Zibriqān b. Badr]] over al-Zibriqān's water, called Thunyān, was brought before ʿUmar. Al-Zibriqān asked whether he might not withhold what he had dug, and ʿUmar answered: "If you withhold your water from the wayfarer, you shall never live alongside me in Najd."[^i4.69]
 
 He remained governor until he came to support [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, fell from his mount near Makkah and died.[^i4.69] One manuscript has "at a village" in place of "near".[^i4.69b]
 

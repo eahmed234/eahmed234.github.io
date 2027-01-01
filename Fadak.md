@@ -42,7 +42,7 @@ Those who had gone between the Prophet ﷺ and the people of Fadak to arrange th
 
 ## Later expeditions
 
-In Shaʿbān of the year 7 the Prophet ﷺ sent [[Bashīr b. Saʿd]] ﵁ with thirty men against Banū Murrah at Fadak. He drove off their camels and sheep, but they overtook him, and in the fighting his companions were struck down and some fled. Bashīr fought until he fell badly wounded and was thought dead. In the evening he dragged himself to Fadak, stayed with Jews there for some days until he recovered, and returned to Madīnah.[^s6.132]
+In Shaʿbān of the year 7 the Prophet ﷺ sent [[Bashīr b. Saʿd]] ﵁ with thirty men against [[Banū Murrah]] at Fadak. He drove off their camels and sheep, but they overtook him, and in the fighting his companions were struck down and some fled. Bashīr fought until he fell badly wounded and was thought dead. In the evening he dragged himself to Fadak, stayed with Jews there for some days until he recovered, and returned to Madīnah.[^s6.132]
 
 In Ṣafar of the year 8 the Prophet ﷺ sent Ghālib b. ʿAbdillāh al-Laythī with two hundred men to the place where Bashīr's companions had fallen. They raided Banū Murrah, killed some of them and drove off camels and sheep.[^s6.140]
 

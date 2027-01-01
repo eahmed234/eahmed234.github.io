@@ -44,7 +44,7 @@ Sufyān, one of the transmitters, doubted whether the day was a Friday.[^bukh460
 
 ## Purification and *tayammum* (5:6)
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was travelling with the Prophet ﷺ when a necklace of hers broke at al-Baydāʾ or Dhāt al-Jaysh. He stayed to search for it, and the people with him, where there was no water. When morning came and there was still none, Allāh sent down the verse of *tayammum*.[^bukh4607] In another route it is the verse beginning "O you who believe, when you rise for the prayer".[^bukh4608] [[Usayd b. Ḥuḍayr]] ﵁ said: "This is not the first of your blessings, family of [[Abū Bakr al-Ṣiddīq|Abū Bakr]]."[^bukh4607]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was travelling with the Prophet ﷺ when a necklace of hers broke at [[al-Baydāʾ]] or Dhāt al-Jaysh. He stayed to search for it, and the people with him, where there was no water. When morning came and there was still none, Allāh sent down the verse of *tayammum*.[^bukh4607] In another route it is the verse beginning "O you who believe, when you rise for the prayer".[^bukh4608] [[Usayd b. Ḥuḍayr]] ﵁ said: "This is not the first of your blessings, family of [[Abū Bakr al-Ṣiddīq|Abū Bakr]]."[^bukh4607]
 
 ## The hand withheld (5:11)
 
@@ -100,7 +100,7 @@ After a sermon of the Prophet ﷺ that left the Companions sobbing, a man asked,
 
 ## Testimony at a death (5:106)
 
-A man of [[Banū Sahm]] travelled with Tamīm al-Dārī and ʿAdī b. Baddāʾ and died in a land where there was no Muslim. When the two brought back what he had left, a silver cup inlaid with gold was missing, and the Messenger of Allāh ﷺ had them swear. The cup was later found at [[Makkah al-Mukarramah|Makkah]] with people who said they had bought it from the two. Two of the dead man's next of kin then swore that their testimony was truer than that of the two, and that the cup was his. Ibn ʿAbbās ﵄ said that the verse on testimony, beginning "O you who believe, testimony among you", came down about them.[^bukh2780]
+A man of [[Banū Sahm]] travelled with [[Tamīm al-Dārī]] and ʿAdī b. Baddāʾ and died in a land where there was no Muslim. When the two brought back what he had left, a silver cup inlaid with gold was missing, and the Messenger of Allāh ﷺ had them swear. The cup was later found at [[Makkah al-Mukarramah|Makkah]] with people who said they had bought it from the two. Two of the dead man's next of kin then swore that their testimony was truer than that of the two, and that the cup was his. Ibn ʿAbbās ﵄ said that the verse on testimony, beginning "O you who believe, testimony among you", came down about them.[^bukh2780]
 
 ## References
 

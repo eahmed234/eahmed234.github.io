@@ -23,7 +23,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (5:13
 
 ## Lineage
 
-He was ʿĀmir b. al-Ṭufayl b. Mālik b. Jaʿfar b. Kilāb,[^i5.133] of Banū ʿĀmir b. Ṣaʿṣaʿah.[^s6.364] His father's brother was Abū Barāʾ ʿĀmir b. Mālik, known as Mulāʿib al-Asinnah ("he who plays with the spears").[^s6.57][^s6.66]
+He was ʿĀmir b. al-Ṭufayl b. Mālik b. Jaʿfar b. Kilāb,[^i5.133] of [[Banū ʿĀmir b. Ṣaʿṣaʿah]].[^s6.364] His father's brother was Abū Barāʾ ʿĀmir b. Mālik, known as Mulāʿib al-Asinnah ("he who plays with the spears").[^s6.57][^s6.66]
 
 According to a report from al-Ḍaḥḥāk, the polytheists once sent ʿĀmir to the Prophet ﷺ to charge him with splitting their unity and reviling their gods, and to offer him wealth, treatment if he was possessed, or a wife. The Prophet ﷺ answered that he was the Messenger of Allāh, calling them from the worship of idols to the worship of Allāh. The report is given among the accounts of why [[Sūrat al-Ikhlāṣ]] was revealed.[^s3.396]
 
@@ -47,7 +47,7 @@ On leaving, ʿĀmir swore that he would fill the land against the Prophet ﷺ wi
 
 Ibn ʿAbbās and [[Ibn Isḥāq]] said that the words of Sūrat al-Raʿd beginning "Allāh knows what every female bears" (13:8) were revealed concerning ʿĀmir and Arbad.[^s6.362] The occasion of some of the verses that follow is disputed.[^s6.363]
 
-Abū Wāqid al-Laythī reported that he was sitting with the Prophet ﷺ when a man came and spoke into his ear, and the Prophet's ﷺ face changed. He then said that this was the messenger of ʿĀmir b. al-Ṭufayl, threatening him, and that Allāh had sufficed him against ʿĀmir with the two houses of the sons of Ismāʿīl, the sons of Qaylah, meaning the [[al-Anṣār|Anṣār]].[^s3.183]
+[[Abū Wāqid al-Laythī]] reported that he was sitting with the Prophet ﷺ when a man came and spoke into his ear, and the Prophet's ﷺ face changed. He then said that this was the messenger of ʿĀmir b. al-Ṭufayl, threatening him, and that Allāh had sufficed him against ʿĀmir with the two houses of the sons of Ismāʿīl, the sons of Qaylah, meaning the [[al-Anṣār|Anṣār]].[^s3.183]
 
 ## Death
 

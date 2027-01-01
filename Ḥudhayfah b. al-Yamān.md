@@ -93,7 +93,7 @@ He narrated much from the Prophet ﷺ, and also narrated from ʿUmar. Those who 
 
 ## After the Prophet's death
 
-Ḥudhayfah was present at the conquests of Iraq, where he has many notable deeds.[^i2.40] At Nahāwand, ʿUmar named him to command if al-Nuʿmān b. Muqarrin were killed, and he marched with a large army to join al-Nuʿmān.[^b10.116][^b10.117] It is said that when al-Nuʿmān fell, his brother concealed his death and gave the banner to Ḥudhayfah, who put al-Nuʿmān's brother Nuʿaym in his place and ordered the death kept secret until the battle was decided, lest the army be routed.[^b10.122]
+Ḥudhayfah was present at the conquests of Iraq, where he has many notable deeds.[^i2.40] At Nahāwand, ʿUmar named him to command if [[al-Nuʿmān b. Muqarrin]] were killed, and he marched with a large army to join al-Nuʿmān.[^b10.116][^b10.117] It is said that when al-Nuʿmān fell, his brother concealed his death and gave the banner to Ḥudhayfah, who put al-Nuʿmān's brother Nuʿaym in his place and ordered the death kept secret until the battle was decided, lest the army be routed.[^b10.122]
 
 ʿUmar appointed him over al-Madāʾin.[^i2.39] There, when a *dihqān* brought him water in a silver cup, he threw it at him, saying that he had forbidden him before and that the Prophet ﷺ had forbidden silk, brocade and drinking from vessels of gold and silver.[^bukh5632] Some days before ʿUmar was struck, he stood in Madīnah by Ḥudhayfah and ʿUthmān b. Ḥunayf and asked whether they feared they had laid on the land more than it could bear; they said they had not.[^bukh3700]
 

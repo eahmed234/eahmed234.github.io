@@ -48,7 +48,7 @@ Kaʿb said that the verse was revealed about him in particular and that it appli
 
 In Ṣafar of 8 AH he was among the men of Ghālib b. ʿAbdillāh's expedition to the place where the companions of [[Bashīr b. Saʿd]] had fallen.[^s6.140]
 
-At the march to [[Ghazwat Tabūk|Tabūk]], Wāthilah b. al-Asqaʿ asked who would let him ride in turns with him in exchange for his share of the spoil, and Kaʿb carried him.[^s11.373] The arrangement was that the two would ride by turns and that Wāthilah's food would be provided with theirs.[^s5.436] The Messenger of Allāh ﷺ later sent Wāthilah with [[Khālid b. al-Walīd]] to Ukaydir. Wāthilah gained spoil and brought his share to Kaʿb, who refused it, saying, "I carried you only for Allāh's sake."[^s11.373]
+At the march to [[Ghazwat Tabūk|Tabūk]], [[Wāthilah b. al-Asqaʿ]] asked who would let him ride in turns with him in exchange for his share of the spoil, and Kaʿb carried him.[^s11.373] The arrangement was that the two would ride by turns and that Wāthilah's food would be provided with theirs.[^s5.436] The Messenger of Allāh ﷺ later sent Wāthilah with [[Khālid b. al-Walīd]] to Ukaydir. Wāthilah gained spoil and brought his share to Kaʿb, who refused it, saying, "I carried you only for Allāh's sake."[^s11.373]
 
 ## With the Prophet ﷺ
 

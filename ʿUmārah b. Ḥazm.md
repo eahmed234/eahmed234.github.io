@@ -33,7 +33,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:47
 
 *Anṣārī of Banū al-Najjār, of the men of al-ʿAqabah and Badr, martyred at al-Yamāmah*
 
-ʿUmārah b. Ḥazm ﵁ was a Companion from the [[al-Anṣār|Anṣār]] who was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]] and [[Ghazwat Badr al-Kubrā|Badr]] and was killed as a martyr at al-Yamāmah.[^s5.448] He carried the banner of Banū Mālik b. al-Najjār on the day of the [[Fatḥ Makkah|Conquest of Makkah]],[^i4.476] and is reported, in a *mursal* report (one whose chain does not reach back to a Companion), to have had a *ruqyah* (a recitation for healing) in which the Prophet ﷺ saw no harm.[^i4.476]
+ʿUmārah b. Ḥazm ﵁ was a Companion from the [[al-Anṣār|Anṣār]] who was present at [[Bayʿat al-ʿAqabah al-Thāniyah|al-ʿAqabah]] and [[Ghazwat Badr al-Kubrā|Badr]] and was killed as a martyr at [[al-Yamāmah]].[^s5.448] He carried the banner of Banū Mālik b. al-Najjār on the day of the [[Fatḥ Makkah|Conquest of Makkah]],[^i4.476] and is reported, in a *mursal* report (one whose chain does not reach back to a Companion), to have had a *ruqyah* (a recitation for healing) in which the Prophet ﷺ saw no harm.[^i4.476]
 
 ## Lineage and family
 

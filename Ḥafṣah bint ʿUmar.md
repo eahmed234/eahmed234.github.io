@@ -85,7 +85,7 @@ Al-Subkī held that the other wives, though the best women of the community afte
 
 The sheets into which [[Zayd b. Thābit]] ﵁ had gathered the Qurʾān at Abū Bakr's command stayed with Abū Bakr until his death, then with ʿUmar, then with Ḥafṣah.[^bukh4986] [[ʿUthmān b. ʿAffān|ʿUthmān]] asked her to send them so that they could be copied into *muṣḥaf*s, and returned them to her afterwards.[^bukh4987]
 
-ʿUmar made her his executor.[^i8.86] His endowment at Thamgh was placed in her charge for as long as she lived, to spend its produce as Allāh showed her, and was then to pass to the people of judgment in his family; it could be neither sold nor bought.[^s11.272][^s11.273] Ḥafṣah in turn charged her brother ʿAbdullāh with what ʿUmar had entrusted to her, and made an endowment of property of her own at al-Ghābah, a place near Madīnah.[^i8.86][^s11.186]
+ʿUmar made her his executor.[^i8.86] His endowment at Thamgh was placed in her charge for as long as she lived, to spend its produce as Allāh showed her, and was then to pass to the people of judgment in his family; it could be neither sold nor bought.[^s11.272][^s11.273] Ḥafṣah in turn charged her brother ʿAbdullāh with what ʿUmar had entrusted to her, and made an endowment of property of her own at [[al-Ghābah]], a place near Madīnah.[^i8.86][^s11.186]
 
 When Ibn ʿUmar complained to her that, after what had happened among the people, he had been given no share in the affair, she urged him to join them, as they were waiting for him and his absence might cause division, and she did not let him be until he went.[^bukh4108] She had agreed with ʿĀʾishah to march to al-Baṣrah, but her brother ʿAbdullāh prevented her.[^b10.433]
 

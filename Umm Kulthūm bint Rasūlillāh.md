@@ -57,7 +57,7 @@ In a report narrated from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ and [[A
 
 ## Death and burial
 
-Umm Kulthūm ﵂ died in Shaʿbān of the year 9. In one report women washed her body, Umm ʿAṭiyyah ﵂ among them, and [[Asmāʾ bint ʿUmays]] ﵂ also said that she had washed her.[^i8.460]
+Umm Kulthūm ﵂ died in Shaʿbān of the year 9. In one report women washed her body, [[Umm ʿAṭiyyah]] ﵂ among them, and [[Asmāʾ bint ʿUmays]] ﵂ also said that she had washed her.[^i8.460]
 
 Anas ﵁ told of being present at the burial of a daughter of the Prophet ﷺ who is not named in the report. The Messenger of Allāh ﷺ sat at the grave, his eyes shedding tears, and asked whether there was anyone among them who had not *qārafa* that night. [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] ﵁ said that he had not, and at the Prophet's ﷺ word he went down into the grave and buried her.[^bukh1285][^bukh1342] Fulayḥ, a transmitter of the report, thought that *qārafa* here meant committing a sin.[^bukh1342] The report is given as concerning Umm Kulthūm.[^i8.460] It is also reported that [[ʿAlī b. Abī Ṭālib|ʿAlī]], [[al-Faḍl b. al-ʿAbbās|al-Faḍl]] and [[Usāmah b. Zayd]] ﵃ went down into her grave.[^s11.36]
 

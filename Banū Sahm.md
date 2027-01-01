@@ -29,7 +29,7 @@ primary_source: "*Subul al-Hudā*, 2:154, 397–408; *Ṣaḥīḥ al-Bukhārī*
 
 *A clan of Quraysh in Makkah*
 
-Banū Sahm were a clan of [[Quraysh]], descended from Sahm b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy.[^s2.311][^i4.537][^i4.538] Among them were al-ʿĀṣ b. Wāʾil, one of those who mocked the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s2.462] and his sons [[ʿAmr b. al-ʿĀṣ|ʿAmr]] ﵁ and [[Hishām b. al-ʿĀṣ|Hishām]] ﵁.[^s2.407][^i4.537] Several men of the clan emigrated to [[Abyssinia|al-Ḥabashah]].[^s2.397][^s2.398][^s2.399]
+Banū Sahm were a clan of [[Quraysh]], descended from Sahm b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy.[^s2.311][^i4.537][^i4.538] Among them were [[al-ʿĀṣ b. Wāʾil]], one of those who mocked the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ,[^s2.462] and his sons [[ʿAmr b. al-ʿĀṣ|ʿAmr]] ﵁ and [[Hishām b. al-ʿĀṣ|Hishām]] ﵁.[^s2.407][^i4.537] Several men of the clan emigrated to [[Abyssinia|al-Ḥabashah]].[^s2.397][^s2.398][^s2.399]
 
 ## In Makkah before Islam
 

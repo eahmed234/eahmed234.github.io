@@ -72,7 +72,6 @@ Abū Jandal b. Suhayl
 Thābit b. Aqram
 Abū Baṣīr (ʿUtbah b. Asīd)
 Sinān b. Abī Sinān al-Asadī
-Thābit b. Qays
 Abū Quḥāfah
 al-Ḥārith b. Hishām
 Bashīr b. Saʿd
@@ -243,8 +242,6 @@ al-Wāḥidī
 ʿAdnān
 ʿAbd Manāf b. Quṣayy
 ʿAbdullāh b. ʿAbd al-Muṭṭalib
-Banū Qaynuqāʿ
-ʿUthmān b. Maẓʿūn
 ʿĀmir b. Fuhayrah
 Minā
 al-Masjid al-Ḥarām
@@ -296,7 +293,6 @@ Dūmat al-Jandal
 Ḥamrāʾ al-Asad
 Sūrat al-Fatḥ
 Biʾr Rūmah
-Ḥirāʾ
 Banū Sāʿidah
 Jabal Salʿ
 Sūrat al-Tawbah
@@ -310,7 +306,6 @@ Sūrat al-Nisāʾ
 Banū Hāshim
 Banū Kalb
 Quraysh
-Banū al-Muṭṭalib
 Wādī al-Ṣafrāʾ
 Banū al-Najjār
 al-Khazraj
@@ -329,7 +324,6 @@ Khuluq al-Nabī
 al-Iṣābah fī Tamyīz al-Ṣaḥābah
 Subul al-Hudā war-Rashād
 ʿAbdullāh b. ʿAmr b. al-ʿĀṣ
-Jubayr b. Muṭʿim
 Jibrīl
 Umm al-Faḍl
 Abū Ḥudhayfah b. ʿUtbah
@@ -349,12 +343,9 @@ Libās al-Nabī
 Ṣalāt al-Nabī
 Ṭaʿām al-Nabī
 Aqḍiyat al-Nabī
-al-Adhān
 Qiyām al-Nabī
 Ṣawm al-Nabī
-Ḥuyayy b. Akhṭab
 Safar al-Nabī
-al-Aqraʿ b. Ḥābis
 ʿUqbah b. Abī Muʿayṭ
 Waraqah b. Nawfal
 Bayt al-Nabī
@@ -530,7 +521,6 @@ Sūrat al-Taḥrīm
 Sūrat al-Kawthar
 Dār al-Nadwah
 Sūrat al-Jumuʿah
-al-Jiʿrānah
 Banū ʿAmr b. ʿAwf
 Banū Ḥārithah
 Wādī al-Qurā

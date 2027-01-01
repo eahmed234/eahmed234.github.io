@@ -30,7 +30,7 @@ primary_source: "*al-Iṣābah*, no. 4802 (4:133–134), no. 10996 (8:70); *Subu
 # ʿAbdullāh b. ʿAbdillāh b. Ubayy (عبد الله بن عبد الله بن أبي) ﵁
 *The son of the head of the hypocrites, who asked leave to kill his own father*
 
-ʿAbdullāh b. ʿAbdillāh b. Ubayy was an Anṣārī Companion of al-Khazraj and the son of [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the [[al-Munāfiqūn|hypocrites]].[^i4.133] He is known for offering to kill his father himself after words of his father's against the Prophet ﷺ had been reported.[^s4.350] He was present at [[Ghazwat Badr al-Kubrā|Badr]] (though Ibn Ḥibbān held that he was not), [[Ghazwat Uḥud|Uḥud]] and the other battles,[^i4.133] and was martyred at al-Yamāmah.[^i4.134]
+ʿAbdullāh b. ʿAbdillāh b. Ubayy was an Anṣārī Companion of al-Khazraj and the son of [[ʿAbdullāh b. Ubayy b. Salūl]], the head of the [[al-Munāfiqūn|hypocrites]].[^i4.133] He is known for offering to kill his father himself after words of his father's against the Prophet ﷺ had been reported.[^s4.350] He was present at [[Ghazwat Badr al-Kubrā|Badr]] (though Ibn Ḥibbān held that he was not), [[Ghazwat Uḥud|Uḥud]] and the other battles,[^i4.133] and was martyred at [[al-Yamāmah]].[^i4.134]
 
 ## Name and family
 He was ʿAbdullāh b. ʿAbdillāh b. Ubayy b. Mālik b. al-Ḥārith b. Mālik b. Sālim b. Ghanm b. ʿAwf b. [[al-Khazraj]] al-Anṣārī al-Khazrajī. His father is known as Ibn Ubayy b. Salūl, Salūl being a woman of [[Banū Khuzāʿah|Khuzāʿah]]. His name had been al-Ḥubāb, from which his father took the kunyah Abū al-Ḥubāb, and the Prophet ﷺ named him ʿAbdullāh.[^i4.133] His full sister Jamīlah married [[Ḥanẓalah b. Abī ʿĀmir]] ﵁, who was killed at Uḥud.[^i8.70]

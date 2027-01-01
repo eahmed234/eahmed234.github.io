@@ -62,11 +62,11 @@ At al-ʿArj Abū Bakr's boy came in without the camel that carried the baggage o
 
 At [[Ghazwat al-Abwāʾ|al-Abwāʾ]] al-Ṣaʿb b. Jaththāmah ﵁ gave him a wild ass and he returned it, saying when he saw the man's face: "We only gave it back to you because we are in *iḥrām*."[^musl1193][^s8.460] In the valley of [[ʿUsfān]] he said that Hūd and Ṣāliḥ ﵊ had passed that way on two red camels, calling the *talbiyah*.[^s8.461]
 
-At Sarif ʿĀʾishah's period came, and he found her weeping. "This is something Allāh has decreed for the daughters of Adam," he said. "Do what the pilgrim does, but do not go round the House until you are clean." There too he told his Companions that anyone who had no offering with him and wished to make it an ʿumrah might do so.[^musl1211][^s8.461]
+At [[Sarif]] ʿĀʾishah's period came, and he found her weeping. "This is something Allāh has decreed for the daughters of Adam," he said. "Do what the pilgrim does, but do not go round the House until you are clean." There too he told his Companions that anyone who had no offering with him and wished to make it an ʿumrah might do so.[^musl1211][^s8.461]
 
 ## Entering Makkah
 
-He spent the night at [[Dhū Ṭuwā]], prayed the dawn prayer there and bathed.[^bukh1553][^s8.461] He entered Makkah in the forenoon of Sunday, when four nights of Dhū al-Ḥijjah had passed, by the upper pass above al-Ḥajūn.[^bukh1545][^s8.461]
+He spent the night at [[Dhū Ṭuwā]], prayed the dawn prayer there and bathed.[^bukh1553][^s8.461] He entered Makkah in the forenoon of Sunday, when four nights of Dhū al-Ḥijjah had passed, by the upper pass above [[al-Ḥajūn]].[^bukh1545][^s8.461]
 
 In [[al-Masjid al-Ḥarām]] he went straight to the House. He touched [[al-Ḥajar al-Aswad|the Black Stone]], and his eyes ran with tears.[^s8.462] He went round on foot, three times at a quick pace with short steps (*raml*), one shoulder bare, and four times at a walk.[^musl1218][^s8.462][^s8.464] Between the two corners he was heard to say: "Our Lord, give us good in this world and good in the Hereafter, and guard us from the punishment of the Fire." He did not push his way to the Stone, and he told [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who was a strong man, not to jostle there and hurt the weak.[^s8.463]
 
@@ -98,7 +98,7 @@ Everyone cut his hair and left *iḥrām* except the Prophet ﷺ and those who h
 
 ## Al-Abṭaḥ and the day at Minā
 
-The Prophet ﷺ camped above Makkah at al-Abṭaḥ, near al-Ḥajūn, in a red leather tent. He was there four days, Sunday to Wednesday, shortening his prayers, and did not go near the Kaʿbah again until he came back from ʿArafah.[^bukh1545][^s8.467] Abū Juḥayfah ﵁ saw the people hurry to take the water left from his ablution.[^musl503] He laid the Prophet's hand on his own face, and found it cooler than snow and sweeter than musk.[^s8.467][^s8.468] On the last of those days the Prophet ﷺ addressed the people after Ẓuhr.[^s8.468]
+The Prophet ﷺ camped above Makkah at al-Abṭaḥ, near al-Ḥajūn, in a red leather tent. He was there four days, Sunday to Wednesday, shortening his prayers, and did not go near the Kaʿbah again until he came back from ʿArafah.[^bukh1545][^s8.467] [[Abū Juḥayfah]] ﵁ saw the people hurry to take the water left from his ablution.[^musl503] He laid the Prophet's hand on his own face, and found it cooler than snow and sweeter than musk.[^s8.467][^s8.468] On the last of those days the Prophet ﷺ addressed the people after Ẓuhr.[^s8.468]
 
 On the Day of Tarwiyah, a Thursday, those who had left *iḥrām* entered it again for the ḥajj from where they were camped, and all set out for Minā.[^musl1214][^s8.468] He told ʿĀʾishah, who was weeping again, to undo her hair, comb it, bathe, and enter *iḥrām* for the ḥajj.[^musl1211][^musl1213] At Minā he prayed Ẓuhr, ʿAṣr, Maghrib, ʿIshāʾ and Fajr, and waited a little until the sun rose.[^musl1218] On the way to ʿArafah some called the *talbiyah* and some the *takbīr*, and none was blamed.[^musl1284] In another report the prayer for an accepted ḥajj with no show in it was said on the Day of ʿArafah, when his mount rose with him as he set out from Minā.[^s8.468]
 
@@ -200,7 +200,7 @@ In the middle of these days [[Sūrat al-Naṣr]] was sent down to him, and he kn
 
 ## The farewell
 
-"Tomorrow," he told them at Minā, "we shall camp at the *khayf* of [[Banū Kinānah]], where they swore together upon unbelief." This was al-Muḥaṣṣab, which is al-Abṭaḥ, where Quraysh and Kinānah had made their pact against [[Banū Hāshim]].[^musl1314][^bukh3058][^s8.483] He left Minā on the Tuesday after Ẓuhr.[^s8.483] [[Abū Rāfiʿ]] ﵁, who had charge of his baggage, had pitched his tent there unbidden.[^musl1313] Camping there is no sunnah, said ʿĀʾishah; it only made leaving easier.[^musl1311]
+"Tomorrow," he told them at Minā, "we shall camp at the *khayf* of [[Banū Kinānah]], where they swore together upon unbelief." This was [[al-Muḥaṣṣab]], which is al-Abṭaḥ, where Quraysh and Kinānah had made their pact against [[Banū Hāshim]].[^musl1314][^bukh3058][^s8.483] He left Minā on the Tuesday after Ẓuhr.[^s8.483] [[Abū Rāfiʿ]] ﵁, who had charge of his baggage, had pitched his tent there unbidden.[^musl1313] Camping there is no sunnah, said ʿĀʾishah; it only made leaving easier.[^musl1311]
 
 That night she said to him: "The people are going home with an ʿumrah and a ḥajj, and I with only a ḥajj?"[^bukh1561] He told her that her *ṭawāf* was enough for both, but she would not accept it.[^musl1211] "The Messenger of Allāh ﷺ was an easy man," Jābir said, "and when she wanted a thing he went along with her in it."[^musl1213] He sent her with her brother [[ʿAbd al-Raḥmān b. Abī Bakr|ʿAbd al-Raḥmān]] ﵁ to [[al-Tanʿīm]] to enter *iḥrām* for an ʿumrah. She rode behind him, a young girl so drowsy that her face kept knocking against the back of the saddle. When they came back in the depth of the night he gave the word to leave.[^musl1211]
 
@@ -232,7 +232,7 @@ Umm Sinān ﵂, a woman of the Anṣār, had stayed behind because one of their 
 
 **The day he left Madīnah.** [[Ibn Saʿd]], [[al-Wāqidī]], [[Ibn Kathīr]] and Ibn al-Qayyim hold that it was a Saturday; Ibn Ḥazm said Thursday, and his arguments were answered.[^s8.450][^s8.451]
 
-**Where he entered *iḥrām*.** Ibn ʿUmar said that it was from the mosque at Dhū al-Ḥulayfah,[^bukh1541][^musl1186] and also that it was when his camel stood up with him;[^bukh1552] Anas and Ibn ʿAbbās said that it was on the plain of al-Baydāʾ.[^bukh1551][^bukh1545] Ibn Kathīr preferred the reports that it was after he had prayed and mounted.[^s8.455]
+**Where he entered *iḥrām*.** Ibn ʿUmar said that it was from the mosque at Dhū al-Ḥulayfah,[^bukh1541][^musl1186] and also that it was when his camel stood up with him;[^bukh1552] Anas and Ibn ʿAbbās said that it was on the plain of [[al-Baydāʾ]].[^bukh1551][^bukh1545] Ibn Kathīr preferred the reports that it was after he had prayed and mounted.[^s8.455]
 
 **Where he prayed Ẓuhr on the Day of Sacrifice.** Jābir and ʿĀʾishah said Makkah, and Ibn ʿUmar said Minā.[^musl1218][^musl1308][^s8.480] Ibn Ḥazm preferred the first and Ibn al-Qayyim the second, which the chapter's closing list of errors also calls correct.[^s8.480][^s8.489]
 

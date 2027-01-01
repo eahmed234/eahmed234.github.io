@@ -73,7 +73,7 @@ Zaynab bore him a son, ʿAlī, and a daughter, Umāmah.[^s11.31] ʿAlī rode beh
 
 ## Death
 
-He died in the caliphate of Abū Bakr, in Dhū al-Ḥijjah of the year 12,[^i7.209] having made al-Zubayr b. al-ʿAwwām his executor.[^i7.209] Abū ʿUbayd's date of the year 13 stands alone, and Ibn Mandah's statement that he was killed on the day of al-Yamāmah is, in [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s judgement, stranger still.[^i7.209]
+He died in the caliphate of Abū Bakr, in Dhū al-Ḥijjah of the year 12,[^i7.209] having made al-Zubayr b. al-ʿAwwām his executor.[^i7.209] Abū ʿUbayd's date of the year 13 stands alone, and Ibn Mandah's statement that he was killed on the day of [[al-Yamāmah]] is, in [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s judgement, stranger still.[^i7.209]
 
 ## Disputed points
 

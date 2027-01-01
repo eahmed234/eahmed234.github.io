@@ -90,7 +90,7 @@ Scholars took the ḥadīth of Kaʿb as evidence that one who reviles, disparage
 
 **The Prophet's first answer.** In ʿUrwah's report as given by Ibn ʿĀʾidh, the Prophet ﷺ was silent; it is possible that he was silent at first and then gave leave.[^s6.26]
 
-**Who called the Prophet ﷺ "cut off".** When his son al-Qāsim died, someone said that Muḥammad was *abtar*, cut off without posterity. It is said that this was al-ʿĀṣ b. Wāʾil al-Sahmī, a view many held with certainty; it is also said that it was [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], or Kaʿb b. al-Ashraf.[^s11.20]
+**Who called the Prophet ﷺ "cut off".** When his son al-Qāsim died, someone said that Muḥammad was *abtar*, cut off without posterity. It is said that this was [[al-ʿĀṣ b. Wāʾil]] al-Sahmī, a view many held with certainty; it is also said that it was [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], or Kaʿb b. al-Ashraf.[^s11.20]
 
 ## References
 

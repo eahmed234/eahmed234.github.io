@@ -41,7 +41,7 @@ primary_source: "*al-Iṣābah*, 4:274–276"
 
 *Son of Abū Bakr al-Ṣiddīq and brother of ʿĀʾishah*
 
-**ʿAbd al-Raḥmān b. Abī Bakr** b. Abī Quḥāfah al-Qurashī al-Taymī ﵁ was a son of [[Abū Bakr al-Ṣiddīq]] ﵁. He became a Muslim later than the people of his house, killed seven leading men of the enemy at al-Yamāmah, and refused to give allegiance to Yazīd b. Muʿāwiyah as his father's successor.[^i4.274][^i4.275][^i4.276]
+**ʿAbd al-Raḥmān b. Abī Bakr** b. Abī Quḥāfah al-Qurashī al-Taymī ﵁ was a son of [[Abū Bakr al-Ṣiddīq]] ﵁. He became a Muslim later than the people of his house, killed seven leading men of the enemy at [[al-Yamāmah]], and refused to give allegiance to Yazīd b. Muʿāwiyah as his father's successor.[^i4.274][^i4.275][^i4.276]
 
 ## Name and family
 

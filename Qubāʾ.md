@@ -41,7 +41,7 @@ The first of the [[al-Muhājirūn|Muhājirūn]] to come stayed at al-ʿUṣbah b
 
 The Prophet ﷺ alighted among Banū ʿAmr b. ʿAwf on a Monday in Rabīʿ al-Awwal.[^bukh3906] The day of the month is disputed: the first of Rabīʿ al-Awwal according to Ibn ʿUqbah, while the reports from [[Ibn Isḥāq]] give a date after two nights of the month or after twelve. A further report speaks of his coming to al-Madīnah on the thirteenth, which is reconciled with the twelve by a difference in sighting the new moon.[^s3.269]
 
-He lodged with Kulthūm b. al-Hidm, who is said to have been a polytheist at the time. According to another view he lodged with [[Saʿd b. Khaythamah]]; Razīn considered the first view sounder and al-Ḥākim more likely. A further account reconciles the two: he lodged with Kulthūm and used to go out from there to sit with the people in the house of Saʿd, who was unmarried and had no family there.[^s3.266]
+He lodged with [[Kulthūm b. al-Hidm]], who is said to have been a polytheist at the time. According to another view he lodged with [[Saʿd b. Khaythamah]]; Razīn considered the first view sounder and al-Ḥākim more likely. A further account reconciles the two: he lodged with Kulthūm and used to go out from there to sit with the people in the house of Saʿd, who was unmarried and had no family there.[^s3.266]
 
 [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ stayed in Makkah for some days to return the deposits people had left with the Prophet ﷺ, then joined him at Qubāʾ and also lodged with Kulthūm. While there, ʿAlī learned from a Muslim woman without a husband that [[Sahl b. Ḥunayf]] ﵁ used to break his people's idols at evening and bring them to her for firewood.[^s3.267]
 
@@ -55,7 +55,7 @@ Al-Shamūs bint al-Nuʿmān ﵂ saw the Prophet ﷺ carrying stones himself as h
 
 The Prophet ﷺ is reported to have set the qiblah in its present place, saying that [[Jibrīl]] was directing him to the Kaʿbah, and it used to be said that no mosque had a truer qiblah. It is also established that he faced [[Bayt al-Maqdis]] until that was abrogated; one explanation offered is that Jibrīl may have directed him to the Kaʿbah so that he could take from it the direction of Bayt al-Maqdis opposite.[^s3.268] It is also said that the early Muhājirūn and the [[al-Anṣār|Anṣār]] at Qubāʾ had already built a mosque to pray in, namely this one, and that when he came to Qubāʾ he led them in it in prayer towards Bayt al-Maqdis. This mosque is judged to be the first in which he prayed openly in congregation with his Companions, though other mosques had been built before it.[^s3.267]
 
-In this mosque Sālim led the first Muhājirūn and the Companions of the Prophet ﷺ in prayer, among them [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]], Abū Salamah, Zayd and ʿĀmir b. Rabīʿah ﵃.[^bukh7175]
+In this mosque Sālim led the first Muhājirūn and the Companions of the Prophet ﷺ in prayer, among them [[Abū Bakr al-Ṣiddīq|Abū Bakr]], [[ʿUmar b. al-Khaṭṭāb|ʿUmar]], Abū Salamah, Zayd and [[ʿĀmir b. Rabīʿah]] ﵃.[^bukh7175]
 
 ## The length of the stay
 

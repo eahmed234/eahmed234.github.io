@@ -65,7 +65,7 @@ He reported that he heard the Messenger of Allāh ﷺ say: "Whoever goes out to 
 
 ## Death
 
-It is reported that he was killed a martyr at al-Yamāmah, in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, in 12 AH.[^i4.144] He is also listed among the [[al-Anṣār|Anṣār]] killed that day.[^b9.504] Ibn al-Kalbī, however, said that he was present at Ṣiffīn.[^i4.144]
+It is reported that he was killed a martyr at [[al-Yamāmah]], in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, in 12 AH.[^i4.144] He is also listed among the [[al-Anṣār|Anṣār]] killed that day.[^b9.504] Ibn al-Kalbī, however, said that he was present at Ṣiffīn.[^i4.144]
 
 ## References
 

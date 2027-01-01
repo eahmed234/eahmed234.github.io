@@ -56,8 +56,8 @@ When Abū Bakr and Ṭalḥah became Muslims, Nawfal b. Khuwaylid tied them with
 | [[ʿAyyāsh b. Abī Rabīʿah]] ﵁ and his wife Asmāʾ bint Salāmah | Named among them;[^s2.309] ʿAyyāsh was one of the first foremost ones and made both hijrahs.[^i4.624] |
 | [[Saʿīd b. Zayd]] ﵁ and his wife [[Fāṭimah bint al-Khaṭṭāb]] ﵂, sister of ʿUmar | [[ʿUmar b. al-Khaṭṭāb\|ʿUmar]], before his own Islam, bound Saʿīd, and ʿUmar's sister, for being Muslims.[^s2.308] |
 | [[Asmāʾ bint Abī Bakr]] and [[ʿĀʾishah bint Abī Bakr\|ʿĀʾishah]] ﵄ | Named by Ibn Isḥāq; the naming of ʿĀʾishah is disputed (below).[^s2.308] |
-| [[Khabbāb b. al-Aratt]] ﵁, ʿUmayr b. Abī Waqqāṣ, [[ʿAbdullāh b. Masʿūd]] and Masʿūd b. Rabīʿah | Named among them; Khabbāb was an ally of [[Banū Zuhrah]].[^s2.308] |
-| Salīṭ b. ʿAmr, [[Khunays b. Ḥudhāfah]], ʿĀmir b. Rabīʿah, and ʿAbdullāh b. Qays b. al-Ḥārith of [[Banū Sahm]] | Named among them.[^s2.309] |
+| [[Khabbāb b. al-Aratt]] ﵁, [[ʿUmayr b. Abī Waqqāṣ]], [[ʿAbdullāh b. Masʿūd]] and Masʿūd b. Rabīʿah | Named among them; Khabbāb was an ally of [[Banū Zuhrah]].[^s2.308] |
+| Salīṭ b. ʿAmr, [[Khunays b. Ḥudhāfah]], [[ʿĀmir b. Rabīʿah]], and ʿAbdullāh b. Qays b. al-Ḥārith of [[Banū Sahm]] | Named among them.[^s2.309] |
 | [[ʿAbdullāh b. Jaḥsh]] and his brother Abū Aḥmad; [[Jaʿfar b. Abī Ṭālib]] and his wife [[Asmāʾ bint ʿUmays]] | Named among them.[^s2.310] |
 | Ḥāṭib and Khaṭṭāb, sons of al-Ḥārith, with their wives; Maʿmar b. al-Ḥārith; al-Sāʾib b. ʿUthmān b. Maẓʿūn | Named among them.[^s2.310] |
 | al-Muṭṭalib b. Azhar and his wife Ramlah; Nuʿaym al-Naḥḥām; [[ʿĀmir b. Fuhayrah]], freedman of Abū Bakr; [[Khālid b. Saʿīd]] and his wife; Ḥāṭib b. ʿAmr; [[Abū Ḥudhayfah b. ʿUtbah]] | Named among them.[^s2.311] |

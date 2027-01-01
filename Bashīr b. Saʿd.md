@@ -31,7 +31,7 @@ primary_source: "*al-Iṣābah*, no. 694 (1:442)"
 
 *An Anṣārī of Badr who was martyred at ʿAyn al-Tamr*
 
-Bashīr b. Saʿd ﵁ was an Anṣārī Companion of Badr and the father of al-Nuʿmān b. Bashīr ﵄.[^i1.442] He led two sariyyahs (expeditions) in the year 7,[^s6.132][^s6.134] is named as the first of the Anṣār to pledge allegiance to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁,[^b9.538] and was martyred at ʿAyn al-Tamr in the year 12.[^i1.442]
+Bashīr b. Saʿd ﵁ was an Anṣārī Companion of Badr and the father of [[al-Nuʿmān b. Bashīr]] ﵄.[^i1.442] He led two sariyyahs (expeditions) in the year 7,[^s6.132][^s6.134] is named as the first of the Anṣār to pledge allegiance to [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁,[^b9.538] and was martyred at ʿAyn al-Tamr in the year 12.[^i1.442]
 
 ## Lineage and family
 
@@ -49,7 +49,7 @@ On the way to [[ʿUmrat al-Qaḍāʾ]], when the Prophet ﷺ reached [[Dhū al-�
 
 ## The sariyyah to Fadak
 
-In Shaʿbān of the year 7 the Prophet ﷺ sent Bashīr with thirty men against Banū Murrah at [[Fadak]]. He met their shepherds, who told him that the people were out in their desert grounds, and he drove off the camels and sheep towards [[al-Madīnah al-Munawwarah|Madīnah]]. A large force, alerted to the raid, overtook him at night, and the two sides exchanged arrows until those of Bashīr's men were used up. In the morning the men of Murrah charged and struck down his companions, and some fled. Bashīr fought fiercely until he was carried down wounded. He was struck on the ankle and was said to have died, and the enemy went back with their animals.[^s6.132]
+In Shaʿbān of the year 7 the Prophet ﷺ sent Bashīr with thirty men against [[Banū Murrah]] at [[Fadak]]. He met their shepherds, who told him that the people were out in their desert grounds, and he drove off the camels and sheep towards [[al-Madīnah al-Munawwarah|Madīnah]]. A large force, alerted to the raid, overtook him at night, and the two sides exchanged arrows until those of Bashīr's men were used up. In the morning the men of Murrah charged and struck down his companions, and some fled. Bashīr fought fiercely until he was carried down wounded. He was struck on the ankle and was said to have died, and the enemy went back with their animals.[^s6.132]
 
 He remained among the slain until evening, then dragged himself to Fadak and stayed with Jews there for some days until he had recovered from his wounds, after which he returned to Madīnah. ʿUlbah b. Zayd al-Ḥārithī was the first to bring news of the loss.[^s6.132] When it reached the Prophet ﷺ, he made [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ ready to go to the place where Bashīr's companions had fallen. Ghālib b. ʿAbdillāh al-Laythī then arrived victorious from al-Kadīd, and the Prophet ﷺ told al-Zubayr to stay and sent Ghālib with two hundred men.[^s6.140]
 

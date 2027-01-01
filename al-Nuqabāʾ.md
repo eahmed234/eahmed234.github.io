@@ -37,7 +37,7 @@ An old man of the Anṣār related that [[Jibrīl]] ﵊ pointed out to the Proph
 The nine of al-Khazraj were:[^s3.204]
 
 - [[Asʿad b. Zurārah]] ﵁, Abū Umāmah, *naqīb* of [[Banū al-Najjār]]
-- Rāfiʿ b. Mālik b. al-ʿAjlān ﵁, *naqīb* of Banū Zurayq
+- Rāfiʿ b. Mālik b. al-ʿAjlān ﵁, *naqīb* of [[Banū Zurayq]]
 - [[Saʿd b. al-Rabīʿ]] ﵁ and [[ʿAbdullāh b. Rawāḥah]] ﵁, of Banū al-Ḥārith b. al-Khazraj
 - [[Saʿd b. ʿUbādah]] ﵁ and [[al-Mundhir b. ʿAmr]] ﵁, of [[Banū Sāʿidah]]
 - al-Barāʾ b. Maʿrūr ﵁

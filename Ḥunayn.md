@@ -26,7 +26,7 @@ primary_source: "*Subul al-Hudā*, 5:310–381"
 
 ## Location
 
-The valley lies beside Dhū al-Majāz, near al-Ṭāʾif, a little over ten miles from Makkah. It was named after Ḥunayn b. Qāniyah b. Mahlāʾīl.[^s5.351] It is a wide, hollow valley with narrow places and mountain paths, into which the Muslims went down by a steep descent.[^s5.318][^s5.357] Awṭās is a valley in the lands of Hawāzin, and the sound view is that it is not the valley of Ḥunayn.[^s5.352]
+The valley lies beside [[Dhū al-Majāz]], near al-Ṭāʾif, a little over ten miles from Makkah. It was named after Ḥunayn b. Qāniyah b. Mahlāʾīl.[^s5.351] It is a wide, hollow valley with narrow places and mountain paths, into which the Muslims went down by a steep descent.[^s5.318][^s5.357] Awṭās is a valley in the lands of Hawāzin, and the sound view is that it is not the valley of Ḥunayn.[^s5.352]
 
 ## Before the battle
 

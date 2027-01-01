@@ -67,7 +67,7 @@ Before the [[Ghazwat Badr al-Mawʿid|appointment at Badr]] he had advised Abū S
 
 At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] he and al-Ḥārith b. Hishām asked [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] to report what he had seen and heard.[^s5.43] When Quraysh wagered on the outcome of [[Ghazwat Khaybar|Khaybar]], Ṣafwān sided with those who held that the Prophet ﷺ would not escape, and his side lost the stake.[^s5.139] When [[Bilāl b. Rabāḥ|Bilāl]] gave the [[al-Adhān|call to prayer]] from the top of the Kaʿbah during the [[ʿUmrat al-Qaḍāʾ]], he praised Allāh for taking his father before he could see it.[^s5.193] Other reports deny that the Prophet ﷺ entered the Kaʿbah on that visit.[^s5.193] Later he was among the leading men of Quraysh who went, disguised and veiled, to join Banū Bakr against [[Banū Khuzāʿah|Khuzāʿah]] at al-Watīr.[^s5.201]
 
-On the day of the [[Fatḥ Makkah|Conquest]] Ṣafwān, [[ʿIkrimah b. Abī Jahl]] and Suhayl called for fighting and gathered people.[^s5.227] At al-Khandamah this gathering barred [[Khālid b. al-Walīd]]'s way and shot at his men.[^s5.228]
+On the day of the [[Fatḥ Makkah|Conquest]] Ṣafwān, [[ʿIkrimah b. Abī Jahl]] and Suhayl called for fighting and gathered people.[^s5.227] At [[al-Khandamah]] this gathering barred [[Khālid b. al-Walīd]]'s way and shot at his men.[^s5.228]
 
 ## Flight and safe-conduct
 

@@ -31,7 +31,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 
 On the road to [[al-Ṭāʾif]], the boundary of the Ḥaram is at ʿArafāt, in the bed of Namirah, seven miles from Makkah according to the majority; al-Azraqī put it at eleven miles.[^s1.201] Namirah is said to be part of ʿArafāt, and it is also said to be only near it.[^s1.202] The valley of ʿUranah forms a barrier between ʿArafah and al-Mashʿar al-Ḥarām at [[Muzdalifah]]; it belongs to the Ḥill and is not one of the sacred stations.[^s8.474] In the middle of the land of ʿArafāt stands Jabal al-Raḥmah, and at its foot are flat rocks, the recommended place of standing.[^musl1218b]
 
-The market of Dhū al-Majāz, held before Islam, was a *farsakh* from ʿArafāt,[^s1.396] and the market of [[ʿUkāẓ]] was also near ʿArafāt.[^s5.87]
+The market of [[Dhū al-Majāz]], held before Islam, was a *farsakh* from ʿArafāt,[^s1.396] and the market of [[ʿUkāẓ]] was also near ʿArafāt.[^s5.87]
 
 ## Ibrāhīm and the name
 

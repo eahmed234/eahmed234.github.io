@@ -39,7 +39,7 @@ He was Ḥāṭib b. Abī Baltaʿah b. ʿAmr b. ʿUmayr b. Salamah b. Ṣaʿb b.
 
 ## With the Prophet ﷺ
 
-In the [[al-Muʾākhāh|brotherhood]], Ḥāṭib was paired with ʿUwaym b. Sāʿidah.[^s3.366] His presence at Badr is agreed upon,[^i2.4] and he was also present at what came after it.[^b10.235] His *mawlā* Saʿd b. Khawlī al-Kalbī was at Badr too,[^s4.102] and Saʿd, the *mawlā* of Ḥāṭib, was among those killed at [[Ghazwat Uḥud|Uḥud]].[^s4.256]
+In the [[al-Muʾākhāh|brotherhood]], Ḥāṭib was paired with [[ʿUwaym b. Sāʿidah]].[^s3.366] His presence at Badr is agreed upon,[^i2.4] and he was also present at what came after it.[^b10.235] His *mawlā* Saʿd b. Khawlī al-Kalbī was at Badr too,[^s4.102] and Saʿd, the *mawlā* of Ḥāṭib, was among those killed at [[Ghazwat Uḥud|Uḥud]].[^s4.256]
 
 At Uḥud, when Ḥāṭib saw what had been done to the Messenger of Allāh ﷺ, he asked who had done it and was told that it was ʿUtbah b. Abī Waqqāṣ. He went the way the Prophet ﷺ pointed, caught ʿUtbah, cut off his head with his sword and took his head and his horse. The Prophet ﷺ handed these over to him and prayed for him, saying twice, "May Allāh be pleased with you."[^s4.198]
 

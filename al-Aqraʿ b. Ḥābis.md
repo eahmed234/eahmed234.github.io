@@ -58,7 +58,7 @@ He and ʿUyaynah came in while the Prophet ﷺ was being cupped, and one of the 
 
 ## After the Prophet's death
 
-Al-Aqraʿ and ʿUyaynah asked Abū Bakr ﵁ to grant them land. ʿUmar ﵁ told them that the Prophet ﷺ had been winning their hearts to Islam, but now they should strive as they might, and he tore up the document.[^i1.254] He was with [[Khālid b. al-Walīd]] ﵁ at al-Yamāmah and elsewhere, with [[Shuraḥbīl b. Ḥasanah]] ﵁ at [[Dūmat al-Jandal]], and with Khālid in the war in Iraq and the conquest of al-Anbār.[^i1.254] At Dūmat al-Jandal he took Wadīʿah prisoner, and he joined ʿĀṣim b. ʿAmr and Banū Tamīm in giving protection to the captives of [[Banū Kalb]]; Khālid then sent him back to al-Anbār.[^b9.531] In the year 32 al-Aḥnaf sent him to al-Jūzajān, which he conquered after fighting.[^b10.243][^b10.244][^b10.245]
+Al-Aqraʿ and ʿUyaynah asked Abū Bakr ﵁ to grant them land. ʿUmar ﵁ told them that the Prophet ﷺ had been winning their hearts to Islam, but now they should strive as they might, and he tore up the document.[^i1.254] He was with [[Khālid b. al-Walīd]] ﵁ at [[al-Yamāmah]] and elsewhere, with [[Shuraḥbīl b. Ḥasanah]] ﵁ at [[Dūmat al-Jandal]], and with Khālid in the war in Iraq and the conquest of al-Anbār.[^i1.254] At Dūmat al-Jandal he took Wadīʿah prisoner, and he joined ʿĀṣim b. ʿAmr and Banū Tamīm in giving protection to the captives of [[Banū Kalb]]; Khālid then sent him back to al-Anbār.[^b9.531] In the year 32 al-Aḥnaf sent him to al-Jūzajān, which he conquered after fighting.[^b10.243][^b10.244][^b10.245]
 
 ## Death
 

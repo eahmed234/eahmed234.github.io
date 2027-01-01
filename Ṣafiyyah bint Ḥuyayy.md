@@ -34,7 +34,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]], no. 
 
 She was Ṣafiyyah bint Ḥuyayy b. Akhṭab b. Saʿnah b. Thaʿlabah b. ʿUbayd b. Kaʿb b. Abī Ḥabīb, of Banū al-Naḍīr. Her father was of the tribe of Lāwī b. Yaʿqūb and of the offspring of Hārūn b. ʿImrān, the brother of Mūsā ﵉.[^i8.210] He was the chief of Banū al-Naḍīr and was killed with [[Banū Qurayẓah]]. Her mother was Barrah bint Samawʾal, sister of Rifāʿah b. Samawʾal of Qurayẓah.[^s11.212] Al-Ḥāfiẓ remarked that a hundred prophets and a hundred kings were among her forebears, and that Allāh then made her a slave woman of His Prophet ﷺ.[^s11.212]
 
-She was married first to Sallām b. Mishkam and after him to Kinānah b. Abī al-Ḥuqayq,[^i8.210] and bore neither of them a child.[^s11.212]
+She was married first to [[Sallām b. Mishkam]] and after him to Kinānah b. Abī al-Ḥuqayq,[^i8.210] and bore neither of them a child.[^s11.212]
 
 ## Her father and uncle
 

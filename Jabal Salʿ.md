@@ -48,7 +48,7 @@ In an account of the [[ʿĀm al-Wufūd|delegation]] of [[Banū Fazārah]] in the
 ## Other reports
 A slave girl of Kaʿb b. Mālik's family was grazing their sheep at Salʿ when she saw one of them dying, and slaughtered it with a broken stone. The Prophet ﷺ, when asked, said that it should be eaten.[^bukh2304] In another report she was grazing the sheep on the small mountain (*al-jubayl*) in the market, which is at Salʿ.[^bukh5502]
 
-It is reported that [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, whose voice was powerful, would stand on Salʿ at the end of the night and call to his servants in al-Ghābah, and they would hear him; the distance between the two is eight miles.[^s11.104]
+It is reported that [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, whose voice was powerful, would stand on Salʿ at the end of the night and call to his servants in [[al-Ghābah]], and they would hear him; the distance between the two is eight miles.[^s11.104]
 
 ## References
 - *Ṣaḥīḥ al-Bukhārī*

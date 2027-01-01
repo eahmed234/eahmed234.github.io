@@ -42,7 +42,7 @@ Abū ʿĀmir was ʿUbayd b. Sulaym b. Ḥaḍḍār b. Ḥarb b. ʿAnz b. Bakr b
 
 Hawāzin had formed a great camp at Awṭās, though by then some of them had scattered, been killed or been taken captive. The Muslims reached the camp and found the enemy holding out in defence.[^s6.206] A man wearing a distinguishing mark came out seeking combat. Abū ʿĀmir met him and called him to Islam, saying, "O Allāh, bear witness against him." The man answered, "O Allāh, do not bear witness against me," and Abū ʿĀmir held back, so that he got away. He later became a good Muslim, and when the Messenger of Allāh ﷺ saw him he would call him the one who had escaped from Abū ʿĀmir (*sharīd Abī ʿĀmir*).[^s6.206]
 
-Abū ʿĀmir met Durayd b. al-Ṣimmah; Durayd was killed and Allāh routed his companions.[^bukh4323] In the account of Ḥunayn, it is Rabīʿah b. Rufayʿ of [[Banū Sulaym]] who overtakes the aged Durayd and kills him.[^s5.333][^s5.334]
+Abū ʿĀmir met [[Durayd b. al-Ṣimmah]]; Durayd was killed and Allāh routed his companions.[^bukh4323] In the account of Ḥunayn, it is Rabīʿah b. Rufayʿ of [[Banū Sulaym]] who overtakes the aged Durayd and kills him.[^s5.333][^s5.334]
 
 ## The death of Abū ʿĀmir
 

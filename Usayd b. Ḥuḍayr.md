@@ -94,7 +94,7 @@ On the march to [[Ghazwat Tabūk|Tabūk]] the Prophet ﷺ gave him the standard 
 
 ## The verse of *tayammum*
 
-On a journey, at al-Baydāʾ or Dhāt al-Jaysh, a necklace that [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ had borrowed from Asmāʾ was lost.[^bukh336][^bukh4607] The Prophet ﷺ sent a man, who found it,[^bukh336] or, in another report, some of his Companions, who prayed without ablution when the time came.[^musl367] One report names Usayd as sent with others; the reports have been reconciled on the basis that he was the head of the party.[^s12.62] When the verse of *[[Nuzūl Āyat al-Tayammum|tayammum]]* (dry ablution) was sent down, Usayd said: "This is not the first of your blessings, O family of Abū Bakr."[^bukh4607] In another report he told ʿĀʾishah: "May Allāh reward you with good; by Allāh, nothing you disliked has befallen you but Allāh made good in it for you and for the Muslims."[^bukh336]
+On a journey, at [[al-Baydāʾ]] or Dhāt al-Jaysh, a necklace that [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ had borrowed from Asmāʾ was lost.[^bukh336][^bukh4607] The Prophet ﷺ sent a man, who found it,[^bukh336] or, in another report, some of his Companions, who prayed without ablution when the time came.[^musl367] One report names Usayd as sent with others; the reports have been reconciled on the basis that he was the head of the party.[^s12.62] When the verse of *[[Nuzūl Āyat al-Tayammum|tayammum]]* (dry ablution) was sent down, Usayd said: "This is not the first of your blessings, O family of Abū Bakr."[^bukh4607] In another report he told ʿĀʾishah: "May Allāh reward you with good; by Allāh, nothing you disliked has befallen you but Allāh made good in it for you and for the Muslims."[^bukh336]
 
 ## The affair of the slander
 

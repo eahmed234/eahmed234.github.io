@@ -29,7 +29,7 @@ primary_source: "*al-Iṣābah*, no. 620 (1:412–414)"
 # al-Barāʾ b. Mālik (البراء بن مالك الأنصاري)
 *Camel-chanter of the Prophet ﷺ, who threw himself into the garden at al-Yamāmah and was martyred at Tustar*
 
-al-Barāʾ b. Mālik al-Anṣārī ﵁, the brother of [[Anas b. Mālik]] ﵁, chanted to the camels for the Prophet ﷺ.[^i1.412] The Prophet ﷺ named him among those whose oath Allāh would fulfil. He fought in the walled garden where [[Musaylimah al-Kadhdhāb|Musaylimah]] had taken refuge on the day of al-Yamāmah, and was martyred at Tustar.[^i1.413][^i1.414]
+al-Barāʾ b. Mālik al-Anṣārī ﵁, the brother of [[Anas b. Mālik]] ﵁, chanted to the camels for the Prophet ﷺ.[^i1.412] The Prophet ﷺ named him among those whose oath Allāh would fulfil. He fought in the walled garden where [[Musaylimah al-Kadhdhāb|Musaylimah]] had taken refuge on the day of [[al-Yamāmah]], and was martyred at Tustar.[^i1.413][^i1.414]
 
 ## Lineage and family
 

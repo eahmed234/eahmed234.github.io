@@ -31,7 +31,7 @@ Sariyyat al-Fuls was an expedition that the Prophet ﷺ sent under [[ʿAlī b. A
 
 The force raided some clans of the Arabs, and at dawn attacked the settlement of the family of Ḥātim. They demolished al-Fuls and destroyed it, and took many captives, camels, sheep and goats. ʿAdī fled to al-Shām.[^s6.218]
 
-Three swords were found in the treasury of al-Fuls: Rasūb, al-Mikhdham and one called al-Yamānī, along with three coats of mail. Al-Ḥārith b. Abī Shamir had hung Rasūb and al-Mikhdham on al-Fuls. ʿAlī put [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ in charge of the captives and ʿAbdullāh b. ʿAtīk in charge of the livestock and the silver.[^s6.218]
+Three swords were found in the treasury of al-Fuls: Rasūb, al-Mikhdham and one called al-Yamānī, along with three coats of mail. Al-Ḥārith b. Abī Shamir had hung Rasūb and al-Mikhdham on al-Fuls. ʿAlī put [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ in charge of the captives and [[ʿAbdullāh b. ʿAtīk]] in charge of the livestock and the silver.[^s6.218]
 
 ## Division of the spoils
 

@@ -29,7 +29,7 @@ Banū Ghifār were the tribe of [[Abū Dharr al-Ghifārī]] ﵁. Half of them ac
 
 ## Lineage and lands
 
-The tribe descends from Ghifār b. Mulayl b. Ḍamrah b. Bakr.[^musl2520b] Elders of Banū Ghifār held that [[Ghazwat Badr al-Kubrā|Badr]] was their water and their dwelling-place, and denied that it had ever belonged to a man called Badr.[^s4.79] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arranged to meet two companions for the emigration to Madīnah at al-Tanāḍub, of the Aḍāʾ of Banū Ghifār, above Sarif.[^s3.226] The road of the Makkan merchants to al-Shām passed by the tribe.[^bukh3861]
+The tribe descends from Ghifār b. Mulayl b. Ḍamrah b. Bakr.[^musl2520b] Elders of Banū Ghifār held that [[Ghazwat Badr al-Kubrā|Badr]] was their water and their dwelling-place, and denied that it had ever belonged to a man called Badr.[^s4.79] [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arranged to meet two companions for the emigration to Madīnah at al-Tanāḍub, of the Aḍāʾ of Banū Ghifār, above [[Sarif]].[^s3.226] The road of the Makkan merchants to al-Shām passed by the tribe.[^bukh3861]
 
 ## Islam
 

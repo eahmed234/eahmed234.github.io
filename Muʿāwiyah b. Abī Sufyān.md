@@ -87,7 +87,7 @@ When [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] asked the Prophet �
 
 ### Other occasions
 
-When Wāʾil b. Ḥujr came to him, the Prophet ﷺ told Muʿāwiyah to take him to a lodging at al-Ḥarrah. Muʿāwiyah walked while Wāʾil rode, and when he complained of the scorching ground and asked to ride behind him, Wāʾil refused, telling him that he was not one of those who ride behind kings.[^s6.431][^s6.432]
+When [[Wāʾil b. Ḥujr]] came to him, the Prophet ﷺ told Muʿāwiyah to take him to a lodging at al-Ḥarrah. Muʿāwiyah walked while Wāʾil rode, and when he complained of the scorching ground and asked to ride behind him, Wāʾil refused, telling him that he was not one of those who ride behind kings.[^s6.431][^s6.432]
 
 After [[Fāṭimah bint Qays]] was divorced, Muʿāwiyah and Abū Jahm both proposed to her. The Prophet ﷺ said that Muʿāwiyah was poor, with no wealth, and told her to marry [[Usāmah b. Zayd]] ﵁.[^musl1480]
 
@@ -109,7 +109,7 @@ Another report has the Prophet ﷺ summon him to a consultation with [[Abū Bakr
 
 Muʿāwiyah prayed *witr* with a single *rakʿah*. When this was mentioned to Ibn ʿAbbās, he said, "Leave him, for he has kept the company of the Messenger of Allāh ﷺ";[^bukh3764] in another report he answered, "He is a *faqīh*", a man of understanding in the religion.[^bukh3765] Muʿāwiyah told people that they were praying a prayer which he had not seen the Prophet ﷺ pray, and which the Prophet ﷺ had forbidden: two *rakʿah*s after *ʿaṣr*.[^bukh3766] He narrated in an address that the Prophet ﷺ said, "Whomever Allāh wishes good, He gives him understanding of the religion."[^bukh71] According to a report from Ibn ʿAbbās, graded *ḥasan*, Muʿāwiyah was the first to forbid *tamattuʿ*.[^s8.457]
 
-He narrated from the Prophet ﷺ, Abū Bakr, ʿUmar, ʿUthmān and his sister Umm Ḥabībah ﵃.[^i6.121] Ibn Abī Dāwūd held that no one but Muʿāwiyah narrated from the Prophet ﷺ the ḥadīth "Good is a habit, and evil is obstinacy."[^i6.121] Among the Companions who narrated from him were Ibn ʿAbbās, Jarīr al-Bajalī, Muʿāwiyah b. Ḥudayj, al-Sāʾib b. Yazīd, [[ʿAbdullāh b. al-Zubayr]] and al-Nuʿmān b. Bashīr ﵃, and among the senior Followers Marwān b. al-Ḥakam, Qays b. Abī Ḥāzim, Saʿīd b. al-Musayyab and Abū Idrīs al-Khawlānī.[^i6.122]
+He narrated from the Prophet ﷺ, Abū Bakr, ʿUmar, ʿUthmān and his sister Umm Ḥabībah ﵃.[^i6.121] Ibn Abī Dāwūd held that no one but Muʿāwiyah narrated from the Prophet ﷺ the ḥadīth "Good is a habit, and evil is obstinacy."[^i6.121] Among the Companions who narrated from him were Ibn ʿAbbās, Jarīr al-Bajalī, Muʿāwiyah b. Ḥudayj, [[al-Sāʾib b. Yazīd]], [[ʿAbdullāh b. al-Zubayr]] and [[al-Nuʿmān b. Bashīr]] ﵃, and among the senior Followers Marwān b. al-Ḥakam, Qays b. Abī Ḥāzim, Saʿīd b. al-Musayyab and Abū Idrīs al-Khawlānī.[^i6.122]
 
 ## Under the first three caliphs
 

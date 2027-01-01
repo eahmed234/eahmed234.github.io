@@ -58,7 +58,7 @@ When ʿUthmān b. Maẓʿūn died, he left a daughter by [[Khawlah bint Ḥakīm
 
 ## Envoy to al-Mundhir b. Sāwā
 
-Qudāmah is named, together with [[Abū Hurayrah]] ﵁, among the [[Rusul al-Nabī|messengers]] whom the Prophet ﷺ sent to al-Mundhir b. Sāwā.[^s11.369][^s11.370]
+Qudāmah is named, together with [[Abū Hurayrah]] ﵁, among the [[Rusul al-Nabī|messengers]] whom the Prophet ﷺ sent to [[al-Mundhir b. Sāwā]].[^s11.369][^s11.370]
 
 ## Governor of al-Baḥrayn
 
@@ -70,7 +70,7 @@ Abū Hurayrah then suggested that, if ʿUmar doubted their testimony, he should 
 
 In another report, when ʿUmar asked al-Jārūd who testified with him, he named ʿAlqamah al-Khaṣī, a eunuch. ʿUmar accepted his testimony that he had seen Qudāmah vomit wine, said that Qudāmah could not have vomited it without having drunk it, and had him taken out to the place of washing and given the penalty.[^i5.324]
 
-According to [[al-Wāqidī]], it was in the year 20 that ʿUmar removed Qudāmah from al-Baḥrayn, punished him for drinking and appointed Abū Hurayrah over al-Baḥrayn and al-Yamāmah.[^b10.98] No other participant in Badr was given the *ḥadd* for wine after the Prophet ﷺ.[^i5.324][^s11.370]
+According to [[al-Wāqidī]], it was in the year 20 that ʿUmar removed Qudāmah from al-Baḥrayn, punished him for drinking and appointed Abū Hurayrah over al-Baḥrayn and [[al-Yamāmah]].[^b10.98] No other participant in Badr was given the *ḥadd* for wine after the Prophet ﷺ.[^i5.324][^s11.370]
 
 Al-Bukhārī's report of the governorship is an abridgement of the longer story, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges it *mawqūf* (not traced back to the Prophet ﷺ).[^i5.323] The substance of the story is also transmitted in brief from Ibn Sīrīn, with a broken chain.[^i5.324]
 

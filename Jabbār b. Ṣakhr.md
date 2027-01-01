@@ -58,7 +58,7 @@ At [[Ghazwat Khaybar|Khaybar]] Jabbār was in charge of the division,[^s5.142] w
 
 ## Tabūk
 
-Before [[Ghazwat Tabūk|Tabūk]], al-Jadd b. Qays, who was holding people back from the march, told Jabbār and those of Banū Salimah with him not to go out in the heat.[^s5.437]
+Before [[Ghazwat Tabūk|Tabūk]], [[al-Jadd b. Qays]], who was holding people back from the march, told Jabbār and those of Banū Salimah with him not to go out in the heat.[^s5.437]
 
 ## Narrations
 

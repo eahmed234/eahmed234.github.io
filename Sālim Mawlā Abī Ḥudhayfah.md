@@ -24,7 +24,7 @@ primary_source: "al-Iṣābah 3:11–13 (no. 3059); Ṣaḥīḥ al-Bukhārī, n
 # Sālim Mawlā Abī Ḥudhayfah (سالم مولى أبي حذيفة)
 *The mawlā of Abū Ḥudhayfah, among the first forerunners to Islam*
 
-Sālim ﵁, the *mawlā* (freedman and client) of [[Abū Ḥudhayfah b. ʿUtbah|Abū Ḥudhayfah b. ʿUtbah]] b. Rabīʿah b. ʿAbd Shams, was one of the first forerunners to Islam.[^i3.11] He is one of the four from whom the Prophet ﷺ told people to take the Qurʾān.[^bukh3758][^musl2464] He led the first [[al-Muhājirūn|Muhājirūn]] in prayer at [[Qubāʾ]],[^bukh692] was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]],[^musl1453] and was killed at al-Yamāmah.[^s11.333]
+Sālim ﵁, the *mawlā* (freedman and client) of [[Abū Ḥudhayfah b. ʿUtbah|Abū Ḥudhayfah b. ʿUtbah]] b. Rabīʿah b. ʿAbd Shams, was one of the first forerunners to Islam.[^i3.11] He is one of the four from whom the Prophet ﷺ told people to take the Qurʾān.[^bukh3758][^musl2464] He led the first [[al-Muhājirūn|Muhājirūn]] in prayer at [[Qubāʾ]],[^bukh692] was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]],[^musl1453] and was killed at [[al-Yamāmah]].[^s11.333]
 
 ## Lineage and clientage
 He is named as Sālim b. Maʿqil.[^i3.11] He was the *mawlā* of a woman of the [[al-Anṣār|Anṣār]].[^bukh5088] She freed him as a *sāʾibah*, without keeping any claim of patronage over him, and he took Abū Ḥudhayfah as his patron.[^i3.11] Her name is given as Laylā, as Thubaytah bint Yaʿār, as Fāṭimah bint Yaʿār and as Salmā; Laylā or Thubaytah is also described as the wife of Abū Ḥudhayfah.[^i3.11] Ibn Mandah named him Sālim b. ʿUbayd b. Rabīʿah; Abū Nuʿaym refuted this, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that it arose from an omission and a miscopying.[^i3.11]
@@ -39,7 +39,7 @@ Sahlah bint [[Suhayl b. ʿAmr|Suhayl b. ʿAmr]], the wife of Abū Ḥudhayfah, c
 ## In Makkah and Qubāʾ
 In a report of Zayd b. Ḥārithah on the [[al-Muʾākhāh|pairing in brotherhood]] before the [[al-Hijrah ilā al-Madīnah|Hijrah]], ʿUbaydah was paired with Sālim.[^s3.363]
 
-When the first Muhājirūn came to al-ʿUṣbah, a place at Qubāʾ, before the Prophet ﷺ arrived, Sālim led them in prayer, as he had the most Qurʾān of them.[^bukh692] Those he led in the mosque of Qubāʾ included [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, Abū Salamah, Zayd and ʿĀmir b. Rabīʿah.[^bukh7175]
+When the first Muhājirūn came to al-ʿUṣbah, a place at Qubāʾ, before the Prophet ﷺ arrived, Sālim led them in prayer, as he had the most Qurʾān of them.[^bukh692] Those he led in the mosque of Qubāʾ included [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, Abū Salamah, Zayd and [[ʿĀmir b. Rabīʿah]].[^bukh7175]
 
 ## With the Prophet ﷺ
 Sālim was present at Badr.[^musl1453] Once the people of [[al-Madīnah al-Munawwarah|Madīnah]] were seized by an alarm and scattered, and [[ʿAmr b. al-ʿĀṣ]] ﵁ saw Sālim in the mosque with his sword and did as he did. The Prophet ﷺ then addressed the people, asking why they had not turned to Allāh and His Messenger in their alarm and done as these two believing men had done.[^i4.540]

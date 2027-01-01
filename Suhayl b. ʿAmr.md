@@ -67,7 +67,7 @@ Suhayl was among those who urged Quraysh to go out to Badr. He asked them whethe
 
 [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked to pull out Suhayl's two front teeth, so that he could never again stand against the Prophet ﷺ as an orator.[^s4.70] The Prophet ﷺ answered that he would not mutilate him, lest Allāh mutilate him, though he was a prophet, and that Suhayl might one day take a stand that ʿUmar would not blame.[^s4.70] In another report he said: «دعها، فلعلها أن تسرك يوما» ("Leave them; perhaps they will please you one day").[^i3.178] Ibn Khālawayh explained that ʿUmar's request turned on the split lip: a man with a split lip cannot speak once his front teeth are pulled out.[^i3.178]
 
-Mikraz b. Ḥafṣ came about his ransom and offered to be held in his place until it was sent; Suhayl was released and Mikraz detained.[^s4.69][^s4.70]
+[[Mikraz b. Ḥafṣ]] came about his ransom and offered to be held in his place until it was sent; Suhayl was released and Mikraz detained.[^s4.69][^s4.70]
 
 ## Between Badr and al-Ḥudaybiyah
 
@@ -93,7 +93,7 @@ During [[ʿUmrat al-Qaḍāʾ]], Suhayl and men with him covered their faces whe
 
 Al-Ḥārith b. Hishām and [[ʿAbdullāh b. Abī Rabīʿah]] reproached Suhayl, Ṣafwān and ʿIkrimah for having helped Banū Bakr against [[Banū Khuzāʿah|Khuzāʿah]], telling them that there was a term between them and Muḥammad ﷺ and that this was a breach of it.[^s5.201]
 
-In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ said on the night he drew near Makkah that there were four of Quraysh whom he held too good for polytheism and for whom he desired Islam: [[ʿAttāb b. Asīd]], [[Jubayr b. Muṭʿim]], [[Ḥakīm b. Ḥizām]] and Suhayl.[^s5.219] Suhayl joined Ṣafwān and [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] in calling for resistance and gathering people,[^s5.227] and was with them at al-Khandamah.[^s5.228]
+In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ said on the night he drew near Makkah that there were four of Quraysh whom he held too good for polytheism and for whom he desired Islam: [[ʿAttāb b. Asīd]], [[Jubayr b. Muṭʿim]], [[Ḥakīm b. Ḥizām]] and Suhayl.[^s5.219] Suhayl joined Ṣafwān and [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] in calling for resistance and gathering people,[^s5.227] and was with them at [[al-Khandamah]].[^s5.228]
 
 When the Prophet ﷺ entered the city, Suhayl shut himself in his house and sent ʿAbdullāh to ask for his safety, fearing he would be killed. The Prophet ﷺ granted it: «هو آمن بأمان الله فليظهر» ("He is safe by the safety of Allāh, so let him show himself").[^s5.250] He told those around him not to stare hard at Suhayl, who had sense and honour, and one like him was not ignorant of Islam. Suhayl remarked that the Prophet ﷺ had been dutiful both when young and when grown, and he went about in safety.[^s5.250]
 

@@ -79,7 +79,7 @@ Quṣayy divided his honours among his sons. [[ʿAbd Manāf b. Quṣayy|ʿAbd Ma
 Among his descendants was [[Khadījah bint Khuwaylid|Khadījah]] ﵂, of the line of ʿAbd al-ʿUzzā b. Quṣayy.[^i8.99]
 
 ## Death and memory
-Quṣayy died at Makkah, and his sons maintained its affairs among their people after him. He was buried at al-Ḥajūn, and people went on burying their dead there after him.[^s1.276]
+Quṣayy died at Makkah, and his sons maintained its affairs among their people after him. He was buried at [[al-Ḥajūn]], and people went on burying their dead there after him.[^s1.276]
 
 In the Prophet's ﷺ time, his opponents in Quraysh asked that their forefathers be raised for them, among them Quṣayy, "for he was a truthful elder", so that they might ask them whether what he said was true.[^s2.338][^s2.339] It is also said that the Prophet ﷺ gave [[Zayd b. Ḥārithah]] ﵁ the name Zayd because Quraysh loved it, it being the name of Quṣayy.[^i2.496]
 

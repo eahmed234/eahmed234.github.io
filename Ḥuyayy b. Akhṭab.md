@@ -35,7 +35,7 @@ He was Ḥuyayy b. Akhṭab b. Saʿnah b. Thaʿlabah b. ʿUbayd b. Kaʿb b. Abī
 
 Ḥuyayy was among a group of Jews, [[Kaʿb b. al-Ashraf]] with them, who came to the Prophet ﷺ and asked who had created Allāh. The Prophet ﷺ became angry, and [[Sūrat al-Ikhlāṣ]] was sent down in answer.[^s3.396] It is also reported that he went to the Prophet ﷺ with some Jews about the separate letters that open [[Sūrat al-Baqarah]]. He counted the numerical value of *alif lām mīm* as seventy-one years and asked his companions whether they would enter a religion whose community would last no longer. When further letters were named to him, he said that the matter had become confused.[^s3.391]
 
-When [[Abū Sufyān b. Ḥarb|Abū Sufyān]] came by night to Banū al-Naḍīr after [[Ghazwat Badr al-Kubrā|Badr]], during the expedition of [[Ghazwat al-Suwayq|al-Suwayq]], he knocked at Ḥuyayy's door, but Ḥuyayy was afraid and would not open to him. Abū Sufyān went on to Sallām b. Mishkam, who is also called the chief of Banū al-Naḍīr at that time.[^s4.174]
+When [[Abū Sufyān b. Ḥarb|Abū Sufyān]] came by night to Banū al-Naḍīr after [[Ghazwat Badr al-Kubrā|Badr]], during the expedition of [[Ghazwat al-Suwayq|al-Suwayq]], he knocked at Ḥuyayy's door, but Ḥuyayy was afraid and would not open to him. Abū Sufyān went on to [[Sallām b. Mishkam]], who is also called the chief of Banū al-Naḍīr at that time.[^s4.174]
 
 ## The expulsion of Banū al-Naḍīr
 

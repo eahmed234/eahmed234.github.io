@@ -44,7 +44,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:364; 6:34–35, 77–78, 266�
 
 Their waters included Dhū Qaṭan[^s6.34] and Ghamr Marzūq,[^s6.77] and the mountain Dhū ʿAlaq lay in their lands.[^s2.331] Qaṭan is a mountain or a water in Najd.[^s6.35]
 
-The Prophet ﷺ said that the tribes of [[Juhaynah]], [[Muzaynah]], Aslam and Ghifār were better than [[Banū Tamīm]], Banū Asad, Banū ʿAbdullāh b. Ghaṭafān and Banū ʿĀmir b. Ṣaʿṣaʿah.[^bukh3515] In another report Asad and [[Ghaṭafān]] are called "the two allies".[^musl2521]
+The Prophet ﷺ said that the tribes of [[Juhaynah]], [[Muzaynah]], Aslam and Ghifār were better than [[Banū Tamīm]], Banū Asad, Banū ʿAbdullāh b. Ghaṭafān and [[Banū ʿĀmir b. Ṣaʿṣaʿah]].[^bukh3515] In another report Asad and [[Ghaṭafān]] are called "the two allies".[^musl2521]
 
 ## Expedition of Abū Salamah to Qaṭan
 

@@ -31,7 +31,7 @@ Dhū al-Ḥulayfah, also called al-Shajarah ("the tree"), is a place near [[al-M
 
 ## Location
 
-Dhū al-Ḥulayfah lies six miles from Madīnah. A man could pray the afternoon prayer (ʿAṣr) with the Prophet ﷺ and reach it before sunset.[^s8.79] It is part of Wādī al-ʿAqīq.[^s8.451] Towards [[Makkah al-Mukarramah|Makkah]], in front of it, rises the high ground called al-Baydāʾ.[^s5.198]
+Dhū al-Ḥulayfah lies six miles from Madīnah. A man could pray the afternoon prayer (ʿAṣr) with the Prophet ﷺ and reach it before sunset.[^s8.79] It is part of Wādī al-ʿAqīq.[^s8.451] Towards [[Makkah al-Mukarramah|Makkah]], in front of it, rises the high ground called [[al-Baydāʾ]].[^s5.198]
 
 A mosque stood there, and the Prophet ﷺ used to alight under an acacia (*samurah*) at the spot of the mosque.[^bukh484] His night halting-place (*al-muʿarras*) was lower than the mosque in the bottom of the valley, between it and the qiblah.[^musl1346] It was not at the mosque built of stones, nor on the mound on which that mosque stood.[^bukh484]
 

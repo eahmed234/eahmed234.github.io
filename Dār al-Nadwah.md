@@ -41,10 +41,10 @@ When Quraysh saw that the Prophet ﷺ had gained followers in another land, and 
 
 Among the nobles present were:[^s3.231]
 
-- of Banū ʿAbd Shams, [[ʿUtbah b. Rabīʿah]], Shaybah b. Rabīʿah and [[Abū Sufyān b. Ḥarb]];
-- of Banū Nawfal, Ṭuʿaymah b. ʿAdī, [[Jubayr b. Muṭʿim]] and al-Ḥārith b. ʿĀmir;
+- of Banū ʿAbd Shams, [[ʿUtbah b. Rabīʿah]], [[Shaybah b. Rabīʿah]] and [[Abū Sufyān b. Ḥarb]];
+- of Banū Nawfal, [[Ṭuʿaymah b. ʿAdī]], [[Jubayr b. Muṭʿim]] and al-Ḥārith b. ʿĀmir;
 - of [[Banū ʿAbd al-Dār]], [[al-Naḍr b. al-Ḥārith]];
-- of Banū Asad b. ʿAbd al-ʿUzzā, Abū al-Bakhtarī b. Hishām, Zamʿah b. al-Aswad and Ḥakīm b. Ḥizām;
+- of Banū Asad b. ʿAbd al-ʿUzzā, [[Abū al-Bakhtarī b. Hishām]], Zamʿah b. al-Aswad and Ḥakīm b. Ḥizām;
 - of [[Banū Makhzūm]], [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]];
 - of [[Banū Sahm]], Nubayh and Munabbih, the sons of al-Ḥajjāj;
 - of [[Banū Jumaḥ]], [[Umayyah b. Khalaf]].

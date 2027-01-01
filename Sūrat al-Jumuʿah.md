@@ -31,7 +31,7 @@ In another report it was a man who asked, and the Prophet ﷺ did not answer him
 
 In another report the Prophet ﷺ was delivering the Friday sermon, standing, when the caravan came.[^musl863] [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄ were among the twelve who remained, and so was Jābir himself. One wording calls what arrived a small market (*suwayqah*),[^musl863] meaning the caravan.[^musl863b]
 
-Kaʿb b. ʿUjrah ﵁ cited the verse on entering the mosque while ʿAbd al-Raḥmān b. Umm al-Ḥakam was delivering the sermon sitting. He said: "Look at this wretch, delivering the sermon sitting, when Allāh has said: 'and left you standing'."[^musl864]
+[[Kaʿb b. ʿUjrah]] ﵁ cited the verse on entering the mosque while ʿAbd al-Raḥmān b. Umm al-Ḥakam was delivering the sermon sitting. He said: "Look at this wretch, delivering the sermon sitting, when Allāh has said: 'and left you standing'."[^musl864]
 
 The verse also figures in a question about [[Sūrat al-Naṣr]]: how it can open with *idhā* ("when"), which points to the future, if it came down at the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], as *al-Kashshāf* states. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answered that this report is weak, and that even supposing it sound, the people had not yet finished coming in companies, so the rest of the condition still lay in the future. One of al-Ṭībī's two answers to the question was that *idhā* may come in the sense of *idh* (the "when" of a past event), as in this verse; Ibn Ḥajar held that each of al-Ṭībī's answers is open to a plain objection.[^s6.257]
 
@@ -39,7 +39,7 @@ The verse also figures in a question about [[Sūrat al-Naṣr]]: how it can open
 
 The Prophet ﷺ used to recite Sūrat al-Jumuʿah and [[Sūrat al-Munāfiqūn|al-Munāfiqūn]] in the Friday prayer.[^musl879] Abū Hurayrah recited the two in the prayer, al-Jumuʿah first, and when told that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ used to recite them in al-Kūfah, he said that he had heard the Messenger of Allāh ﷺ recite them on Friday.[^musl877] In another report the Prophet ﷺ recited al-Jumuʿah, urging on the believers, and in the second *rakʿah* al-Munāfiqūn, rebuking; one wording has "frightening the [[al-Munāfiqūn|hypocrites]] with it".[^s8.228]
 
-Al-Ḍaḥḥāk b. Qays wrote to al-Nuʿmān b. Bashīr to ask what the Messenger of Allāh ﷺ recited on Friday besides Sūrat al-Jumuʿah, and al-Nuʿmān answered that he used to recite "Has there come to you" (al-Ghāshiyah).[^musl878] According to a *mursal* report from Ṭāwūs, he recited al-Jumuʿah and al-Ṭalāq in the Friday prayer.[^s8.227] He is also reported to have recited al-Jumuʿah and al-Munāfiqūn in the night prayer on the eve of Friday.[^s8.208]
+Al-Ḍaḥḥāk b. Qays wrote to [[al-Nuʿmān b. Bashīr]] to ask what the Messenger of Allāh ﷺ recited on Friday besides Sūrat al-Jumuʿah, and al-Nuʿmān answered that he used to recite "Has there come to you" (al-Ghāshiyah).[^musl878] According to a *mursal* report from Ṭāwūs, he recited al-Jumuʿah and al-Ṭalāq in the Friday prayer.[^s8.227] He is also reported to have recited al-Jumuʿah and al-Munāfiqūn in the night prayer on the eve of Friday.[^s8.208]
 
 Some of the people of knowledge count al-Jumuʿah among the six *Musabbiḥāt*, with al-Ḥadīd, [[Sūrat al-Ḥashr|al-Ḥashr]], al-Ḥawāriyyūn, al-Taghābun and al-Aʿlā.[^s7.254]
 

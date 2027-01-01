@@ -25,13 +25,13 @@ quranic_references: "al-Baqarah 2:217–218 (*Subul al-Hudā*, 6:18–19)"
 # Sariyyat ʿAbdillāh b. Jaḥsh ilā Baṭn Nakhlah (سرية عبد الله بن جحش إلى بطن نخلة)
 *The expedition of ʿAbdullāh b. Jaḥsh to Baṭn Nakhlah in Rajab of the second year: the letter opened after two days, the first fifth taken in Islam, and the revelation of al-Baqarah 2:217.*[^s6.16][^s6.17][^s6.18]
 
-The Sariyyat ʿAbdillāh b. Jaḥsh was an expedition of the Muhājirūn sent by the Messenger of Allāh ﷺ in Rajab of the second year to Baṭn Nakhlah.[^s6.16] It was led by [[ʿAbdullāh b. Jaḥsh]] ﵁, called the Commander of the Believers and the one mutilated in Allāh's cause,[^s6.16] who was the first commander in Islam.[^s6.16][^i4.31] At Nakhlah his men killed ʿAmr b. al-Ḥaḍramī of a [[Quraysh]] caravan and took two captives and the caravan; the first fifth of booty taken in Islam was set aside from it.[^s6.17][^s6.18] The verse al-Baqarah 2:217 was revealed about it.[^s6.18]
+The Sariyyat ʿAbdillāh b. Jaḥsh was an expedition of the Muhājirūn sent by the Messenger of Allāh ﷺ in Rajab of the second year to Baṭn Nakhlah.[^s6.16] It was led by [[ʿAbdullāh b. Jaḥsh]] ﵁, called the Commander of the Believers and the one mutilated in Allāh's cause,[^s6.16] who was the first commander in Islam.[^s6.16][^i4.31] At Nakhlah his men killed [[ʿAmr b. al-Ḥaḍramī]] of a [[Quraysh]] caravan and took two captives and the caravan; the first fifth of booty taken in Islam was set aside from it.[^s6.17][^s6.18] The verse al-Baqarah 2:217 was revealed about it.[^s6.18]
 
 ## The commission
 
 The Messenger of Allāh ﷺ called ʿAbdullāh b. Jaḥsh after the ʿishāʾ prayer and told him to present himself at dawn with his weapons, for he would send him on a mission. ʿAbdullāh came at dawn with his bow, sword, quiver and shield, and after the Prophet ﷺ had led the dawn prayer and turned away he found ʿAbdullāh already standing at his door; ʿAbdullāh found some men of Quraysh there.[^s6.16] The Prophet ﷺ called [[Ubayy b. Kaʿb]] ﵁, who wrote a letter, and gave ʿAbdullāh a sheet of Khawlānī leather, saying: "I have appointed you over these men. Go on, and when you have travelled two nights, look at this letter of mine, then go on to what is in it." Asked which direction, he said: "Take the Najdī route, making for Rakbah."[^s6.16]
 
-With him he sent eight men of the [[al-Muhājirūn]], none of them an Anṣārī: [[Abū Ḥudhayfah b. ʿUtbah]] ﵁, [[Saʿd b. Abī Waqqāṣ]] ﵁, [[ʿUkkāshah b. Miḥṣan]] ﵁, [[ʿUtbah b. Ghazwān]] ﵁, ʿĀmir b. Rabīʿah, [[Wāqid b. ʿAbdillāh]] ﵁, Khālid b. al-Bukayr and Suhayl b. Bayḍāʾ.[^s6.16]
+With him he sent eight men of the [[al-Muhājirūn]], none of them an Anṣārī: [[Abū Ḥudhayfah b. ʿUtbah]] ﵁, [[Saʿd b. Abī Waqqāṣ]] ﵁, [[ʿUkkāshah b. Miḥṣan]] ﵁, [[ʿUtbah b. Ghazwān]] ﵁, [[ʿĀmir b. Rabīʿah]], [[Wāqid b. ʿAbdillāh]] ﵁, Khālid b. al-Bukayr and Suhayl b. Bayḍāʾ.[^s6.16]
 
 ## The march and the letter
 

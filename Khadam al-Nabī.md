@@ -33,7 +33,7 @@ The Prophet ﷺ was served by men and women of several kinds: guards, those who 
 
 When the Prophet ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]], [[Abū Ṭalḥah al-Anṣārī|Abū Ṭalḥah]] took Anas to him and said, "Anas is a clever boy, let him serve you", and Anas served him both on journeys and at home.[^musl2309] Anas said: "I served the Prophet ﷺ for ten years, and he never said 'Uff' to me, nor 'Why did you do it?', nor 'Why did you not do it?'"[^bukh6038] Another version gives nine years and adds that he never found fault with him in anything.[^musl2309]
 
-He once had two freedmen, an Abyssinian and a Copt, who abused each other, one calling the other "Abyssinian" and the other "Copt". He told them not to speak so, for they were both men of the family of Muḥammad.[^s11.411] He saw that a slave of his named Yasār prayed well, and freed him.[^s11.409] He bought Thawbān, who had been taken captive, freed him and gave him the choice of returning to his people or staying; Thawbān stayed and did not leave him, at home or travelling, until the Prophet ﷺ died.[^s11.406]
+He once had two freedmen, an Abyssinian and a Copt, who abused each other, one calling the other "Abyssinian" and the other "Copt". He told them not to speak so, for they were both men of the family of Muḥammad.[^s11.411] He saw that a slave of his named Yasār prayed well, and freed him.[^s11.409] He bought [[Thawbān]], who had been taken captive, freed him and gave him the choice of returning to his people or staying; Thawbān stayed and did not leave him, at home or travelling, until the Prophet ﷺ died.[^s11.406]
 
 ## The guards
 
@@ -83,7 +83,7 @@ Most of those he freed were men rather than women.[^s11.411] They include:
 - [[Shuqrān]] ﵁, an Abyssinian whose name was Ṣāliḥ b. ʿAdī, who was present at Badr, was freed after it and was among those who washed the Prophet ﷺ;[^s11.408]
 - [[Abū Bakrah al-Thaqafī]] ﵁, who came down to him from the wall of [[Ghazwat al-Ṭāʾif|al-Ṭāʾif]] on a pulley (*bakrah*) and was named for it;[^s11.409]
 - Maʾbūr the Copt, given by [[al-Muqawqis]],[^s11.408] and Midʿam, given by Rifāʿah b. Zayd, of whom it is disputed whether he was freed or died a slave, and whose name is also said to have been Karkarah;[^s11.409]
-- Abū Kabshah al-Anmārī, Abū Muwayhibah, born among [[Muzaynah]], whose name is not known, and Abū Hind the cupper, whom he bought on his return from [[al-Ḥudaybiyah]] and freed.[^s11.410]
+- Abū Kabshah al-Anmārī, [[Abū Muwayhibah]], born among [[Muzaynah]], whose name is not known, and Abū Hind the cupper, whom he bought on his return from [[al-Ḥudaybiyah]] and freed.[^s11.410]
 
 Many others are listed, several by name alone.[^s11.405] One entry, of a certain Ḥātim, was invented by a liar.[^s11.406]
 

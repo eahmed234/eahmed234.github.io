@@ -35,7 +35,7 @@ Wajj is a valley in al-Ṭāʾif, lying between the two mountains of al-Muḥtar
 
 ## Before Islam
 
-Al-Ṭāʾif had a house of the idol [[al-Lāt]], which its people venerated somewhat as the Kaʿbah was venerated. When Abrahah passed on his way to Makkah, Masʿūd b. Muʿattib came out to him with men of Thaqīf, who told him that theirs was not the house he was seeking and sent a guide with him.[^s1.217] ʿAmr b. Luḥayy had told Quraysh and Kinānah that the Lord passed the winter at al-Ṭāʾif with al-Lāt and the summer with al-ʿUzzā.[^s6.196]
+Al-Ṭāʾif had a house of the idol [[al-Lāt]], which its people venerated somewhat as the Kaʿbah was venerated. When Abrahah passed on his way to Makkah, Masʿūd b. Muʿattib came out to him with men of Thaqīf, who told him that theirs was not the house he was seeking and sent a guide with him.[^s1.217] [[ʿAmr b. Luḥayy]] had told Quraysh and Kinānah that the Lord passed the winter at al-Ṭāʾif with al-Lāt and the summer with al-ʿUzzā.[^s6.196]
 
 ## The Prophet's journey
 

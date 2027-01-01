@@ -39,7 +39,7 @@ He was present at Badr with the polytheists, and saw the angels that day between
 
 ## Al-Ḥudaybiyah
 
-Quraysh sent [[Suhayl b. ʿAmr]], Ḥuwayṭib and Mikraz b. Ḥafṣ to the Prophet ﷺ at [[al-Ḥudaybiyah]].[^s5.48] When they and the scouts of Quraysh with them saw how quickly the people came to the pledge and made ready for war, their fear grew great and they hastened to a settlement.[^s5.51] Ḥuwayṭib was present with Suhayl at the settlement and the writing of its document.[^s11.380]
+Quraysh sent [[Suhayl b. ʿAmr]], Ḥuwayṭib and [[Mikraz b. Ḥafṣ]] to the Prophet ﷺ at [[al-Ḥudaybiyah]].[^s5.48] When they and the scouts of Quraysh with them saw how quickly the people came to the pledge and made ready for war, their fear grew great and they hastened to a settlement.[^s5.51] Ḥuwayṭib was present with Suhayl at the settlement and the writing of its document.[^s11.380]
 
 He used to say that he came away from al-Ḥudaybiyah certain that Muḥammad ﷺ would prevail, yet the zeal of the devil would let him do nothing but keep to his religion. When [[al-ʿAbbās b. Mirdās]] brought news that the Prophet ﷺ had marched on [[Ghazwat Khaybar|Khaybar]], Ḥuwayṭib and some men of Quraysh wagered a hundred camels that he would prevail, against Ibn Mirdās, Ṣafwān and others who said that [[Ghaṭafān]] would. News of the victory came, and Ḥuwayṭib and his party took the stake.[^s5.139]
 
@@ -59,7 +59,7 @@ The Prophet ﷺ asked him for a loan, and Ḥuwayṭib lent him forty thousand d
 
 ## Narration and writing
 
-He is listed among the scribes of the Prophet ﷺ, on the authority of Ibn Miskawayh.[^s11.380] Ibn Maʿīn said that he knew of nothing that Ḥuwayṭib narrated from the Prophet ﷺ. Al-Bukhārī transmits from him, by way of al-Sāʾib b. Yazīd, a ḥadīth from [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ about payment for official work, in whose chain four Companions follow one another. His son Abū Sufyān, Abū Najīḥ, ʿAbdullāh b. Buraydah and others also narrated from him.[^i2.124]
+He is listed among the scribes of the Prophet ﷺ, on the authority of Ibn Miskawayh.[^s11.380] Ibn Maʿīn said that he knew of nothing that Ḥuwayṭib narrated from the Prophet ﷺ. Al-Bukhārī transmits from him, by way of [[al-Sāʾib b. Yazīd]], a ḥadīth from [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ about payment for official work, in whose chain four Companions follow one another. His son Abū Sufyān, Abū Najīḥ, ʿAbdullāh b. Buraydah and others also narrated from him.[^i2.124]
 
 Before she married the Prophet ﷺ, [[Maymūnah bint al-Ḥārith]] ﵂ had been married to Abū Ruhm b. ʿAbd al-ʿUzzā. It is also said that her husband then was Ḥuwayṭib, and other views name Sakhbarah b. Abī Ruhm or Farwah.[^i8.322]
 

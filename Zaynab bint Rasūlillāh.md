@@ -78,7 +78,7 @@ After the death of [[Fāṭimah al-Zahrāʾ|Fāṭimah]] ﵂, [[al-Zubayr b. al-
 
 ## Death
 
-Zaynab died at the beginning of 8 AH.[^i8.152] A report states that she had remained ill from the injury of her journey until she died of it, so that she was considered a martyr.[^s11.31] When she died the Messenger of Allāh ﷺ told the women washing her, among them Umm ʿAṭiyyah ﵂, to wash her an odd number of times, three or five, with camphor in the fifth, and to tell him when they had finished. He then gave them his waist-wrap to place next to her body.[^musl939] In another route of the report, which speaks of one of his daughters without naming her, Umm ʿAṭiyyah said that they plaited her hair in three braids.[^musl939]
+Zaynab died at the beginning of 8 AH.[^i8.152] A report states that she had remained ill from the injury of her journey until she died of it, so that she was considered a martyr.[^s11.31] When she died the Messenger of Allāh ﷺ told the women washing her, among them [[Umm ʿAṭiyyah]] ﵂, to wash her an odd number of times, three or five, with camphor in the fifth, and to tell him when they had finished. He then gave them his waist-wrap to place next to her body.[^musl939] In another route of the report, which speaks of one of his daughters without naming her, Umm ʿAṭiyyah said that they plaited her hair in three braids.[^musl939]
 
 It is also reported that [[Umm Ayman]], [[Sawdah bint Zamʿah|Sawdah]] and [[Umm Salamah]] ﵅ washed her. The Prophet ﷺ prayed over her and went down into her grave together with Abū al-ʿĀṣ. A bier was made for her, the first to be made so.[^s11.31] Abū al-ʿĀṣ died shortly after her.[^i8.152]
 

@@ -39,7 +39,7 @@ His wife was Asmāʾ bint Salāmah (or Salamah) b. Mukharribah, of Banū Dārim 
 
 He embraced Islam early, before the Prophet ﷺ entered [[Dār al-Arqam|the house of al-Arqam]], and emigrated to al-Ḥabashah with his wife.[^s11.369] He is named among those who came back from there when word reached the emigrants that the people of Makkah had accepted Islam.[^s2.368]
 
-When the Companions were emigrating to Madīnah, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arranged to meet ʿAyyāsh and [[Hishām b. al-ʿĀṣ]] ﵁ at al-Tanāḍub, above Sarif; whoever had not appeared by morning was to be taken as held back. ʿUmar and ʿAyyāsh were there in the morning, but Hishām's people had prevented him from leaving.[^s3.226]
+When the Companions were emigrating to Madīnah, [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ arranged to meet ʿAyyāsh and [[Hishām b. al-ʿĀṣ]] ﵁ at al-Tanāḍub, above [[Sarif]]; whoever had not appeared by morning was to be taken as held back. ʿUmar and ʿAyyāsh were there in the morning, but Hishām's people had prevented him from leaving.[^s3.226]
 
 ## Return to Makkah
 
@@ -69,7 +69,7 @@ The Prophet ﷺ sent him to Yemen.[^s11.369] When the Prophet ﷺ, during his la
 
 ## Death and disputed points
 
-Ibn Qāniʿ, al-Qarrāb and others held that he died in al-Shām in the year 15, during the caliphate of ʿUmar. It is also said that he was martyred at al-Yamāmah, or at al-Yarmūk.[^i4.624]
+Ibn Qāniʿ, al-Qarrāb and others held that he died in al-Shām in the year 15, during the caliphate of ʿUmar. It is also said that he was martyred at [[al-Yamāmah]], or at al-Yarmūk.[^i4.624]
 
 Al-ʿAskarī mentioned that he was present at [[Ghazwat Badr al-Kubrā|Badr]], which has been judged a mistake.[^i4.624]
 

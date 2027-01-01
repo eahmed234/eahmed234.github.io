@@ -71,7 +71,7 @@ His killing has been explained as no exception to ʿĀʾishah's ﵂ saying that 
 
 ## Differences in the reports
 
-Ibn Isḥāq said that [[ʿĀṣim b. Thābit]] ﵁ killed him, and [[Ibn Hishām]] that [[ʿAlī b. Abī Ṭālib]] ﵁ did.[^s4.64] A report of his capture likewise has ʿAlī strike off his head.[^s2.469] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that what is known is that it was ʿĀṣim; a report from Ibn ʿAbbās through al-Kalbī names Thābit b. Abī al-Aqlaḥ.[^i1.533] By one report no other captive was killed that day,[^s2.469] while a report from Ibn ʿAbbās says that three were put to death as captives: [[al-Naḍr b. al-Ḥārith]], Ṭuʿaymah b. ʿAdī and ʿUqbah.[^s4.64]
+Ibn Isḥāq said that [[ʿĀṣim b. Thābit]] ﵁ killed him, and [[Ibn Hishām]] that [[ʿAlī b. Abī Ṭālib]] ﵁ did.[^s4.64] A report of his capture likewise has ʿAlī strike off his head.[^s2.469] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that what is known is that it was ʿĀṣim; a report from Ibn ʿAbbās through al-Kalbī names Thābit b. Abī al-Aqlaḥ.[^i1.533] By one report no other captive was killed that day,[^s2.469] while a report from Ibn ʿAbbās says that three were put to death as captives: [[al-Naḍr b. al-Ḥārith]], [[Ṭuʿaymah b. ʿAdī]] and ʿUqbah.[^s4.64]
 
 In one version the friend who turned him back was [[Umayyah b. Khalaf]].[^s2.468] Most reports have it that ʿUqbah was the one who accepted Islam and Ubayy the one who turned him back, while some have the reverse.[^s2.469]
 

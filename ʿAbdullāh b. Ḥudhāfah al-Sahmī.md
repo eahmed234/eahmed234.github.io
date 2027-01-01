@@ -60,7 +60,7 @@ He had a playful streak. On the expedition of ʿAlqamah b. Mujazziz against some
 
 ## Envoy to Kisrā
 
-The Prophet ﷺ sent ʿAbdullāh to Kisrā with a letter inviting him to Islam,[^s11.338] and told him to deliver it to the chief of [[al-Baḥrayn]], who passed it on to Kisrā. When Kisrā read it he tore it up.[^bukh4424] It is reported, with some doubt as to the narrator, that the Prophet ﷺ then prayed that they be torn utterly to pieces.[^bukh4424] The chief of al-Baḥrayn is identified as al-Mundhir b. Sāwā, Kisrā's deputy there, and Kisrā's name is given as Abarwīz.[^s11.361][^s11.362] The letter is among [[Kutub al-Nabī ﷺ ilā al-Mulūk|the Prophet's ﷺ letters to the rulers]].
+The Prophet ﷺ sent ʿAbdullāh to Kisrā with a letter inviting him to Islam,[^s11.338] and told him to deliver it to the chief of [[al-Baḥrayn]], who passed it on to Kisrā. When Kisrā read it he tore it up.[^bukh4424] It is reported, with some doubt as to the narrator, that the Prophet ﷺ then prayed that they be torn utterly to pieces.[^bukh4424] The chief of al-Baḥrayn is identified as [[al-Mundhir b. Sāwā]], Kisrā's deputy there, and Kisrā's name is given as Abarwīz.[^s11.361][^s11.362] The letter is among [[Kutub al-Nabī ﷺ ilā al-Mulūk|the Prophet's ﷺ letters to the rulers]].
 
 ## Banū Jadhīmah and Minā
 

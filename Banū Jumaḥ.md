@@ -30,7 +30,7 @@ Banū Jumaḥ were a clan of [[Quraysh]].[^s2.438][^s11.369] Among them were [[U
 
 ## Lineage and place in Quraysh
 
-The clan's men traced their descent to Jumaḥ b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy; ʿUthmān, for example, was the son of Maẓʿūn b. Ḥabīb b. Wahb b. Ḥudhāfah b. Jumaḥ.[^s2.307][^i4.381] Together with [[Banū ʿAbd al-Dār|ʿAbd al-Dār]], [[Banū Makhzūm|Makhzūm]] and [[Banū Sahm|Sahm]], Jumaḥ belonged to the group of clans called al-Aḥlāf. When a trader of Zubayd appealed to al-Aḥlāf against al-ʿĀṣ b. Wāʾil, who had withheld his due, they refused to help him and rebuked him.[^s2.154] When Quraysh [[Tajdīd al-Kaʿbah|rebuilt the Kaʿbah]], its back fell to Jumaḥ and Sahm.[^s2.170]
+The clan's men traced their descent to Jumaḥ b. ʿAmr b. Huṣayṣ b. Kaʿb b. Luʾayy; ʿUthmān, for example, was the son of Maẓʿūn b. Ḥabīb b. Wahb b. Ḥudhāfah b. Jumaḥ.[^s2.307][^i4.381] Together with [[Banū ʿAbd al-Dār|ʿAbd al-Dār]], [[Banū Makhzūm|Makhzūm]] and [[Banū Sahm|Sahm]], Jumaḥ belonged to the group of clans called al-Aḥlāf. When a trader of Zubayd appealed to al-Aḥlāf against [[al-ʿĀṣ b. Wāʾil]], who had withheld his due, they refused to help him and rebuked him.[^s2.154] When Quraysh [[Tajdīd al-Kaʿbah|rebuilt the Kaʿbah]], its back fell to Jumaḥ and Sahm.[^s2.170]
 
 ## Persecution of the early Muslims
 
@@ -51,7 +51,7 @@ The men of Jumaḥ listed among the emigrants of the [[al-Hijrah ilā al-Ḥabas
 - Sufyān b. Maʿmar b. Ḥabīb and his sons Jābir, Junādah and Khālid;[^s2.397][^s2.399][^s2.400]
 - ʿUthmān b. Rabīʿah and his son Nubayh.[^s2.403][^s2.406]
 
-ʿUthmān b. Maẓʿūn, his brothers and his son al-Sāʾib were present at [[Ghazwat Badr al-Kubrā|Badr]].[^s11.186] ʿUthmān was the first of the [[al-Muhājirūn|Muhājirūn]] to die in [[al-Madīnah al-Munawwarah|al-Madīnah]] and the first of them to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i4.382] The Prophet ﷺ later sent Qudāmah to al-Mundhir b. Sāwā.[^s11.369] The clan was the maternal kin of [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂, whose mother was Zaynab bint Maẓʿūn,[^s11.184] and of [[ʿAbdullāh b. ʿUmar]] ﵄: Qudāmah was the maternal uncle of both.[^s11.369]
+ʿUthmān b. Maẓʿūn, his brothers and his son al-Sāʾib were present at [[Ghazwat Badr al-Kubrā|Badr]].[^s11.186] ʿUthmān was the first of the [[al-Muhājirūn|Muhājirūn]] to die in [[al-Madīnah al-Munawwarah|al-Madīnah]] and the first of them to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i4.382] The Prophet ﷺ later sent Qudāmah to [[al-Mundhir b. Sāwā]].[^s11.369] The clan was the maternal kin of [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂, whose mother was Zaynab bint Maẓʿūn,[^s11.184] and of [[ʿAbdullāh b. ʿUmar]] ﵄: Qudāmah was the maternal uncle of both.[^s11.369]
 
 ## War with the Prophet ﷺ
 
@@ -69,7 +69,7 @@ After [[Sariyyat al-Rajīʿ|al-Rajīʿ]], Ṣafwān bought the captive Zayd b. a
 
 ## The Conquest of Makkah and after
 
-At the [[Fatḥ Makkah|Conquest of Makkah]] Ṣafwān was among those at al-Khandamah who barred [[Khālid b. al-Walīd]]'s way and shot at him; Khālid fought them.[^s5.228] Bilāl's [[al-Adhān|call to prayer]] from the roof of the Kaʿbah drew from al-Ḥakam b. Abī al-ʿĀṣ the complaint that it was a grave matter for the slave of Banū Jumaḥ to shout there.[^s5.249]
+At the [[Fatḥ Makkah|Conquest of Makkah]] Ṣafwān was among those at [[al-Khandamah]] who barred [[Khālid b. al-Walīd]]'s way and shot at him; Khālid fought them.[^s5.228] Bilāl's [[al-Adhān|call to prayer]] from the roof of the Kaʿbah drew from al-Ḥakam b. Abī al-ʿĀṣ the complaint that it was a grave matter for the slave of Banū Jumaḥ to shout there.[^s5.249]
 
 Ṣafwān fled towards Juddah to sail to Yemen. [[ʿUmayr b. Wahb]], calling him the chief of his people, asked the Prophet ﷺ to grant him safety, and brought him back.[^s5.253][^s5.254] The Prophet ﷺ allowed him four months in which to move freely.[^s5.254] Still a polytheist, Ṣafwān lent the Prophet ﷺ coats of mail and weapons for [[Ghazwat Ḥunayn|Ḥunayn]] as a guaranteed loan.[^s5.312] After the battle the Prophet ﷺ gave him a ravine full of camels and sheep, and Ṣafwān accepted Islam on the spot.[^s5.254] He remained in Makkah until he died there early in the caliphate of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^b11.151]
 

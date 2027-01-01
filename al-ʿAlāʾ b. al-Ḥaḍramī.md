@@ -32,11 +32,11 @@ Al-ʿAlāʾ b. al-Ḥaḍramī ﵁ was a Companion whom the Prophet ﷺ appointe
 
 His father, ʿAbdullāh al-Ḥaḍramī, had settled in [[Makkah al-Mukarramah|Makkah]] and made an alliance with Ḥarb b. Umayyah, the father of [[Abū Sufyān b. Ḥarb|Abū Sufyān]].[^i4.445] Al-ʿAlāʾ was one of the allies of Banū Umayyah.[^b8.350]
 
-He had ten brothers.[^b8.350] One of them, ʿAmr b. al-Ḥaḍramī, was the first of the polytheists to be killed, and his property was the first from which the Muslims took a fifth; it was on his account that the battle of [[Ghazwat Badr al-Kubrā|Badr]] took place.[^i4.445] The Muslims killed him in the expedition of [[ʿAbdullāh b. Jaḥsh]] ﵁. Another brother, ʿĀmir, on the day of Badr, as the two sides stood in ranks, uncovered himself on [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]'s order and cried "Alas, ʿAmr!", and the fighting flared up. Shurayḥ, also a brother, was one of the best of the Companions.[^b8.350] His sister al-Ṣaʿbah bint al-Ḥaḍramī was the mother of [[Ṭalḥah b. ʿUbaydillāh]] ﵁.[^i3.430]
+He had ten brothers.[^b8.350] One of them, [[ʿAmr b. al-Ḥaḍramī]], was the first of the polytheists to be killed, and his property was the first from which the Muslims took a fifth; it was on his account that the battle of [[Ghazwat Badr al-Kubrā|Badr]] took place.[^i4.445] The Muslims killed him in the expedition of [[ʿAbdullāh b. Jaḥsh]] ﵁. Another brother, ʿĀmir, on the day of Badr, as the two sides stood in ranks, uncovered himself on [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]]'s order and cried "Alas, ʿAmr!", and the fighting flared up. Shurayḥ, also a brother, was one of the best of the Companions.[^b8.350] His sister al-Ṣaʿbah bint al-Ḥaḍramī was the mother of [[Ṭalḥah b. ʿUbaydillāh]] ﵁.[^i3.430]
 
 ## Mission to al-Baḥrayn
 
-The Prophet ﷺ sent al-ʿAlāʾ to al-Mundhir b. Sāwā al-ʿAbdī, king of al-Baḥrayn, with a call to Islam. This was before the Prophet's ﷺ return from [[al-Jiʿrānah]], or, it is said, before [[Fatḥ Makkah|the Conquest]].[^s11.364] Al-Wāqidī dates the mission to Rajab of the year 9.[^i3.471]
+The Prophet ﷺ sent al-ʿAlāʾ to [[al-Mundhir b. Sāwā]] al-ʿAbdī, king of al-Baḥrayn, with a call to Islam. This was before the Prophet's ﷺ return from [[al-Jiʿrānah]], or, it is said, before [[Fatḥ Makkah|the Conquest]].[^s11.364] Al-Wāqidī dates the mission to Rajab of the year 9.[^i3.471]
 
 Al-Mundhir accepted Islam at his hands and established Islam and justice among his people.[^b9.475] He wrote to the Prophet ﷺ that he had read his letter to the people of Hajar, some of whom had embraced Islam while others disliked it, and he asked for instructions about the Magians and Jews in his land. The Prophet ﷺ answered that he would not remove him from his office as long as he acted rightly, and that those who remained Jews or Magians owed the *jizyah*. In another letter, which al-ʿAlāʾ carried, he told al-Mundhir that his messengers had praised him.[^s11.364]
 
@@ -52,7 +52,7 @@ The Prophet ﷺ also sent al-ʿAlāʾ to the people of ʿUmān, after they had a
 
 ## Narration
 
-He narrated from the Prophet ﷺ, and among the Companions al-Sāʾib b. Yazīd and Abū Hurayrah narrated from him.[^i4.445] Three ḥadīths are counted to him from the Prophet ﷺ.[^b8.351] One of them, transmitted by al-Sāʾib, is that an emigrant (*muhājir*) may stay three days in Makkah after completing the rites of the pilgrimage.[^bukh3933][^musl1352] The editor of *Ṣaḥīḥ Muslim* explains that those who had emigrated from Makkah before the Conquest were forbidden to settle there again, and were then permitted to stay three days after completing a pilgrimage or other business.[^musl1352b] Another, related by a son of al-ʿAlāʾ, is that his father wrote to the Prophet ﷺ and began the letter with his own name.[^b8.352]
+He narrated from the Prophet ﷺ, and among the Companions [[al-Sāʾib b. Yazīd]] and Abū Hurayrah narrated from him.[^i4.445] Three ḥadīths are counted to him from the Prophet ﷺ.[^b8.351] One of them, transmitted by al-Sāʾib, is that an emigrant (*muhājir*) may stay three days in Makkah after completing the rites of the pilgrimage.[^bukh3933][^musl1352] The editor of *Ṣaḥīḥ Muslim* explains that those who had emigrated from Makkah before the Conquest were forbidden to settle there again, and were then permitted to stay three days after completing a pilgrimage or other business.[^musl1352b] Another, related by a son of al-ʿAlāʾ, is that his father wrote to the Prophet ﷺ and began the letter with his own name.[^b8.352]
 
 ## Under Abū Bakr
 
@@ -62,7 +62,7 @@ During the apostasy in al-Baḥrayn, Abū Bakr sent al-ʿAlāʾ there.[^b9.476] 
 
 ## Under ʿUmar
 
-ʿUmar removed al-ʿAlāʾ from al-Baḥrayn, gave it to Qudāmah b. Maẓʿūn, and later restored al-ʿAlāʾ to it.[^b10.054] Al-Wāqidī places him over al-Yamāmah and al-Baḥrayn in the year 16.[^b10.031]
+ʿUmar removed al-ʿAlāʾ from al-Baḥrayn, gave it to [[Qudāmah b. Maẓʿūn]], and later restored al-ʿAlāʾ to it.[^b10.054] Al-Wāqidī places him over [[al-Yamāmah]] and al-Baḥrayn in the year 16.[^b10.031]
 
 Al-ʿAlāʾ vied with [[Saʿd b. Abī Waqqāṣ]] ﵁ and wished to do in Fāris something like what Saʿd had done there. He carried an army by sea to Fāris without ʿUmar's permission.[^b10.054] The army inflicted a great slaughter on the Persians, but its ships then sank and it found no way back by sea.[^b10.055] ʿUmar wrote to [[ʿUtbah b. Ghazwān]] ﵁ that al-ʿAlāʾ had disobeyed him and left his men cut off, and ordered him to bring them in before they were destroyed. In his anger ʿUmar removed al-ʿAlāʾ and ordered him to join Saʿd with those who were with him, placed under Saʿd's authority.[^b10.055]
 

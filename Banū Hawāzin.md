@@ -34,7 +34,7 @@ Their ancestor was Hawāzin b. Manṣūr b. ʿIkrimah b. Khaṣafah b. Qays ʿAy
 
 ## The War of al-Fijār
 
-Before the mission, the [[Ḥarb al-Fijār|War of al-Fijār]] broke out between [[Quraysh]], with those of Kinānah who were with them, and Qays ʿAylān. When al-Barrāḍ b. Qays killed ʿUrwah al-Raḥḥāl in the sacred month, Quraysh left [[ʿUkāẓ]]; Hawāzin learned of the killing, overtook them and fought them until Quraysh had entered the Ḥaram at nightfall.[^s2.152] Several days of fighting followed. The Prophet ﷺ was present on some of them with his uncles. At the end [[ʿUtbah b. Rabīʿah]] offered Hawāzin peace, with blood-money for their slain and hostages as surety. They agreed; Banū ʿĀmir b. Ṣaʿṣaʿah then forwent the blood and released the hostages, and the war was over.[^s2.152]
+Before the mission, the [[Ḥarb al-Fijār|War of al-Fijār]] broke out between [[Quraysh]], with those of Kinānah who were with them, and Qays ʿAylān. When al-Barrāḍ b. Qays killed ʿUrwah al-Raḥḥāl in the sacred month, Quraysh left [[ʿUkāẓ]]; Hawāzin learned of the killing, overtook them and fought them until Quraysh had entered the Ḥaram at nightfall.[^s2.152] Several days of fighting followed. The Prophet ﷺ was present on some of them with his uncles. At the end [[ʿUtbah b. Rabīʿah]] offered Hawāzin peace, with blood-money for their slain and hostages as surety. They agreed; [[Banū ʿĀmir b. Ṣaʿṣaʿah]] then forwent the blood and released the hostages, and the war was over.[^s2.152]
 
 ## Fosterage of the Prophet ﷺ
 
@@ -52,7 +52,7 @@ In Shaʿbān of year 6 [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ led a hundred men 
 
 When Makkah was conquered, the nobles of Hawāzin and Thaqīf feared that the Prophet ﷺ would now turn on them, and resolved to attack him first. By another report, Hawāzin had spent a year gathering forces, their chiefs going about among the Arabs. Mālik b. ʿAwf, then thirty years old, gathered them. With him came all of Thaqīf, Naṣr and Jusham, Saʿd b. Bakr and a few of Banū Hilāl, but the Kaʿb and Kilāb of Hawāzin stayed away.[^s5.310]
 
-Among Jusham was Durayd b. al-Ṣimmah, a blind old man valued for his knowledge of war.[^s5.310] Mālik marched out with the people's women, children and property so that each man would fight for his own. Durayd objected that nothing turns back a routed man, and that defeat would disgrace them in their families and wealth. Mālik refused to send these back and threatened to fall on his sword unless Hawāzin obeyed him, and they sided with him.[^s5.311] On Durayd's further advice he placed an ambush.[^s5.312] His men were drawn up by night in the valley of Ḥunayn, with its paths and narrow places, and told to charge as one.[^s5.316]
+Among Jusham was [[Durayd b. al-Ṣimmah]], a blind old man valued for his knowledge of war.[^s5.310] Mālik marched out with the people's women, children and property so that each man would fight for his own. Durayd objected that nothing turns back a routed man, and that defeat would disgrace them in their families and wealth. Mālik refused to send these back and threatened to fall on his sword unless Hawāzin obeyed him, and they sided with him.[^s5.311] On Durayd's further advice he placed an ambush.[^s5.312] His men were drawn up by night in the valley of Ḥunayn, with its paths and narrow places, and told to charge as one.[^s5.316]
 
 ## The Battle of Ḥunayn
 

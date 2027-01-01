@@ -42,7 +42,7 @@ He was Usāmah b. Zayd b. Ḥārithah b. Sharāḥīl b. ʿAbd al-ʿUzzā b. Zay
 
 A physiognomist (*qāʾif*), Mujazziz al-Mudlijī, saw Usāmah and Zayd lying under a cloak that covered their heads and left their feet showing, and said: "These [[Aqḍiyat al-Nabī|feet are one from another]]." The Prophet ﷺ was glad and pleased at this and told [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ of it.[^bukh3731][^musl1459]
 
-Fāṭimah bint Qays ﵂, after her divorce and waiting period, told the Prophet ﷺ that [[Muʿāwiyah b. Abī Sufyān]] ﵁ and Abū Jahm had proposed to her. He said that Abū Jahm never put his stick down from his shoulder and that Muʿāwiyah was poor, and told her to marry Usāmah. She disliked him, but when the Prophet ﷺ repeated it she married him, and Allāh put good in him and she was envied.[^musl1480] A son of his, Muḥammad, was once pointed out in the mosque to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, who bowed his head and said that had the Messenger of Allāh ﷺ seen him, he would have loved him.[^bukh3734]
+[[Fāṭimah bint Qays]] ﵂, after her divorce and waiting period, told the Prophet ﷺ that [[Muʿāwiyah b. Abī Sufyān]] ﵁ and Abū Jahm had proposed to her. He said that Abū Jahm never put his stick down from his shoulder and that Muʿāwiyah was poor, and told her to marry Usāmah. She disliked him, but when the Prophet ﷺ repeated it she married him, and Allāh put good in him and she was envied.[^musl1480] A son of his, Muḥammad, was once pointed out in the mosque to [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄, who bowed his head and said that had the Messenger of Allāh ﷺ seen him, he would have loved him.[^bukh3734]
 
 ## The Prophet's ﷺ love for him
 

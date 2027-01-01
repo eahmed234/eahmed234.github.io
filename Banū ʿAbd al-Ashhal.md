@@ -40,7 +40,7 @@ The clan descended from ʿAbd al-Ashhal b. Jusham b. al-Ḥārith b. al-Khazraj 
 
 At the time of their conversion the two chiefs of the clan were Saʿd b. Muʿādh and Usayd b. Ḥuḍayr.[^s3.198] Saʿd, the chief of al-Aws, was present at [[Ghazwat Badr al-Kubrā|Badr]], was struck by an arrow at [[Ghazwat al-Khandaq|al-Khandaq]], gave judgement on [[Banū Qurayẓah]] and died of his wound in the year 5 AH.[^i3.70] Usayd was one of the *[[al-Nuqabāʾ|naqībs]]* (leaders) on the night of al-ʿAqabah, the one for Banū ʿAbd al-Ashhal.[^s3.204]
 
-[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that three of the Anṣār, all of Banū ʿAbd al-Ashhal, were unsurpassed in merit: Saʿd b. Muʿādh, Usayd b. Ḥuḍayr and [[ʿAbbād b. Bishr]] ﵃.[^i3.496] ʿAbbād was present at Badr, was among those who killed [[Kaʿb b. al-Ashraf]] and was martyred at al-Yamāmah.[^i3.496]
+[[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ said that three of the Anṣār, all of Banū ʿAbd al-Ashhal, were unsurpassed in merit: Saʿd b. Muʿādh, Usayd b. Ḥuḍayr and [[ʿAbbād b. Bishr]] ﵃.[^i3.496] ʿAbbād was present at Badr, was among those who killed [[Kaʿb b. al-Ashraf]] and was martyred at [[al-Yamāmah]].[^i3.496]
 
 [[Saʿd b. Zayd al-Ashhalī]] ﵁ was also present at Badr.[^i3.51] The Prophet ﷺ sent him to Najd with captives of [[Ghazwat Banī Qurayẓah|Banū Qurayẓah]], in exchange for whom he bought horses and weapons,[^s5.16] and in the year 8 AH, at the [[Fatḥ Makkah|Conquest of Makkah]], sent him with twenty horsemen to demolish the idol Manāt at al-Mushallal.[^s6.199]
 

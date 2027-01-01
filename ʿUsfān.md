@@ -45,7 +45,7 @@ The Prophet ﷺ grieved intensely for those killed, and later [[Ghazwat Banī Li
 
 On the way to Makkah in the year of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], the Prophet's ﷺ scout [[Busr b. Sufyān al-Khuzāʿī|Busr b. Sufyān]] ﵁ returned to him with news of [[Quraysh]]. In one report he met him at ʿUsfān;[^i1.425] in another, at Ghadīr al-Ashṭāṭ, beyond ʿUsfān.[^s5.37]
 
-On leaving [[al-Ḥudaybiyah]] the Prophet ﷺ halted at Marr al-Ẓahrān and then at ʿUsfān. Provisions had run out and the people complained of hunger. They asked to slaughter their mounts, but [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ proposed instead that the remaining food be gathered and blessed. [[Salamah b. al-Akwaʿ]] ﵁ judged the heap to be the size of a crouching goat, yet the fourteen hundred ate until they were full and filled their bags, and as much remained.[^s5.58]
+On leaving [[al-Ḥudaybiyah]] the Prophet ﷺ halted at [[Marr al-Ẓahrān]] and then at ʿUsfān. Provisions had run out and the people complained of hunger. They asked to slaughter their mounts, but [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ proposed instead that the remaining food be gathered and blessed. [[Salamah b. al-Akwaʿ]] ﵁ judged the heap to be the size of a crouching goat, yet the fourteen hundred ate until they were full and filled their bags, and as much remained.[^s5.58]
 
 ## The Prayer of Fear
 

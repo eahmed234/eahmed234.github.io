@@ -46,9 +46,9 @@ When the Prophet ﷺ sought someone's protection on his way back from [[al-Ṭā
 
 ## Badr and al-Khandaq
 
-Members of the clan stood on both sides at [[Ghazwat Badr al-Kubrā|Badr]]. Suhayl was among those who urged Quraysh to march out.[^s4.21] He was taken captive by [[Mālik b. al-Dukhshum]] and released when Mikraz b. Ḥafṣ was held in his place until the ransom was sent.[^s4.69][^s4.70] His son ʿAbdullāh, whom he had seized on his return from al-Ḥabashah and pressed to leave his religion until he made a show of returning, went out with the polytheists and fled to the Muslims.[^i4.107] Saʿd b. Khawlah was also among those present at Badr.[^bukh3991]
+Members of the clan stood on both sides at [[Ghazwat Badr al-Kubrā|Badr]]. Suhayl was among those who urged Quraysh to march out.[^s4.21] He was taken captive by [[Mālik b. al-Dukhshum]] and released when [[Mikraz b. Ḥafṣ]] was held in his place until the ransom was sent.[^s4.69][^s4.70] His son ʿAbdullāh, whom he had seized on his return from al-Ḥabashah and pressed to leave his religion until he made a show of returning, went out with the polytheists and fled to the Muslims.[^i4.107] Saʿd b. Khawlah was also among those present at Badr.[^bukh3991]
 
-At [[Ghazwat al-Khandaq|al-Khandaq]], ʿAmr b. ʿAbd Wudd al-ʿĀmirī, one of the champions of the polytheists, was among the horsemen who forced their way across the trench. Wounds received at Badr had kept him from Uḥud. He called for single combat, and [[ʿAlī b. Abī Ṭālib]] ﵁ killed him.[^s4.377][^s4.378] The man who shot [[Saʿd b. Muʿādh]] ﵁ with an arrow there, calling himself Ibn al-ʿAriqah, was Ḥibbān b. ʿAbd Manāf of Banū ʿĀmir b. Luʾayy; it is also said that the one who hit Saʿd was Abū Umāmah al-Jushamī.[^i3.71]
+At [[Ghazwat al-Khandaq|al-Khandaq]], [[ʿAmr b. ʿAbd Wudd]] al-ʿĀmirī, one of the champions of the polytheists, was among the horsemen who forced their way across the trench. Wounds received at Badr had kept him from Uḥud. He called for single combat, and [[ʿAlī b. Abī Ṭālib]] ﵁ killed him.[^s4.377][^s4.378] The man who shot [[Saʿd b. Muʿādh]] ﵁ with an arrow there, calling himself Ibn al-ʿAriqah, was Ḥibbān b. ʿAbd Manāf of Banū ʿĀmir b. Luʾayy; it is also said that the one who hit Saʿd was Abū Umāmah al-Jushamī.[^i3.71]
 
 ## Al-Ḥudaybiyah
 

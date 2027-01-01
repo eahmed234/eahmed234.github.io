@@ -23,7 +23,7 @@ primary_source: "*Subul al-Hudā*, 2:391"
 
 ## Recitation before al-Najāshī
 
-When the Muslims returned to [[Makkah al-Mukarramah|Makkah]] from the first emigration, their people treated them harshly, and the Messenger of Allāh ﷺ permitted them to go to al-Ḥabashah a second time.[^s2.389] [[Quraysh]] sent [[ʿAmr b. al-ʿĀṣ]] and ʿUmārah b. al-Walīd with gifts to have them handed back. Al-Najāshī refused to surrender people who had sought his protection before he had heard them, and summoned the Muslims. Jaʿfar spoke for them, describing their former ignorance and the teaching of the Prophet ﷺ.[^s2.390]
+When the Muslims returned to [[Makkah al-Mukarramah|Makkah]] from the first emigration, their people treated them harshly, and the Messenger of Allāh ﷺ permitted them to go to al-Ḥabashah a second time.[^s2.389] [[Quraysh]] sent [[ʿAmr b. al-ʿĀṣ]] and [[ʿUmārah b. al-Walīd]] with gifts to have them handed back. Al-Najāshī refused to surrender people who had sought his protection before he had heard them, and summoned the Muslims. Jaʿfar spoke for them, describing their former ignorance and the teaching of the Prophet ﷺ.[^s2.390]
 
 Al-Najāshī asked whether he had with him anything of what the Prophet ﷺ had brought, and asked him to recite it. Jaʿfar recited the opening of the sūrah. Al-Najāshī wept until his beard was wet, and his bishops wept until their books were wet. He said that this and what Mūsā had brought came from one niche, and refused to hand the Muslims over.[^s2.391] The next day ʿAmr pressed him to question them about ʿĪsā ﵊, and Jaʿfar answered that he was the servant of Allāh, His messenger, His spirit and His word which He cast to Maryam the virgin. Al-Najāshī took up a stick and declared that ʿĪsā did not exceed what Jaʿfar had said by so much as that stick.[^s2.391]
 
@@ -49,7 +49,7 @@ Before the army set out for [[Ghazwat Muʾtah|Muʾtah]], [[ʿAbdullāh b. Rawā�
 
 ### Khabbāb and al-ʿĀṣ b. Wāʾil (19:77–80)
 
-[[Khabbāb b. al-Aratt]] ﵁ was a smith, and al-ʿĀṣ b. Wāʾil owed him a debt. When he asked for payment, al-ʿĀṣ refused unless he disbelieved in Muḥammad ﷺ. Khabbāb replied that he would not do so until Allāh caused al-ʿĀṣ to die and then raised him. Al-ʿĀṣ said that he would pay when he had been raised and given wealth and children, and there came down "Have you seen him who disbelieved in Our signs".[^bukh2091] The revelation extends to the words "and he will come to Us alone".[^musl2795]
+[[Khabbāb b. al-Aratt]] ﵁ was a smith, and [[al-ʿĀṣ b. Wāʾil]] owed him a debt. When he asked for payment, al-ʿĀṣ refused unless he disbelieved in Muḥammad ﷺ. Khabbāb replied that he would not do so until Allāh caused al-ʿĀṣ to die and then raised him. Al-ʿĀṣ said that he would pay when he had been raised and given wealth and children, and there came down "Have you seen him who disbelieved in Our signs".[^bukh2091] The revelation extends to the words "and he will come to Us alone".[^musl2795]
 
 ## Other recitations
 

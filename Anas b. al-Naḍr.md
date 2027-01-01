@@ -27,7 +27,7 @@ Anas b. al-Naḍr ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[al-K
 
 ## Lineage and family
 
-He was Anas b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār, al-Anṣārī al-Khazrajī.[^i1.275][^i1.276][^i1.281] Anas b. Mālik was named after him.[^musl1903] His sister al-Rubayyiʿ bint al-Naḍr, of Banū ʿAdī b. al-Najjār, was the mother of Ḥārithah b. Surāqah.[^i8.133]
+He was Anas b. al-Naḍr b. Ḍamḍam b. Zayd b. Ḥarām b. Jundab b. ʿĀmir b. Ghanm b. ʿAdī b. al-Najjār, al-Anṣārī al-Khazrajī.[^i1.275][^i1.276][^i1.281] Anas b. Mālik was named after him.[^musl1903] His sister al-Rubayyiʿ bint al-Naḍr, of Banū ʿAdī b. al-Najjār, was the mother of [[Ḥārithah b. Surāqah]].[^i8.133]
 
 ## The tooth of al-Rubayyiʿ
 

@@ -47,7 +47,7 @@ According to Muḥammad b. Kaʿb al-Quraẓī, this endowment of the Prophet ﷺ
 
 ## Dispute over the gardens
 
-Whose the gardens were before they came to the Prophet ﷺ is disputed: it is said that they were Mukhayrīq's, and it is said that they were property of Banū al-Naḍīr.[^s8.407] Muḥammad b. Sahl b. Abī Ḥathmah held that the endowment came from the property of Banū al-Naḍīr and had belonged to Sallām b. Mishkam. ʿUthmān b. Waththāb likewise held that the gardens came only from the property of Banū al-Naḍīr, and said that the Prophet ﷺ had distributed Mukhayrīq's property on returning from Uḥud.[^s8.407]
+Whose the gardens were before they came to the Prophet ﷺ is disputed: it is said that they were Mukhayrīq's, and it is said that they were property of Banū al-Naḍīr.[^s8.407] Muḥammad b. Sahl b. Abī Ḥathmah held that the endowment came from the property of Banū al-Naḍīr and had belonged to [[Sallām b. Mishkam]]. ʿUthmān b. Waththāb likewise held that the gardens came only from the property of Banū al-Naḍīr, and said that the Prophet ﷺ had distributed Mukhayrīq's property on returning from Uḥud.[^s8.407]
 
 ## References
 

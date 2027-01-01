@@ -51,7 +51,7 @@ Only four of the sons left descendants: al-Ḥārith, al-ʿAbbās, Abū Ṭālib
 
 Ḥamzah ﵁, whose *kunyah* was Abū Yaʿlā, or, as it is also said, Abū ʿUmārah,[^s11.82] was born two years before the Prophet ﷺ, or, it is said, four.[^i2.105] He was also his brother by suckling:[^musl1446] [[Marāḍiʿ al-Nabī|Thuwaybah]], the freedwoman of Abū Lahab, suckled Ḥamzah and later the Prophet ﷺ.[^s11.83] He accepted Islam early, in the second year of the mission; Ibn al-Jawzī placed it in the sixth, after the Prophet ﷺ had entered the house of al-Arqam. Islam was strengthened by him, and [[Quraysh]] held back some of their abuse of the Prophet ﷺ for fear of him.[^s11.90]
 
-At [[Ghazwat Badr al-Kubrā|Badr]] he killed Shaybah b. Rabīʿah in single combat.[^s4.35] He was martyred at [[Ghazwat Uḥud|Uḥud]] by the javelin of [[Waḥshī b. Ḥarb|Waḥshī]].[^s4.217] His age was then fifty-four,[^s11.83] or, as is also stated, fifty-nine.[^s11.92] The Prophet ﷺ wept when the news reached him.[^s4.222]
+At [[Ghazwat Badr al-Kubrā|Badr]] he killed [[Shaybah b. Rabīʿah]] in single combat.[^s4.35] He was martyred at [[Ghazwat Uḥud|Uḥud]] by the javelin of [[Waḥshī b. Ḥarb|Waḥshī]].[^s4.217] His age was then fifty-four,[^s11.83] or, as is also stated, fifty-nine.[^s11.92] The Prophet ﷺ wept when the news reached him.[^s4.222]
 
 ### Al-ʿAbbās
 

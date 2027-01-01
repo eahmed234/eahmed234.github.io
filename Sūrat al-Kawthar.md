@@ -17,7 +17,7 @@ primary_source: "Ṣaḥīḥ al-Bukhārī, nos. 4964–4966, 6578, 6581, 7517; 
 
 *The sūrah of the abundant good given to the Prophet ﷺ*
 
-Sūrat al-Kawthar is a sūrah of the Qurʾān that reads: "Indeed We have given you al-Kawthar. So pray to your Lord and sacrifice. Indeed it is the one who hates you who is cut off."[^musl400] Al-Kawthar is explained as a river in Paradise that Allāh promised the Prophet ﷺ, and as the abundant good that Allāh gave him.[^musl400][^bukh6578] According to one account of its occasion, the sūrah came down after al-ʿĀṣ b. Wāʾil called the Prophet ﷺ a man cut off, with no posterity.[^s10.477]
+Sūrat al-Kawthar is a sūrah of the Qurʾān that reads: "Indeed We have given you al-Kawthar. So pray to your Lord and sacrifice. Indeed it is the one who hates you who is cut off."[^musl400] Al-Kawthar is explained as a river in Paradise that Allāh promised the Prophet ﷺ, and as the abundant good that Allāh gave him.[^musl400][^bukh6578] According to one account of its occasion, the sūrah came down after [[al-ʿĀṣ b. Wāʾil]] called the Prophet ﷺ a man cut off, with no posterity.[^s10.477]
 
 ## Revelation
 

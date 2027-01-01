@@ -50,7 +50,7 @@ In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Comp
 
 ## His report from the Prophet ﷺ
 
-Wāthilah b. al-Asqaʿ related from Abū Marthad that the Messenger of Allāh ﷺ said: «لا تجلسوا على القبور ولا تصلوا إليها» ("Do not sit on graves and do not pray toward them").[^musl972]
+[[Wāthilah b. al-Asqaʿ]] related from Abū Marthad that the Messenger of Allāh ﷺ said: «لا تجلسوا على القبور ولا تصلوا إليها» ("Do not sit on graves and do not pray toward them").[^musl972]
 
 ## Death
 

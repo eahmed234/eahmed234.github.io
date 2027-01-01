@@ -54,7 +54,7 @@ At the time of [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ sent Abū Rāfiʿ in the
 
 At the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] he was in charge of the Prophet's baggage. The Prophet ﷺ had not told him to halt at al-Abṭaḥ on leaving [[Minā]], but he pitched the Prophet's tent there, and the Prophet came and halted.[^musl1313][^s8.483] He used to roast the liver and inner parts of a sheep for the Prophet, who would then pray without making ablution.[^musl357] Once the Prophet ﷺ, having borrowed a young camel from a man, told Abū Rāfiʿ to repay him from the camels of the *ṣadaqah*. Abū Rāfiʿ found only a choice animal in its seventh year, and was told to give it to him, for the best of people are the best in repaying.[^musl1600]
 
-During the Prophet's final illness, when he was taken round to his wives, he was carried in a cloth whose four corners were held by his freedmen Abū Muwayhibah, [[Shuqrān]] ﵁, Thawbān and Abū Rāfiʿ.[^s12.237]
+During the Prophet's final illness, when he was taken round to his wives, he was carried in a cloth whose four corners were held by his freedmen [[Abū Muwayhibah]], [[Shuqrān]] ﵁, [[Thawbān]] and Abū Rāfiʿ.[^s12.237]
 
 ## Family
 His wife was Salmā, Umm Rāfiʿ, who is said to have been a freedwoman of [[Ṣafiyyah bint ʿAbd al-Muṭṭalib]] ﵂ and is also called a freedwoman of the Prophet ﷺ. She once came to the Prophet complaining that Abū Rāfiʿ beat her. She explained that he had broken wind while praying, that she had told him the Messenger of Allāh ﷺ had ordered anyone to whom this happened to make ablution, and that he had then struck her. The Prophet laughed and told Abū Rāfiʿ that she had bidden him nothing but good.[^i8.187]

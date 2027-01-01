@@ -27,7 +27,7 @@ Al-Tanʿīm is a place near [[Makkah al-Mukarramah|Makkah]], towards [[al-Madīn
 
 Al-Tanʿīm is three miles from Makkah in the direction of al-Madīnah.[^s5.91] It has also been put at two *farsakhs* from Makkah on that side,[^s6.52] at three or four miles, as the nearest edge of the *ḥill* to the House,[^musl1211b] and at a *farsakh*.[^musl1211b] On the Madīnah road the limit of the sanctuary falls short of al-Tanʿīm, at the houses of Nifār, three miles from Makkah.[^s1.201] The torrent water of the *ḥill* does not enter the sanctuary except, according to al-Azraqī, at one place at al-Tanʿīm.[^s1.201]
 
-It was named for two mountains, Nuʿaym on its right and Nāʿim on its left,[^s6.52][^musl1211b] and its valley is Naʿmān.[^s6.52] Sarif lies between al-Tanʿīm and Baṭn Marw, nearer to al-Tanʿīm,[^s5.199] and Baldaḥ is a valley on the road from al-Tanʿīm to Makkah.[^s5.82] In [[al-Ṣāliḥī]]'s time the place was called the mosques of ʿĀʾishah.[^s6.52]
+It was named for two mountains, Nuʿaym on its right and Nāʿim on its left,[^s6.52][^musl1211b] and its valley is Naʿmān.[^s6.52] [[Sarif]] lies between al-Tanʿīm and Baṭn Marw, nearer to al-Tanʿīm,[^s5.199] and Baldaḥ is a valley on the road from al-Tanʿīm to Makkah.[^s5.82] In [[al-Ṣāliḥī]]'s time the place was called the mosques of ʿĀʾishah.[^s6.52]
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] held that Makkah extends from al-Fajj to al-Tanʿīm, and Bakkah from the Kaʿbah to al-Baṭḥāʾ; others define the two names differently.[^s1.169] The expression *baṭn Makkah* has been explained as the direction of [[al-Ḥudaybiyah]], as the valley of Makkah, or as al-Tanʿīm.[^s6.75]
 

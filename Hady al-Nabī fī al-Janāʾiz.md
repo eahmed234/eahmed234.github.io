@@ -11,7 +11,7 @@ tags:
   - shamail
   - prayer
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (8:349–370, 375–383); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
+primary_source: "[[Subul al-Hudā war-Rashād]] (8:349–383); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
 ---
 
 # Hady al-Nabī fī al-Janāʾiz (هدي النبي ﷺ في الجنائز)
@@ -32,7 +32,7 @@ He consoled the sick with the reward of their illness. He told Umm al-Sāʾib no
 
 He visited a Jewish boy who used to serve him, sat by his head and invited him to accept Islam. The boy looked at his father, who told him to obey Abū al-Qāsim ﷺ, and he accepted. The Prophet ﷺ left saying, "Praise be to Allāh who has saved him from the Fire."[^bukh1356] He also visited [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] in the illness of which he died, and reminded him that he had often forbidden him to love the Jews.[^s8.350]
 
-Visiting a man of the [[al-Anṣār|Anṣār]], he addressed him as maternal uncle and asked him to say "There is no god but Allāh".[^s8.353] When Ṭalḥah b. al-Barāʾ ﵁ was ill, he said that death had come upon him, asked to be informed of it and told his family to make haste, for a Muslim's body should not be held back among his family.[^s8.377]
+Visiting a man of the [[al-Anṣār|Anṣār]], he addressed him as maternal uncle and asked him to say "There is no god but Allāh".[^s8.353] When Ṭalḥah b. al-Barāʾ ﵁ was ill, he said, "I think death has come upon Ṭalḥah," asked to be informed of it and told his family to make haste, for a Muslim's body should not be held back among his family.[^s8.377]
 
 ## At the deathbed
 
@@ -74,15 +74,17 @@ Most of the Companions and Successors held standing to be recommended, as did al
 
 ## The funeral prayer
 
-He announced the death of the Najāshī on the day he died, went out to the prayer ground, drew the people up in rows and said four *takbīr*s.[^bukh1245] Announcing the death of this ruler of [[Abyssinia|al-Ḥabashah]], he told them to ask forgiveness for their brother.[^musl951] [[Samurah b. Jundab]] ﵁ prayed behind him over Umm Kaʿb, who had died in childbed, and he stood level with her middle.[^musl964] Anas stood level with a man's head and with the middle of a woman's bier, and said that the Prophet ﷺ had done so.[^s8.366] A black person who used to sweep the mosque, a man or a woman, died without his knowing. When he learned of it he asked why he had not been told, went to the grave and prayed over the dead.[^bukh1337]
+He announced the death of the Najāshī on the day he died, went out to the prayer ground, drew the people up in rows and said four *takbīr*s.[^bukh1245] Announcing the death of this ruler of [[Abyssinia|al-Ḥabashah]], he told them to ask forgiveness for their brother.[^musl951] [[Samurah b. Jundab]] ﵁ prayed behind him over Umm Kaʿb, who had died in childbed, and he stood level with her middle.[^musl964] Anas stood level with a man's head and with the middle of a woman's bier, and said that the Prophet ﷺ had done so.[^s8.366] A black person who used to sweep the mosque, a man or a woman, died without his knowing. When he learned of it he asked why he had not been told, went to the grave and prayed over the dead.[^bukh1337] At another grave, set apart, he drew those with him up in rows and said four *takbīr*s.[^bukh1319] It is also reported that he prayed at a grave after a month,[^s8.372] in a report that one narrator alone transmits in this form, others having differed from him.[^s8.372t] He forbade praying the funeral prayer among graves.[^s8.372]
 
 Four *takbīr*s are reported of his prayer over ʿUthmān b. Maẓʿūn.[^s8.366] [[ʿAbdullāh b. Abī Awfā]] ﵁ stood after the fourth *takbīr* about as long as between two *takbīr*s, praying, and said that the Prophet ﷺ used to do so;[^s8.368] in a report with a weak narrator, the Prophet ﷺ remained a while after the four, saying what Allāh willed, and then gave the *taslīm* (the closing greeting of peace).[^s8.366][^s8.366t] [[Zayd b. Arqam]] ﵁ usually said four, but once said five and stated that the Messenger of Allāh ﷺ used to say them.[^s8.367] A report with a weak chain says that the last he said over a bier were four.[^s8.367][^s8.367t] A report known by one route only says that he raised his hands at the first *takbīr* and placed the right on the left;[^s8.366][^s8.366t] another, with an unknown narrator in its chain, says that he raised them at every *takbīr*.[^s8.367][^s8.367t]
 
-[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ recited the Fātiḥah, the opening sūrah, over a dead person so that people would know it was a *sunnah*.[^bukh1335] Jābir reported that the Prophet ﷺ recited it after the first *takbīr*.[^s8.367] A report that he recited it over a bier has a chain that is not strong, and is more soundly the words of a Companion.[^s8.367] Another report, whose chain has a narrator still to be checked, has him recite it four times.[^s8.368] A report with a weak chain, about a man who was the first he prayed over at the place for funerals, gives the order: *Umm al-Qurʾān* (the opening sūrah) aloud; after the second *takbīr*, blessing on himself and the Muslims; after the third, prayer for the dead; after the fourth, prayer for the believing men and women; then the *taslīm*.[^s8.368] Reports of the *taslīm* differ: one gives a single greeting,[^s8.366] and another, with a weak narrator, one to the right and one to the left.[^s8.370][^s8.370t] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ named the imam's *taslīm* at a funeral, like that of the prayer, among the Prophet's ﷺ practices that people had abandoned.[^s8.370]
+[[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ recited the Fātiḥah, the opening sūrah, over a dead person so that people would know it was a *sunnah*.[^bukh1335] Jābir reported that the Prophet ﷺ recited it after the first *takbīr*.[^s8.367] A report that he recited it over a bier has a chain that is not strong, and is more soundly the words of a Companion.[^s8.367] Another report, whose chain has a narrator still to be checked,[^s8.367] has him recite it four times.[^s8.368] A report with a weak chain, about a man who was the first he prayed over at the place for funerals, gives the order: *Umm al-Qurʾān* (the opening sūrah) aloud; after the second *takbīr*, blessing on himself and the Muslims; after the third, prayer for the dead; after the fourth, prayer for the believing men and women; then the *taslīm*.[^s8.368] Reports of the *taslīm* differ: one gives a single greeting,[^s8.366] and another, with a weak narrator, one to the right and one to the left.[^s8.370][^s8.370t] [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁ named the imam's *taslīm* at a funeral, like that of the prayer, among the Prophet's ﷺ practices that people had abandoned.[^s8.370]
 
 [[ʿAwf b. Mālik]] ﵁ memorised part of his supplication: "O Allāh, forgive him, have mercy on him, keep him safe and pardon him; make his reception generous and his entrance wide; wash him with water, snow and hail; cleanse him of sins as You cleanse a white garment of dirt; give him an abode better than his abode, a family better than his family and a spouse better than his spouse; admit him to Paradise and protect him from the punishment of the grave," or "of the Fire". ʿAwf wished that he had been the dead man.[^musl963] Another prayer ran: "O Allāh, forgive our living and our dead, those of us present and absent, our young and our old, our male and our female. Whomever of us You keep alive, keep him alive upon Islam, and whomever of us You take, take him upon faith."[^s8.368] [[Wāthilah b. al-Asqaʿ]] ﵁ heard him ask that a man under Allāh's protection be guarded from the trial of the grave and the punishment of the Fire,[^s8.368] and ʿĀʾishah heard him ask that the dead be brought to the Pool of Allāh's Messenger.[^s8.369]
 
-When a man who had killed himself with arrowheads was brought to him, he did not pray over him.[^s8.375] At first he also did not pray over a debtor who left nothing to pay with:[^s8.376] when a man died leaving a debt of two dīnārs and no means of paying it, he told those present to pray over their companion; [[Abū Qatādah al-Anṣārī|Abū Qatādah]] undertook to pay, and the Messenger of Allāh ﷺ then prayed over him.[^s8.376] Al-Ṭabarānī's transmission of this report has a narrator whom al-Haythamī did not know.[^s8.376t]
+He prayed over a child, a boy or a girl, and said that if anyone had been saved from the squeezing of the grave, this child would have been.[^s8.371] He prayed over a woman of Juhaynah who had been stoned for adultery; when ʿUmar questioned this, he said that she had repented with a repentance that, divided among seventy of the people of Madīnah, would have sufficed them.[^musl1696] Reports differ over a man of Aslam who was stoned after confessing adultery: in one the Prophet ﷺ spoke well of him and prayed over him, though two of those who narrated it from al-Zuhrī did not mention the prayer,[^bukh6820] and in another he did not pray over him.[^s8.375] He prayed over ʿAbdullāh b. Ubayy although ʿUmar pulled him back, saying that Allāh had forbidden him to pray over the hypocrites; he answered that he had been given two choices, and after he had prayed the verse came down, "And never pray over any of them who dies" (9:84).[^bukh1269]
+
+When a man who had killed himself with arrowheads was brought to him, he did not pray over him.[^s8.375] At Khaybar he had it proclaimed that whoever had a weak mount should go back; when a man on an unruly young camel was thrown by it and killed, he asked Bilāl whether he had proclaimed this, and refused to pray over him.[^s8.376] When called to a funeral he asked about the dead person; if people spoke well of the dead he prayed, and if otherwise he told the family to see to it themselves and did not pray.[^s8.376] At first he also did not pray over a debtor who left nothing to pay with:[^s8.376] when a man died leaving a debt of two dīnārs and no means of paying it, he told those present to pray over their companion; [[Abū Qatādah al-Anṣārī|Abū Qatādah]] undertook to pay, and the Messenger of Allāh ﷺ then prayed over him.[^s8.376] Al-Ṭabarānī's transmission of this report has a narrator whom al-Haythamī did not know.[^s8.376t] When Allāh had opened the conquests to him, he said, "I am nearer to the believers than their own selves; so if one of the believers dies and leaves a debt, its payment is upon me, and whoever leaves property, it is for his heirs."[^bukh2298]
 
 ## Burial
 
@@ -118,6 +120,7 @@ When news came of Jaʿfar's death he said, "Make food for the family of Jaʿfar,
 
 [^bukh1245]: *Ṣaḥīḥ al-Bukhārī*, no. 1245.
 [^bukh1253]: *Ṣaḥīḥ al-Bukhārī*, no. 1253.
+[^bukh1269]: *Ṣaḥīḥ al-Bukhārī*, no. 1269.
 [^bukh1270]: *Ṣaḥīḥ al-Bukhārī*, no. 1270.
 [^bukh1284]: *Ṣaḥīḥ al-Bukhārī*, no. 1284.
 [^bukh1285]: *Ṣaḥīḥ al-Bukhārī*, no. 1285.
@@ -126,6 +129,7 @@ When news came of Jaʿfar's death he said, "Make food for the family of Jaʿfar,
 [^bukh1305]: *Ṣaḥīḥ al-Bukhārī*, no. 1305.
 [^bukh1311]: *Ṣaḥīḥ al-Bukhārī*, no. 1311.
 [^bukh1312]: *Ṣaḥīḥ al-Bukhārī*, no. 1312.
+[^bukh1319]: *Ṣaḥīḥ al-Bukhārī*, no. 1319.
 [^bukh1335]: *Ṣaḥīḥ al-Bukhārī*, no. 1335.
 [^bukh1337]: *Ṣaḥīḥ al-Bukhārī*, no. 1337.
 [^bukh1342]: *Ṣaḥīḥ al-Bukhārī*, no. 1342.
@@ -133,8 +137,10 @@ When news came of Jaʿfar's death he said, "Make food for the family of Jaʿfar,
 [^bukh1344]: *Ṣaḥīḥ al-Bukhārī*, no. 1344.
 [^bukh1356]: *Ṣaḥīḥ al-Bukhārī*, no. 1356.
 [^bukh1362]: *Ṣaḥīḥ al-Bukhārī*, no. 1362.
+[^bukh2298]: *Ṣaḥīḥ al-Bukhārī*, no. 2298.
 [^bukh5656]: *Ṣaḥīḥ al-Bukhārī*, no. 5656.
 [^bukh5664]: *Ṣaḥīḥ al-Bukhārī*, no. 5664.
+[^bukh6820]: *Ṣaḥīḥ al-Bukhārī*, no. 6820.
 [^musl916]: *Ṣaḥīḥ Muslim*, no. 916.
 [^musl916b]: *Ṣaḥīḥ Muslim*, no. 916, editor's note (taḥqīq).
 [^musl920]: *Ṣaḥīḥ Muslim*, no. 920.
@@ -150,6 +156,7 @@ When news came of Jaʿfar's death he said, "Make food for the family of Jaʿfar,
 [^musl972]: *Ṣaḥīḥ Muslim*, no. 972.
 [^musl974]: *Ṣaḥīḥ Muslim*, no. 974.
 [^musl977]: *Ṣaḥīḥ Muslim*, no. 977.
+[^musl1696]: *Ṣaḥīḥ Muslim*, no. 1696.
 [^s8.349]: *Subul al-Hudā*, 8:349.
 [^s8.350]: *Subul al-Hudā*, 8:350.
 [^s8.351]: *Subul al-Hudā*, 8:351.
@@ -180,6 +187,9 @@ When news came of Jaʿfar's death he said, "Make food for the family of Jaʿfar,
 [^s8.369]: *Subul al-Hudā*, 8:369.
 [^s8.370]: *Subul al-Hudā*, 8:370.
 [^s8.370t]: *Subul al-Hudā*, 8:370, editors' note (taḥqīq).
+[^s8.371]: *Subul al-Hudā*, 8:371.
+[^s8.372]: *Subul al-Hudā*, 8:372.
+[^s8.372t]: *Subul al-Hudā*, 8:372, editors' note (taḥqīq).
 [^s8.375]: *Subul al-Hudā*, 8:375.
 [^s8.376]: *Subul al-Hudā*, 8:376.
 [^s8.376t]: *Subul al-Hudā*, 8:376, editors' note (taḥqīq).

@@ -122,7 +122,7 @@ The Prophet ﷺ named him among the ten of Quraysh who are in Paradise.[^s11.240
 
 The station of Abū Bakr ﵁, ʿUmar ﵁, ʿUthmān ﵁, ʿAlī ﵁, Saʿd, Saʿīd, Ṭalḥah ﵁, al-Zubayr ﵁ and ʿAbd al-Raḥmān with the Prophet ﷺ is said to have been one: they were in front of him in fighting and behind him in prayer.[^i3.87][^i3.88]
 
-On the words of [[Sūrat al-Nisāʾ]] (102) about those who are sick, Ibn ʿAbbās said that ʿAbd al-Raḥmān was wounded.[^bukh4599] Asked by his nephew al-Miswar b. Makhramah about Uḥud, he told him to read [[Sūrat Āl ʿImrān]] after its hundred and twentieth verse, where he would find their story.[^s4.231]
+On the words of [[Sūrat al-Nisāʾ]] (102) about those who are sick, Ibn ʿAbbās said that ʿAbd al-Raḥmān was wounded.[^bukh4599] Asked by his nephew [[al-Miswar b. Makhramah]] about Uḥud, he told him to read [[Sūrat Āl ʿImrān]] after its hundred and twentieth verse, where he would find their story.[^s4.231]
 
 ## After the Prophet ﷺ
 

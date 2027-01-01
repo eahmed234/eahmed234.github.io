@@ -142,7 +142,7 @@ Besides Ruqayyah and Umm Kulthūm, he married Fākhitah bint Ghazwān, mother of
 
 **His age.** He was eighty-two years and some months on the sound, well-known view; it is said that he was younger, and Ibn Ḥazm claimed that he had not reached eighty.[^i4.379] Another account gives ninety, or eighty-eight, the latter being called the sound view.[^s11.283]
 
-**Burial and funeral prayer.** In al-Zubayr b. Bakkār's report he was buried on the night of Saturday, between al-Maghrib and al-ʿIshāʾ, in Ḥashsh Kawkab, which he had bought and added to [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i4.379] Another account has him buried by night in al-Baqīʿ, his grave concealed, because his killers had the upper hand and he could not be buried openly. Jubayr b. Muṭʿim is said to have prayed over him; other reports name [[Ḥakīm b. Ḥizām]], al-Miswar b. Makhramah or Marwān, and it is also said that no prayer was said over him and that he was buried unwashed in his blood-stained clothes.[^s11.283]
+**Burial and funeral prayer.** In al-Zubayr b. Bakkār's report he was buried on the night of Saturday, between al-Maghrib and al-ʿIshāʾ, in Ḥashsh Kawkab, which he had bought and added to [[Jannat al-Baqīʿ|al-Baqīʿ]].[^i4.379] Another account has him buried by night in al-Baqīʿ, his grave concealed, because his killers had the upper hand and he could not be buried openly. Jubayr b. Muṭʿim is said to have prayed over him; other reports name [[Ḥakīm b. Ḥizām]], [[al-Miswar b. Makhramah]] or Marwān, and it is also said that no prayer was said over him and that he was buried unwashed in his blood-stained clothes.[^s11.283]
 
 ## References
 

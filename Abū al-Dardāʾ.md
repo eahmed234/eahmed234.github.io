@@ -53,7 +53,7 @@ The Prophet ﷺ made Salmān and Abū al-Dardāʾ brothers.[^bukh1968] Salmān v
 
 [[Anas b. Mālik|Anas]] ﵁ said that when the Prophet ﷺ died only four had collected the Qurʾān: Abū al-Dardāʾ, [[Muʿādh b. Jabal]] ﵁, [[Zayd b. Thābit]] ﵁ and Abū Zayd.[^bukh5004] He is also one of six men of the Anṣār named as having collected it in the Prophet's ﷺ time,[^s11.330] and one of seven Companions famous for their recitation.[^s11.333]
 
-Abū al-Dardāʾ narrated from the Prophet ﷺ and from Zayd b. Thābit, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, Abū Umāmah and Faḍālah b. ʿUbayd. Those who narrated from him include his son Bilāl, his wife Umm al-Dardāʾ, Abū Idrīs al-Khawlānī, Suwayd b. Ghafalah, Jubayr b. Nufayr, Zayd b. Wahb and ʿAlqamah b. Qays.[^i4.622] Among his reports is that he was sitting with the Prophet ﷺ when [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ came to him after a quarrel.[^bukh3661]
+Abū al-Dardāʾ narrated from the Prophet ﷺ and from Zayd b. Thābit, [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, Abū Umāmah and [[Faḍālah b. ʿUbayd]]. Those who narrated from him include his son Bilāl, his wife Umm al-Dardāʾ, Abū Idrīs al-Khawlānī, Suwayd b. Ghafalah, Jubayr b. Nufayr, Zayd b. Wahb and ʿAlqamah b. Qays.[^i4.622] Among his reports is that he was sitting with the Prophet ﷺ when [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ came to him after a quarrel.[^bukh3661]
 
 ## In al-Shām
 

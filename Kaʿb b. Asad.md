@@ -27,7 +27,7 @@ Kaʿb b. Asad al-Quraẓī was the chief of [[Banū Qurayẓah]], a Jewish peopl
 
 ## The expulsion of Banū al-Naḍīr
 
-When [[Banū al-Naḍīr]] were [[Ghazwat Banī al-Naḍīr|ordered to leave]], [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] asked Kaʿb to support them. Kaʿb answered that not one man of his people would break the covenant.[^s4.320] Sallām b. Mishkam, warning [[Ḥuyayy b. Akhṭab]] not to rely on Ibn Ubayy, reported Kaʿb's refusal in these terms: no man of Banū Qurayẓah would break the covenant while he was alive.[^s4.321]
+When [[Banū al-Naḍīr]] were [[Ghazwat Banī al-Naḍīr|ordered to leave]], [[ʿAbdullāh b. Ubayy b. Salūl|ʿAbdullāh b. Ubayy]] asked Kaʿb to support them. Kaʿb answered that not one man of his people would break the covenant.[^s4.320] [[Sallām b. Mishkam]], warning [[Ḥuyayy b. Akhṭab]] not to rely on Ibn Ubayy, reported Kaʿb's refusal in these terms: no man of Banū Qurayẓah would break the covenant while he was alive.[^s4.321]
 
 After Banū al-Naḍīr had gone, ʿAmr b. Saʿdā, a Jew, urged Banū Qurayẓah to follow Muḥammad, saying that they knew he was a prophet. Al-Zabīr b. Bāṭā said that he had read his description in the Torah. Kaʿb asked him what kept him from following, and al-Zabīr replied that it was Kaʿb himself, the holder of their covenant: if Kaʿb followed, they would follow, and if he refused, they would refuse.[^s4.326]
 

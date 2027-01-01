@@ -44,7 +44,7 @@ Records were kept too. Al-Zubayr and Jahm b. Saʿd wrote down the property of th
 | Scribe | What is recorded of him as a scribe |
 | --- | --- |
 | Abān b. Saʿīd b. al-ʿĀṣ | Named as a scribe; he accepted Islam after al-Ḥudaybiyah, on the sound view, and died in the year 13.[^s11.375] |
-| Ubayy b. Kaʿb | Wrote for Junādah al-Azdī, and to al-Mundhir b. Sāwā and [[al-ʿAlāʾ b. al-Ḥaḍramī]].[^s11.376] |
+| Ubayy b. Kaʿb | Wrote for Junādah al-Azdī, and to [[al-Mundhir b. Sāwā]] and [[al-ʿAlāʾ b. al-Ḥaḍramī]].[^s11.376] |
 | [[al-Arqam b. Abī al-Arqam]] | Wrote grants for ʿAbd Yaghūth b. Waʿlah, ʿĀṣim b. al-Ḥārith and al-Ajabb of [[Banū Sulaym]].[^s11.377] |
 | [[Buraydah b. al-Ḥuṣayb]] | Wrote on the Prophet's ﷺ behalf the grant of land to Mujjāʿah b. Murārah.[^s11.379] |
 | [[Thābit b. Qays]] | Wrote the document on the *ṣadaqah* for Thumālah and al-Ḥuddān.[^s11.378] |
@@ -88,7 +88,7 @@ Ibn Khaṭal used to change the words dictated to him, writing "Merciful, Forgiv
 
 ## After the Prophet ﷺ
 
-After the fighting at al-Yamāmah, where many were killed, ʿUmar urged [[Abū Bakr al-Ṣiddīq|Abū Bakr]] to collect the Qurʾān. Abū Bakr gave the task to Zayd, telling him, "You used to write down the revelation for the Messenger of Allāh ﷺ". Zayd gathered it from pieces of hide or cloth, shoulder-blades, palm stalks and the breasts of men. The sheets remained with Abū Bakr, then with ʿUmar, then with [[Ḥafṣah bint ʿUmar]] ﵂.[^bukh4679]
+After the fighting at [[al-Yamāmah]], where many were killed, ʿUmar urged [[Abū Bakr al-Ṣiddīq|Abū Bakr]] to collect the Qurʾān. Abū Bakr gave the task to Zayd, telling him, "You used to write down the revelation for the Messenger of Allāh ﷺ". Zayd gathered it from pieces of hide or cloth, shoulder-blades, palm stalks and the breasts of men. The sheets remained with Abū Bakr, then with ʿUmar, then with [[Ḥafṣah bint ʿUmar]] ﵂.[^bukh4679]
 
 ## Points of difference
 

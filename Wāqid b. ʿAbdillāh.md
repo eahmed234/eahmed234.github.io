@@ -26,7 +26,7 @@ primary_source: "*al-Iṣābah*, no. 9117 (6:465–466); *Subul al-Hudā*, 4:120
 # Wāqid b. ʿAbdillāh (واقد بن عبد الله التميمي) ﵁
 *Ally of Banū ʿAdī who was present at Badr and shot ʿAmr b. al-Ḥaḍramī at Nakhlah*[^i6.465][^s4.120]
 
-Wāqid b. ʿAbdillāh al-Tamīmī al-Yarbūʿī ﵁ was a Companion known for shooting ʿAmr b. al-Ḥaḍramī dead at Nakhlah.[^i6.465] ʿAmr was the first to be killed at the hands of the Muslims.[^s6.18]
+Wāqid b. ʿAbdillāh al-Tamīmī al-Yarbūʿī ﵁ was a Companion known for shooting [[ʿAmr b. al-Ḥaḍramī]] dead at Nakhlah.[^i6.465] ʿAmr was the first to be killed at the hands of the Muslims.[^s6.18]
 
 ## Name and lineage
 

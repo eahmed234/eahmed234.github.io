@@ -73,7 +73,7 @@ After the Prophet's ﷺ death al-Faḍl went to al-Shām to fight in jihād.[^s1
 
 According to one view, he died in the region of al-Urdunn (Jordan) in the plague of ʿAmawās in 18 AH, in the caliphate of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^s11.116] Al-Wāqidī held that he died in that plague, and al-Zubayr and Ibn Abī Ḥātim followed him; [[Ibn Saʿd]] placed his death in the region of al-Urdunn in ʿUmar's caliphate.[^i5.288]
 
-Ibn al-Sakan said that he was killed on the day of Ajnādayn, in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁; it is also said that he was killed at al-Yarmūk.[^i5.288] *Al-Istīʿāb* has that he was killed on the day of al-Yamāmah in 15 AH, to which Ibn Fatḥūn objected that al-Yamāmah was undisputedly in Abū Bakr's time, in 11 or 12 AH.[^i5.288] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] relies on the view that he died in the caliphate of Abū Bakr, which [[al-Bukhārī]] also affirmed.[^i5.288]
+Ibn al-Sakan said that he was killed on the day of Ajnādayn, in the caliphate of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁; it is also said that he was killed at al-Yarmūk.[^i5.288] *Al-Istīʿāb* has that he was killed on the day of [[al-Yamāmah]] in 15 AH, to which Ibn Fatḥūn objected that al-Yamāmah was undisputedly in Abū Bakr's time, in 11 or 12 AH.[^i5.288] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] relies on the view that he died in the caliphate of Abū Bakr, which [[al-Bukhārī]] also affirmed.[^i5.288]
 
 ## References
 

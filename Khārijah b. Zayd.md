@@ -44,7 +44,7 @@ His daughter Ḥabībah ﵂ became the wife of Abū Bakr; her name is also given
 
 Khārijah was among those who gave the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]], on the night whose known number is seventy-three men and two women.[^s3.213][^s3.215]
 
-After the [[al-Hijrah ilā al-Madīnah|Hijrah]], Abū Bakr lodged at al-Sunḥ with Khubayb b. Isāf of Banū al-Ḥārith; it is also said that he lodged with Khārijah.[^s3.266] In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Companions, he paired Abū Bakr with Khārijah.[^s3.363][^s3.365]
+After the [[al-Hijrah ilā al-Madīnah|Hijrah]], Abū Bakr lodged at al-Sunḥ with [[Khubayb b. Isāf]] of Banū al-Ḥārith; it is also said that he lodged with Khārijah.[^s3.266] In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ made between his Companions, he paired Abū Bakr with Khārijah.[^s3.363][^s3.365]
 
 ## Badr
 

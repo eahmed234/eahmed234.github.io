@@ -70,7 +70,7 @@ Asʿad was seized by *al-shawkah*, a redness that spreads over the face.[^s12.20
 
 He died in the year of the Prophet's ﷺ arrival, before the mosque was finished, of *al-dhubḥah* and *al-shahqah*,[^s12.53] and before [[Ghazwat Badr al-Kubrā|Badr]].[^i1.209] Al-Wāqidī places his death at the head of nine months from the Hijrah,[^i1.208] Ibn Isḥāq in Shawwāl,[^i1.209] and Ibn al-Athīr in Shawwāl, seven months after the arrival.[^s12.52] Ibn al-Jawzī, however, places it in the second year.[^s12.52]
 
-Al-Baghawī had heard that he was the first of the Companions to die after the Hijrah and the first over whom the Prophet ﷺ offered the funeral prayer.[^i1.209] According to another account the first Muslim to die after the Prophet's ﷺ arrival was the Prophet's host, Kulthūm b. al-Hidm, and Asʿad died after him.[^s12.53] The Anṣār say that Asʿad was the first to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]]; the [[al-Muhājirūn|Muhājirūn]] say it was [[ʿUthmān b. Maẓʿūn]] ﵁.[^i1.209]
+Al-Baghawī had heard that he was the first of the Companions to die after the Hijrah and the first over whom the Prophet ﷺ offered the funeral prayer.[^i1.209] According to another account the first Muslim to die after the Prophet's ﷺ arrival was the Prophet's host, [[Kulthūm b. al-Hidm]], and Asʿad died after him.[^s12.53] The Anṣār say that Asʿad was the first to be buried in [[Jannat al-Baqīʿ|al-Baqīʿ]]; the [[al-Muhājirūn|Muhājirūn]] say it was [[ʿUthmān b. Maẓʿūn]] ﵁.[^i1.209]
 
 After his death Banū al-Najjār asked the Prophet ﷺ to appoint them another *naqīb*. He replied, "You are my maternal uncles … and I am your *naqīb*", not wishing to single out some of them over others.[^s12.53]
 

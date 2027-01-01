@@ -152,7 +152,7 @@ He was killed in Jumādā al-Ūlā of 36 AH by ʿAmr b. Jurmūz of [[Banū Tamī
 
 ### Debt and estate
 
-al-Zubayr left no dīnār or dirham, only lands, among them al-Ghābah, and houses in Madīnah, al-Baṣrah, al-Kūfah and Egypt. His debt had arisen because people brought him money to keep and he would take it only as a loan, for fear it might be lost. ʿAbdullāh reckoned it at two million two hundred thousand. He paid it, partly by selling al-Ghābah, which al-Zubayr had bought for 170,000, for 1,600,000, and then proclaimed at the pilgrimage for four years that any creditor should come forward before he divided the inheritance. al-Zubayr had four wives, and each received 1,200,000.[^bukh3129] [[Ḥakīm b. Ḥizām]] ﵁ was among those to whom he owed money.[^b11.275]
+al-Zubayr left no dīnār or dirham, only lands, among them [[al-Ghābah]], and houses in Madīnah, al-Baṣrah, al-Kūfah and Egypt. His debt had arisen because people brought him money to keep and he would take it only as a loan, for fear it might be lost. ʿAbdullāh reckoned it at two million two hundred thousand. He paid it, partly by selling al-Ghābah, which al-Zubayr had bought for 170,000, for 1,600,000, and then proclaimed at the pilgrimage for four years that any creditor should come forward before he divided the inheritance. al-Zubayr had four wives, and each received 1,200,000.[^bukh3129] [[Ḥakīm b. Ḥizām]] ﵁ was among those to whom he owed money.[^b11.275]
 
 ## Disputed points
 

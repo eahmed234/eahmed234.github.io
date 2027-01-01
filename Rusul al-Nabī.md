@@ -43,7 +43,7 @@ The Prophet ﷺ also asked three times who would take his letter to the tyrant o
 
 ## To Persia
 
-[[ʿAbdullāh b. Ḥudhāfah al-Sahmī]] ﵁, an early Muslim who had emigrated to [[Abyssinia]],[^s11.361] took the letter to Kisrā. The Prophet ﷺ ordered him to give it to the chief of [[al-Baḥrayn]], who passed it to Kisrā. Kisrā read it and tore it up; Ibn al-Musayyab, it is thought, said that the Prophet ﷺ then prayed that they be torn utterly to pieces.[^bukh4424] Kisrā then had his governor in Yemen, Bādhān, send two men to the Prophet ﷺ. The Prophet told them that his Lord had killed their lord that night, and when they brought this back Bādhān accepted Islam. It is also said that the news of Kisrā's death reached Bādhān while he was ill, and that he told his horsemen (*asāwirah*) to follow this man.[^s11.362]
+[[ʿAbdullāh b. Ḥudhāfah al-Sahmī]] ﵁, an early Muslim who had emigrated to [[Abyssinia]],[^s11.361] took the letter to Kisrā. The Prophet ﷺ ordered him to give it to the chief of [[al-Baḥrayn]], who passed it to Kisrā. Kisrā read it and tore it up; Ibn al-Musayyab, it is thought, said that the Prophet ﷺ then prayed that they be torn utterly to pieces.[^bukh4424] Kisrā then had his governor in Yemen, [[Bādhān]], send two men to the Prophet ﷺ. The Prophet told them that his Lord had killed their lord that night, and when they brought this back Bādhān accepted Islam. It is also said that the news of Kisrā's death reached Bādhān while he was ill, and that he told his horsemen (*asāwirah*) to follow this man.[^s11.362]
 
 ## To Abyssinia
 
@@ -55,17 +55,17 @@ The Prophet ﷺ also asked three times who would take his letter to the tyrant o
 
 ## To al-Shām and its borders
 
-[[Shujāʿ b. Wahb]] ﵁ was sent to al-Ḥārith b. Abī Shamir al-Ghassānī, king of al-Balqāʾ.[^s11.358] He found him in the Ghūṭah of Damascus. Al-Ḥārith's Roman chamberlain, Murī, believed in the Prophet ﷺ, but al-Ḥārith threw the letter down and threatened to march against him until Qayṣar told him not to. The Prophet ﷺ said, "May his kingship perish," and of Murī, "He has spoken the truth."[^s11.359] Ṣudayy b. ʿAjlān is also named as sent to Jabalah b. al-Ayham.[^s11.359]
+[[Shujāʿ b. Wahb]] ﵁ was sent to [[al-Ḥārith b. Abī Shamir]] al-Ghassānī, king of al-Balqāʾ.[^s11.358] He found him in the Ghūṭah of Damascus. Al-Ḥārith's Roman chamberlain, Murī, believed in the Prophet ﷺ, but al-Ḥārith threw the letter down and threatened to march against him until Qayṣar told him not to. The Prophet ﷺ said, "May his kingship perish," and of Murī, "He has spoken the truth."[^s11.359] Ṣudayy b. ʿAjlān is also named as sent to Jabalah b. al-Ayham.[^s11.359]
 
-[[Khālid b. al-Walīd]] ﵁ was sent to Ukaydir, lord of Dūmah, captured him and brought him to the Prophet ﷺ, who made peace with him on the *jizyah* (tax).[^s11.351] Wāthilah b. al-Asqaʿ ﵁ was sent with Khālid on this mission.[^s11.373] Ḥurayth b. Zayd al-Khayl ﵁ and Ḥarmalah b. Ḥurayth ﵁ were sent to Yuḥannah b. Ruʾbah al-Aylī.[^s11.350]
+[[Khālid b. al-Walīd]] ﵁ was sent to Ukaydir, lord of Dūmah, captured him and brought him to the Prophet ﷺ, who made peace with him on the *jizyah* (tax).[^s11.351] [[Wāthilah b. al-Asqaʿ]] ﵁ was sent with Khālid on this mission.[^s11.373] Ḥurayth b. Zayd al-Khayl ﵁ and Ḥarmalah b. Ḥurayth ﵁ were sent to Yuḥannah b. Ruʾbah al-Aylī.[^s11.350]
 
 ## To al-Baḥrayn, ʿUmān and al-Yamāmah
 
-Al-ʿAlāʾ b. al-Ḥaḍramī ﵁ was sent to al-Mundhir b. Sāwā, king of al-Baḥrayn, before the Prophet's ﷺ return from [[al-Jiʿrānah]], or, it is said, before the Conquest. Al-Mundhir accepted Islam, and the Prophet ﷺ wrote to him that he would not remove him from his office as long as he acted rightly, and that those who remained Jews or Magians owed the *jizyah*.[^s11.364] [[Abū Hurayrah]] ﵁ went with al-ʿAlāʾ, and the Prophet ﷺ charged that he be treated well.[^s11.364] Qudāmah b. Maẓʿūn ﵁ was also sent to al-Mundhir, and the Prophet ﷺ wrote to al-Mundhir to hand the *jizyah* of his land to Qudāmah and Abū Hurayrah.[^s11.370][^s11.376]
+Al-ʿAlāʾ b. al-Ḥaḍramī ﵁ was sent to [[al-Mundhir b. Sāwā]], king of al-Baḥrayn, before the Prophet's ﷺ return from [[al-Jiʿrānah]], or, it is said, before the Conquest. Al-Mundhir accepted Islam, and the Prophet ﷺ wrote to him that he would not remove him from his office as long as he acted rightly, and that those who remained Jews or Magians owed the *jizyah*.[^s11.364] [[Abū Hurayrah]] ﵁ went with al-ʿAlāʾ, and the Prophet ﷺ charged that he be treated well.[^s11.364] [[Qudāmah b. Maẓʿūn]] ﵁ was also sent to al-Mundhir, and the Prophet ﷺ wrote to al-Mundhir to hand the *jizyah* of his land to Qudāmah and Abū Hurayrah.[^s11.370][^s11.376]
 
 [[ʿAmr b. al-ʿĀṣ]] ﵁ was sent to the two kings of ʿUmān, Jayfar and ʿAbd, sons of al-Julandā, of al-Azd; of the two, Jayfar was the king. Both accepted Islam and left him to deal with the *ṣadaqah* and to judge among them, and he was still there when the Prophet ﷺ died.[^s11.365]
 
-Salīṭ b. ʿAmr ﵁ was sent to Hawdhah b. ʿAlī al-Ḥanafī and [[Thumāmah b. Uthāl]].[^s11.357] Hawdhah honoured him and replied that he would follow if given a share in the command. The Prophet ﷺ said that he would not give him so much as an unripe date from the land.[^s11.357][^s11.358]
+Salīṭ b. ʿAmr ﵁ was sent to [[Hawdhah b. ʿAlī]] al-Ḥanafī and [[Thumāmah b. Uthāl]].[^s11.357] Hawdhah honoured him and replied that he would follow if given a share in the command. The Prophet ﷺ said that he would not give him so much as an unripe date from the land.[^s11.357][^s11.358]
 
 ʿAmr b. Umayyah carried a letter to [[Musaylimah al-Kadhdhāb|Musaylimah]] calling him to Islam. Musaylimah claimed to be a prophet and asked to share the land, and the Prophet's ﷺ answer was sent with al-Sāʾib b. al-ʿAwwām ﵁, brother of al-Zubayr.[^s11.358]
 
@@ -81,9 +81,9 @@ Al-Muhājir b. Abī Umayyah ﵁, full brother of [[Umm Salamah]] ﵂, was sent t
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] said that the Prophet ﷺ fought al-Aswad, Musaylimah, Ṭulayḥah and their followers by means of envoys, and that his illness did not divert him from the command of Allāh.[^s11.360]
 
-- Wabr, or Wabarah, b. Yuḥannas ﵁ was sent to Dādhawayh, Fayrūz al-Daylamī and Jushaysh al-Daylamī in Yemen so that they should kill al-Aswad al-ʿAnsī, in the illness of which the Prophet ﷺ died.[^s11.374]
+- Wabr, or Wabarah, b. Yuḥannas ﵁ was sent to Dādhawayh, Fayrūz al-Daylamī and Jushaysh al-Daylamī in Yemen so that they should kill [[al-Aswad al-ʿAnsī]], in the illness of which the Prophet ﷺ died.[^s11.374]
 - Ḍirār b. al-Azwar ﵁ was sent regarding al-Aswad and Ṭulayḥah, and also to Banū al-Ṣaydāʾ and some of Banū al-Duʾil.[^s11.360]
-- Ziyād b. Ḥanẓalah ﵁ was sent to Qays b. ʿĀṣim and al-Zibriqān b. Badr, that they should help one another against Musaylimah, Ṭulayḥah and al-Aswad.[^s11.357]
+- Ziyād b. Ḥanẓalah ﵁ was sent to [[Qays b. ʿĀṣim]] and [[al-Zibriqān b. Badr]], that they should help one another against Musaylimah, Ṭulayḥah and al-Aswad.[^s11.357]
 - It is related that [[Furāt b. Ḥayyān]] ﵁ was sent to Thumāmah b. Uthāl about fighting and killing Musaylimah.[^s11.369]
 
 ## Other missions

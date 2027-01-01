@@ -33,7 +33,7 @@ The expedition of [[Khālid b. al-Walīd]] ﵁ to al-ʿUzzā, a house at Nakhlah
 
 ## Al-ʿUzzā
 
-Al-ʿUzzā was a house at Nakhlah, standing on three acacia trees (*samurāt*). It was the greatest of the idols of [[Quraysh]] and of all [[Banū Kinānah|Kinānah]]. Its custodians and doorkeepers were Banū Shaybān of [[Banū Sulaym]], who were allies of [[Banū Hāshim]].[^s6.196] ʿAmr b. Luḥayy had told them that the Lord passed the winter at [[al-Ṭāʾif]] with [[al-Lāt]] and the summer with al-ʿUzzā. They therefore venerated it, built a house for it, and brought offerings to it as they did to the Kaʿbah.[^s6.196]
+Al-ʿUzzā was a house at Nakhlah, standing on three acacia trees (*samurāt*). It was the greatest of the idols of [[Quraysh]] and of all [[Banū Kinānah|Kinānah]]. Its custodians and doorkeepers were Banū Shaybān of [[Banū Sulaym]], who were allies of [[Banū Hāshim]].[^s6.196] [[ʿAmr b. Luḥayy]] had told them that the Lord passed the winter at [[al-Ṭāʾif]] with [[al-Lāt]] and the summer with al-ʿUzzā. They therefore venerated it, built a house for it, and brought offerings to it as they did to the Kaʿbah.[^s6.196]
 
 ## The expedition
 

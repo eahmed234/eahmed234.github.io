@@ -99,7 +99,7 @@ At [[Sariyyat al-Qaradah|al-Qaradah]], in Jumādā al-Ākhirah 3 AH, he led a hu
 
 At al-ʿĪṣ, with a hundred and seventy riders, he took a caravan with much silver belonging to [[Ṣafwān b. Umayyah]], and prisoners, among them [[Abū al-ʿĀṣ b. al-Rabīʿ]]. According to Ibn Isḥāq and al-Wāqidī, however, Abū al-ʿĀṣ escaped from the expedition.[^s6.83] Al-Zuhrī, followed by Ibn ʿUqbah, held that the caravan was taken not by this force but by [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁, [[Abū Jandal b. Suhayl|Abū Jandal]] and their companions on the sea coast.[^s6.83]
 
-At al-Ṭaraf, in Jumādā al-Ākhirah 6 AH, he went with fifteen men against Banū Thaʿlabah and returned after four nights with twenty camels, having met no fighting.[^s6.87][^s4.14]
+At al-Ṭaraf, in Jumādā al-Ākhirah 6 AH, he went with fifteen men against [[Banū Thaʿlabah]] and returned after four nights with twenty camels, having met no fighting.[^s6.87][^s4.14]
 
 In the same month the Prophet ﷺ sent him with five hundred men to Ḥismā against Judhām, after Diḥyah had been robbed. His force attacked at dawn, killed al-Hunayd, who had robbed Diḥyah, and al-Hunayd's son, and took a thousand camels, five thousand sheep and a hundred women and children.[^s6.88] Rifāʿah b. Zayd and others of Judhām came to Madīnah, and the Prophet ﷺ sent ʿAlī to order Zayd to return their captives and property, and he did.[^s6.89] It has also been held that this expedition was without doubt after [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]].[^s6.89]
 

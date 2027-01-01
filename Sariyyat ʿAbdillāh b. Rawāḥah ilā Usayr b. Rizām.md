@@ -40,7 +40,7 @@ When the news reached the Prophet ﷺ, he sent Ibn Rawāḥah secretly in Rama�
 
 ## The expedition
 
-The Prophet ﷺ then called on the people, and thirty men answered.[^s6.111] ʿAbdullāh b. Unays ﵁, who was one of them, said that the Messenger of Allāh ﷺ put Ibn Rawāḥah in command.[^s6.111] ʿAbdullāh b. ʿAtīk is also mentioned as one of the party.[^s6.111]
+The Prophet ﷺ then called on the people, and thirty men answered.[^s6.111] ʿAbdullāh b. Unays ﵁, who was one of them, said that the Messenger of Allāh ﷺ put Ibn Rawāḥah in command.[^s6.111] [[ʿAbdullāh b. ʿAtīk]] is also mentioned as one of the party.[^s6.111]
 
 At Khaybar they asked Usayr for a guarantee of safety so that they could put before him what they had come for, and he gave it on condition of the same from them. They told him that the Messenger of Allāh ﷺ had sent them so that he would come out to him, and that the Prophet ﷺ would appoint him over Khaybar and treat him well. They kept on at him until he agreed, eager for what was offered. The Jews whom he consulted opposed his going, saying that Muḥammad would never appoint a man of the Children of Israel, but Usayr answered that he would, and that "we have grown weary of war".[^s6.111]
 

@@ -73,7 +73,7 @@ In another report, from ʿIkrimah and *mursal* (lacking the Companion who transm
 
 ## The jinn at Nakhlah
 
-On the way back to Makkah, having despaired of good from Thaqīf, the Prophet ﷺ rose at Nakhlah in the depth of the night to pray, and a company of jinn passed by him.[^s2.443] According to Ibn Isḥāq they were seven of the jinn of Naṣībīn; they listened, and when he had finished they went back to their people as warners, having believed.[^s2.443] In a report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁, graded *ṣaḥīḥ* by al-Ḥākim, they came down upon him as he recited at Baṭn Nakhlah; they were nine, one of them Zawbaʿah, and Allāh revealed the verses about them,[^s2.444] beginning at al-Aḥqāf 29.[^s2.443] According to a report of Kaʿb al-Aḥbār, their people then came to him, three hundred strong, and he appointed them a time of the night at al-Ḥajūn.[^s2.444]
+On the way back to Makkah, having despaired of good from Thaqīf, the Prophet ﷺ rose at Nakhlah in the depth of the night to pray, and a company of jinn passed by him.[^s2.443] According to Ibn Isḥāq they were seven of the jinn of Naṣībīn; they listened, and when he had finished they went back to their people as warners, having believed.[^s2.443] In a report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] ﵁, graded *ṣaḥīḥ* by al-Ḥākim, they came down upon him as he recited at Baṭn Nakhlah; they were nine, one of them Zawbaʿah, and Allāh revealed the verses about them,[^s2.444] beginning at al-Aḥqāf 29.[^s2.443] According to a report of Kaʿb al-Aḥbār, their people then came to him, three hundred strong, and he appointed them a time of the night at [[al-Ḥajūn]].[^s2.444]
 
 ## Return to Makkah
 

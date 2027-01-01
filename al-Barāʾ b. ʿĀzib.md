@@ -40,7 +40,7 @@ Al-Barāʾ b. ʿĀzib ﵁ was a Companion of the [[al-Anṣār|Anṣār]], of [[
 
 He was al-Barāʾ b. ʿĀzib b. al-Ḥārith b. ʿAdī b. Jusham b. Majdaʿah b. Ḥārithah b. al-Ḥārith b. ʿAmr b. Mālik b. al-Aws al-Anṣārī al-Awsī. His kunyah was Abū ʿUmārah; it is also said to have been Abū ʿAmr. Ibn al-Kalbī left Majdaʿah out of the lineage, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers more correct.[^i1.411]
 
-His father ʿĀzib accepted Islam; no mention of him is heard in the accounts of the campaigns.[^i3.460] His maternal uncle was Abū Burdah b. Niyār.[^bukh955] His brother ʿUbayd b. ʿĀzib was one of the ten Companions whom [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ sent to al-Kūfah with [[ʿAmmār b. Yāsir]] ﵁.[^i4.344] His son Yazīd married Umm Sahl bint Abī Ḥathmah, who bore him a son, Makhlad.[^i8.414] He also had a daughter, Ḥafṣah.[^i4.344]
+His father ʿĀzib accepted Islam; no mention of him is heard in the accounts of the campaigns.[^i3.460] His maternal uncle was [[Abū Burdah b. Niyār]].[^bukh955] His brother ʿUbayd b. ʿĀzib was one of the ten Companions whom [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ sent to al-Kūfah with [[ʿAmmār b. Yāsir]] ﵁.[^i4.344] His son Yazīd married Umm Sahl bint Abī Ḥathmah, who bore him a son, Makhlad.[^i8.414] He also had a daughter, Ḥafṣah.[^i4.344]
 
 ## The Hijrah
 

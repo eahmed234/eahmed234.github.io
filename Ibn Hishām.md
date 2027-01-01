@@ -35,7 +35,7 @@ The book is ascribed to Ibn Hishām because he revised Ibn Isḥāq's work, addi
 
 One of his additions, taken from someone he trusted, is about [[Abū ʿĀmir al-Ashʿarī]] ﵁ meeting ten brothers at [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|Awṭās]], which is not in al-Bakkāʾī's transmission of Ibn Isḥāq. In Ibn Hishām's account the tenth brother does not kill Abū ʿĀmir, who dies when two brothers, al-ʿAlāʾ and Awfā, sons of al-Ḥārith, shoot him; Muḥammad b. ʿUmar and Ibn Saʿd, however, held firmly that the tenth brother did not embrace Islam and that he killed Abū ʿĀmir.[^s6.208]
 
-He also records that most of those who know poetry deny that certain verses are al-Zibriqān b. Badr's.[^s6.289] He explains words as well, such as *humazah*, one who reviles a man openly, and *lumazah*, one who finds fault with people secretly.[^s2.465]
+He also records that most of those who know poetry deny that certain verses are [[al-Zibriqān b. Badr]]'s.[^s6.289] He explains words as well, such as *humazah*, one who reviles a man openly, and *lumazah*, one who finds fault with people secretly.[^s2.465]
 
 On some points he differs from Ibn Isḥāq. For the expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]], Ibn Isḥāq named [[Abū Dharr al-Ghifārī]] ﵁ as the Prophet's ﷺ deputy over [[al-Madīnah al-Munawwarah|Madīnah]], while Ibn Hishām, like [[al-Wāqidī|Muḥammad b. ʿUmar]] and [[Ibn Saʿd]], named [[ʿUthmān b. ʿAffān]] ﵁.[^s5.175]
 

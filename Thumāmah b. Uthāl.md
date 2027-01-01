@@ -19,7 +19,7 @@ primary_source: "*al-Iṣābah*, 1:525–526 (no. 963); *Ṣaḥīḥ al-Bukhār
 
 *Chief of al-Yamāmah who withheld its wheat from Quraysh*
 
-Thumāmah b. Uthāl ﵁ was a man of [[Banū Ḥanīfah]] and chief of the people of al-Yamāmah.[^musl1764] Horsemen of the Prophet ﷺ brought him captive and tied him in the mosque; he accepted Islam after being released, and he swore that no grain of wheat would reach the Makkans from al-Yamāmah without the Prophet's ﷺ leave.[^bukh4372] When the people of al-Yamāmah apostatised, he held firm to Islam.[^i1.526]
+Thumāmah b. Uthāl ﵁ was a man of [[Banū Ḥanīfah]] and chief of the people of [[al-Yamāmah]].[^musl1764] Horsemen of the Prophet ﷺ brought him captive and tied him in the mosque; he accepted Islam after being released, and he swore that no grain of wheat would reach the Makkans from al-Yamāmah without the Prophet's ﷺ leave.[^bukh4372] When the people of al-Yamāmah apostatised, he held firm to Islam.[^i1.526]
 
 ## Name and lineage
 
@@ -33,7 +33,7 @@ The Prophet ﷺ sent horsemen towards Najd, and they brought back Thumāmah and 
 
 In another version Thumāmah had earlier come to the Prophet ﷺ as the envoy of [[Musaylimah al-Kadhdhāb|Musaylimah]] and wanted to assassinate him, and the Prophet ﷺ prayed to be given power over him. He then entered [[al-Madīnah al-Munawwarah|Madīnah]] while still a polytheist, intending the ʿumrah, lost his way in it and was seized.[^s6.71]
 
-Another account gives a later date and a different occasion. In Rajab of 9 AH the Prophet ﷺ sent [[al-ʿAlāʾ b. al-Ḥaḍramī]] to al-Mundhir b. Sāwā, who accepted Islam. On his way back al-ʿAlāʾ passed through al-Yamāmah, where Thumāmah asked him, "Are you the messenger of Muḥammad?" When he said yes, Thumāmah told him, "You will never reach him." Thumāmah's uncle ʿĀmir asked him what he had against the man. The Prophet ﷺ said, "O Allāh, guide ʿĀmir and give me power over Thumāmah," and ʿĀmir accepted Islam and Thumāmah was taken captive.[^i3.471]
+Another account gives a later date and a different occasion. In Rajab of 9 AH the Prophet ﷺ sent [[al-ʿAlāʾ b. al-Ḥaḍramī]] to [[al-Mundhir b. Sāwā]], who accepted Islam. On his way back al-ʿAlāʾ passed through al-Yamāmah, where Thumāmah asked him, "Are you the messenger of Muḥammad?" When he said yes, Thumāmah told him, "You will never reach him." Thumāmah's uncle ʿĀmir asked him what he had against the man. The Prophet ﷺ said, "O Allāh, guide ʿĀmir and give me power over Thumāmah," and ʿĀmir accepted Islam and Thumāmah was taken captive.[^i3.471]
 
 After the capture the Prophet ﷺ went back to his household, had what food they had gathered and sent to him, and ordered that his milch camel be taken to him morning and evening, but this did not suffice Thumāmah.[^s6.71][^s6.72]
 

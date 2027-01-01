@@ -32,7 +32,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (vol. 2, pp. 152–153)"
 
 ## Cause
 
-ʿUrwah al-Raḥḥāl b. ʿUtbah took a caravan (*laṭīmah*) of al-Nuʿmān b. al-Mundhir under his protection. Al-Barrāḍ b. Qays, one of Banū Ḍamrah, asked him, "Do you give it protection against Kinānah?" He answered, "Yes, and against all creation." ʿUrwah set out with the caravan, and al-Barrāḍ set out looking for a moment when he was off his guard. At Tayman Dhī Ṭalāl in al-ʿĀliyah such a moment came, and al-Barrāḍ sprang on him and killed him in the sacred month.[^s2.152]
+ʿUrwah al-Raḥḥāl b. ʿUtbah took a caravan (*laṭīmah*) of al-Nuʿmān b. al-Mundhir under his protection. Al-Barrāḍ b. Qays, one of [[Banū Ḍamrah]], asked him, "Do you give it protection against Kinānah?" He answered, "Yes, and against all creation." ʿUrwah set out with the caravan, and al-Barrāḍ set out looking for a moment when he was off his guard. At Tayman Dhī Ṭalāl in al-ʿĀliyah such a moment came, and al-Barrāḍ sprang on him and killed him in the sacred month.[^s2.152]
 
 ## The first day
 
@@ -54,7 +54,7 @@ The uncles of the Messenger of Allāh ﷺ took him out with them, and he was pre
 
 The last of the days of al-Fijār came when Hawāzin and Kinānah agreed to meet the following year at ʿUkāẓ, and they came to the appointment. Ḥarb b. Umayyah was the chief of Quraysh and Kinānah. ʿUtbah b. Rabīʿah was an orphan in his care, and Ḥarb feared his going out with him. ʿUtbah went out without his permission, and the first Ḥarb knew of it, ʿUtbah was on his camel between the two lines, calling: "People of Muḍar, for what are you destroying one another?"[^s2.152]
 
-Hawāzin asked him what he was calling to. He said it was to peace, on the terms that his side would pay the blood-money for the slain of Hawāzin and that Hawāzin would forgo its own claim of blood against them. Asked how that would be done, he said that they would hand over hostages. Hawāzin asked who would guarantee this, and he answered that he would: "I am ʿUtbah b. Rabīʿah b. ʿAbd Shams." Hawāzin and Kinānah agreed, and forty men were handed over to Hawāzin, among them [[Ḥakīm b. Ḥizām]] ﵁. When Banū ʿĀmir b. Ṣaʿṣaʿah saw the hostages in their hands, they forwent the blood and released them, and the war came to an end.[^s2.152]
+Hawāzin asked him what he was calling to. He said it was to peace, on the terms that his side would pay the blood-money for the slain of Hawāzin and that Hawāzin would forgo its own claim of blood against them. Asked how that would be done, he said that they would hand over hostages. Hawāzin asked who would guarantee this, and he answered that he would: "I am ʿUtbah b. Rabīʿah b. ʿAbd Shams." Hawāzin and Kinānah agreed, and forty men were handed over to Hawāzin, among them [[Ḥakīm b. Ḥizām]] ﵁. When [[Banū ʿĀmir b. Ṣaʿṣaʿah]] saw the hostages in their hands, they forwent the blood and released them, and the war came to an end.[^s2.152]
 
 It used to be said that no poor man of Quraysh became a chief except ʿUtbah and [[Abū Ṭālib]], who became chiefs without wealth.[^s2.152]
 

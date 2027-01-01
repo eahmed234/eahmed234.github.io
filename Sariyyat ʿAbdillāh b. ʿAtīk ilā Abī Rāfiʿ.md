@@ -26,7 +26,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:102–111); Ṣaḥīḥ al-B
 
 *The expedition of ʿAbdullāh b. ʿAtīk against Abū Rāfiʿ*
 
-The expedition of ʿAbdullāh b. ʿAtīk was a party of the [[al-Anṣār|Anṣār]] that the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent to kill Abū Rāfiʿ, a Jew who used to harm him and give help against him. Ibn ʿAtīk commanded it.[^bukh4039] Abū Rāfiʿ was ʿAbdullāh, or, it is also said, Sallām, b. Abī al-Ḥuqayq. He was at [[Khaybar]]; it is also said that he was in a fortress of his in the land of the Ḥijāz, and that is what is established from [[al-Barāʾ b. ʿĀzib]] in the *Ṣaḥīḥ*.[^s6.102] The party reached him by night and killed him, and Ibn ʿAtīk was injured in a fall on the way out.[^bukh4039] The date of the expedition is disputed.[^s6.105]
+The expedition of [[ʿAbdullāh b. ʿAtīk]] was a party of the [[al-Anṣār|Anṣār]] that the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent to kill Abū Rāfiʿ, a Jew who used to harm him and give help against him. Ibn ʿAtīk commanded it.[^bukh4039] Abū Rāfiʿ was ʿAbdullāh, or, it is also said, Sallām, b. Abī al-Ḥuqayq. He was at [[Khaybar]]; it is also said that he was in a fortress of his in the land of the Ḥijāz, and that is what is established from [[al-Barāʾ b. ʿĀzib]] in the *Ṣaḥīḥ*.[^s6.102] The party reached him by night and killed him, and Ibn ʿAtīk was injured in a fall on the way out.[^bukh4039] The date of the expedition is disputed.[^s6.105]
 
 ## Background
 

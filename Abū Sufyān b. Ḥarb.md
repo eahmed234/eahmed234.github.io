@@ -58,7 +58,7 @@ He was also among the nobles of [[Quraysh]] who went to [[Abū Ṭālib]] to see
 
 ### Rābigh and Badr
 
-The expedition of [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|ʿUbaydah b. al-Ḥārith]] met Abū Sufyān at a water called Aḥyāʾ, in Baṭn Rābigh. Abū Sufyān was over the polytheists, which al-Wāqidī holds to be the sound view; it is also said that it was Mikraz b. Ḥafṣ, or [[ʿIkrimah b. Abī Jahl]].[^s6.13]
+The expedition of [[Sariyyat ʿUbaydah b. al-Ḥārith ilā Baṭn Rābigh|ʿUbaydah b. al-Ḥārith]] met Abū Sufyān at a water called Aḥyāʾ, in Baṭn Rābigh. Abū Sufyān was over the polytheists, which al-Wāqidī holds to be the sound view; it is also said that it was [[Mikraz b. Ḥafṣ]], or [[ʿIkrimah b. Abī Jahl]].[^s6.13]
 
 The cause of the expedition of [[Ghazwat Badr al-Kubrā|Badr]] was the news that Abū Sufyān was coming from al-Shām with a thousand camels of Quraysh carrying great wealth.[^s4.18] Learning from some riders that Muḥammad ﷺ had called people out against him, he hired Ḍamḍam b. ʿAmr al-Ghifārī for twenty *mithqāl*s and sent him to [[Makkah al-Mukarramah|Makkah]].[^s4.19] He then turned the caravan off the road and took it along the coast, leaving Badr on his left. Once it was safe he sent word to Quraysh that they had come out to protect their caravan, men and wealth, that Allāh had saved them, and that they should go back.[^s4.28][^s4.29]
 
@@ -66,7 +66,7 @@ His son Ḥanẓalah was killed at Badr by [[Zayd b. Ḥārithah]] ﵁,[^s4.76] 
 
 ### al-Suwayq
 
-After Badr, Abū Sufyān forbade himself oil and vowed that no water would touch his head for *janābah* until he had taken vengeance. He set out with two hundred riders, was received by Sallām b. Mishkam of [[Banū al-Naḍīr]], and sent men to al-ʿUrayḍ, by [[al-Madīnah al-Munawwarah|Madīnah]], where they burned young palms and killed a man of the [[al-Anṣār|Anṣār]] and an ally of his. The Prophet ﷺ pursued him, and his party threw down their sacks of *sawīq* (roasted, ground grain) to lighten their flight, which gave the [[Ghazwat al-Suwayq]] its name.[^s4.174] He was also among merchants of Quraysh who went out with much silver on the occasion of the expedition of Zayd b. Ḥārithah to al-Qaradah.[^s6.32]
+After Badr, Abū Sufyān forbade himself oil and vowed that no water would touch his head for *janābah* until he had taken vengeance. He set out with two hundred riders, was received by [[Sallām b. Mishkam]] of [[Banū al-Naḍīr]], and sent men to al-ʿUrayḍ, by [[al-Madīnah al-Munawwarah|Madīnah]], where they burned young palms and killed a man of the [[al-Anṣār|Anṣār]] and an ally of his. The Prophet ﷺ pursued him, and his party threw down their sacks of *sawīq* (roasted, ground grain) to lighten their flight, which gave the [[Ghazwat al-Suwayq]] its name.[^s4.174] He was also among merchants of Quraysh who went out with much silver on the occasion of the expedition of Zayd b. Ḥārithah to al-Qaradah.[^s6.32]
 
 ### Uḥud and after
 
@@ -100,7 +100,7 @@ Abū Sufyān came to Madīnah to ask the Prophet ﷺ, who intended to march on M
 
 ## His Islam
 
-In the year of the Conquest, when news of the Prophet's ﷺ march reached Quraysh, Abū Sufyān went out with [[Ḥakīm b. Ḥizām]] and [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] to seek news. At Marr al-Ẓahrān they saw fires; guards of the Prophet ﷺ seized them and brought them to him, and Abū Sufyān became Muslim.[^bukh4280]
+In the year of the Conquest, when news of the Prophet's ﷺ march reached Quraysh, Abū Sufyān went out with [[Ḥakīm b. Ḥizām]] and [[Budayl b. Warqāʾ al-Khuzāʿī|Budayl b. Warqāʾ]] to seek news. At [[Marr al-Ẓahrān]] they saw fires; guards of the Prophet ﷺ seized them and brought them to him, and Abū Sufyān became Muslim.[^bukh4280]
 
 In a fuller account, he rode behind [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|al-ʿAbbās]] ﵁, and ʿUmar ﵁ asked leave to strike off his head, since he had fallen into their hands without a pact; al-ʿAbbās said that he had given him protection.[^s5.216] In Ibn ʿUqbah's account al-ʿAbbās brought him in together with Ḥakīm and Budayl, under his protection. The other two testified, but when told to testify that Muḥammad is the Messenger of Allāh, Abū Sufyān said that there was still something in his mind about it.[^s5.216] In al-ʿAbbās's account, the next morning the Prophet ﷺ asked him whether the time had not come to know that there is no god but Allāh; he praised the Prophet's ﷺ [[Khuluq al-Nabī|forbearance]] and generosity and said that had there been another god with Allāh, he would have availed him something. Asked whether it was not time to know that he was the Messenger of Allāh, he again admitted a hesitation. Al-ʿAbbās told him to accept Islam before his head was struck off, and he testified the testimony of truth.[^s5.217]
 

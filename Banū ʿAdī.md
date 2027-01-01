@@ -39,7 +39,7 @@ When the verse "And warn your nearest kindred" was revealed, the Prophet ﷺ wen
 
 [[Saʿīd b. Zayd]] ﵁ accepted Islam before the Prophet ﷺ entered the house of al-Arqam.[^i3.87] In one account of how ʿUmar came to Islam, he set out to kill the Prophet ﷺ and was told that Saʿīd and his wife, ʿUmar's sister [[Fāṭimah bint al-Khaṭṭāb]] ﵂, had already become Muslims. He went to their house and struck them, then read the sheet they had been reciting from, went to the Prophet ﷺ and declared his belief.[^s2.371][^s2.372][^s2.373]
 
-[[Banū Sahm]] had been the clan's allies in the Jāhiliyyah. When ʿUmar was in fear of his life for accepting Islam, al-ʿĀṣ b. Wāʾil of Sahm gave him protection and turned the people away.[^bukh3864] In another report, an old man of Quraysh stopped those fighting ʿUmar by asking whether they thought Banū ʿAdī b. Kaʿb would hand their man over to them; ʿUmar later named him as al-ʿĀṣ, who died a polytheist.[^s2.374]
+[[Banū Sahm]] had been the clan's allies in the Jāhiliyyah. When ʿUmar was in fear of his life for accepting Islam, [[al-ʿĀṣ b. Wāʾil]] of Sahm gave him protection and turned the people away.[^bukh3864] In another report, an old man of Quraysh stopped those fighting ʿUmar by asking whether they thought Banū ʿAdī b. Kaʿb would hand their man over to them; ʿUmar later named him as al-ʿĀṣ, who died a polytheist.[^s2.374]
 
 ## From Badr to the Conquest
 
@@ -52,7 +52,7 @@ On the night of the [[Fatḥ Makkah|Conquest of Makkah]], when ʿUmar opposed [[
 ## Members and allies
 
 - [[ʿUmar b. al-Khaṭṭāb]] ﵁, later Commander of the Believers.[^i4.484] When he accepted Islam, the Muslims knew that he and [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ would protect the Messenger of Allāh ﷺ.[^s2.373]
-- [[Zayd b. al-Khaṭṭāb]] ﵁, ʿUmar's elder brother, who accepted Islam before him and was present at Badr and the later battles. He was martyred at al-Yamāmah in the year 12, when the banner of the Muslims was with him.[^i2.500]
+- [[Zayd b. al-Khaṭṭāb]] ﵁, ʿUmar's elder brother, who accepted Islam before him and was present at Badr and the later battles. He was martyred at [[al-Yamāmah]] in the year 12, when the banner of the Muslims was with him.[^i2.500]
 - Saʿīd b. Zayd ﵁, one of the ten to whom Paradise was attested.[^i3.87]
 - [[Ḥafṣah bint ʿUmar]] ﵂, Mother of the Believers.[^i8.85]
 - [[ʿAbdullāh b. ʿUmar]] ﵄.[^i4.155]

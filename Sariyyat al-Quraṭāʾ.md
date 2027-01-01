@@ -27,7 +27,7 @@ primary_source: "*Subul al-Hudā*, 6:71–76"
 
 *The expedition of Muḥammad b. Maslamah to Banū Bakr b. Kilāb*
 
-Sariyyat al-Quraṭāʾ was an expedition (*sariyyah*) of thirty mounted men under [[Muḥammad b. Maslamah]] ﵁, whom the Prophet ﷺ sent against Banū Bakr b. Kilāb in al-Muḥarram of 6 AH. They raided a party of Muḥārib on the way and then Banū Bakr, killing ten of the latter, and brought camels and sheep back to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.71] The capture of [[Thumāmah b. Uthāl]] ﵁, chief of the people of al-Yamāmah, who then accepted Islam, is placed in this expedition.[^s6.71]
+Sariyyat al-Quraṭāʾ was an expedition (*sariyyah*) of thirty mounted men under [[Muḥammad b. Maslamah]] ﵁, whom the Prophet ﷺ sent against Banū Bakr b. Kilāb in al-Muḥarram of 6 AH. They raided a party of Muḥārib on the way and then Banū Bakr, killing ten of the latter, and brought camels and sheep back to [[al-Madīnah al-Munawwarah|Madīnah]].[^s6.71] The capture of [[Thumāmah b. Uthāl]] ﵁, chief of the people of [[al-Yamāmah]], who then accepted Islam, is placed in this expedition.[^s6.71]
 
 ## Background
 

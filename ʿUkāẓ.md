@@ -23,7 +23,7 @@ tags:
 
 *A market of the Jāhiliyyah near Makkah*
 
-ʿUkāẓ was one of the markets of the Jāhiliyyah, along with Majannah and Dhū al-Majāz.[^bukh4519] It lay near [[Makkah al-Mukarramah|Makkah]].[^s2.457] The Prophet ﷺ sought out the Arab tribes there at the pilgrimage season, calling them to protect him while he conveyed his Lord's message.[^s2.451]
+ʿUkāẓ was one of the markets of the Jāhiliyyah, along with Majannah and [[Dhū al-Majāz]].[^bukh4519] It lay near [[Makkah al-Mukarramah|Makkah]].[^s2.457] The Prophet ﷺ sought out the Arab tribes there at the pilgrimage season, calling them to protect him while he conveyed his Lord's message.[^s2.451]
 
 ## Location and market
 
@@ -51,7 +51,7 @@ The Prophet ﷺ set out with a group of his Companions for the market of ʿUkā�
 
 The Prophet ﷺ spent ten years following the people to their halting places, at Majannah and ʿUkāẓ, and at [[Minā]] in the seasons.[^s3.201] He came every year to the pilgrims at ʿUkāẓ, Majannah and Dhū al-Majāz, asking them to protect him so that he could convey his Lord's messages, with Paradise as their reward, but found none to help or answer him.[^s2.451] ʿĀmir b. Salamah al-Ḥanafī, who later accepted Islam, recalled that the Prophet ﷺ came to his people for three years at these markets; they neither answered him nor replied well but were rough with him, and he bore with them.[^s2.453]
 
-At ʿUkāẓ he also asked a group of Banū ʿĀmir b. Ṣaʿṣaʿah to protect him, telling them that he would compel none of them to anything. They answered that they would not believe in him but would protect him until he had conveyed his message. Bayḥarah b. Firās al-Qushayrī then rebuked them, ordered the Prophet ﷺ to leave, and prodded his she-camel so that she threw him. Three men who came to his defence later accepted Islam and were killed as martyrs.[^s2.455]
+At ʿUkāẓ he also asked a group of [[Banū ʿĀmir b. Ṣaʿṣaʿah]] to protect him, telling them that he would compel none of them to anything. They answered that they would not believe in him but would protect him until he had conveyed his message. Bayḥarah b. Firās al-Qushayrī then rebuked them, ordered the Prophet ﷺ to leave, and prodded his she-camel so that she threw him. Three men who came to his defence later accepted Islam and were killed as martyrs.[^s2.455]
 
 A man of the delegation of Muḥārib, which came in 10 AH, admitted to the Prophet ﷺ that at ʿUkāẓ, while he was going round the people, he had spoken to him in the ugliest words and given him the ugliest answer. He thanked Allāh for keeping him alive until he believed, and asked the Prophet ﷺ to seek forgiveness for him for having answered him back; the Prophet ﷺ told him that Islam wipes out the unbelief that came before it.[^s6.409]
 

@@ -23,11 +23,11 @@ primary_source: "*Subul al-Hudā*, 6:326–328"
 # Banū Ḥanīfah (بنو حنيفة)
 *The people of al-Yamāmah from whom came Thumāmah b. Uthāl and Musaylimah the Liar*
 
-Banū Ḥanīfah were descendants of Ḥanīfah b. Lujaym b. Ṣaʿb, of the line of Bakr b. Wāʾil.[^s6.328] Their country was al-Yamāmah,[^s6.326] a large land with villages, forts and palms.[^s6.74] Thumāmah b. Uthāl, chief of its people, was one of them and accepted Islam after being taken captive.[^musl1764][^s6.72] So was [[Musaylimah al-Kadhdhāb|Musaylimah]], who claimed to be a prophet after their [[ʿĀm al-Wufūd|delegation]] came to the Prophet ﷺ.[^s6.326]
+Banū Ḥanīfah were descendants of Ḥanīfah b. Lujaym b. Ṣaʿb, of the line of Bakr b. Wāʾil.[^s6.328] Their country was [[al-Yamāmah]],[^s6.326] a large land with villages, forts and palms.[^s6.74] Thumāmah b. Uthāl, chief of its people, was one of them and accepted Islam after being taken captive.[^musl1764][^s6.72] So was [[Musaylimah al-Kadhdhāb|Musaylimah]], who claimed to be a prophet after their [[ʿĀm al-Wufūd|delegation]] came to the Prophet ﷺ.[^s6.326]
 
 ## Before the Hijrah
 
-Banū Ḥanīfah were among the tribes to which the Prophet ﷺ offered himself, along with Kindah, Kalb and Banū ʿĀmir b. Ṣaʿṣaʿah. None of the Arabs gave him an uglier answer than they did.[^s2.452] ʿĀmir b. Salamah al-Ḥanafī, who accepted Islam at the end of the Prophet's ﷺ life, related that the Prophet ﷺ came to them three years at [[ʿUkāẓ]], Majannah and Dhū al-Majāz, asking for their protection so that he could convey his Lord's messages. They neither answered him nor replied well, but were rough with him, and he bore with them.[^s2.453]
+Banū Ḥanīfah were among the tribes to which the Prophet ﷺ offered himself, along with Kindah, Kalb and [[Banū ʿĀmir b. Ṣaʿṣaʿah]]. None of the Arabs gave him an uglier answer than they did.[^s2.452] ʿĀmir b. Salamah al-Ḥanafī, who accepted Islam at the end of the Prophet's ﷺ life, related that the Prophet ﷺ came to them three years at [[ʿUkāẓ]], Majannah and [[Dhū al-Majāz]], asking for their protection so that he could convey his Lord's messages. They neither answered him nor replied well, but were rough with him, and he bore with them.[^s2.453]
 
 ## Thumāmah b. Uthāl
 
@@ -37,7 +37,7 @@ He went on to [[Makkah al-Mukarramah|Makkah]] for the ʿumrah and swore to [[Qur
 
 ## The letter to Hawdhah
 
-The Prophet ﷺ sent Salīṭ b. ʿAmr al-ʿĀmirī to Hawdhah b. ʿAlī al-Ḥanafī with a letter that called him to Islam and promised to leave him what was under his hands. Hawdhah received Salīṭ with honour and gave him a gift. He wrote back praising what the Prophet ﷺ called to and asking for some share in the affair, so that he would follow him.[^s11.357][^s11.358] The Prophet ﷺ refused, saying that he would not do it even if Hawdhah asked him for a mere scrap of land. When the Prophet ﷺ returned in the year of [[Fatḥ Makkah|the Conquest]], [[Jibrīl]] informed him that Hawdhah had died.[^s11.358]
+The Prophet ﷺ sent Salīṭ b. ʿAmr al-ʿĀmirī to [[Hawdhah b. ʿAlī]] al-Ḥanafī with a letter that called him to Islam and promised to leave him what was under his hands. Hawdhah received Salīṭ with honour and gave him a gift. He wrote back praising what the Prophet ﷺ called to and asking for some share in the affair, so that he would follow him.[^s11.357][^s11.358] The Prophet ﷺ refused, saying that he would not do it even if Hawdhah asked him for a mere scrap of land. When the Prophet ﷺ returned in the year of [[Fatḥ Makkah|the Conquest]], [[Jibrīl]] informed him that Hawdhah had died.[^s11.358]
 
 ## The delegation
 

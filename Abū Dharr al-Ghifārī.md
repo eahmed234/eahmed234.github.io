@@ -42,7 +42,7 @@ Abū Dharr al-Ghifārī ﵁ was a Companion of [[Banū Ghifār]] known for his a
 
 His name and his father's name are disputed. The well-known view is that he was Jundab b. Junādah b. Sakan.[^i7.105] His mother was Ramlah bint al-Waqīʿah, also of Ghifār,[^i7.106] and his brother Unays was one of the poets.[^musl2473] It is said that he was also the brother of ʿAmr b. ʿAbasah through his mother.[^i7.106] He was tall, brown in colour and thin.[^i7.107]
 
-His wife, Umm Dharr, accepted Islam with him at the beginning of Islam according to one ḥadīth.[^i8.387] His son Dharr was herdsman of the Prophet's ﷺ milch camels.[^i2.336] Khālid b. Wahbān, who narrated from him, was the son of his maternal aunt or, it is said, of his brother.[^i7.108]
+His wife, Umm Dharr, accepted Islam with him at the beginning of Islam according to one ḥadīth.[^i8.387] His son Dharr is named by al-Dimyāṭī as the herdsman of the Prophet's ﷺ milch camels.[^i2.336] Khālid b. Wahbān, who narrated from him, was the son of his maternal aunt or, it is said, of his brother.[^i7.108]
 
 ## Islam
 
@@ -72,7 +72,7 @@ Abū Dharr stayed in his people's land until Badr and Uḥud had passed, emigrat
 
 He is named among the twenty horsemen sent after the raiders of [[Sariyyat al-ʿUraniyyīn|ʿUraynah]].[^s6.115][^s6.116]
 
-In the events of [[Ghazwat Dhī Qarad|Dhū Qarad]], Abū Dharr asked leave to go to the Prophet's ﷺ milch camels at al-Ghābah. The Prophet ﷺ told him that he feared he would be raided from that exposed side, and when Abū Dharr pressed him said: "It is as if I see you: your son has been killed, your wife taken, and you have come leaning on your stick." ʿUyaynah surrounded them at night with forty horsemen and killed Abū Dharr's son; Abū Dharr withdrew, the camels were driven off, and the Prophet ﷺ smiled when told. Abū Dharr used to wonder at himself for having insisted.[^s5.95] His wife later arrived on the Prophet's ﷺ she-camel.[^s5.103]
+In the events of [[Ghazwat Dhī Qarad|Dhū Qarad]], Abū Dharr asked leave to go to the Prophet's ﷺ milch camels at [[al-Ghābah]]. The Prophet ﷺ told him that he feared he would be raided from that exposed side, and when Abū Dharr pressed him said: "It is as if I see you: your son has been killed, your wife taken, and you have come leaning on your stick." ʿUyaynah surrounded them at night with forty horsemen and killed Abū Dharr's son; Abū Dharr withdrew, the camels were driven off, and the Prophet ﷺ smiled when told. Abū Dharr used to wonder at himself for having insisted.[^s5.95] His wife later arrived on the Prophet's ﷺ she-camel.[^s5.103]
 At the [[Fatḥ Makkah|Conquest of Makkah]] he carried the banner of Ghifār, who numbered three hundred; it is also said that Īmāʾ carried it.[^s5.219]
 
 ### Tabūk

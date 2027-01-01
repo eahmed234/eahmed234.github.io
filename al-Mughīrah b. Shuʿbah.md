@@ -79,7 +79,7 @@ When the Prophet ﷺ died and had been covered with a cloth, al-Mughīrah came w
 
 ### Campaigns
 
-[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent him to the people of al-Nujayr,[^i6.157] and to [[al-Baḥrayn]].[^b11.221] He was present at al-Yamāmah and at the conquests of al-Shām and al-ʿIrāq.[^i6.156] His eye was injured at al-Yarmūk.[^i6.157] He then came from al-Shām with reinforcements sent by [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ to [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁.[^b9.630] When the armies faced each other at [[Ghazwat al-Qādisiyyah|al-Qādisiyyah]], Rustam asked Saʿd for an intelligent man, and Saʿd sent al-Mughīrah.[^b9.621] In the campaign against the Persians under al-Nuʿmān b. Muqarrin, when Kisrā's governor came out with forty thousand, al-Mughīrah spoke for the Muslims. He told him that their Prophet ﷺ had commanded them to fight until the Persians worshipped Allāh alone or paid the *jizyah*.[^bukh3159]
+[[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent him to the people of al-Nujayr,[^i6.157] and to [[al-Baḥrayn]].[^b11.221] He was present at [[al-Yamāmah]] and at the conquests of al-Shām and al-ʿIrāq.[^i6.156] His eye was injured at al-Yarmūk.[^i6.157] He then came from al-Shām with reinforcements sent by [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] ﵁ to [[Saʿd b. Abī Waqqāṣ|Saʿd]] ﵁.[^b9.630] When the armies faced each other at [[Ghazwat al-Qādisiyyah|al-Qādisiyyah]], Rustam asked Saʿd for an intelligent man, and Saʿd sent al-Mughīrah.[^b9.621] In the campaign against the Persians under [[al-Nuʿmān b. Muqarrin]], when Kisrā's governor came out with forty thousand, al-Mughīrah spoke for the Muslims. He told him that their Prophet ﷺ had commanded them to fight until the Persians worshipped Allāh alone or paid the *jizyah*.[^bukh3159]
 
 ### Governorships under ʿUmar and ʿUthmān
 
@@ -95,7 +95,7 @@ When ʿUthmān was killed, he stayed out of the fighting until he attended the a
 
 ## Narrations and family
 
-Those who narrated from him include his sons ʿUrwah, ʿAqqār and Ḥamzah, his freedman and a cousin of his father. Among the Companions al-Miswar b. Makhramah narrated from him, and among later narrators Qays b. Abī Ḥāzim, Masrūq, Qabīṣah b. Dhuʾayb and others.[^i6.156]
+Those who narrated from him include his sons ʿUrwah, ʿAqqār and Ḥamzah, his freedman and a cousin of his father. Among the Companions [[al-Miswar b. Makhramah]] narrated from him, and among later narrators Qays b. Abī Ḥāzim, Masrūq, Qabīṣah b. Dhuʾayb and others.[^i6.156]
 
 He married many women, and it is related that he used to marry four together and divorce them together.[^b11.223]
 

@@ -44,7 +44,7 @@ Their dwellings lay away from the Prophet's mosque. When the plots around the mo
 
 ## Chiefs
 
-The Prophet ﷺ asked them who their chief was, and they named al-Jadd b. Qays. He rejected him for miserliness, "and what disease is worse than miserliness?"[^i4.507][^i1.427] In reports from Jābir he then named [[ʿAmr b. al-Jamūḥ]] ﵁ as their chief.[^i4.507] Other reports, among them that of [[Ibn Isḥāq]] from al-Zuhrī, give the name of [[Bishr b. al-Barāʾ]] ﵁.[^i1.427] ʿAmr is also described as one of the chiefs and nobles of Banū Salimah.[^i4.506]
+The Prophet ﷺ asked them who their chief was, and they named [[al-Jadd b. Qays]]. He rejected him for miserliness, "and what disease is worse than miserliness?"[^i4.507][^i1.427] In reports from Jābir he then named [[ʿAmr b. al-Jamūḥ]] ﵁ as their chief.[^i4.507] Other reports, among them that of [[Ibn Isḥāq]] from al-Zuhrī, give the name of [[Bishr b. al-Barāʾ]] ﵁.[^i1.427] ʿAmr is also described as one of the chiefs and nobles of Banū Salimah.[^i4.506]
 
 ## Islam and al-ʿAqabah
 
@@ -54,7 +54,7 @@ The young men of Banū Salimah who became Muslim, among them [[Muʿādh b. Jabal
 
 ## In Madīnah
 
-When the Prophet's ﷺ she-camel knelt at the site of his mosque, Jabbār b. Ṣakhr goaded her, hoping that she would rise and stop in the quarter of Banū Salimah, but she did not.[^s3.273]
+When the Prophet's ﷺ she-camel knelt at the site of his mosque, [[Jabbār b. Ṣakhr]] goaded her, hoping that she would rise and stop in the quarter of Banū Salimah, but she did not.[^s3.273]
 
 The Prophet ﷺ visited Umm Bishr, the mother of Bishr b. al-Barāʾ, among Banū Salimah, and led the noon prayer in a mosque there. After two *rakʿahs* [[Jibrīl]] signalled to him to pray towards the Kaʿbah, and he turned round to it; the mosque came to be called Masjid al-Qiblatayn, the mosque of the two qiblahs.[^s3.370] There is a disagreement over which prayer it was: a report of [[al-Barāʾ b. ʿĀzib]] ﵁ in the *Ṣaḥīḥ* gives the afternoon prayer as the first he prayed, while most hold that it was the noon prayer.[^s3.373] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]]'s finding is that the first prayer he prayed towards the Kaʿbah among Banū Salimah was the noon prayer, and the first in his own mosque the afternoon prayer.[^s3.373] See [[Taḥwīl al-Qiblah]].
 
@@ -68,7 +68,7 @@ At Uḥud, [[ʿAbdullāh b. Ubayy b. Salūl]] turned back with a third of the ar
 
 ## Later campaigns
 
-Sallām b. Abī al-Ḥuqayq, Abū Rāfiʿ, had been among those who mustered the confederates against the Prophet ﷺ. Al-Khazraj asked leave to kill him, and five men of Banū Salimah went out to him, among them ʿAbdullāh b. ʿAtīk, Abū Qatādah and [[ʿAbdullāh b. Unays al-Juhanī]], an ally of the Anṣār.[^s6.102] The whole party is also counted as six, in a report of al-Barāʾ b. ʿĀzib in the *Ṣaḥīḥ* that adds ʿAbdullāh b. ʿUtbah, or as seven, Mūsā b. ʿUqbah and [[al-Suhaylī]] adding Asʿad b. Ḥarām.[^s6.102] At [[Ghazwat Khaybar|Khaybar]], Jabbār b. Ṣakhr of Banū Salimah and [[Zayd b. Thābit]] ﵁ of [[Banū al-Najjār]] had charge of the division of the spoil as reckoners.[^s5.142][^s5.143] After [[Ghazwat Ḥunayn|Ḥunayn]], Abū Qatādah bought with the spoils of a man he had killed a *mikhraf* among Banū Salimah, the first property he acquired in Islam.[^bukh4321]
+Sallām b. Abī al-Ḥuqayq, Abū Rāfiʿ, had been among those who mustered the confederates against the Prophet ﷺ. Al-Khazraj asked leave to kill him, and five men of Banū Salimah went out to him, among them [[ʿAbdullāh b. ʿAtīk]], Abū Qatādah and [[ʿAbdullāh b. Unays al-Juhanī]], an ally of the Anṣār.[^s6.102] The whole party is also counted as six, in a report of al-Barāʾ b. ʿĀzib in the *Ṣaḥīḥ* that adds ʿAbdullāh b. ʿUtbah, or as seven, Mūsā b. ʿUqbah and [[al-Suhaylī]] adding Asʿad b. Ḥarām.[^s6.102] At [[Ghazwat Khaybar|Khaybar]], Jabbār b. Ṣakhr of Banū Salimah and [[Zayd b. Thābit]] ﵁ of [[Banū al-Najjār]] had charge of the division of the spoil as reckoners.[^s5.142][^s5.143] After [[Ghazwat Ḥunayn|Ḥunayn]], Abū Qatādah bought with the spoils of a man he had killed a *mikhraf* among Banū Salimah, the first property he acquired in Islam.[^bukh4321]
 
 Before [[Ghazwat Tabūk|Tabūk]], al-Jadd b. Qays asked leave to stay behind, saying that he feared the temptation of the women of Banū al-Aṣfar, and urged Jabbār b. Ṣakhr and others of Banū Salimah not to go out in the heat. Qurʾān was revealed about him and about those who said this.[^s5.437] When Kaʿb b. Mālik, who had stayed behind without excuse, was told to wait for Allāh's judgement, men of Banū Salimah followed him and said that they had not known him to commit a sin before.[^bukh4418]
 

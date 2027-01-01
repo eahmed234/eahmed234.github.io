@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (3:410–415); Ṣaḥīḥ al-B
 
 *The bewitching of the Prophet ﷺ by Labīd b. al-Aʿṣam*
 
-Labīd b. al-Aʿṣam, a man of Banū Zurayq, bewitched [[Muḥammad b. ʻAbdullah|the Messenger of Allāh]] ﷺ,[^bukh5763] so that it seemed to him that he had done things which he had not done.[^bukh3175] In one report this came at the start of the year 7 AH, when Jewish chiefs set Labīd a fee to do it.[^s3.410] The Prophet ﷺ called on Allāh, was told where the sorcery lay, in a well, and was cured; the well was then buried.[^bukh3268]
+Labīd b. al-Aʿṣam, a man of [[Banū Zurayq]], bewitched [[Muḥammad b. ʻAbdullah|the Messenger of Allāh]] ﷺ,[^bukh5763] so that it seemed to him that he had done things which he had not done.[^bukh3175] In one report this came at the start of the year 7 AH, when Jewish chiefs set Labīd a fee to do it.[^s3.410] The Prophet ﷺ called on Allāh, was told where the sorcery lay, in a well, and was cured; the well was then buried.[^bukh3268]
 
 ## Labīd and the fee
 

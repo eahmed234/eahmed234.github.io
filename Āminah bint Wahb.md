@@ -62,7 +62,7 @@ The Prophet ﷺ visited his mother's grave, and wept and moved those around him 
 
 **The Prophet's ﷺ age at her death.** Ibn Isḥāq gives six years.[^s2.120] It is also said that he was four (put first in *al-Ishārah*), five, seven, nine, or twelve years, a month and ten days.[^s2.120] The report of her last illness calls him a boy of five.[^s2.121]
 
-**Her grave.** It is also said that she was buried in the ravine of Abū Dubb at al-Ḥajūn in Makkah. Al-Balādhurī considered this claim of some Basrans unestablished, and Ibn Saʿd called it a mistake: her grave is at al-Abwāʾ.[^s2.120]
+**Her grave.** It is also said that she was buried in the ravine of Abū Dubb at [[al-Ḥajūn]] in Makkah. Al-Balādhurī considered this claim of some Basrans unestablished, and Ibn Saʿd called it a mistake: her grave is at al-Abwāʾ.[^s2.120]
 
 **Other children.** Her words that she had known no lighter pregnancy suggest that she had carried another child, and in another report she says more plainly: "I have carried children, and carried none lighter than him." Al-Wāqidī held that neither she nor ʿAbdullāh had any child but the Prophet ﷺ.[^s1.394] A ḥāfiẓ suggested that she may have miscarried a child of ʿAbdullāh, which would reconcile the reports if al-Wāqidī's statement is accepted. He called it rash of Sibṭ Ibn al-Jawzī to claim that the scholars of transmission agree she carried no one else.[^s1.395]
 

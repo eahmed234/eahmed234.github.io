@@ -43,13 +43,13 @@ He told Quraysh that Muḥammad had been a young man among them, the most truthf
 
 It is reported that on another day al-Naḍr interrupted the Messenger ﷺ in a gathering in the mosque where [[al-Walīd b. al-Mughīrah]] sat; that the Prophet ﷺ answered him until he silenced him, and recited to them that they and what they worshipped besides Allāh were fuel of Jahannam; and that after the Prophet ﷺ had left, al-Walīd remarked that al-Naḍr had been unable to stand up to him.[^s2.465]
 
-In one report, al-Naḍr saw the Messenger ﷺ alone below the pass of al-Ḥajūn in the fierce heat of midday and drew near to kill him by surprise, but turned back home terrified. He told [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] that he had seen lions over his head, baring their fangs with open mouths. Abū Jahl said this was some of the Prophet's sorcery.[^s10.258]
+In one report, al-Naḍr saw the Messenger ﷺ alone below the pass of [[al-Ḥajūn]] in the fierce heat of midday and drew near to kill him by surprise, but turned back home terrified. He told [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] that he had seen lions over his head, baring their fangs with open mouths. Abū Jahl said this was some of the Prophet's sorcery.[^s10.258]
 
 The writer of the document of [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|the boycott]] is named as Manṣūr b. ʿIkrimah, and it is also said that it was al-Naḍr; others name Baghīḍ b. ʿĀmir or Hishām b. ʿAmr.[^s2.377]
 
 ## Badr and death
 
-When men of judgement among Quraysh were reluctant to march to Badr, Abū Jahl reproached them with cowardice, with the help of ʿUqbah b. Abī Muʿayṭ and al-Naḍr.[^s4.29] He was among the captives whom the Messenger ﷺ took with him when he set out for Madīnah.[^s4.62] At [[Wādī al-Ṣafrāʾ|al-Ṣafrāʾ]], at al-Uthayl, [[ʿAlī b. Abī Ṭālib]] ﵁ put him to death with the sword,[^s4.63] on the order of the Messenger ﷺ.[^i6.343] He died a polytheist.[^s2.345] He was one of three captives of Badr who were put to death, the others being Ṭuʿaymah b. ʿAdī and ʿUqbah.[^s4.64]
+When men of judgement among Quraysh were reluctant to march to Badr, Abū Jahl reproached them with cowardice, with the help of ʿUqbah b. Abī Muʿayṭ and al-Naḍr.[^s4.29] He was among the captives whom the Messenger ﷺ took with him when he set out for Madīnah.[^s4.62] At [[Wādī al-Ṣafrāʾ|al-Ṣafrāʾ]], at al-Uthayl, [[ʿAlī b. Abī Ṭālib]] ﵁ put him to death with the sword,[^s4.63] on the order of the Messenger ﷺ.[^i6.343] He died a polytheist.[^s2.345] He was one of three captives of Badr who were put to death, the others being [[Ṭuʿaymah b. ʿAdī]] and ʿUqbah.[^s4.64]
 
 ## Qutaylah's elegy
 

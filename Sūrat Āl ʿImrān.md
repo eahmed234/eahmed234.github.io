@@ -38,7 +38,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]"
 
 ## The Aws and the Khazraj
 
-Shās b. Qays, an aged man bitter against the Muslims, saw men of [[al-Aws]] and [[al-Khazraj]] sitting together and sent a young Jew who was with him to remind them of the day of [[Yawm Buʿāth|Buʿāth]]. They quarrelled and called for arms, until the Prophet ﷺ came out to them with the [[al-Muhājirūn|Muhājirūn]]; they then saw that it was a goading of Satan, threw down their weapons, wept and embraced one another. Allāh sent down the verses addressed to the People of the Book (3:98–99), and, about Aws b. Qayẓī, Jabbār b. Ṣakhr and those of their people who had joined in the quarrel, the verses that follow (3:100–101).[^s3.398][^s3.399]
+Shās b. Qays, an aged man bitter against the Muslims, saw men of [[al-Aws]] and [[al-Khazraj]] sitting together and sent a young Jew who was with him to remind them of the day of [[Yawm Buʿāth|Buʿāth]]. They quarrelled and called for arms, until the Prophet ﷺ came out to them with the [[al-Muhājirūn|Muhājirūn]]; they then saw that it was a goading of Satan, threw down their weapons, wept and embraced one another. Allāh sent down the verses addressed to the People of the Book (3:98–99), and, about Aws b. Qayẓī, [[Jabbār b. Ṣakhr]] and those of their people who had joined in the quarrel, the verses that follow (3:100–101).[^s3.398][^s3.399]
 
 ## The delegation of Najrān
 
@@ -58,7 +58,7 @@ The sūrah recalls that Allāh helped the believers at Badr when they were weak 
 
 ## Uḥud
 
-[[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, asked about the day of Uḥud, told al-Miswar b. Makhramah to read on after the hundred and twentieth verse of the sūrah, where he would find their story, which begins with the Prophet ﷺ going out from his family to post the believers for battle (3:121).[^s4.231]
+[[ʿAbd al-Raḥmān b. ʿAwf]] ﵁, asked about the day of Uḥud, told [[al-Miswar b. Makhramah]] to read on after the hundred and twentieth verse of the sūrah, where he would find their story, which begins with the Prophet ﷺ going out from his family to post the believers for battle (3:121).[^s4.231]
 
 ### Before and during the fighting
 

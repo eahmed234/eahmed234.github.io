@@ -47,7 +47,7 @@ The opening of Sūrat ʿAbasa was revealed when the Prophet ﷺ, hoping that a n
 
 When the Prophet ﷺ warned [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] never again to treat a Zubaydī camel trader as he had done, and Abū Jahl promised that he would not, Umayyah and others present taunted him that he had been humbled.[^s2.420] In one report Umayyah was also the close friend of [[ʿUqbah b. Abī Muʿayṭ]] who, returning from al-Shām to hear that ʿUqbah had uttered the testimony of faith, would not be content with him until he had spat in the Prophet's ﷺ face.[^s2.468]
 
-Umayyah was one of those against whom the Prophet ﷺ prayed by name after camel offal had been thrown on his back as he prostrated at the House.[^bukh240] In one narration the name is given as "Umayyah b. Khalaf or Ubayy b. Khalaf", the doubt being that of the transmitter Shuʿbah.[^bukh3854] In Madīnah, Bilāl, sick with fever and longing for Makkah, cursed Umayyah, [[ʿUtbah b. Rabīʿah]] and Shaybah b. Rabīʿah for having driven the Muslims out of their land.[^bukh1889]
+Umayyah was one of those against whom the Prophet ﷺ prayed by name after camel offal had been thrown on his back as he prostrated at the House.[^bukh240] In one narration the name is given as "Umayyah b. Khalaf or Ubayy b. Khalaf", the doubt being that of the transmitter Shuʿbah.[^bukh3854] In Madīnah, Bilāl, sick with fever and longing for Makkah, cursed Umayyah, [[ʿUtbah b. Rabīʿah]] and [[Shaybah b. Rabīʿah]] for having driven the Muslims out of their land.[^bukh1889]
 
 ## Saʿd b. Muʿādh's warning
 

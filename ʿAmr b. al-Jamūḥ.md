@@ -44,7 +44,7 @@ The young Muslims of Banū Salimah, among them Muʿādh b. ʿAmr and [[Muʿādh 
 
 ## Chief of Banū Salimah
 
-[[Jābir b. ʿAbdillāh]] ﵁ related that the Messenger of Allāh ﷺ asked Banū Salimah who their chief was. They named al-Jadd b. Qays, though they considered him miserly, and he said: "And what disease is worse than miserliness? Rather, your chief is ʿAmr b. al-Jamūḥ." Jābir's report adds that ʿAmr used to give the wedding feast for the Messenger of Allāh ﷺ when he married.[^i4.507] A poet of the Anṣār said in verse that ʿAmr was made chief for his generosity.[^i4.507]
+[[Jābir b. ʿAbdillāh]] ﵁ related that the Messenger of Allāh ﷺ asked Banū Salimah who their chief was. They named [[al-Jadd b. Qays]], though they considered him miserly, and he said: "And what disease is worse than miserliness? Rather, your chief is ʿAmr b. al-Jamūḥ." Jābir's report adds that ʿAmr used to give the wedding feast for the Messenger of Allāh ﷺ when he married.[^i4.507] A poet of the Anṣār said in verse that ʿAmr was made chief for his generosity.[^i4.507]
 
 ## Uḥud
 

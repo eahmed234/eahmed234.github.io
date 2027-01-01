@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:132)"
 
 *The expedition of Bashīr b. Saʿd against Banū Murrah at Fadak, Shaʿbān 7 AH*
 
-The expedition of Bashīr b. Saʿd to Banū Murrah was a *sariyyah* (an expedition sent out by the Prophet ﷺ) to [[Fadak]] in Shaʿbān of the year 7. The [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent [[Bashīr b. Saʿd|Bashīr]] ﵁ with thirty men. They drove off the camels and sheep of Banū Murrah, but were overtaken on the way to [[al-Madīnah al-Munawwarah|Madīnah]], where Bashīr's companions were struck down and he himself was badly wounded.[^s6.132] A force under Ghālib b. ʿAbdillāh al-Laythī was later sent to the place where they had fallen, in Ṣafar of the year 8.[^s6.140]
+The expedition of Bashīr b. Saʿd to [[Banū Murrah]] was a *sariyyah* (an expedition sent out by the Prophet ﷺ) to [[Fadak]] in Shaʿbān of the year 7. The [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ sent [[Bashīr b. Saʿd|Bashīr]] ﵁ with thirty men. They drove off the camels and sheep of Banū Murrah, but were overtaken on the way to [[al-Madīnah al-Munawwarah|Madīnah]], where Bashīr's companions were struck down and he himself was badly wounded.[^s6.132] A force under Ghālib b. ʿAbdillāh al-Laythī was later sent to the place where they had fallen, in Ṣafar of the year 8.[^s6.140]
 
 ## The raid
 
@@ -41,7 +41,7 @@ The first to bring news of the expedition and its loss was ʿUlbah b. Zayd al-�
 
 ## Ghālib's expedition
 
-When the news reached the Prophet ﷺ, he made [[al-Zubayr b. al-ʿAwwām]] ﵁ ready with two hundred men, tied a banner for him and told him to go to the place where Bashīr's companions had fallen, saying that if Allāh gave him victory over the enemy he was to spare none of them. Ghālib b. ʿAbdillāh al-Laythī then arrived victorious from al-Kadīd. The Prophet ﷺ told al-Zubayr to stay and sent Ghālib with two hundred men, in Ṣafar of the year 8. Among them were [[Usāmah b. Zayd]], ʿUlbah b. Zayd, Abū Masʿūd ʿUqbah b. ʿAmr and Kaʿb b. ʿUjrah ﵃.[^s6.140]
+When the news reached the Prophet ﷺ, he made [[al-Zubayr b. al-ʿAwwām]] ﵁ ready with two hundred men, tied a banner for him and told him to go to the place where Bashīr's companions had fallen, saying that if Allāh gave him victory over the enemy he was to spare none of them. Ghālib b. ʿAbdillāh al-Laythī then arrived victorious from al-Kadīd. The Prophet ﷺ told al-Zubayr to stay and sent Ghālib with two hundred men, in Ṣafar of the year 8. Among them were [[Usāmah b. Zayd]], ʿUlbah b. Zayd, Abū Masʿūd ʿUqbah b. ʿAmr and [[Kaʿb b. ʿUjrah]] ﵃.[^s6.140]
 
 Nearing the enemy, Ghālib sent ʿUlbah with ten men to look at their camping places, and ʿUlbah came back to report what he had seen. Ghālib advanced until he was within sight of the enemy at night, after they had settled their camels and gone quiet. He charged his men to fear Allāh and to obey him, and paired them off, telling each not to part from his companion. When they had surrounded the settlement he raised the *takbīr*, and they did likewise and drew their swords. The men of the settlement came out and fought for a while, and the Muslims put them to the sword as they wished. In another account the force raided Banū Murrah at dawn. The Muslims' battle cry was "*amit, amit*".[^s6.140] They drove off camels, sheep and children, and each man's share was ten camels or their equivalent in sheep, a camel being reckoned as ten sheep.[^s6.141]
 

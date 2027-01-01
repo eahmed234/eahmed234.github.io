@@ -44,7 +44,7 @@ tags:
 # Thābit b. Qays (ثابت بن قيس) ﵁
 *Orator of the Anṣār and of the Messenger of Allāh ﷺ*
 
-Thābit b. Qays b. Shammās ﵁ was a Companion from [[al-Khazraj]], the orator of the [[al-Anṣār|Anṣār]] and of the Messenger of Allāh, [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, who gave him the glad tidings of Paradise. He was killed as a martyr at al-Yamāmah.[^i1.511][^s11.395][^musl119][^s11.378]
+Thābit b. Qays b. Shammās ﵁ was a Companion from [[al-Khazraj]], the orator of the [[al-Anṣār|Anṣār]] and of the Messenger of Allāh, [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ, who gave him the glad tidings of Paradise. He was killed as a martyr at [[al-Yamāmah]].[^i1.511][^s11.395][^musl119][^s11.378]
 
 ## Name and lineage
 He was Thābit b. Qays b. Shammās b. Zuhayr b. Mālik b. Imriʾ al-Qays b. Mālik b. Thaʿlabah b. Kaʿb b. al-Khazraj al-Anṣārī al-Khazrajī.[^i1.511] He belonged to Banū al-Ḥārith b. al-Khazraj,[^s6.288] and his mother was Hind.[^s11.395] His kunyah was Abū Muḥammad; it is also said to have been Abū ʿAbd al-Raḥmān.[^i1.511][^s11.378]

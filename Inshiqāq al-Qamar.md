@@ -30,7 +30,7 @@ The Qurʾān says: "The Hour has drawn near and the moon has split" (54:1), and 
 
 ## The request
 
-The polytheists gathered in the time of the Messenger of Allāh ﷺ, among them [[al-Walīd b. al-Mughīrah]], [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], al-ʿĀṣ b. Wāʾil, al-Aswad b. ʿAbd al-Muṭṭalib, [[al-Naḍr b. al-Ḥārith]] and others like them, and asked him for a sign.[^s9.430] They said: "If you are truthful, split the moon for us into two parts, a half over [[Jabal Abū Qubays|Abū Qubays]] and a half over Quʿayqiʿān."[^s9.430] Abū Qubays is a well-known mountain in Makkah.[^s3.262]
+The polytheists gathered in the time of the Messenger of Allāh ﷺ, among them [[al-Walīd b. al-Mughīrah]], [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], [[al-ʿĀṣ b. Wāʾil]], al-Aswad b. ʿAbd al-Muṭṭalib, [[al-Naḍr b. al-Ḥārith]] and others like them, and asked him for a sign.[^s9.430] They said: "If you are truthful, split the moon for us into two parts, a half over [[Jabal Abū Qubays|Abū Qubays]] and a half over Quʿayqiʿān."[^s9.430] Abū Qubays is a well-known mountain in Makkah.[^s3.262]
 
 ## The sign
 

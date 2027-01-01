@@ -55,7 +55,7 @@ Dawn would overtake him in Ramaḍān in a state of major impurity from intercou
 
 He kissed and touched while fasting, "and he was the most in control of his desire of all of you", ʿĀʾishah said.[^bukh1927] [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ reported the same of kissing.[^musl1107] When [[ʿUmar b. Abī Salamah]] ﵁ asked whether one fasting may kiss, he was told to ask [[Umm Salamah]] ﵂, who said that the Prophet ﷺ did so.[^musl1108]
 
-ʿĀmir b. Rabīʿah ﵁ saw him use the *siwāk* (tooth-stick) while fasting more times than he could count.[^s8.421] In the heat he was seen pouring water over his head.[^s8.423] It is reported that he applied kohl while fasting, though the narrations of this from ʿĀʾishah and [[Abū Rāfiʿ]] ﵁ are graded weak.[^s8.420][^s8.420e] He was cupped while fasting.[^bukh1938]
+[[ʿĀmir b. Rabīʿah]] ﵁ saw him use the *siwāk* (tooth-stick) while fasting more times than he could count.[^s8.421] In the heat he was seen pouring water over his head.[^s8.423] It is reported that he applied kohl while fasting, though the narrations of this from ʿĀʾishah and [[Abū Rāfiʿ]] ﵁ are graded weak.[^s8.420][^s8.420e] He was cupped while fasting.[^bukh1938]
 
 In a report graded good and sound, he once vomited and so broke his fast.[^s8.422] In a report whose chain is judged broken, on a day he used to fast he called for a vessel and drank, explaining that he had vomited.[^s8.422][^s8.422e] A report with a weak chain from [[Thawbān]] ﵁ adds that it was outside Ramaḍān, that he performed ablution, and that he fasted the next day in its place.[^s8.422]
 

@@ -57,7 +57,7 @@ He once offered [[Abū Hurayrah]] ﵁ a ride on an unsaddled donkey to [[Qubāʾ
 
 ## Halting and sleeping
 
-Anas said that he did not move on from a halting place before praying, in one report two *rakʿah*s of farewell to it, in another the noon prayer.[^s7.422][^s8.232] Faḍālah b. ʿUbayd reported that he did not sit on halting, or on entering his house, until he had prayed two *rakʿah*s.[^s7.423] [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ said that when he halted for rest in the night he lay on his right side, and when he halted shortly before dawn he propped up his forearm and rested his head on his palm.[^musl683]
+Anas said that he did not move on from a halting place before praying, in one report two *rakʿah*s of farewell to it, in another the noon prayer.[^s7.422][^s8.232] [[Faḍālah b. ʿUbayd]] reported that he did not sit on halting, or on entering his house, until he had prayed two *rakʿah*s.[^s7.423] [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ said that when he halted for rest in the night he lay on his right side, and when he halted shortly before dawn he propped up his forearm and rested his head on his palm.[^musl683]
 
 ## Shortening the prayer
 

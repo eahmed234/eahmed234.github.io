@@ -19,7 +19,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:38
 
 *The Christian from Nīnawā who met the Prophet ﷺ at al-Ṭāʾif*
 
-ʿAddās ﵁ was a Christian from the people of Nīnawā, a village of al-Mawṣil, and the *mawlā* of Shaybah b. Rabīʿah. He is known for his meeting with [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ at [[al-Ṭāʾif]], where he brought him grapes and then bent over him, kissing him.[^i4.385][^i4.386] Other reports call him a slave of [[ʿUtbah b. Rabīʿah]], Shaybah's brother, or the servant of both sons of Rabīʿah.[^s2.235][^s2.438][^s2.439]
+ʿAddās ﵁ was a Christian from the people of Nīnawā, a village of al-Mawṣil, and the *mawlā* of [[Shaybah b. Rabīʿah]]. He is known for his meeting with [[Muḥammad b. ʻAbdullah|the Prophet]] ﷺ at [[al-Ṭāʾif]], where he brought him grapes and then bent over him, kissing him.[^i4.385][^i4.386] Other reports call him a slave of [[ʿUtbah b. Rabīʿah]], Shaybah's brother, or the servant of both sons of Rabīʿah.[^s2.235][^s2.438][^s2.439]
 
 ## Khadījah's question about Jibrīl
 

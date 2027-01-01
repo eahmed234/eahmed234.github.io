@@ -39,7 +39,7 @@ On the night of the pledge the Prophet ﷺ asked the Anṣār to bring out to hi
 
 ## At Qubāʾ
 
-When the Prophet ﷺ [[al-Hijrah ilā al-Madīnah|emigrated]], he alighted at [[Qubāʾ]] with Kulthūm b. al-Hidm, and he would go out from there and sit to receive people in Saʿd's house.[^i3.46] It is also said that he alighted with Saʿd rather than with Kulthūm; Razīn held the report naming Kulthūm to be the sounder, and al-Ḥākim held it the more likely.[^s3.266] According to one explanation, he stayed with Kulthūm but sat for the people in Saʿd's house because Saʿd was unmarried and had no family there, and it was the lodging of the unmarried men among the Emigrants; hence it was said that he had alighted with Saʿd.[^s3.266]
+When the Prophet ﷺ [[al-Hijrah ilā al-Madīnah|emigrated]], he alighted at [[Qubāʾ]] with [[Kulthūm b. al-Hidm]], and he would go out from there and sit to receive people in Saʿd's house.[^i3.46] It is also said that he alighted with Saʿd rather than with Kulthūm; Razīn held the report naming Kulthūm to be the sounder, and al-Ḥākim held it the more likely.[^s3.266] According to one explanation, he stayed with Kulthūm but sat for the people in Saʿd's house because Saʿd was unmarried and had no family there, and it was the lodging of the unmarried men among the Emigrants; hence it was said that he had alighted with Saʿd.[^s3.266]
 
 [[ʿĀmir b. Fuhayrah]] ﵁ lodged with Saʿd on arriving at [[al-Madīnah al-Munawwarah|al-Madīnah]].[^b8.343] In the [[al-Muʾākhāh|brotherhood]] that the Prophet ﷺ established, Saʿd was paired with [[Abū Salamah b. ʿAbd al-Asad]] ﵁.[^s3.366]
 
@@ -47,7 +47,7 @@ The site of [[Qubāʾ|Masjid Qubāʾ]] had belonged to a woman called Liyyah, wh
 
 ## Badr and death
 
-On the day of Badr, Saʿd and his father drew lots, and the lot fell to Saʿd. His father said, "My son, give me preference today," and Saʿd answered, "Father, were it anything other than Paradise, I would." He went out to Badr and was killed there; his father Khaythamah was killed on the day of [[Ghazwat Uḥud|Uḥud]].[^i3.47] He is counted among the Muslims martyred at Badr, as a man of Banū ʿAmr b. ʿAwf.[^s4.75] It is said that he was killed by Ṭuʿaymah b. ʿAdī, and it is also said that it was ʿAmr b. ʿAbd Wudd.[^i3.47]
+On the day of Badr, Saʿd and his father drew lots, and the lot fell to Saʿd. His father said, "My son, give me preference today," and Saʿd answered, "Father, were it anything other than Paradise, I would." He went out to Badr and was killed there; his father Khaythamah was killed on the day of [[Ghazwat Uḥud|Uḥud]].[^i3.47] He is counted among the Muslims martyred at Badr, as a man of Banū ʿAmr b. ʿAwf.[^s4.75] It is said that he was killed by [[Ṭuʿaymah b. ʿAdī]], and it is also said that it was [[ʿAmr b. ʿAbd Wudd]].[^i3.47]
 
 Saʿd's son ʿAbdullāh, asked whether he had been present at Badr, said that he had, and at al-ʿAqabah too, riding behind his father, who was a naqīb.[^i3.46b]
 

@@ -37,7 +37,7 @@ The Prophet ﷺ said that what lies between the two lava tracts of [[al-Madīnah
 
 When [[Muṣʿab b. ʿUmayr]] ﵁ was calling people to Islam with [[Asʿad b. Zurārah]] ﵁, [[Usayd b. Ḥuḍayr]] ﵁, newly a Muslim, told [[Saʿd b. Muʿādh]] that he had heard that Banū Ḥārithah had gone out to kill Asʿad, the son of Saʿd's maternal aunt, so as to violate Saʿd's protection. Saʿd went in anger, found Asʿad and Muṣʿab at ease, and understood that Usayd had only wanted him to hear them.[^s3.199]
 
-Shās b. Qays, an old man great in unbelief, had a young Jew who was with him recall the war of [[Yawm Buʿāth|Buʿāth]] before a gathering of al-Aws and [[al-Khazraj]]. Aws b. Qayẓī of Banū Ḥārithah and Jabbār b. Ṣakhr of Banū Salimah leapt at each other, and both sides called for arms. The Prophet ﷺ came out to them, and they threw down their weapons, wept and embraced. Verses of [[Sūrat Āl ʿImrān]] (3:100–101) came down about Aws, Jabbār and those of their people with them.[^s3.398][^s3.399]
+Shās b. Qays, an old man great in unbelief, had a young Jew who was with him recall the war of [[Yawm Buʿāth|Buʿāth]] before a gathering of al-Aws and [[al-Khazraj]]. Aws b. Qayẓī of Banū Ḥārithah and [[Jabbār b. Ṣakhr]] of Banū Salimah leapt at each other, and both sides called for arms. The Prophet ﷺ came out to them, and they threw down their weapons, wept and embraced. Verses of [[Sūrat Āl ʿImrān]] (3:100–101) came down about Aws, Jabbār and those of their people with them.[^s3.398][^s3.399]
 
 When the [[Taḥwīl al-Qiblah|qiblah was changed]], [[ʿAbbād b. Bishr]], who had prayed with the Prophet ﷺ, passed by some of the [[al-Anṣār|Anṣār]] at Banū Ḥārithah as they were bowing in the afternoon prayer. He testified that he had prayed with the Messenger of Allāh ﷺ towards the House, and they turned round.[^s3.370] According to another report, the man who brought the word was of Banū Ḥārithah, ʿAbbād b. Bishr b. Qayẓī, who used to lead them in prayer.[^i3.496]
 
@@ -49,7 +49,7 @@ On the march to Uḥud the way reached Mirbaʿ b. Qayẓī, a blind [[al-Munāfi
 
 ## Al-Khandaq
 
-The Prophet ﷺ marked out the trench from the fort of al-Shaykhayn, at the edge of Banū Ḥārithah, as far as al-Madhād.[^s4.365] Those of his wives who were not taking their turn with him at the trench stayed in the fort of Banū Ḥārithah; it is also said that they were in a fort of Banū Zurayq, or some of them in Fāriʿ.[^s4.367] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was in their fort with the mother of Saʿd b. Muʿādh.[^i3.71]
+The Prophet ﷺ marked out the trench from the fort of al-Shaykhayn, at the edge of Banū Ḥārithah, as far as al-Madhād.[^s4.365] Those of his wives who were not taking their turn with him at the trench stayed in the fort of Banū Ḥārithah; it is also said that they were in a fort of [[Banū Zurayq]], or some of them in Fāriʿ.[^s4.367] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ was in their fort with the mother of Saʿd b. Muʿādh.[^i3.71]
 
 During the siege some of Banū Ḥārithah sent Aws b. Qayẓī to the Prophet ﷺ to say that their houses were exposed, with no one between them and [[Ghaṭafān]], and to ask leave to return to them. He gave it. Saʿd b. Muʿādh asked him not to, saying that they did this in every hardship, and the Prophet ﷺ held them back from going.[^s4.375]
 

@@ -71,7 +71,7 @@ The Prophet ﷺ wrote to a number of the people of al-Yaman, among them al-Ḥā
 
 On arriving, he led the people in the dawn prayer and recited "And Allāh took Ibrāhīm as a friend", and a man among them said, "The eye of Ibrāhīm's mother was gladdened."[^bukh4348] He travelled in his territory near Abū Mūsā's and once rode to him on his mule. Finding there a bound man who had disbelieved after accepting Islam, he would not dismount until the man had been killed. Asked how he recited the Qurʾān, he said that he slept the first part of the night, then rose and recited, seeking reward for his sleep as for his rising.[^bukh4341]
 
-When al-Aswad al-ʿAnsī took Ṣanʿāʾ, Muʿādh fled, and went with Abū Mūsā to Ḥaḍramawt.[^b9.429] The Prophet ﷺ wrote ordering the Muslims there to fight al-Aswad, and Muʿādh carried out the charge of this letter with all vigour; al-Sakūn, who rallied to him because of his marriage among them, stood with him.[^b9.430][^b9.431] After al-Aswad had been killed, those in Ṣanʿāʾ sent for Muʿādh and agreed on him, and he had led them in prayer for only three days when news came of the Prophet's ﷺ death.[^b9.436]
+When [[al-Aswad al-ʿAnsī]] took Ṣanʿāʾ, Muʿādh fled, and went with Abū Mūsā to Ḥaḍramawt.[^b9.429] The Prophet ﷺ wrote ordering the Muslims there to fight al-Aswad, and Muʿādh carried out the charge of this letter with all vigour; al-Sakūn, who rallied to him because of his marriage among them, stood with him.[^b9.430][^b9.431] After al-Aswad had been killed, those in Ṣanʿāʾ sent for Muʿādh and agreed on him, and he had led them in prayer for only three days when news came of the Prophet's ﷺ death.[^b9.436]
 
 ## Qurʾān, knowledge and merits
 
