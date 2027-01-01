@@ -38,9 +38,9 @@ He did so, and the Prophet ﷺ told Khālid to hand the spoils over. Khālid the
 
 ## Dhāt al-Salāsil
 
-ʿAwf served on the [[Sariyyat Dhāt al-Salāsil|campaign of Dhāt al-Salāsil]] under [[ʿAmr b. al-ʿĀṣ]] ﵁, in the company of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄. He came upon some people who had slaughtered a camel and could not cut it into portions. Being a deft butcher, he divided it for them in return for a tenth, which he took to his companions, and they cooked and ate it. When Abū Bakr and ʿUmar learned where the meat had come from, they told him that he had not done well in feeding it to them, and got up to vomit it.[^s6.170][^s6.171] Another narration of the story does not say that the two ate.[^s6.171]
+ʿAwf served on the [[Sariyyat Dhāt al-Salāsil|campaign of Dhāt al-Salāsil]] under [[ʿAmr b. al-ʿĀṣ]] ﵁, in the company of [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵄. He came upon some people who had slaughtered a camel and could not cut it into portions. Being a deft butcher, he divided it for them in return for a tenth, which he took to his companions, and they cooked and ate it. When Abū Bakr and ʿUmar learned where the meat had come from, they told him that he had not done well in feeding it to them, and got up to vomit it.[^s6.170][^s6.171] The narration of Mālik b. Haram does not say that the two ate.[^s6.171]
 
-ʿAmr sent him to the Prophet ﷺ with the good news of the army's return and safety and of what had happened on the campaign.[^s6.168] He was the first to reach the Prophet ﷺ, whom he found praying in his house. When ʿAwf greeted him, he asked, "The man of the slaughtered camel?" and added nothing. He then asked for the news, and ʿAwf told him of the march and of what had passed between [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] and ʿAmr. The Prophet ﷺ said, "May Allāh have mercy on Abū ʿUbaydah b. al-Jarrāḥ."[^s6.171]
+ʿAmr sent him to the Prophet ﷺ with the good news of the army's return and safety and of what had happened on the campaign.[^s6.168] He was the first to reach the Prophet ﷺ, whom he found praying in his house. When ʿAwf greeted him, he asked, "The man of the slaughtered camel?" and in one narration added nothing to that. Another adds that he then asked for the news, and ʿAwf told him of the march and of what had passed between [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] and ʿAmr. The Prophet ﷺ said, "May Allāh have mercy on Abū ʿUbaydah b. al-Jarrāḥ."[^s6.171]
 
 ## The Conquest and Tabūk
 
@@ -64,7 +64,7 @@ Besides the Prophet ﷺ, he narrated from [[ʿAbdullāh b. Salām]] ﵁ and from
 
 He settled at Ḥimṣ according to [[al-Wāqidī]]; another report has him living in Damascus.[^i4.617]
 
-When ʿUmar came to al-Shām, a man of the People of the Book complained to him, his head broken, that a Muslim had beaten him. ʿUmar, very angry, sent [[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁ to find the man, who proved to be ʿAwf. Ṣuhayb advised him to speak first to [[Muʿādh b. Jabal]] ﵁, and Muʿādh asked ʿUmar to hear him and not to be hasty. ʿAwf said that he had seen the man driving a Muslim woman who was on a donkey; the man had goaded the animal to throw her and, when it did not, had pushed her off and fallen upon her, or bent over her. Her father and husband reproached ʿAwf for exposing them, but when the woman said that she would go with him, the two went in her place and confirmed his account to ʿUmar. ʿUmar ordered the Jew to be crucified, saying, "It was not on these terms that we made peace with you."[^i4.617b]
+When ʿUmar came to al-Shām, a man of the People of the Book complained to him, his head broken, that a Muslim had beaten him. ʿUmar, very angry, sent [[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁ to find the man, who proved to be ʿAwf. Ṣuhayb advised him to go and speak to [[Muʿādh b. Jabal]] ﵁, and Muʿādh asked ʿUmar to hear him and not to be hasty. ʿAwf said that he had seen the man driving a Muslim woman who was on a donkey; the man had goaded the animal to throw her and, when it did not, had pushed her off and fallen upon her, or bent over her. ʿUmar asked that the woman come and confirm this. When ʿAwf went to her, her father and husband reproached him for exposing them, but when the woman said that she would go with him, the two went in her place and confirmed his account to ʿUmar. ʿUmar ordered the Jew to be crucified, saying, "It was not on these terms that we made peace with you."[^i4.617b]
 
 ʿAwf died in the year 73, in the caliphate of ʿAbd al-Malik.[^i4.617]
 
@@ -85,8 +85,8 @@ When ʿUmar came to al-Shām, a man of the People of the Book complained to him,
 [^i4.617b]: *al-Iṣābah*, no. 6116 (4:617), from Abū ʿUbayd, *Kitāb al-Amwāl*, from Suwayd b. Ghafalah.
 [^s5.377]: *Subul al-Hudā*, 5:377.
 [^s6.168]: *Subul al-Hudā*, 6:168.
-[^s6.170]: *Subul al-Hudā*, 6:170, from al-Bayhaqī, through Ibn Isḥāq and others, from Mālik b. Haram, "I think from ʿAwf b. Mālik".
-[^s6.171]: *Subul al-Hudā*, 6:171, from the same report, with an addition from al-Wāqidī.
+[^s6.170]: *Subul al-Hudā*, 6:170, from al-Bayhaqī, in the wording of Ibn Isḥāq; also through two chains going back to Mālik b. Haram, "I think from ʿAwf b. Mālik".
+[^s6.171]: *Subul al-Hudā*, 6:171, from al-Bayhaqī's report, with the narration of Mālik b. Haram and an addition from al-Wāqidī.
 [^s7.259]: *Subul al-Hudā*, 7:259, from Isḥāq, from Abū Qatādah.
 [^s7.366]: *Subul al-Hudā*, 7:366, from Abū Muslim al-Kajjī.
 [^s8.132]: *Subul al-Hudā*, 8:132, from Aḥmad, Abū Dāwūd and al-Nasāʾī.
