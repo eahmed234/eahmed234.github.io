@@ -93,7 +93,7 @@ According to [[Ibn Isḥāq]], Khālid only held off the enemy, spared his men a
 [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] suggests that they routed one side of the enemy and that Khālid, fearing to be overwhelmed by the rest, then withdrew. Ibn Kathīr suggests that after drawing back Khālid rearranged the army, charged and put the enemy to flight, and chose not to pursue but to return with the spoil.[^s6.159] He allows too that one party may have fled on seeing the enemy's numbers while the rest stood firm and were given victory.[^s6.156]
 
 ### Jaʿfar's wounds and wings
-Ibn ʿUmar is also reported to have counted fifty wounds from thrusts and blows, none of them in Jaʿfar's back.[^bukh4260] Ibn Ḥajar reconciles this with the ninety-odd: the number may not be meant exactly, the excess may be arrow wounds, or the fifty may count only wounds none of which was in his back. A report in al-Bayhaqī has seventy-odd, but ninety-odd is indicated as better established.[^s6.158]
+Ibn ʿUmar is also reported to have counted fifty wounds from thrusts and blows, none of them in Jaʿfar's back.[^bukh4260] Ibn Ḥajar reconciles this with the ninety-odd: the number may not be meant exactly, the excess may be arrow wounds, or the fifty may count only wounds none of which was in his back. In al-ʿUmarī's report from Nāfiʿ, the ninety-odd were found on the front of his body. A report in al-Bayhaqī has seventy-odd, but ninety-odd is indicated as better established.[^s6.158]
 
 Al-Suhaylī holds that Jaʿfar's two wings are an angelic quality and spiritual power, not wings like a bird's. Ibn Ḥajar answers that nothing prevents taking the words literally.[^s6.158]
 
