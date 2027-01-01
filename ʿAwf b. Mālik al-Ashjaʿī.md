@@ -34,7 +34,7 @@ He was one of a group of seven, eight or nine who were with the Prophet ﷺ when
 
 ʿAwf went out with [[Zayd b. Ḥārithah]] ﵁ on the [[Ghazwat Muʾtah|expedition of Muʾtah]], accompanied by a man of the reinforcements from Yemen. A man of Ḥimyar killed one of the enemy and wanted his spoils, but [[Khālid b. al-Walīd]] ﵁, who was in command over them, withheld them. ʿAwf reminded Khālid that the Prophet ﷺ had ruled that the spoils belong to the killer; Khālid agreed, but said that he considered these too much.[^musl1753] ʿAwf told him that he would have to complain of him to the Prophet ﷺ.[^musl1753b]
 
-He did so, and the Prophet ﷺ told Khālid to hand the spoils over. Khālid then passed by ʿAwf, who pulled him by his cloak and asked whether he had not carried out what he had said about the Messenger of Allāh ﷺ. The Prophet ﷺ heard this and became angry. He told Khālid twice not to give the spoils, and asked, "Will you not leave my commanders alone for me?"[^musl1753]
+He did so, and the Prophet ﷺ told Khālid to hand the spoils over. Khālid then passed by ʿAwf, who pulled him by his cloak and asked, "Have I now carried out for you what I told you I would, regarding the Messenger of Allāh ﷺ?" The Prophet ﷺ heard this and became angry. He told Khālid twice not to give the spoils, and asked, "Will you not leave my commanders alone for me?"[^musl1753]
 
 ## Dhāt al-Salāsil
 
