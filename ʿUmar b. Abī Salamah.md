@@ -10,6 +10,7 @@ siblings:
   - "Salamah"
   - "Durrah"
   - "Zaynab"
+  - "Ruqayyah"
 relation: "Stepson of the Prophet ﷺ and son of his brother by suckling"
 death_hijri: 83
 death_place: "al-Madīnah"
@@ -30,9 +31,9 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:48
 
 ## Birth and family
 
-His father was [[Abū Salamah b. ʿAbd al-Asad|Abū Salamah]] ﵁.[^i4.487][^i8.404] The Prophet ﷺ and Abū Salamah were brothers by suckling, both having been suckled by [[Marāḍiʿ al-Nabī|Thuwaybah]], the slave-woman of [[Abū Lahab]], so that ʿUmar was also the son of the Prophet's ﷺ milk-brother.[^s11.444] His parents' other children were Salamah, Durrah and Zaynab;[^i8.404] Ruqayyah is also named among them.[^s11.187]
+His father was [[Abū Salamah b. ʿAbd al-Asad|Abū Salamah]] ﵁.[^i4.487][^i8.404] The Prophet ﷺ and Abū Salamah were brothers by suckling, both having been suckled by [[Marāḍiʿ al-Nabī|Thuwaybah]], the slave-woman of [[Abū Lahab]], so that ʿUmar was also the son of the Prophet's ﷺ milk-brother.[^s11.444] The children Umm Salamah bore Abū Salamah are listed as Salamah, ʿUmar, Ruqayyah and Zaynab;[^s11.187] Durrah is also named among them.[^i8.404]
 
-He was born in [[Abyssinia|al-Ḥabashah]] in "the second year", or, as is also said, earlier, before the [[al-Hijrah ilā al-Madīnah|hijrah]] to [[al-Madīnah al-Munawwarah|Madīnah]]. [[ʿAbdullāh b. al-Zubayr]] ﵁ said that ʿUmar was two years older than him.[^i4.487] [[Ibn Isḥāq]]'s account differs: Umm Salamah bore Salamah in al-Ḥabashah, and bore ʿUmar, Durrah and Zaynab after the couple had returned to [[Makkah al-Mukarramah|Makkah]] and emigrated to Madīnah.[^i8.404]
+He was born in [[Abyssinia|al-Ḥabashah]] in "the second year", or, as is also said, earlier, before the [[al-Hijrah ilā al-Madīnah|hijrah]] to [[al-Madīnah al-Munawwarah|Madīnah]]. [[ʿAbdullāh b. al-Zubayr]] ﵁ said that ʿUmar was two years older than him.[^i4.487] Umm Salamah bore Salamah in al-Ḥabashah. [[Ibn Isḥāq]]'s account of ʿUmar differs: she bore him, Durrah and Zaynab after the couple had returned to [[Makkah al-Mukarramah|Makkah]] and emigrated to Madīnah.[^i8.404]
 
 ## His mother's marriage to the Prophet ﷺ
 
@@ -44,17 +45,17 @@ After Abū Salamah's death and the end of her waiting period, the Prophet ﷺ so
 
 He saw the Prophet ﷺ praying in the house of Umm Salamah wrapped in a single garment, its two ends placed over his shoulders.[^bukh356][^musl517]
 
-He asked the Messenger of Allāh ﷺ whether one who is fasting may kiss. The Prophet ﷺ told him to "ask this one", meaning Umm Salamah, who told him that the Messenger of Allāh ﷺ did so. ʿUmar said that Allāh had forgiven the Prophet ﷺ his earlier and later sins, and he answered: "By Allāh, I am the most God-fearing of you towards Allāh, and the most fearful of Him."[^musl1108]
+He asked the Messenger of Allāh ﷺ whether one who is fasting may kiss. The Prophet ﷺ told him to "ask this one", meaning Umm Salamah, who told him that the Messenger of Allāh ﷺ did so. ʿUmar said that Allāh had forgiven the Prophet ﷺ his earlier and later sins, and the Prophet ﷺ answered: "By Allāh, I am the most God-fearing of you towards Allāh, and the most fearful of Him."[^musl1108]
 
 ʿUmar also related that when the verse "Allāh only wishes to remove impurity from you, people of the House, and to purify you thoroughly" (al-Aḥzāb 33:33) came down in Umm Salamah's house, the Prophet ﷺ called [[Fāṭimah al-Zahrāʾ|Fāṭimah]], [[al-Ḥasan b. ʿAlī|al-Ḥasan]] and [[al-Ḥusayn b. ʿAlī|al-Ḥusayn]] ﵃ and covered them with a cloak, and covered [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who was behind his back. He then said: "O Allāh, these are the people of my house; remove impurity from them and purify them thoroughly."[^s11.444]
 
 ## The day of al-Khandaq
 
-On the day of [[Ghazwat al-Khandaq|al-Khandaq]], ʿUmar and ʿAbdullāh b. al-Zubayr were with the women, the wives of the Prophet ﷺ, in the fort of [[Ḥassān b. Thābit|Ḥassān]]. They took turns bending down so that the other could look out.[^musl2416] From there Ibn al-Zubayr saw his father, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, riding to and from [[Banū Qurayẓah]].[^bukh3720]
+On the day of [[Ghazwat al-Khandaq|al-Khandaq]], ʿUmar and ʿAbdullāh b. al-Zubayr were with the women, the wives of the Prophet ﷺ, in the fort of [[Ḥassān b. Thābit|Ḥassān]]. They took turns bending down so that the other could look out.[^musl2416] From there Ibn al-Zubayr saw his father, [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, riding to and from [[Banū Qurayẓah]].[^musl2416][^bukh3720]
 
 ## Later life and death
 
-He was present with ʿAlī ﵁ at the battle of the Camel (al-Jamal), and governed [[al-Baḥrayn]] in ʿAlī's time. The statement that he was killed at al-Jamal is a mistake. He died in al-Madīnah in 83 AH (702 CE), in the caliphate of ʿAbd al-Malik b. Marwān.[^i4.487]
+He was present with ʿAlī ﵁ at the [[Waqʿat al-Jamal|battle of the Camel]] (al-Jamal), and governed [[al-Baḥrayn]] in ʿAlī's time. The statement that he was killed at al-Jamal is a mistake. He died in al-Madīnah in 83 AH (702 CE), in the caliphate of ʿAbd al-Malik b. Marwān.[^i4.487]
 
 ## Narration
 
