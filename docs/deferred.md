@@ -5016,3 +5016,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Nuʿmān b. Bashīr
 - 2027-01-01 · ledger · B11.682.01 — the year of his death: 64 (*al-Bidāyah*), 65 (I6.347.06), 66, 60; reading taken: all views kept with whose they are
 - 2027-01-01 · ledger · B11.681.01 — «فلما تمرون أهل حمص» is an unusual verb; reading taken: when the people of Ḥimṣ went over to Marwān
+- 2027-01-01 · verify · B11.682.02 — «فلما قتل ألقي في حجر امرأته هذه» does not name what was thrown; reading taken: his head, from the prediction in the sentence before
+- 2027-01-01 · verify · B11.679.03 — nine months as governor of al-Kūfah for Muʿāwiyah does not obviously fit an appointment in 59 (B 11:344) with removal by Yazīd (B 11:481); reading taken: each stated as printed, not reconciled
