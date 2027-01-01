@@ -4968,3 +4968,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.603.76 — the narrator is printed «سعيد» where the speaker calls ʿUmayr «أخي» (ʿUmayr's brother in the entry is Saʿd); reading taken: "his brother", not named
 - 2027-01-01 · rewrite · S4.75.91 — age "sixteen or seventeen" at 4:75 against "sixteen" at 4:23 and I 4:603; reading taken: both given
 - 2027-01-01 · rewrite · S4.75 — the list of Badr martyrs does not clearly mark which names are Muhājirūn; reading taken: the old `muhajir` tag removed and no emigration stated
+## Abū Muwayhibah
+- 2027-01-01 · ledger · I7.324.02 — whether «وهو قول الواقدي» covers both «أبو موهبة» and «أبو موهوبة»; reading taken: al-Wāqidī for Abū Mawhūbah only
+- 2027-01-01 · ledger · I7.325.04 — «أبو يعلى بن عطاء» is possibly Yaʿlā b. ʿAṭāʾ; reading taken: as printed
+- 2027-01-01 · ledger · I7.325.05 — «العقيلي … العقيلات» looks like al-ʿAbalī / al-ʿAbalāt; reading taken: as printed
+- 2027-01-01 · ledger · I7.325.07 — where al-Baghawī's words end; reading taken: the verdict on Ḥunayn/Jubayr is not attributed to al-Baghawī
