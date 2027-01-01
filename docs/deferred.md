@@ -5008,3 +5008,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.620.04 — «كان ممن شهد العقبة وبدرا وأحدا والمغازي» follows «قال ابن إسحاق» and it is not clear whether it is still Ibn Isḥāq's; reading taken: stated with no speaker named
 - 2027-01-01 · ledger · I4.620.09 — whose words «فأما عويم فهو الذي بلغنا» are (al-Zuhrī's or ʿUrwah's continuation, or Ibn Ḥajar's); reading taken: "it has reached us", no speaker named
 - 2027-01-01 · verify · B10.109.02–05 — after «وقد ذكر ابن إسحاق من توفي غير هؤلاء» the page does not show whether the details of ʿUwaym's notice are still Ibn Isḥāq's; reading taken: Ibn Isḥāq named only for the listing under year 20
+## Faḍālah b. ʿUbayd
+- 2027-01-01 · ledger · I5.283.02 — the mother's name is printed «عقبة», possibly a misprint; reading taken: ʿUqbah, as printed
+- 2027-01-01 · ledger · I5.283.08 — «حبيش بن عبد الله الصنعاني», where Muslim no. 1591 has «حنش الصنعاني»; reading taken: Ḥubaysh as printed; a note should not name this transmitter from the entry
+- 2027-01-01 · ledger · I5.284.06 — whether «والأول أصح» is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "the first is sounder", no one named
+- 2027-01-01 · ledger · I5.284.07 — «بالرحلة» in Ibn al-Kalbī's account of the father is unclear; reading taken: left untranslated
