@@ -4689,3 +4689,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.440.04 — 9:440 prints «قرحة» and «صبحا» where other wordings have «قزعة» and «سبتا»; reading taken: "no cloud", the other words not used
 - 2027-01-01 · ledger · S9.442.05 — «ويلك أن اشفع إلى ربي» looks misprinted; reading taken: rendered as a conditional, marked in the entry
 - 2027-01-01 · ledger · S9.443.05 — the print has «ابن سعيد» and «المزي»; reading taken: the names as printed
+- 2027-01-01 · ledger · K1014.06 — «ما رأينا الشمس ستا» names no unit; reading taken: "six (days)"
+- 2027-01-01 · ledger · M896.01 — «إليه» has no antecedent in the report; reading taken: "toward it", not identified
