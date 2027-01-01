@@ -5148,3 +5148,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Wāʾil b. Ḥujr
 - 2027-01-01 · ledger · I6.467.02 — Ibn Ḥibbān's «وبشّر به النبي … قبل موته» is probably a misprint (the tidings were before his arrival); reading taken: the note does not use «قبل موته» and takes the tidings from *Subul* 6:431
+- 2027-01-01 · verify · S6.431.06 — «وفي دين بيته» ("the religion of His house") is perhaps a misprint; reading taken: the note says "the religion"

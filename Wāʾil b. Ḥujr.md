@@ -29,19 +29,19 @@ Wāʾil b. Ḥujr al-Ḥaḍramī ﵁, whose *kunyah* was Abū Hunaydah, was one
 
 ## Name and family
 
-He was Wāʾil b. Ḥujr b. Rabīʿah b. Wāʾil b. Yaʿmar. According to another statement he was the son of Ḥujr b. Saʿd b. Masrūq b. Wāʾil b. al-Nuʿmān b. Rabīʿah b. al-Ḥārith b. Saʿd b. ʿAwf b. ʿAdī b. Mālik b. Shuraḥbīl b. Mālik b. Murrah b. Ḥimyar b. Zayd al-Ḥaḍramī.[^i6.466] His wife was Umm Yaḥyā, and his sons included ʿAlqamah and ʿAbd al-Jabbār.[^i6.466]
+He was Wāʾil b. Ḥujr b. Rabīʿah b. Wāʾil b. Yaʿmar. According to another statement he was the son of Ḥujr b. Saʿd b. Masrūq b. Wāʾil b. al-Nuʿmān b. Rabīʿah b. al-Ḥārith b. Saʿd b. ʿAwf b. ʿAdī b. Mālik b. Shuraḥbīl b. Mālik b. Murrah b. Ḥimyar b. Zayd al-Ḥaḍramī.[^i6.466] His wife was Umm Yaḥyā, and ʿAlqamah and ʿAbd al-Jabbār were his sons. His wife and these sons narrated from him, as did Kulayb b. Shihāb, Ḥujr b. ʿAnbas and others.[^i6.466]
 
 ## Coming to the Prophet ﷺ
 
-Wāʾil related that news of the Prophet's ﷺ appearance reached him while he was in a great land and great ease, and that he gave this up out of desire for Allāh and His Messenger. When he arrived, the Companions told him that the Prophet ﷺ had given them tidings of his coming three nights earlier.[^s6.431] It is said that the Prophet ﷺ told them that Wāʾil was coming from the distant land of Ḥaḍramawt, willingly, as the last of the sons of kings.[^s6.431]
+Wāʾil related that news of the Prophet's ﷺ appearance reached him while he was in a great land and great ease, and that he gave this up out of desire for Allāh and His Messenger. When he arrived, the Companions told him that the Prophet ﷺ had given them tidings of his coming three nights earlier.[^s6.431] It is said that the Prophet ﷺ told them that Wāʾil was coming from the distant land of Ḥaḍramawt, willingly, and that he was the last of the sons of kings.[^s6.431]
 
-The Prophet ﷺ returned his greeting, spread his cloak and seated him on it, then went up the pulpit and sat Wāʾil with him. He told the people that Wāʾil had come from a distant land, not under compulsion but out of desire for Allāh, His Messenger and the religion, and Wāʾil declared that he had come as soon as the news reached him, though he had been in great dominion and obeyed.[^s6.431] In another account the Prophet ﷺ said, "Be gentle with him, for he has only lately left kingship", and when Wāʾil complained that his people had taken from him what was his, promised to give it to him and twice as much.[^s6.431] He prayed for him, stroked his head and said, "O Allāh, bless Wāʾil and his children's children", and the people were called together in joy at his coming.[^s6.431] Al-Ṭabarānī's narration of the visit includes Muḥammad b. Ḥujr, who was judged weak by al-Haythamī.[^s6.431n]
+The Prophet ﷺ returned his greeting, spread his cloak and seated him on it, then went up the pulpit and sat Wāʾil with him. He told the people that Wāʾil had come from a distant land, not under compulsion but out of desire for Allāh, His Messenger and the religion. Wāʾil declared that he had come as soon as the news reached him, though he had been in great dominion and obeyed, and the Prophet ﷺ answered, "You have spoken the truth."[^s6.431] In another account the Prophet ﷺ said, "Be gentle with him, for he has only lately left kingship", and when Wāʾil complained that his people had taken from him what was his, promised to give it to him and twice as much.[^s6.431] In a further report the Prophet ﷺ had him come up on the pulpit, prayed for him, stroked his head and said, "O Allāh, bless Wāʾil and his children's children", and the people were called together in joy at his coming.[^s6.431] He also called him the chief of the *aqyāl*.[^i6.467] Al-Ṭabarānī's narration of the visit includes Muḥammad b. Ḥujr, who was judged weak by al-Haythamī.[^s6.431n]
 
 ## Muʿāwiyah and the land
 
 The Prophet ﷺ told [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ to lodge Wāʾil at al-Ḥarrah. Wāʾil rode while Muʿāwiyah walked beside him, and Muʿāwiyah, suffering from the scorching ground, asked to ride behind him. Wāʾil answered that he was not one of those who ride behind kings. Muʿāwiyah then asked for his sandals and was refused them too; when he said that the ground had burned his feet, Wāʾil told him to walk in the shade of his she-camel, which was honour enough for him.[^s6.431][^s6.432]
 
-Wāʾil had asked the Prophet ﷺ for land, and the Prophet ﷺ granted him land in Ḥaḍramawt and sent Muʿāwiyah with him to allot it.[^i6.466][^s9.35] When Wāʾil wished to return to his country, the Prophet ﷺ wrote him a document.[^s6.432]
+Wāʾil had asked the Prophet ﷺ for land, and the Prophet ﷺ granted him land in Ḥaḍramawt and sent Muʿāwiyah with him to allot it.[^i6.466][^s9.35] In other reports it was on this errand that Muʿāwiyah asked to ride behind him.[^i6.467][^s9.35] When Wāʾil wished to return to his country, the Prophet ﷺ wrote him a document.[^s6.432]
 
 ## The Prophet's ﷺ letter
 
@@ -49,7 +49,7 @@ A letter of the Prophet ﷺ for Wāʾil was addressed to the *aqyāl* and the *�
 
 ## What he narrated
 
-Wāʾil saw the Prophet ﷺ raise his hands and say the *takbīr* on beginning the prayer, then wrap himself in his garment and place his right hand on his left.[^musl401] He heard him say *āmīn* after al-Fātiḥah, drawing out his voice,[^s8.120] and in another report say, "My Lord, forgive me. *Āmīn*."[^s8.121] According to reports from him, the Prophet ﷺ spread his fingers when bowing and closed them when prostrating, in a chain graded good,[^s8.137] put down his knees before his hands in prostration, in a report al-Tirmidhī graded good,[^s8.142] prostrated on his nose together with his forehead,[^s8.144] and rose on his knees, supporting himself on his thighs.[^s8.149]
+Wāʾil saw the Prophet ﷺ raise his hands and say the *takbīr* on beginning the prayer, then wrap himself in his garment and place his right hand on his left. When the Prophet ﷺ wished to bow he took his hands out of the garment, raised them, said the *takbīr* and bowed; he raised them again on saying "Allāh hears whoever praises Him", and prostrated between his palms.[^musl401] Wāʾil heard him say *āmīn* after al-Fātiḥah, drawing out his voice.[^s8.120] In Shuʿbah's version he lowered his voice with it, a version [[al-Bukhārī]] judged mistaken.[^s8.120] In another report the Prophet ﷺ said, "My Lord, forgive me. *Āmīn*."[^s8.121] According to further reports from Wāʾil, the Prophet ﷺ spread his fingers when bowing and closed them when prostrating, in a chain graded good,[^s8.137] put down his knees before his hands in prostration, in a report al-Tirmidhī graded good,[^s8.142] prostrated on his nose together with his forehead,[^s8.144] and rose from prostration on his knees, supporting himself on his thighs.[^s8.149]
 
 He also related that when Ṭāriq b. Suwayd asked about wine, the Prophet ﷺ forbade, or disliked, his making it, and on being told that he made it only as a remedy said that it was no remedy but a disease,[^s12.121] and that a woman who had been forced in the Prophet's ﷺ time was spared the *ḥadd*, which was carried out on the man.[^s9.202] He was also present when two men came to the Prophet ﷺ disputing over land.[^musl139]
 
@@ -57,7 +57,7 @@ Wāʾil said that when he clasped the Prophet's ﷺ hand, or his skin touched hi
 
 ## Later life and death
 
-Wāʾil settled at al-Kūfah, where his descendants lived.[^i6.467] When Muʿāwiyah became caliph, Wāʾil went to him and was received with honour, and said that he wished he had carried him in front of him.[^i6.467] In 51 AH he was among the witnesses against Ḥujr b. ʿAdī, who was accused of reviling the caliph, fighting the governor and holding that the rule belonged only to the family of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁. Ziyād then sent Ḥujr and his companions to al-Shām with Wāʾil and Kathīr b. Shihāb.[^b11.227][^b11.232] Wāʾil died in the caliphate of Muʿāwiyah.[^i6.466]
+Wāʾil settled at al-Kūfah, where his descendants lived.[^i6.467] When Muʿāwiyah became caliph, Wāʾil went to him and was received with honour, and said that he wished he had carried him in front of him.[^i6.467] In another report Muʿāwiyah seated him beside himself on the carpet.[^s9.35] In the affair that ended in the killing of Ḥujr b. ʿAdī and his companions in 51 AH, Wāʾil was among the witnesses against Ḥujr, who was accused of reviling the caliph, fighting the governor and holding that the rule belonged only to the family of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁. Ziyād then sent Ḥujr and his companions to al-Shām with Wāʾil and Kathīr b. Shihāb.[^b11.227][^b11.232] Wāʾil died in the caliphate of Muʿāwiyah.[^i6.466]
 
 ## References
 
@@ -70,7 +70,7 @@ Wāʾil settled at al-Kūfah, where his descendants lived.[^i6.467] When Muʿāw
 [^musl401]: *Ṣaḥīḥ Muslim*, no. 401.
 [^s2.30]: *Subul al-Hudā*, 2:30, from Aḥmad and Ibn Mājah.
 [^s2.86]: *Subul al-Hudā*, 2:86, from al-Ṭabarānī.
-[^s2.101]: *Subul al-Hudā*, 2:101, from al-Ṭabarānī and al-Khaṭṭābī.
+[^s2.101]: *Subul al-Hudā*, 2:101–102, from al-Ṭabarānī and al-Khaṭṭābī.
 [^s2.112]: *Subul al-Hudā*, 2:112.
 [^s2.113]: *Subul al-Hudā*, 2:113.
 [^s6.431]: *Subul al-Hudā*, 6:431, from al-Bukhārī's *Tārīkh*, al-Bazzār, al-Ṭabarānī, al-Bayhaqī, Abū Nuʿaym, Abū ʿUmar and others.
