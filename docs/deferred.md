@@ -5065,3 +5065,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I2.363.07 — «وابن عمر وفي أوله سنة أربع» is garbled as printed; reading taken: the one who died of the spear wound is Ibn ʿUmar, not applied to Rāfiʿ
 - 2027-01-01 · ledger · I2.364.04 — «تركت القطيفة» looks like a misprint; reading taken: *qaṭīfah* as printed, no other word supplied
 - 2027-01-01 · fix · I 2:364 — «فهذا شبه» after Yaḥyā b. Bukayr's 73 looks like a misprint (perhaps «أشبه»), and the same page calls the Muʿāwiyah date relied upon; reading taken: 73 reported as Ibn Bukayr's date, no preference added
+
+## Umm ʿAṭiyyah
+- 2027-01-01 · ledger · I8.437.06 — «غسل آنية النبي» is likely a misprint for «ابنة»; reading taken: kept as printed in the ledger; the washing is to be told from the Ṣaḥīḥayn reports, without "vessels"
+- 2027-01-01 · ledger · I8.437.11 — «ذكر الإسناد» is perhaps «الإسعاد»; reading taken: as printed, nothing drawn from it
+- 2027-01-01 · ledger · I8.438.02 — «أو عاصم», «مولاة أبي عطية», «بورسه» look garbled; reading taken: as printed; a note should say only that ʿAlī used to take the midday rest at Umm ʿAṭiyyah's
+- 2027-01-01 · ledger · I8.438.05 — «عطية القيظي، قالت» looks garbled; reading taken: as printed, and the circumciser's entry (no. 12172) is not identified with Umm ʿAṭiyyah beyond Abū Mūsā allowing it
