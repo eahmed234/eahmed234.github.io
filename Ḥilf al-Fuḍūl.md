@@ -31,7 +31,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:154–155)"
 
 ## The wronged trader
 
-A man of Zubayd came to Makkah with merchandise, which al-ʿĀṣī b. Wāʾil al-Sahmī, a man of standing and honour in the town, bought from him without giving him his due. The trader sought help from al-Aḥlāf, namely [[Banū ʿAbd al-Dār|ʿAbd al-Dār]], [[Banū Makhzūm|Makhzūm]], [[Banū Jumaḥ|Jumaḥ]] and [[Banū Sahm|Sahm]], but they refused to help him against al-ʿĀṣī, rebuked him and drove him off.[^s2.154]
+A man of Zubayd came to Makkah with merchandise, which al-ʿĀṣī b. Wāʾil al-Sahmī, a man of standing and honour in the town, bought from him without giving him his due. The trader sought help from al-Aḥlāf, namely [[Banū ʿAbd al-Dār|ʿAbd al-Dār]], [[Banū Makhzūm|Makhzūm]], [[Banū Jumaḥ|Jumaḥ]] and [[Banū Sahm|Sahm]], but they refused to help him against al-ʿĀṣī, and rebuked him.[^s2.154]
 
 He then climbed [[Jabal Abū Qubays|Abū Qubays]] at sunrise, while Quraysh sat in their assemblies around the Kaʿbah, and cried out in verse at the top of his voice. He called on the people of [[Fihr b. Mālik|Fihr]] to help a man wronged of his goods in the valley of Makkah, far from home and kin, a dishevelled man in *iḥrām* who had not completed his *ʿumrah*. Sanctity, he said, belonged to the man of complete noble qualities, and there was none for the garment of the treacherous evildoer.[^s2.154]
 
