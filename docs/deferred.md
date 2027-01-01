@@ -5260,3 +5260,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I1.576.08 — whether «ومات في خلافة عثمان» falls under «يقال» in Abū ʿUmar's words; reading taken: kept under "it is said"
 - 2027-01-01 · fix · I 1:576 — the blind audit asks for «لم يتب عليهم» after al-Jadd's name, lest the reader take him to be among the pardoned; the print does not fit and S 5:478 has no such clause; reading taken: note unchanged, neither pardon nor its refusal is stated
 - 2027-01-01 · fix · S5.437.03 — «ذو ضبعة وعلة» can be read as printed (*ḍabʿah*, desire) or as a misprint of «ضيعة» (property); reading taken: the note says only that he had an ailment that excused him
+## Hawdhah b. ʿAlī
+- 2027-01-01 · ledger · S11.358.13 — «وقرأ كتابه» does not say who read Hawdhah's letter; reading taken: "his letter was read", no reader named
+- 2027-01-01 · ledger · S11.358.15 — «فلما انصرف من عام الفتح … قد مات» names no one; reading taken: the Prophet ﷺ returned and Jibrīl told him that Hawdhah had died
+- 2027-01-01 · rewrite · S11.234.02 / S11.358.15 — 11:234 has Ḍubāʿah's husband Hawdhah die and ʿAbdullāh b. Judʿān, then Hishām b. al-Mughīrah, marry her after him, which is hard to square with news of Hawdhah's death in the year of the Conquest (11:358); reading taken (revised by fix, 2027-01-01, after the blind audit): both told in the note and its infobox, not reconciled
