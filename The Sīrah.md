@@ -648,7 +648,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿUqbah b. Abī Muʿayṭ]] — man of Quraysh who throttled the Prophet ﷺ as he prayed[^bukh3856] and was put to death after Badr[^i6.481]
 - [[al-ʿĀṣ b. Wāʾil]] — entry in preparation
 - [[Shaybah b. Rabīʿah]] — entry in preparation
-- [[Ṭuʿaymah b. ʿAdī]] — entry in preparation
+- [[Ṭuʿaymah b. ʿAdī]] — noble of Quraysh killed at Badr, for whom Ḥamzah ﵁ was slain at Uḥud
 - [[Abū al-Bakhtarī b. Hishām]] — entry in preparation
 - [[ʿUmārah b. al-Walīd]] — entry in preparation
 - [[Mikraz b. Ḥafṣ]] — entry in preparation

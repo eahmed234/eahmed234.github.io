@@ -25,3 +25,17 @@ Waḥshī said, when asked about the killing of Ḥamzah: Ḥamzah killed Ṭuʿ
 ### K4072.05 · matn · plain
 > وكمنت لحمزة تحت صخرة، فلما دنا مني رميته بحربتي، فأضعها في ثنته حتى خرجت من بين وركيه، قال: فكان ذاك العهد به
 (Waḥshī:) I lay in wait for Ḥamzah under a rock; when he came near me I threw my javelin at him and put it into his lower belly so that it came out between his hips; and that was the end of him.
+
+## Subul al-Hudā
+
+Pages read for these entries: 4:21, 4:76.
+
+### S4.21.61 · matn · plain
+> وحمل طعيمة بن عدي على عشرين بعيرا، وقواهم وخلفهم في أهلهم بمعونة
+Ṭuʿaymah b. ʿAdī mounted (men) on twenty camels, strengthened them, and provided for their families in their absence.
+- note: in the account of Quraysh's preparations after Ḍamḍam b. ʿAmr's cry that Muḥammad ﷺ had set upon the caravan with Abū Sufyān.
+
+### S4.76.61 · matn · khilāf
+> وطعيمة بن عدي، قتله حمزة، وقيل: بل قتل صبرا، والأول أشهر
+Ṭuʿaymah b. ʿAdī: Ḥamzah killed him; and it is said: rather, he was put to death as a captive; and the first is better known.
+- note: in a list of the well-known dead of the polytheists at Badr, which opens «قال أبو عمر».
