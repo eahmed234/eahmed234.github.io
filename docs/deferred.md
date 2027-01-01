@@ -5004,3 +5004,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.144.01 — «قيل: وفيه نظر … لكن قال البخاريّ» on whether he is Jābir's brother; reading taken: the objection and al-Bukhārī's placing both reported, no conclusion drawn
 - 2027-01-01 · ledger · I4.144.07 — «أنج النبي» is a garbled print; reading taken: only the prohibition reported from him
 - 2027-01-01 · verify · S 2:97 n. 4 (taḥqīq) — the editors identify the reporter of «مات حتف أنفه» as «عبد الله بن عتيك أو ابن عتيق», from ʿUbādah b. al-Ṣāmit, with Ibn Sīrīn from him, which may be another man; reading taken: the saying kept as ʿAbdullāh b. ʿAtīk's, as the matn prints
+## ʿUwaym b. Sāʿidah
+- 2027-01-01 · ledger · I4.620.04 — «كان ممن شهد العقبة وبدرا وأحدا والمغازي» follows «قال ابن إسحاق» and it is not clear whether it is still Ibn Isḥāq's; reading taken: stated with no speaker named
+- 2027-01-01 · ledger · I4.620.09 — whose words «فأما عويم فهو الذي بلغنا» are (al-Zuhrī's or ʿUrwah's continuation, or Ibn Ḥajar's); reading taken: "it has reached us", no speaker named
+- 2027-01-01 · verify · B10.109.02–05 — after «وقد ذكر ابن إسحاق من توفي غير هؤلاء» the page does not show whether the details of ʿUwaym's notice are still Ibn Isḥāq's; reading taken: Ibn Isḥāq named only for the listing under year 20
