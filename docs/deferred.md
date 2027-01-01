@@ -5319,3 +5319,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Yamāmah
 - 2027-01-01 · fix · I 5:273 — «وأقطعه أرضا بالبحرين» (al-Baghawī, subject unstated) beside Ibn al-Sakan's grant in al-Yamāmah; whether a rival account or a second grant is not said; reading taken: the note gives the grant in al-Yamāmah and adds that Furāt is also reported to have been granted land in al-Baḥrayn, naming no grantor for the second
+
+## Wafd al-Dāriyyīn
+- 2027-01-01 · rewrite · S6.334.03 — «وأبو هند، والطيب ابنا ذر، وهو عبد الله بن رزين» leaves unclear whom «وهو» names, and the chapter says ten men but nine names are counted here; reading taken: the printed order kept ("the two sons of Dharr, who is ʿAbdullāh b. Razīn"), ten given as the total, the named introduced as "among them"
