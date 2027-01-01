@@ -4689,3 +4689,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S1.410.04 — «الكناني ثم الليثي» and ʿAbdān's "first to be so named" follow an Awsī lineage, as if a name had dropped out; reading taken: the words are given without saying whom they describe
 - 2027-01-01 · ledger · S1.411.03 — «محمد الأسدي» is vocalised as al-Usayyidī (the verse has «الأسيدي»); reading taken: al-Usayyidī, with the print noted
 - 2027-01-01 · ledger · S1.411.07 — «ومحمد بن مسلمة هو محمد بن الحارث» looks garbled; reading taken: as printed, not to be used in the note
+- 2027-01-01 · rewrite · S1.402.04 — *Subul* prints «خمسة» in Sufyān's wording, yet says only Mālik and Muḥammad b. Maysarah have the word, and M 2354 has no number in Sufyān's report; reading taken: "five" is given to Mālik and Ibn Maysarah only
+- 2027-01-01 · rewrite · S1.404.07 — the wording *Subul* gives as Muslim's for Abū Mūsā (with al-ʿĀqib and al-Malḥamah) is not that of M 2355; reading taken: M 2355's wording only
