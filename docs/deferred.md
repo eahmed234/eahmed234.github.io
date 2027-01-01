@@ -5069,3 +5069,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abān b. Saʿīd
 - 2027-01-01 · verify · I 1:169, K 4238 — al-Iṣābah (al-Wāqidī) has Abān present at Khaybar and then sent on the expedition, while al-Bukhārī has him reach Khaybar from the expedition after its conquest; reading taken: both as printed, Khaybar left out of any campaign list
 - 2027-01-01 · verify · B 8:323 — «وقيل أنه تأخر إلى أيام عثمان … أن يمل المصحف على زيد» follows the notice of Abān and his brother ʿAmr and does not name its subject; reading taken: Abān, as the subject of the notice, kept as "it is said"
+
+## Abū Ruhm al-Ghifārī
+- 2027-01-01 · ledger · I7.119.08 — «وحدث في كتاب الأدب المفرد للبخاري …» looks defective (perhaps «وحديثه») and it is not clear whether it is Ibn Saʿd's; reading taken: kept as printed, no speaker named
