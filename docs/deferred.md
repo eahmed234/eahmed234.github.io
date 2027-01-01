@@ -4867,3 +4867,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.41.02 / S9.41.03 — gharīb prints «العوزة» and «الغميم … رابع», against «العوذة» and «العميم» in the text; reading taken: as printed
 - 2027-01-01 · rewrite · S9.39.10 — the Tamīm al-Dārī document prints «وأخواته» (sisters, or a slip for brothers); reading taken: "brothers", as the ledger has it
 - 2027-01-01 · rewrite · S9.36.03 — the letter to Qays prints «زبيب خيران» (ledger reads Khaywān); reading taken: the place is not named in the note
+- 2027-01-01 · verify · S9.39.10 — «وأخواته» again (replaces the "brothers" reading above); reading taken: the note says "his kin"
