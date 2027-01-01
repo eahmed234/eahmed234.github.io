@@ -5367,3 +5367,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Wafd Jarm
 - 2027-01-01 · ledger · S6.309.11 — the print has «فانطلق بأبي»; reading taken: "my father went off"
 - 2027-01-01 · ledger · S6.309.18 — «قميصا من معقد البحرين» is not glossed on the page; reading taken: "a shirt of maʿqid al-Baḥrayn", left transliterated
+## Wafd Banī ʿUqayl
+- 2027-01-01 · ledger · S6.384.12 — the text prints «أخطك … يخطك», the gharīb on 6:385 has «أحظك»; reading taken: "will give you a greater share than Muḥammad gives you", after the gharīb's spelling
+- 2027-01-01 · verify · I 5:100 (no. 6452) — ʿIqāl b. Khuwaylid b. ʿĀmir b. ʿUqayl, a mukhaḍram poet and chief of Banū ʿUqayl, is entered apart from no. 5606 (4:427) and not identified with the delegate; reading taken: nothing from 5:100 is used
+- 2027-01-01 · verify · I 6:101 (no. 8033) — Ibn Saʿd as quoted there gives Muṭarrif's nasab without Rabīʿah, «أنس بن المنتفق» without Qays, and «ولم يعلمه حقا مثله»; reading taken: the names and wording of *Subul* 6:384
