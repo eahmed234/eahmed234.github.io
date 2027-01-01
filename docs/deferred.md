@@ -4766,3 +4766,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.361.14 — the Prophet ﷺ "saw … «صياحا»" in al-Zubayr's house, likely a misprint; reading taken: what he saw is not stated
 - 2027-01-01 · ledger · S9.361.19 — «أمة ولدت غلاما من أبي طلحة», likely «أمه»; reading taken: the woman is not described
 - 2027-01-01 · ledger · S9.362.15 — «فجاء إلى النبي» looks garbled; reading taken: who came to whom is not stated
+## Ṭahārat al-Nabī
+- 2027-01-01 · ledger · S8.12.02 — «عند عبد الرحمن بن حسنة» is printed where «عن» is expected; reading taken: the report is ʿAbd al-Raḥmān b. Ḥasanah's
+- 2027-01-01 · ledger · S8.13.01 — the editors' footnote on the garment report gives the takhrīj and grading of the ring report; reading taken: no grading attached to the garment report
+- 2027-01-01 · ledger · S8.19.05 — the quotation from *Zād al-Maʿād* is not visibly closed; reading taken: the three explanations of urinating standing are stated as "it is said", with no speaker named
+- 2027-01-01 · ledger · S8.39.01 — «علي بن عمر رضي الله تعالى عنهما» is printed as the narrator; reading taken: name no narrator for the report
+- 2027-01-01 · ledger · S8.46.07 — the narrator is printed «ابن عامر الغسيل»; reading taken: the name kept as printed
+- 2027-01-01 · ledger · S8.50.08 — Ibn al-Samʿānī's «على من منع التعدد» may read the reverse of what the argument needs; reading taken: rendered as printed, so a note should omit that clause
+- 2027-01-01 · ledger · S8.52.13 — the gloss of «الناصية» is garbled; reading taken: "the front of the head"
+- 2027-01-01 · ledger · S8.63.01 — «فانتبه» (he woke) reads oddly in Umm Hāniʾ's report; reading taken: rendered as printed, so a note should omit the word
+- 2027-01-01 · ledger · S8.66.09 — «فأخذ أثر شعرة فبلها» is unclear; reading taken: rendered word for word, so a note should say no more than that he saw a spot the water had missed and wetted a hair's trace
+- 2027-01-01 · ledger · S8.67.10 — tanbīh 4 opens «لا يتيمم عند إرادة النوم», which sits oddly with what follows; reading taken: quoted as printed, so a note should draw no rule from it
+- 2027-01-01 · fix · S 8:13 — ledger has no entry for the heading «في استقبال القبلة واستدبارها في البنيان»; reading taken: the note says there are reports on facing the qiblah or turning the back to it in buildings, and draws no reconciliation from it
