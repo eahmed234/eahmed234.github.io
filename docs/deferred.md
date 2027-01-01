@@ -4874,3 +4874,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S1.96.02 — the print has ʿAbdullāh b. ʿUmar where al-Bukhārī (no. 2125) has ʿAbdullāh b. ʿAmr, and «أنه رأى» is garbled; reading taken: as printed in the ledger, the report to be cited from al-Bukhārī
 - 2027-01-01 · ledger · S1.99.05 — «فلم يعلمها» evidently for «يعملها»; reading taken: "does not do it", the print noted
 - 2027-01-01 · fix · S 1:92 (S1.92.04) — ledger has no entry for the rest of al-Subkī's sentence on precedence («إما على سبيل التخصيص وإما على سبيل النسخ أو لا نسخ ولا تخصيص…»); reading taken: the note gives it as the page has it, both alternatives
+
+## Rajm al-Yahūdiyyayn
+- 2027-01-01 · ledger · S3.407.03 — «قال: صدق محمد» names no speaker (al-Bukhārī 3635 and 6841 have «قالوا»); reading taken: "He said", no speaker named
+- 2027-01-01 · ledger · S3.407.15 — the editors' takhrīj prints «مسلم (١٣٢٧)» where the report is no. 1700 in the numbering used here; reading taken: as printed, the report to be cited from Muslim 1700
