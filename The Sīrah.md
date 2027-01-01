@@ -781,7 +781,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Tanʿīm]] — place outside the sanctuary where Khubayb and Zayd ﵄ were taken to be killed[^s6.42][^s6.43]
 - [[Muzdalifah]] — station where the Prophet ﷺ joined the sunset and night prayers on pilgrimage[^musl1218]
 - [[al-Ḥajūn]] — entry in preparation
-- [[al-Muḥaṣṣab]] — entry in preparation
+- [[al-Muḥaṣṣab]] — the stopping-place at Makkah[^s8.483] where the Prophet ﷺ alighted on leaving Minā[^musl1313]
 - [[al-Khandamah]] — entry in preparation
 
 ### Madīnah and its surroundings
@@ -1628,3 +1628,5 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^musl1812]: *Ṣaḥīḥ Muslim*, no. 1812.
 [^s4.174]: *Subul al-Hudā*, 4:174.
 [^s4.321]: *Subul al-Hudā*, 4:321.
+[^s8.483]: *Subul al-Hudā*, 8:483.
+[^musl1313]: *Ṣaḥīḥ Muslim*, no. 1313.
