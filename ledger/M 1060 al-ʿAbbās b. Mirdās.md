@@ -2,7 +2,7 @@
 
 - pages read: M 1060 (all its chains and the editors' notes).
 - taḥqīq: the editors' gloss (M1060.04).
-- feeds: al-ʿAbbās b. Mirdās
+- feeds: al-ʿAbbās b. Mirdās, Rāfiʿ b. Khadīj
 - skipped: the chains; the added names of ʿAlqamah b. ʿUlāthah and Ṣafwān's omission in the other chains.
 - unsettled: nothing.
 

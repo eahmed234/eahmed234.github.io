@@ -5060,3 +5060,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I7.380.05 — print has «مشهور باسمه. وكنيته» with a stray full stop; reading taken: known by his name and his kunyah
 - 2027-01-01 · ledger · I7.381.04 — whose gloss «كأنه يعني أهل بدر» is; reading taken: the author's remark on Ibn Isḥāq's words, kept as "as though he means the people of Badr"
 - 2027-01-01 · ledger · M3006.16 — the editors' «وهو ابن عشرين سنة» does not say whether at al-ʿAqabah or Badr; reading taken: the age is not tied to either
+
+## Rāfiʿ b. Khadīj
+- 2027-01-01 · ledger · I2.363.07 — «وابن عمر وفي أوله سنة أربع» is garbled as printed; reading taken: the one who died of the spear wound is Ibn ʿUmar, not applied to Rāfiʿ
+- 2027-01-01 · ledger · I2.364.04 — «تركت القطيفة» looks like a misprint; reading taken: *qaṭīfah* as printed, no other word supplied
+- 2027-01-01 · fix · I 2:364 — «فهذا شبه» after Yaḥyā b. Bukayr's 73 looks like a misprint (perhaps «أشبه»), and the same page calls the Muʿāwiyah date relied upon; reading taken: 73 reported as Ibn Bukayr's date, no preference added
