@@ -4718,3 +4718,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S1.402.04 — *Subul* prints «خمسة» in Sufyān's wording, yet says only Mālik and Muḥammad b. Maysarah have the word, and M 2354 has no number in Sufyān's report; reading taken: "five" is given to Mālik and Ibn Maysarah only
 - 2027-01-01 · rewrite · S1.404.07 — the wording *Subul* gives as Muslim's for Abū Mūsā (with al-ʿĀqib and al-Malḥamah) is not that of M 2355; reading taken: M 2355's wording only
 - 2027-01-01 · fix · S 1:410 — ʿAbdān’s «بلغني إنه أول من سمي بذلك» follows an Awsī lineage that ends in «الكناني ثم الليثي», so whom it names is unclear (the audit reads it of Ibn Uḥayḥah); reading taken: another report gives the priority to someone else, unnamed
+## Hady al-Nabī fī al-Asmāʾ wal-Kunā
+- 2027-01-01 · ledger · S9.358.07 — «ومسلم عن سعد وابن أبي شيبة»: what «عن سعد» stands for is unclear; reading taken: left out, the report given from Ibn ʿAbbās
+- 2027-01-01 · ledger · S9.358.09 — the end of Zaynab bint Abī Salamah's report («فقلت لها: اسمي …») is garbled; reading taken: not rendered
+- 2027-01-01 · ledger · S9.359.03 — both al-Ḥasan and al-Ḥusayn are first named Jaʿfar, likely a slip; reading taken: as printed
+- 2027-01-01 · ledger · S9.359.04 — the slave's name is printed «أحرم», perhaps a misprint; reading taken: "Aḥram", as printed
+- 2027-01-01 · ledger · S9.360.10 — the slave-woman's objection seems to have dropped out before ʿUmar's answer; reading taken: only what is printed
+- 2027-01-01 · ledger · S9.360.13 — the man called al-Ḥubāb is printed as ʿAbdullāh b. Ubayy, perhaps his son is meant; reading taken: as printed
+- 2027-01-01 · ledger · S9.361.06 — «أبو الحكم بن هانئ بن يزيد», though 9:362 makes Abū al-Ḥakam the kunya of Hāniʾ himself; reading taken: as printed, the note to follow 9:362
+- 2027-01-01 · ledger · S9.361.14 — the Prophet ﷺ "saw … «صياحا»" in al-Zubayr's house, likely a misprint; reading taken: what he saw is not stated
+- 2027-01-01 · ledger · S9.361.19 — «أمة ولدت غلاما من أبي طلحة», likely «أمه»; reading taken: the woman is not described
+- 2027-01-01 · ledger · S9.362.15 — «فجاء إلى النبي» looks garbled; reading taken: who came to whom is not stated
