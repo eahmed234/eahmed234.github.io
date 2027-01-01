@@ -5072,3 +5072,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Abū Ruhm al-Ghifārī
 - 2027-01-01 · ledger · I7.119.08 — «وحدث في كتاب الأدب المفرد للبخاري …» looks defective (perhaps «وحديثه») and it is not clear whether it is Ibn Saʿd's; reading taken: kept as printed, no speaker named
+- 2027-01-01 · rewrite · S 7:70 — the sandal that hurt the Prophet's ﷺ shin on the way to al-Jiʿrānah (al-Wāqidī) names only «أبو رهم», without nisbah; reading taken: left out of the note
+- 2027-01-01 · rewrite · I7.119.08 — the defective sentence on *al-Adab al-Mufrad*, Ibn Ḥibbān and al-Ṭabarānī; reading taken: left out of the note
