@@ -5276,3 +5276,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · I 3:180 (no. 3591) — whether Sawāʾ b. al-Ḥārith b. Ẓālim is the Sawāʾ of the delegation is left open on the page; reading taken: no fuller lineage given
 - 2027-01-01 · rewrite · S6.115.02 — which expedition against Muḥārib and Thaʿlabah brought Yasār is not said; reading taken: no expedition identified
 - 2027-01-01 · fix · I 1:171 — ledger has no entry for al-Baghawī's report that Abān came in the delegation of ʿAbd al-Qays («وكان من الوفد الذين وفدوا على رسول الله … من عبد القيس»); reading taken: the note says he was in that delegation, cited to I 1:171
+
+## Banū Thaʿlabah
+- 2027-01-01 · rewrite · S6.295.52, I1.588.01 — neither page says which Banū Thaʿlabah the delegation or Juʿāl belonged to; reading taken: both included under the name, the delegation with "The report does not give their lineage", Juʿāl as "said to have been"
+- 2027-01-01 · rewrite · S4.176.02, S5.182.16 — the ancestor is printed «سعيد» on 4:176 and «سعد» on 5:182 (and 6:87); reading taken: Saʿd, the other print noted in the footnote
+- 2027-01-01 · verify · S6.295.52 — revises the first line above: the sentence on the delegation's lineage narrated the source and is removed; reading taken: the delegation told as of "Banū Thaʿlabah", no lineage asserted
+- 2027-01-01 · fix · I1.588.01 — revises the first line above for Juʿāl: the page says «بني ثعلبة» without saying which, and 1:587 gives a Juʿāl b. Surāqah the nisbah al-Thaʿlabī beside al-Ḍamrī and al-Ghifārī; reading taken: Juʿāl left out of the note
+- 2027-01-01 · verify · S6.115, S6.133.02 — neither page says whether the Yasār of the ʿUraniyyīn (6:115) and Yasār the guide to al-Mayfaʿah (6:133, dated later) are one man; reading taken: both named as the pages have them, not identified
