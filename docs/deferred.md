@@ -5015,3 +5015,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · B12.185.01 — the «عمارة بن حزم» whose head was sent to ʿAbd al-Malik cannot be the man killed at al-Yamāmah, and the page does not identify him; reading taken: not used in the note
 ## Kulthūm b. al-Hidm
 - 2027-01-01 · ledger · I5.462.05 — «لأن منزله كان منزل العرب» (variant «العراب», n. 2) is possibly a slip for «العزاب»; reading taken: printed word noted, not to be used from this page
+
+## Jabbār b. Ṣakhr
+- 2027-01-01 · ledger · I1.559.08 — the print has «وفي المغازي لابنه إسحاق», apparently a misprint for Ibn Isḥāq; reading taken: "in the *Maghāzī* of Ibn Isḥāq"
+- 2027-01-01 · verify · S5.139.02 — «وفروة بن عمرو بن جبار … بن صخر» may be a print of «وفروة بن عمرو، وجبار بن صخر», which would put Jabbār among those ʿUmar sent to value the land of Khaybar; reading taken: not used, the note says only that he went out with ʿUmar (I 1:559)
+- 2027-01-01 · verify · M 3010 — the section before it (no. 3009) names the expedition of Baṭn Buwāṭ, no. 3010 names none; reading taken: "a military expedition"

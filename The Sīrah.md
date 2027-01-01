@@ -411,7 +411,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Kulthūm b. al-Hidm]] ﵁ — entry in preparation
 - [[Abū al-Haytham b. al-Tayyihān]] ﵁ — man of the Anṣār who was a *naqīb* at al-ʿAqabah and was at Badr[^i7.365]
 - [[Jābir b. ʿAbdillāh]] ﵄ — Companion of the Anṣār who narrated much from the Prophet ﷺ[^i1.546]
-- [[Jabbār b. Ṣakhr]] ﵁ — entry in preparation
+- [[Jabbār b. Ṣakhr]] ﵁ — one of the Anṣār, present at Badr; crop assessor of Madīnah
 - [[Zayd b. Thābit]] ﵁ — scribe of the revelation who later collected the Qurʾān under Abū Bakr[^bukh4679]
 - [[ʿUmārah b. Ḥazm]] ﵁ — entry in preparation
 - [[Ubayy b. Kaʿb]] ﵁ — one of four from whom the Prophet ﷺ said to take the Qurʾān[^bukh3808]
