@@ -7,7 +7,7 @@ aliases:
 type: person
 nisbah: al-Ḥanafī
 spouse: Ḍubāʿah bint ʿĀmir
-death: "Made known to the Prophet ﷺ by Jibrīl ﵊ in the year of the Conquest"
+death: "Made known to the Prophet ﷺ by Jibrīl ﵊ in the year of the Conquest; another report has him die leaving Ḍubāʿah, who then remarried"
 tags:
   - person
   - unverified
@@ -18,7 +18,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (11:357–358)"
 
 *To whom the Prophet ﷺ wrote, calling him to Islām*
 
-Hawdhah b. ʿAlī al-Ḥanafī was a man to whom the Prophet ﷺ sent Salīṭ b. ʿAmr with a letter calling him to Islām. He received the messenger with honour, but answered that he would follow the Prophet ﷺ if given some share in the command, which the Prophet ﷺ refused.[^s11.357][^s11.358]
+Hawdhah b. ʿAlī al-Ḥanafī was the chief of [[al-Yamāmah]].[^i3.136] The Prophet ﷺ sent Salīṭ b. ʿAmr to him with a letter calling him to Islām. Hawdhah received the messenger with honour, but answered that he would follow the Prophet ﷺ if given some share in the command, which the Prophet ﷺ refused.[^s11.357][^s11.358]
 
 ## Before the letter
 
@@ -36,12 +36,14 @@ Salīṭ returned to the Prophet ﷺ and told him what Hawdhah had said, and the
 
 ## Death
 
-When the Prophet ﷺ returned in the year of the [[Fatḥ Makkah|Conquest]], [[Jibrīl]] ﵊ came to him and told him that Hawdhah had died.[^s11.358]
+When the Prophet ﷺ returned in the year of the [[Fatḥ Makkah|Conquest]], [[Jibrīl]] ﵊ came to him and told him that Hawdhah had died.[^s11.358] It is also related, however, that Hawdhah died while Ḍubāʿah was still his wife, and that she was then married to [[ʿAbdullāh b. Judʿān]] and afterwards to Hishām b. al-Mughīrah.[^s11.234]
 
 ## References
 
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī.
+- *al-Iṣābah fī Tamyīz al-Ṣaḥābah*, Ibn Ḥajar.
 
+[^i3.136]: *al-Iṣābah*, no. 3435 (3:136), from Ibn Isḥāq.
 [^s2.453]: *Subul al-Hudā*, 2:453, from Muḥammad b. ʿUmar al-Aslamī (al-Wāqidī).
 [^s11.234]: *Subul al-Hudā*, 11:234.
 [^s11.357]: *Subul al-Hudā*, 11:357.
