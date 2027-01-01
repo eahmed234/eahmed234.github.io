@@ -29,13 +29,13 @@ Jābir b. Samurah al-Suwāʾī ﵁ was a Companion of [[Muḥammad b. ʻAbdullah
 
 ## Lineage and family
 
-He was Jābir b. Samurah b. Junādah b. Jundab b. Ḥujayr b. Riʾāb b. Ḥabīb b. Suwāʾah b. ʿĀmir b. Ṣaʿṣaʿah, al-ʿĀmirī al-Suwāʾī, an ally of [[Banū Zuhrah]].[^i1.542][^i1.543] His mother was Khālidah bint Abī Waqqāṣ, the sister of [[Saʿd b. Abī Waqqāṣ]] ﵁.[^i1.543] His *kunyah* was Abū ʿAbd Allāh; it is also said to have been Abū Khālid.[^i1.543] In one chain of a ḥadīth he is called al-ʿAdawī; al-Qāḍī considered this a miscopying, since he was ʿĀmirī, not ʿAdawī.[^musl1822b]
+He was Jābir b. Samurah b. Junādah b. Jundab b. Ḥujayr b. Riʾāb b. Ḥabīb b. Suwāʾah b. ʿĀmir b. Ṣaʿṣaʿah, al-ʿĀmirī al-Suwāʾī, an ally of [[Banū Zuhrah]].[^i1.542][^i1.543] His mother was Khālidah bint Abī Waqqāṣ, the sister of [[Saʿd b. Abī Waqqāṣ]] ﵁. His *kunyah* was Abū ʿAbd Allāh; it is also said to have been Abū Khālid.[^i1.543] In one chain of a ḥadīth he is called al-ʿAdawī; al-Qāḍī considered this a miscopying, since he was ʿĀmirī, not ʿAdawī.[^musl1822b]
 
-His father, Samurah b. Junādah ﵁, is said by [[Ibn Saʿd]] to have accepted Islam at the [[Fatḥ Makkah|Conquest]]. According to al-Khaṭīb, Samurah was with Saʿd at al-Madāʾin, married Saʿd's sister and then settled in al-Kūfah.[^i3.149]
+His father, Samurah b. Junādah ﵁, accepted Islam at the [[Fatḥ Makkah|Conquest]]. He was with Saʿd at al-Madāʾin, married Saʿd's sister and then settled in al-Kūfah.[^i3.149]
 
 ## With the Prophet ﷺ
 
-Jābir said that he had sat with the Prophet ﷺ more than a hundred times,[^i1.543a] and had prayed with him more than two thousand times.[^i1.543] Asked by Simāk b. Ḥarb whether he used to sit with the Messenger of Allāh ﷺ, he answered that he often had. The Prophet ﷺ would not rise from the place where he had prayed the dawn prayer until the sun had risen. People would talk of the days of the Jāhiliyyah and laugh, and he would smile.[^musl670] Jābir also described him as long in silence, and said that his Companions would recite poetry to one another in the mosque.[^s9.383]
+Jābir said that he had sat with the Prophet ﷺ more than a hundred times, and had prayed with him more than two thousand times.[^i1.543] Asked by Simāk b. Ḥarb whether he used to sit with the Messenger of Allāh ﷺ, he answered that he often had. The Prophet ﷺ would not rise from the place where he had prayed the dawn prayer until the sun had risen. People would talk of the days of the Jāhiliyyah and laugh, and he would smile.[^musl670] Jābir also described him as long in silence, and said that his Companions would recite poetry to one another in the mosque.[^s9.383]
 
 Once, after praying the first prayer with him, Jābir went out with him as he made for his family. Some children met him and he stroked their cheeks one by one; he stroked Jābir's cheek too, and Jābir felt in his hand a coolness, or a scent, as though he had taken it out of a perfumer's case.[^musl2329] Jābir was also among those who walked around the Prophet ﷺ as he rode a bare-backed horse back from the funeral of Ibn al-Daḥdāḥ.[^s8.362]
 
@@ -59,7 +59,7 @@ Besides the Prophet ﷺ, he narrated from Saʿd b. Abī Waqqāṣ[^i3.62] and fr
 
 ## In al-Kūfah and death
 
-Jābir reported that the people of al-Kūfah complained of Saʿd to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who dismissed him and appointed [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ over them.[^bukh755] Jābir settled in al-Kūfah and built a house there. He died in the year 74, during Bishr's governorship of al-ʿIrāq.[^i1.543] ʿAmr b. Ḥurayth prayed over him.[^i1.543b]
+Jābir reported that the people of al-Kūfah complained of Saʿd to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, who dismissed him and appointed [[ʿAmmār b. Yāsir|ʿAmmār]] ﵁ over them.[^bukh755] Jābir settled in al-Kūfah and built a house there. He died in the year 74, during Bishr's governorship of al-ʿIrāq. ʿAmr b. Ḥurayth prayed over him.[^i1.543]
 
 ## Differences in the reports
 
@@ -76,11 +76,9 @@ The lineage has Riʾāb in Jābir's own entry[^i1.542] and Zabāb in his father'
 
 [^i1.542]: *al-Iṣābah*, no. 1020 (1:542).
 [^i1.543]: *al-Iṣābah*, no. 1020 (1:543).
-[^i1.543a]: *al-Iṣābah*, no. 1020 (1:543), from Sharīk, from Simāk; narrated by al-Ṭabarānī.
-[^i1.543b]: *al-Iṣābah*, no. 1020 (1:543), from Salamah b. Junādah, from his father.
 [^i2.200]: *al-Iṣābah*, 2:200.
 [^i3.62]: *al-Iṣābah*, 3:62.
-[^i3.149]: *al-Iṣābah*, no. 3487 (3:149).
+[^i3.149]: *al-Iṣābah*, no. 3487 (3:149), from Ibn Saʿd, al-Khaṭīb and others.
 [^bukh755]: *Ṣaḥīḥ al-Bukhārī*, no. 755.
 [^bukh3619]: *Ṣaḥīḥ al-Bukhārī*, no. 3619.
 [^bukh7222]: *Ṣaḥīḥ al-Bukhārī*, no. 7222.
