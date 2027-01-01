@@ -53,7 +53,7 @@ On the way down he fell, on a moonlit night, and broke his shin, which he bound 
 
 Other accounts differ. In them the party asked to be let in at the door of Abū Rāfiʿ's upper room, and they put Ibn ʿAtīk forward because he spoke the language of the Jews. Several of them attacked Abū Rāfiʿ, and Ibn Unays drove his sword through his belly. Ibn ʿAtīk, whose sight was poor, fell from the stair and wrenched his hand, or, according to [[Ibn Hishām]], his leg, and his companions carried him away.[^s6.104] The Prophet ﷺ was on the pulpit when they returned. Each claimed to have killed Abū Rāfiʿ, and after looking at their swords the Prophet ﷺ said that the sword of Ibn Unays had done it.[^s6.105] The report of al-Barāʾ, on the other hand, has Ibn ʿAtīk alone kill him.[^s6.104]
 
-Ibn ʿAtīk himself related that the Prophet ﷺ, on the pulpit, greeted the returning party with the words "The faces have prospered", and that when sending them he had forbidden the killing of women and children.[^i4.144]
+Ibn ʿAtīk himself related that the Prophet ﷺ, on the pulpit, greeted the returning party with the words "The faces have prospered".[^i4.144] A report from him also has the Prophet ﷺ forbid the killing of women and children when sending them; the chain that traces this report to him comes through al-Zubaydī alone.[^i4.144]
 
 ## Other expeditions
 
