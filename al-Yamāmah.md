@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]]; Ṣaḥīḥ al-Bukhārī, nos.
 
 *The land of Banū Ḥanīfah and of Musaylimah the Liar*
 
-Al-Yamāmah is a land of Arabia, placed east of the Ḥijāz, whose chief town is Ḥajr al-Yamāmah.[^s9.41] It was the country of [[Thumāmah b. Uthāl]] of [[Banū Ḥanīfah]], the chief of its people,[^s6.71] and of [[Musaylimah al-Kadhdhāb|Musaylimah]] the Liar.[^bukh3621] After the Prophet's ﷺ death it was the scene of a battle against Banū Ḥanīfah.[^b9.465]
+Al-Yamāmah is a place east of the Ḥijāz, whose chief town is Ḥajr al-Yamāmah;[^s9.41] it is also described as a town of al-Yaman.[^s2.344] It was the country of [[Thumāmah b. Uthāl]] of [[Banū Ḥanīfah]], the chief of its people,[^s6.71] and of [[Musaylimah al-Kadhdhāb|Musaylimah]] the Liar.[^bukh3621] After the Prophet's ﷺ death it was the scene of a battle against Banū Ḥanīfah.[^b9.465]
 
 ## Location
 
@@ -56,11 +56,11 @@ When the people of al-Yamāmah apostatised, Thumāmah held firm to Islam and lef
 
 [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ sent [[ʿIkrimah b. Abī Jahl]] and [[Shuraḥbīl b. Ḥasanah]] against Musaylimah, but they could not withstand Banū Ḥanīfah. He then sent [[Khālid b. al-Walīd]] to fight them at al-Yamāmah, with [[Thābit b. Qays]] over the [[al-Anṣār|Anṣār]].[^b9.465] Musaylimah was killed on the day of al-Yamāmah.[^b9.159] [[Waḥshī b. Ḥarb|Waḥshī]] pierced him with his javelin, and a man of the Anṣār struck him on the head with a sword.[^bukh4072]
 
-Those of the Muslims killed that day included [[Zayd b. al-Khaṭṭāb]], who had their banner,[^i2.500] [[Abū Ḥudhayfah b. ʿUtbah]] and [[ʿAbbād b. Bishr]],[^b9.502] and [[Sālim Mawlā Abī Ḥudhayfah|Sālim, the *mawlā* of Abū Ḥudhayfah]] ﵃.[^s11.333] The losses led [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] to urge Abū Bakr to have the Qurʾān collected, for fear that much of it would be lost if its reciters went on being killed in battle. Abū Bakr charged [[Zayd b. Thābit]] ﵁ with the task.[^bukh4679]
+Thābit b. Qays, carrying the banner of the Anṣār, stood firm until he was killed.[^b9.468] Others of the Muslims killed that day included [[Zayd b. al-Khaṭṭāb]], who had their banner,[^i2.500] [[Abū Ḥudhayfah b. ʿUtbah]] and [[ʿAbbād b. Bishr]],[^b9.502] and [[Sālim Mawlā Abī Ḥudhayfah|Sālim, the *mawlā* of Abū Ḥudhayfah]] ﵃.[^s11.333] The losses led [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] to urge Abū Bakr to have the Qurʾān collected, for fear that much of it would be lost if its reciters went on being killed in battle. Abū Bakr charged [[Zayd b. Thābit]] ﵁ with the task.[^bukh4679]
 
 ## The date of the battle
 
-Khalīfah b. Khayyāṭ, Muḥammad b. Jarīr and many early authorities placed the battle in year 11; Ibn Qāniʿ at the end of that year; [[al-Wāqidī]] and others in year 12. [[Ibn Kathīr]] reconciles these: it began in year 11 and ended in year 12.[^b9.472] A group of the scholars of *sīrah* and history placed it in Rabīʿ al-Awwal of year 12, and it is also said to have been at the end of year 11.[^b9.510]
+Khalīfah b. Khayyāṭ, Muḥammad b. Jarīr and many early authorities placed the battle in year 11; Ibn Qāniʿ at the end of that year; [[al-Wāqidī]] and others in year 12.[^b9.472] A group of the scholars of *sīrah* and history placed it in Rabīʿ al-Awwal of year 12, and it is also said to have been at the end of year 11.[^b9.510] [[Ibn Kathīr]] reconciles these views: the fighting began in year 11 and ended in year 12.[^b9.472][^b9.510]
 
 ## References
 
@@ -97,6 +97,7 @@ Khalīfah b. Khayyāṭ, Muḥammad b. Jarīr and many early authorities placed 
 [^i5.273]: *al-Iṣābah*, 5:273, from Ibn al-Sakan.
 [^b9.159]: *al-Bidāyah wa-l-Nihāyah*, 9:159.
 [^b9.465]: *al-Bidāyah wa-l-Nihāyah*, 9:465.
+[^b9.468]: *al-Bidāyah wa-l-Nihāyah*, 9:468.
 [^b9.472]: *al-Bidāyah wa-l-Nihāyah*, 9:472.
 [^b9.502]: *al-Bidāyah wa-l-Nihāyah*, 9:502.
 [^b9.510]: *al-Bidāyah wa-l-Nihāyah*, 9:510.
