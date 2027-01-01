@@ -5044,3 +5044,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Khubayb b. Isāf
 - 2027-01-01 · rewrite · I2.224.02 — the lineage is printed «بن الحارث بن الخزرج بن الأوس الأنصاريّ والأوسيّ», though he is called of Banū al-Ḥārith b. al-Khazraj (S3.266.01, S6.46.10); reading taken: lineage stopped at al-Khazraj, "al-Awsī" not used
 - 2027-01-01 · rewrite · I2.225.53 — «فمال سيفه فتفل عليه» may be a misprint; reading taken: "struck", the part that was hurt not named
+## Aws b. al-Ṣāmit
+- 2027-01-01 · ledger · I1.303.04 — the narrator whose connected transmission Shādhān supported is printed «عازما» (possibly a misprint); reading taken: "ʿĀzim", as printed
