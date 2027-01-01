@@ -142,6 +142,7 @@ Zaynab died in the caliphate of ʿUmar,[^s11.204] in the year 20 AH.[^i8.154] Sh
 [^s11.219]: *Subul al-Hudā*, 11:219, from Ibn Abī Khaythamah, from Abū ʿUbaydah Maʿmar b. al-Muthannā.
 [^s12.10]: *Subul al-Hudā*, 12:10.
 [^s12.11]: *Subul al-Hudā*, 12:11.
+[^s12.62]: *Subul al-Hudā*, 12:62.
 [^s12.63]: *Subul al-Hudā*, 12:63.
 [^s12.72]: *Subul al-Hudā*, 12:72, from Ibn Ḥabīb.
 [^s12.235]: *Subul al-Hudā*, 12:235.
