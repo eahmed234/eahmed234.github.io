@@ -5214,3 +5214,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Shaybah b. Rabīʿah
 - 2027-01-01 · ledger · S4.35.76 — «وضرب شيبة رجل عبيدة فقطعها», though the same page has ʿUbaydah fighting ʿUtbah and Ḥamzah killing Shaybah without delay; reading taken: as printed, possibly a slip for «عتبة», not to be stated as Shaybah's act without the print being settled
 - 2027-01-01 · ledger · S2.437.71 — «الوليد بن عقبة» in the prayer in Makkah; reading taken: as printed, al-Bukhārī's al-Walīd b. ʿUtbah leads
+## ʿAmr b. ʿAbd Wudd
+- 2027-01-01 · ledger · S4.378.22 — the page does not show where the words al-Balādhurī reports («ويقال: إن عليا لم يجرح قط») end; reading taken: only that sentence is his, and the striking of ʿAmr's shoulder is the narrative resuming
+- 2027-01-01 · ledger · S4.379.03 — «درعه» follows ʿAlī's approach and the owner is not named; reading taken: the coat of mail of the man ʿAlī did not strip (ʿAmr)
+- 2027-01-01 · rewrite · S4.379.03 — the same sentence in the note; reading taken: the note says only that ʿAlī did not strip ʿAmr and why, and leaves out the sentence about the coat of mail
