@@ -5197,6 +5197,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · M2942.50 — who is meant in «فأخرجه رسول الله … إلى الناس فحدثهم قال»; reading taken: the Prophet ﷺ brought Tamīm out and the Prophet ﷺ spoke the words, from the order of the sentence
 - 2027-01-01 · verify · S11.332.08 — what «منهم» in «وعد ابن أبي داود منهم تميما الداري» refers back to (the reciters listed by Abū ʿUbayd, or those who collected the Qurʾān); reading taken: Tamīm counted among the Companions who were reciters
 
+## Wafd Azd Shanūʾah
+- 2027-01-01 · ledger · S6.262.03–04 — who gave the delegation gifts, and with whom it stayed ten days, is not named (Farwah b. ʿAmr is the nearest antecedent); reading taken: "he" and "him", as following the mention of Farwah
+- 2027-01-01 · ledger · S6.262.15 — «بذلم» looks like a misprint; reading taken: only that the people of Jurash call the mountain so
+
 ## Wāʾil b. Ḥujr
 - 2027-01-01 · ledger · I6.467.02 — Ibn Ḥibbān's «وبشّر به النبي … قبل موته» is probably a misprint (the tidings were before his arrival); reading taken: the note does not use «قبل موته» and takes the tidings from *Subul* 6:431
 - 2027-01-01 · verify · S6.431.06 — «وفي دين بيته» ("the religion of His house") is perhaps a misprint; reading taken: the note says "the religion"
