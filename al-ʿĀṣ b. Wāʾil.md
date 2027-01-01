@@ -53,7 +53,7 @@ When the Messenger of Allāh ﷺ was mentioned, al-ʿĀṣ would say: "Leave him
 
 ## ʿUmar's acceptance of Islam
 
-When ʿUmar accepted Islam, the people gathered at his house, saying that he had left his religion. ʿUmar was inside, afraid, when al-ʿĀṣ came to him in a *ḥibarah* robe and a shirt hemmed with silk. He was of [[Banū Sahm]], who were allies of ʿUmar's people in the Jāhiliyyah. He asked what was the matter, and ʿUmar said, "Your people claim that they will kill me if I accept Islam." Al-ʿĀṣ replied, "There is no way to you," and ʿUmar said that after these words he felt safe. Al-ʿĀṣ then went out, met the people filling the valley and asked where they were going. They said they wanted the son of al-Khaṭṭāb, who had left his religion. He said, "There is no way to him," and they turned back.[^bukh3864] [[ʿAbdullāh b. ʿUmar]] ﵄, then a boy watching from the roof of the house, heard a man in a cloak of brocade declare that he was ʿUmar's protector, saw the people break up and leave, and was told that this was al-ʿĀṣ b. Wāʾil.[^bukh3865]
+When ʿUmar accepted Islam, the people gathered at his house, saying that he had left his religion.[^bukh3865] ʿUmar was inside, afraid, when al-ʿĀṣ came to him in a *ḥibarah* robe and a shirt hemmed with silk. He was of [[Banū Sahm]], who were allies of ʿUmar's people in the Jāhiliyyah. He asked what was the matter, and ʿUmar said, "Your people claim that they will kill me if I accept Islam." Al-ʿĀṣ replied, "There is no way to you," and ʿUmar said that after these words he felt safe. Al-ʿĀṣ then went out, met the people filling the valley and asked where they were going. They said they wanted the son of al-Khaṭṭāb, who had left his religion. He said, "There is no way to him," and they turned back.[^bukh3864] [[ʿAbdullāh b. ʿUmar]] ﵄, then a boy watching from the roof of the house, heard a man in a cloak of brocade declare that he was ʿUmar's protector, saw the people break up and leave, and was told that this was al-ʿĀṣ b. Wāʾil.[^bukh3865]
 
 In another report ʿUmar was fighting the people at the mosque until he sat down exhausted, and they stood over him. An old man of Quraysh came, asked what was happening, and said: "A man has chosen something for himself; what do you want of him? Do you think [[Banū ʿAdī|Banū ʿAdī b. Kaʿb]] will hand their man over to you?" He told them to leave him, and they drew away. ʿUmar later told his son in [[al-Madīnah al-Munawwarah|Madīnah]] that this man was al-ʿĀṣ b. Wāʾil.[^s2.374]
 
@@ -94,7 +94,7 @@ Al-ʿĀṣ was one of the [[al-Mustahziʾūn|mockers]] against whom Allāh suffi
 [^s10.254]: *Subul al-Hudā*, 10:254, from Ibn ʿAbbās, in Abū Nuʿaym and al-Bayhaqī; graded sound by al-Ḍiyāʾ in *al-Mukhtārah*.
 [^s10.476]: *Subul al-Hudā*, 10:476.
 [^s10.477]: *Subul al-Hudā*, 10:477, the saying from Ibn Isḥāq and Ibn ʿUqbah, from Yazīd b. Rūmān.
-[^s11.19]: *Subul al-Hudā*, 11:19, from Yūnus b. Bukayr, from Muḥammad b. ʿAlī b. al-Ḥusayn.
+[^s11.19]: *Subul al-Hudā*, 11:19, from Yūnus b. Bukayr, from Abū ʿAbd Allāh al-Juʿfī (Jābir), from Muḥammad b. ʿAlī b. al-Ḥusayn.
 [^s11.20]: *Subul al-Hudā*, 11:20.
 [^i4.165]: *al-Iṣābah*, 4:165.
 [^i4.537]: *al-Iṣābah*, 4:537.
