@@ -4868,3 +4868,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S2.204.06 — the page does not mark where al-Ḥāfiẓ's answer ends; reading taken: it runs to the end of the third tanbīh
 - 2027-01-01 · ledger · S2.206.06 — «أن الشهب كانت يرمى بها، وليس كذلك» seems to lack a «لم»; reading taken: "the apparent sense of the report is not so, given Muslim's ḥadīth", the sense of the report not restated
 - 2027-01-01 · ledger · S2.206.08 — the gharīb entry is garbled and glosses a word not in the chapter's text; reading taken: gloss recorded only, not to be used in the note
+## al-Rujūm ʿinda al-Mabʿath
+- 2027-01-01 · rewrite · S2.205.14 — «وفي هذا نظر» does not say which of the preceding words it objects to; reading taken: placed after al-Qurṭubī's second statement (missiles from the Prophet's ﷺ birth)
