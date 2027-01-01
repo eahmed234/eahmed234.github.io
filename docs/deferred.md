@@ -5069,3 +5069,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abān b. Saʿīd
 - 2027-01-01 · verify · I 1:169, K 4238 — al-Iṣābah (al-Wāqidī) has Abān present at Khaybar and then sent on the expedition, while al-Bukhārī has him reach Khaybar from the expedition after its conquest; reading taken: both as printed, Khaybar left out of any campaign list
 - 2027-01-01 · verify · B 8:323 — «وقيل أنه تأخر إلى أيام عثمان … أن يمل المصحف على زيد» follows the notice of Abān and his brother ʿAmr and does not name its subject; reading taken: Abān, as the subject of the notice, kept as "it is said"
+
+## Abū Wāqid al-Laythī
+- 2027-01-01 · rewrite · I7.371.04 — al-Wāqidī's death in 68 at 75 does not put his birth after Badr (figures perhaps misprinted); reading taken: the report is said to have been set against his presence at Badr, the inference not repeated
+- 2027-01-01 · rewrite · I7.371.12 — unclear where Ibn ʿAsākir's words end; reading taken: the verdict given with no speaker named
+- 2027-01-01 · verify · I7.371.12 — the first clause is Ibn ʿAsākir's own; reading taken: he is named for the fault in the chain only, the "sound view" and Yarmūk verdicts stay unnamed
+- 2027-01-01 · fix · I 7:371 — neither "born after Badr" (al-Wāqidī's 68 at 75) nor "twelve at Badr" (died at 75) follows from the figures as printed; reading taken: the second report is left out, Abū Ḥassān's statement kept
+- 2027-01-01 · fix · S 8:159 n. 2 — ledger has no entry for the editors' reference of the Ibn Mājah report to Abū Qatādah; reading taken: stated in the note as the editors' (taḥqīq), beside the matn's Abū Wāqid
+- 2027-01-01 · rewrite · S 5:314 — the Dhāt Anwāṭ report is printed as from «أبي قتادة الحارث بن مالك», with wording close to the words *al-Iṣābah* 7:370 gives Abū Wāqid; reading taken: the report is not attributed to him, only the words *al-Iṣābah* quotes

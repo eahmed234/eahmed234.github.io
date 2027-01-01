@@ -577,7 +577,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Jābir b. Samurah]] ﵁ — entry in preparation
 - [[Busr b. Sufyān al-Khuzāʿī]] ﵁ — man of Khuzāʿah[^i1.424] whom the Prophet ﷺ sent ahead as a scout before al-Ḥudaybiyah[^s5.34]
 - [[Numaylah b. ʿAbdillāh al-Laythī]] ﵁ — Companion who killed Miqyas b. Ṣubābah on the day of the Conquest of Makkah[^i6.373]
-- [[Abū Wāqid al-Laythī]] ﵁ — entry in preparation
+- [[Abū Wāqid al-Laythī]] ﵁ — banner-bearer of Banū Layth, Ḍamrah and Saʿd b. Bakr at the Conquest
 - [[ʿAmr b. Sālim al-Khuzāʿī]] ﵁ — man of Khuzāʿah who sought the Prophet's ﷺ help after Banū Bakr's attack[^s5.202]
 - [[al-Ḥārith b. ʿUmayr al-Azdī]] ﵁ — envoy of the Prophet ﷺ whose killing led him to send the Muʾtah expedition[^i1.682]
 - [[Quṭbah b. Qatādah al-ʿUdhrī]] ﵁ — Companion of Banū ʿUdhrah who commanded the Muslims' right wing at Muʾtah[^i5.340]
