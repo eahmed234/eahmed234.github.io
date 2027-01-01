@@ -5267,3 +5267,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S11.358.13 — «وقرأ كتابه» does not say who read Hawdhah's letter; reading taken: "his letter was read", no reader named
 - 2027-01-01 · ledger · S11.358.15 — «فلما انصرف من عام الفتح … قد مات» names no one; reading taken: the Prophet ﷺ returned and Jibrīl told him that Hawdhah had died
 - 2027-01-01 · rewrite · S11.234.02 / S11.358.15 — 11:234 has Ḍubāʿah's husband Hawdhah die and ʿAbdullāh b. Judʿān, then Hishām b. al-Mughīrah, marry her after him, which is hard to square with news of Hawdhah's death in the year of the Conquest (11:358); reading taken (revised by fix, 2027-01-01, after the blind audit): both told in the note and its infobox, not reconciled
+
+## Banū Thaʿlabah
+- 2027-01-01 · rewrite · S6.295.52, I1.588.01 — neither page says which Banū Thaʿlabah the delegation or Juʿāl belonged to; reading taken: both included under the name, the delegation with "The report does not give their lineage", Juʿāl as "said to have been"
+- 2027-01-01 · rewrite · S4.176.02, S5.182.16 — the ancestor is printed «سعيد» on 4:176 and «سعد» on 5:182 (and 6:87); reading taken: Saʿd, the other print noted in the footnote
