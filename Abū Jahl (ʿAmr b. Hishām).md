@@ -28,7 +28,7 @@ children:
   - Umm Ḥakīm
 death: "Killed on the day of Badr, 17 Ramaḍān"
 death_place: "[[Ghazwat Badr al-Kubrā|Badr]]"
-primary_source: "[[Subul al-Hudā war-Rashād]] (vols. 2–6, 10); [[Ṣaḥīḥ al-Bukhārī]]; [[Ṣaḥīḥ Muslim]]; [[al-Iṣābah]] (vols. 4, 8)"
+primary_source: "[[Subul al-Hudā war-Rashād]] (vols. 2–6, 10); [[Ṣaḥīḥ al-Bukhārī]]; [[Ṣaḥīḥ Muslim]]; [[al-Iṣābah]] (vols. 3, 4, 8)"
 ---
 
 # Abū Jahl (أبو جهل عمرو بن هشام)
@@ -65,7 +65,7 @@ The Prophet ﷺ prayed that Allāh would strengthen Islam with whichever was dea
 A man of Irāsh who had sold camels to Abū Jahl and was not paid was sent by Quraysh, in mockery, to the Prophet ﷺ, who knocked at Abū Jahl's door and told him to pay. He paid at once, and said that he had been filled with terror and had seen a fearsome stallion camel over the Prophet's head.[^s2.419] In a second case he had offered a man of Zubayd a third of the value of his camels, after which, on Abū Jahl's account, no one else would offer anything for them; the Prophet ﷺ warned Abū Jahl never to do such a thing again.[^s2.420]
 
 ### The boycott, Abū Ṭālib and the plot
-During the boycott, Abū Jahl stopped [[Ḥakīm b. Ḥizām]] ﵁ from taking wheat to [[Khadījah bint Khuwaylid|Khadījah]] ﵂ in the [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|Shiʿb]], and Abū al-Bakhtarī struck Abū Jahl with a camel's jawbone.[^s2.378] When the boycott document was challenged, Abū Jahl said that it would not be torn up and that the matter had been arranged by night.[^s2.414] He was among the nobles who went to [[Abū Ṭālib]] about the Prophet ﷺ.[^s2.428] As Abū Ṭālib lay dying, Abū Jahl and [[ʿAbdullāh b. Abī Umayyah]] kept asking him whether he would turn away from the religion of [[ʿAbd al-Muṭṭalib]].[^bukh1360]
+During the boycott, Abū Jahl seized [[Ḥakīm b. Ḥizām]] ﵁, who was taking wheat to [[Khadījah bint Khuwaylid|Khadījah]] ﵂ in the [[al-Ḥiṣār fī Shiʿb Abī Ṭālib|Shiʿb]], and tried to stop him; Abū al-Bakhtarī struck Abū Jahl with a camel's jawbone.[^s2.378] When the boycott document was challenged, Abū Jahl said that it would not be torn up and that the matter had been arranged by night.[^s2.414] He was among the nobles who went to [[Abū Ṭālib]] about the Prophet ﷺ.[^s2.428] As Abū Ṭālib lay dying, Abū Jahl and [[ʿAbdullāh b. Abī Umayyah]] kept asking him whether he would turn away from the religion of [[ʿAbd al-Muṭṭalib]].[^bukh1360]
 
 While the Prophet ﷺ was still in Makkah, Abū Jahl and [[al-Ḥārith b. Hishām]] went to [[al-Madīnah al-Munawwarah|Madīnah]] and persuaded ʿAyyāsh to return with them by telling him of his mother's vow.[^s3.226] When the nobles of Quraysh met in [[Dār al-Nadwah]] to decide what to do with the Prophet ﷺ,[^s3.231] Abū Jahl proposed that a young man from every clan be given a sharp sword and that they strike him as one, so that his blood would be spread among all the tribes and Banū ʿAbd Manāf would have to accept blood-money.[^s3.232] [[Asmāʾ bint Abī Bakr|Asmāʾ]] ﵂ reported that after the Prophet ﷺ and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ had [[al-Hijrah ilā al-Madīnah|left]], he came with others looking for her father, and slapped her so hard that her earring flew off.[^s3.245][^s3.246]
 
