@@ -75,7 +75,7 @@ He narrated from the Prophet ﷺ, in the two *Ṣaḥīḥs* and elsewhere, and 
 [^musl1108]: *Ṣaḥīḥ Muslim*, no. 1108.
 [^musl2416]: *Ṣaḥīḥ Muslim*, no. 2416.
 [^s11.187]: *Subul al-Hudā*, 11:187.
-[^s11.444]: *Subul al-Hudā*, 11:444, from al-Tirmidhī.
+[^s11.444]: *Subul al-Hudā*, 11:444; the report on the cloak is from al-Tirmidhī.
 [^i4.487]: *al-Iṣābah*, no. 5756 (4:487), with al-Zubayr b. Bakkār on his governorship and Abū ʿUmar on his death.
 [^i8.404]: *al-Iṣābah*, no. 12065 (8:404), from Ibn Isḥāq.
 [^i8.405]: *al-Iṣābah*, no. 12065 (8:405), from al-Nasāʾī with a sound chain.
