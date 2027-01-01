@@ -460,7 +460,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Laylā al-Māzinī]] ﵁ — Anṣārī[^i4.297] put in charge of cutting the palms of Banū al-Naḍīr[^s4.323]
 - [[Maslamah b. Mukhallad]] ﵁ — young Companion who later governed Egypt for Muʿāwiyah[^i6.92]
 - [[Maʿn b. ʿAdī]] ﵁ — confederate of the Anṣār[^i6.151], present at Badr[^bukh4021] and killed at al-Yamāmah[^i6.151]
-- [[ʿUwaym b. Sāʿidah]] ﵁ — entry in preparation
+- [[ʿUwaym b. Sāʿidah]] ﵁ — one of the Anṣār, present at Badr[^bukh4021]
 - [[ʿĀṣim b. Thābit]] ﵁ — commander at al-Rajīʿ whose body a swarm of hornets protected[^bukh3989][^s6.39]
 - [[Khubayb b. ʿAdī]] ﵁ — captive of al-Rajīʿ, first to pray two rakʿahs before being killed[^bukh4086]
 - [[Zayd b. al-Dathinah]] — captive of al-Rajīʿ who would not have a thorn hurt the Prophet ﷺ in his place[^s6.42]
