@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī 4558 (the other numbers of the pass were read and are not about this subject: `review/Banū Ḥārithah.sahihayn.md`); at rewrite, al-Bukhārī 1869; Muslim 1669; *Subul al-Hudā* 4:188, 4:189, 4:365.
 - taḥqīq: none.
-- feeds: Banū Ḥārithah
+- feeds: Banū Ḥārithah, Banū Zurayq
 - skipped: the chain; the heading of the next chapter; on the pages added at rewrite, what is not about the clan or is already in other ledgers.
 - unsettled: none.
 
