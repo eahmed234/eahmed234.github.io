@@ -1,6 +1,6 @@
 # ʿAbdullāh b. Abī Awfā — *Ṣaḥīḥ al-Bukhārī* nos. 4221, 4314 (coverage)
 
-- pages read: al-Bukhārī nos. 4221 (with 4222) and 4314.
+- pages read: al-Bukhārī nos. 4221 (with 4222), 4314, 2933 and 4115.
 - taḥqīq: none.
 - feeds: ʿAbdullāh b. Abī Awfā
 - skipped: the isnāds.
@@ -21,3 +21,8 @@ Ismāʿīl: "I saw on the hand of Ibn Abī Awfā the mark of a blow. He said: I 
 > قلت: شهدت حنينا؟ قال: قبل ذلك
 (Ismāʿīl:) "I said: Were you present at Ḥunayn? He said: (And) before that."
 - note: a short answer, read as saying that his presence in the campaigns began before Ḥunayn; it names no earlier one.
+
+### K2933.01 · matn · plain
+> دعا رسول الله صلى الله عليه وآله وسلم يوم الأحزاب على المشركين فقال: اللهم منزل الكتاب سريع الحساب اللهم اهزم الأحزاب اللهم اهزمهم وزلزلهم
+ʿAbdullāh b. Abī Awfā: on the day of al-Aḥzāb the Messenger of Allāh ﷺ prayed against the idolaters and said: "O Allāh, Revealer of the Book, swift in reckoning, O Allāh, rout the confederates; O Allāh, rout them and shake them."
+- note: also al-Bukhārī no. 4115. The report does not say that the narrator was present.
