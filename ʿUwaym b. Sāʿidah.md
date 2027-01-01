@@ -32,7 +32,7 @@ His name is a diminutive form. He was ʿUwaym b. Sāʿidah b. ʿĀʾish b. Qays 
 
 ## Al-ʿAqabah
 
-According to [[Mūsā b. ʿUqbah]], ʿUwaym, of [[Banū ʿAmr b. ʿAwf]], was one of eight men of the [[al-Anṣār|Anṣār]] at their first meeting with the Prophet ﷺ.[^s3.195] [[Ibn Isḥāq]] names him among the twelve of [[Bayʿat al-ʿAqabah al-Ūlā|the first pledge of al-ʿAqabah]].[^s3.197] He was present at both pledges of al-ʿAqabah.[^b10.109][^b10.204]
+According to [[Mūsā b. ʿUqbah]], ʿUwaym, of [[Banū ʿAmr b. ʿAwf]], was one of eight men of the [[al-Anṣār|Anṣār]] at their first meeting with the Prophet ﷺ.[^s3.195] [[Ibn Isḥāq]] names him among those of [[Bayʿat al-ʿAqabah al-Ūlā|the pledge of the twelve at al-ʿAqabah]].[^s3.197] He was present at both pledges of al-ʿAqabah.[^b10.109][^b10.204]
 
 ## Campaigns
 
@@ -62,7 +62,7 @@ According to a report from his family, which [[al-Bukhārī]] transmits in his *
 
 - **Origin.** The lineage above makes him one of al-Aws.[^i4.620] Ibn Isḥāq said that he was by origin from Balī, and an ally of Banū Umayyah b. Zayd.[^i4.620]
 - **His brother in Islam.** In the report from his family it was ʿUmar;[^i4.620] Ibn Isḥāq said it was [[Ḥāṭib b. Abī Baltaʿah]] ﵁,[^i4.620] and the two are also listed as a pair among those the Prophet ﷺ joined in brotherhood.[^s3.366]
-- **The execution of al-Ḥārith.** [[Ibn Hishām]] said that it was [[ʿUthmān b. ʿAffān]] ﵁ who beheaded him, and added that it is also said to have been one of the Anṣār.[^s4.241] Ibn Isḥāq, who held that al-Ḥārith was a [[al-Munāfiqūn|hypocrite]], gives an account of the killing that differs in part.[^s4.240] Al-ʿAdawī, Ibn al-Kalbī and al-Qāsim b. Sallām held that the story concerns al-Ḥārith's brother Julās, but the well-known view is that it was al-Ḥārith.[^s4.241]
+- **The execution of al-Ḥārith.** [[Ibn Hishām]] said that it was [[ʿUthmān b. ʿAffān]] ﵁ who beheaded him, and added that it is also said to have been one of the Anṣār.[^s4.241] Ibn Isḥāq, who held that al-Ḥārith was a [[al-Munāfiqūn|hypocrite]],[^s4.240] gives an account of the killing that differs in part.[^s4.241] Al-ʿAdawī, Ibn al-Kalbī and al-Qāsim b. Sallām held that the story concerns al-Ḥārith's brother Julās, but the well-known view is that it was al-Ḥārith.[^s4.241]
 
 ## References
 
