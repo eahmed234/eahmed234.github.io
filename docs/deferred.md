@@ -4696,3 +4696,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S8.501.08 — the two explanations of the sound are introduced by «ثم قالوا» in the editors' note, the speakers unnamed; reading taken: "has been judged", no one named
 - 2027-01-01 · rewrite · S8.497.07–08 — the sūrahs of the readings are not named on the page; reading taken: the words given without sūrah or verse
 - 2027-01-01 · verify · S8.502.02 — «التمام» (*laylat al-tamām*) is not glossed on the page; reading taken: "the night of *al-tamām*"
+
+## al-Nabī wal-Aṭfāl
+- 2027-01-01 · ledger · S9.368.14 — al-Aqraʿ is printed «التيمي», al-Bukhārī no. 5997 has «التميمي»; reading taken: as printed for *Subul*, al-Tamīmī for al-Bukhārī
+- 2027-01-01 · ledger · S9.369.01 — al-Ḥasan and al-Ḥusayn are named, then one boy climbs; reading taken: as printed
+- 2027-01-01 · ledger · S9.369.13 — «فبقيت حتى ذكر» has no clear subject; reading taken: "it (or she) remained until it was mentioned"
+- 2027-01-01 · ledger · S9.371.03 — «وروى» before ʿAbdullāh b. Abī Awfā names no collector; reading taken: none named
+- 2027-01-01 · ledger · S9.371.04 — «وجب بغير أمان» may be a misprint; reading taken: the word left untranslated
