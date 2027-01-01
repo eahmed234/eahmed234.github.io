@@ -29,7 +29,7 @@ Tamīm b. Aws al-Dārī ﵁, Abū Ruqayyah, was a well-known Companion. He had b
 
 ## Name and family
 
-His lineage is given as Tamīm b. Aws b. Ḥārithah[^i1.487] b. Dhirāʿ b. ʿAdī b. al-Dār. His brother Nuʿaym was also a Companion.[^i1.488]
+His lineage is given as Tamīm b. Aws b. Ḥārithah b. Sūd b. Jadhīmah[^i1.487] b. Dhirāʿ b. ʿAdī b. al-Dār. His brother Nuʿaym was also a Companion.[^i1.488]
 
 ## Islam
 
@@ -77,7 +77,7 @@ After the killing of ʿUthmān ﵁ he moved to al-Shām and lived in Palestine.[
 
 ## Disputed points
 
-In the lineage, Khārijah b. Sūd is also given, and Sawād b. Jadhīmah.[^i1.487] In the account of the delegation he is Tamīm b. Aws b. Khārijah b. Sawād b. Jadhīmah b. Dāriʿ b. ʿAdī b. al-Dār b. Hāniʾ b. Ḥabīb b. Namārah b. Lakhm.[^s6.334]
+In the lineage, Khārijah is also given in place of Ḥārithah, and Sawād in place of Sūd.[^i1.487] In the account of the delegation he is Tamīm b. Aws b. Khārijah b. Sawād b. Jadhīmah b. Dāriʿ b. ʿAdī b. al-Dār b. Hāniʾ b. Ḥabīb b. Namārah b. Lakhm.[^s6.334]
 
 Al-Bukhārī said that Abū Hind al-Dārī was his brother, which has been objected to; Ibn Ḥibbān said that Abū Hind was his brother by his mother.[^i1.488]
 
