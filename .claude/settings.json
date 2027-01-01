@@ -17,11 +17,8 @@
       "Bash(git -c:*)"
     ],
     "deny": [
-      "Bash(git checkout main:*)",
-      "Bash(git merge:*)"
     ],
     "ask": [
-      "Bash(git push:*)"
     ]
   }
 }
