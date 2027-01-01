@@ -4885,3 +4885,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I3.469.08 — «أبي أسامة بن سهل», where the footnote's manuscript أ has «أبي أمامة»; reading taken: Abū Usāmah, as printed
 - 2027-01-01 · ledger · I3.469.13 — «يحيى بن سعد الأنصاري», perhaps a slip for «يحيى بن سعيد»; reading taken: Yaḥyā b. Saʿd, as printed
 - 2027-01-01 · ledger · I3.469.05 — «ليلى بنت أبي خيثمة», against «أبي حثمة» at Subul 2:363 (S2.363.08); reading taken: each ledger keeps its print
+- 2027-01-01 · fix · I 3:469 / S 12:167 — «أبي أسامة بن سهل» is probably Abū Umāmah b. Sahl (3:469 n. 6 «أبي أمامة»; 12:167 «أبي أمامة بن سهل بن حنيف»), but the print has Abū Usāmah; reading taken: the name is left out of the note's list of transmitters

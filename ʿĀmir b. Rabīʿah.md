@@ -55,7 +55,7 @@ The Prophet ﷺ went to Sahl, struck his chest and prayed for him, and Sahl stoo
 
 ## Narrations
 
-ʿĀmir narrated from the Prophet ﷺ, and his narrations are in the two *Ṣaḥīḥ*s and elsewhere. Among those who transmitted from him were [[ʿAbdullāh b. ʿUmar]], [[ʿAbdullāh b. al-Zubayr]] and Abū Usāmah b. Sahl.[^i3.469]
+ʿĀmir narrated from the Prophet ﷺ, and his narrations are in the two *Ṣaḥīḥ*s and elsewhere. Among those who transmitted from him were [[ʿAbdullāh b. ʿUmar]] and [[ʿAbdullāh b. al-Zubayr]].[^i3.469]
 
 He saw the Prophet ﷺ praying voluntary prayers on his mount on journeys, nodding with his head, whichever way it faced; he did not do so in the obligatory prayers.[^bukh1097][^musl701] He also narrated from him: "When you see a funeral, stand for it until it leaves you behind or is set down."[^musl958][^bukh1307] It is also mentioned of him that he saw the Prophet ﷺ using the *siwāk* while fasting more times than he could count,[^bukh1933] a report that al-Tirmidhī graded good.[^s8.421] He related too that the Prophet ﷺ prayed over [[ʿUthmān b. Maẓʿūn]] ﵁ with four *takbīr*s and threw three handfuls of earth on his grave,[^s8.380] a report with two weak narrators in its chain.[^s8.380n]
 
