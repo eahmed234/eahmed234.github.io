@@ -4860,3 +4860,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S1.91.04 — al-Subkī's sentence «وفي أخذ وهي في معنى الاستخلاف» is garbled (words seem to be missing); reading taken: the broken words are left out, the sense taken from what follows
 - 2027-01-01 · ledger · S1.96.02 — the print has ʿAbdullāh b. ʿUmar where al-Bukhārī (no. 2125) has ʿAbdullāh b. ʿAmr, and «أنه رأى» is garbled; reading taken: as printed in the ledger, the report to be cited from al-Bukhārī
 - 2027-01-01 · ledger · S1.99.05 — «فلم يعلمها» evidently for «يعملها»; reading taken: "does not do it", the print noted
+- 2027-01-01 · fix · S 1:92 (S1.92.04) — ledger has no entry for the rest of al-Subkī's sentence on precedence («إما على سبيل التخصيص وإما على سبيل النسخ أو لا نسخ ولا تخصيص…»); reading taken: the note gives it as the page has it, both alternatives
