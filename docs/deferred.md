@@ -1,5 +1,15 @@
 # Deferred points
 
+## Kalām al-Nabī
+- 2027-01-01 · ledger · S7.130.03 — the light seen between his teeth is attributed to «البخاري» and Ibn al-Jawzī with no work named; reading taken: as printed, not presented as a Ṣaḥīḥ report
+- 2027-01-01 · ledger · S7.133.05 — Umm Khālid's report opens «قالت: قال:»; reading taken: her words, as in K 3071
+- 2027-01-01 · ledger · S7.134.02 — the sequel to al-Ismāʿīlī's words is garbled; reading taken: only "a word in Persian and Arabic"
+- 2027-01-01 · ledger · S7.134.10 — «من طريق لا يعرف مدارها» is awkward; reading taken: a route not known, turning on Layth b. Sulaym
+- 2027-01-01 · ledger · S7.134.11 — «ليس له» in Ibn al-Iṣbahānī's words is defective; reading taken: left unrendered
+- 2027-01-01 · ledger · S7.135.04 — the gloss of «أبلي وأخلقي» has dropped out, running into «كخ كخ»; reading taken: only the latter glossed
+- 2027-01-01 · ledger · S7.137.07 — «وروى مسلم أيضا قال: شبك بيدي أبو القاسم» names no Companion; reading taken: narrator left unnamed
+- 2027-01-01 · ledger · S7.143.05 — the answer opens «أمك، وأبيك»; reading taken: «أمك» left unrendered
+
 ## Banū Bakr b. ʿAbd Manāt
 - 2026-12-25 · rewrite · S5.201.83 — Suhayl b. ʿAmr's words are addressed to «نوفل بن الحرث» as printed, amid an account of Nawfal b. Muʿāwiyah; reading taken: the exchange is left out
 - 2026-12-25 · rewrite · S5.220.71–72 — al-ʿAbbās calls the contingent of Layth, Ḍamrah and Saʿd b. Bakr "Banū Bakr"; no cited page gives Ḍamrah's descent from Bakr b. ʿAbd Manāt; reading taken: the incident is told as printed and only al-Dīl and Layth are listed as branches
