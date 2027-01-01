@@ -12,6 +12,7 @@ clan: "[[Banū Salimah]]"
 role: "Crop assessor and reckoner"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
+  - "[[Ghazwat Khaybar|Khaybar]]"
 death_hijri: "30"
 tags:
   - person
@@ -20,7 +21,7 @@ tags:
   - khazraji
   - badri
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:559–560, no. 1058); [[Subul al-Hudā war-Rashād]] (3:273, 398–399; 5:142–143, 437; 6:123); Ṣaḥīḥ Muslim, no. 3010"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:559–560, no. 1058); [[Subul al-Hudā war-Rashād]] (3:273, 398–399; 5:142–143, 437; 6:123–124); Ṣaḥīḥ Muslim, no. 3010"
 ---
 
 # Jabbār b. Ṣakhr (جبار بن صخر)
@@ -41,15 +42,17 @@ Shās b. Qays, an old man bitter against the Muslims, had a young Jew remind a g
 
 ## At the cistern with Jābir
 
-On a military expedition the Prophet ﷺ asked who would go ahead, plaster the cistern with clay, drink and give water to the others. [[Jābir b. ʿAbdillāh]] ﵁ offered himself, and when the Prophet ﷺ asked who would go with him, Jabbār stood up. The two went to the well, drew a bucket or two into the cistern, plastered it and filled it.[^musl3010] The Prophet ﷺ then arrived, let his she-camel drink and performed *wuḍūʾ* from the cistern. Jabbār went to relieve himself, and the Prophet ﷺ stood to pray, with Jābir, whom he moved from his left to his right. Jabbār came, performed *wuḍūʾ* and stood on the left of the Prophet ﷺ, who took both men by the hand and pushed them back until they stood behind him.[^musl3010]
+On a military expedition the Prophet ﷺ asked who would go ahead, plaster the cistern with clay, drink and give water to the others.[^i1.559] [[Jābir b. ʿAbdillāh]] ﵁ offered himself, and when the Prophet ﷺ asked who would go with him, Jabbār stood up. The two went to the well, drew a bucket or two into the cistern, plastered it and filled it.[^musl3010] The Prophet ﷺ then arrived, let his she-camel drink and performed *wuḍūʾ* from the cistern. Jabbār went to relieve himself, and the Prophet ﷺ stood to pray, with Jābir, whom he moved from his left to his right. Jabbār came, performed *wuḍūʾ* and stood on the left of the Prophet ﷺ, who took both men by the hand and pushed them back until they stood behind him.[^musl3010]
 
 ## The mission against Abū Sufyān
 
 The Prophet ﷺ sent [[ʿAmr b. Umayyah al-Ḍamrī|ʿAmr b. Umayyah]] ﵁ with a man of the Anṣār against [[Abū Sufyān b. Ḥarb]], who had not yet accepted Islam. [[Ibn Isḥāq]] names the man as Jabbār b. Ṣakhr and places the mission after the killing of [[Khubayb b. ʿAdī]] ﵁; [[Ibn Hishām]] names him as Salamah b. Aslam b. Ḥarīs.[^s6.123]
 
+The two reached [[Makkah al-Mukarramah|Makkah]], left their camels in one of the ravines of Yaʾjaj and entered the town by night. Jabbār, or Salamah, proposed that they circumambulate the House and pray two *rakʿahs*, and ʿAmr warned that he would be recognised.[^s6.123] They did so and then went in search of Abū Sufyān, but a man of Makkah recognised ʿAmr. The two ran up a mountain until their pursuers gave up, and spent the night in a cave. Later ʿAmr told his companion to flee to his camel and ride it, for the Anṣārī had no strength for walking.[^s6.124]
+
 ## Khaybar
 
-At [[Ghazwat Khaybar|Khaybar]] Jabbār was in charge of the division of the spoil,[^s5.142] with [[Zayd b. Thābit]] ﵁ of [[Banū al-Najjār]]; the two were reckoners who made the shares.[^s5.143]
+At [[Ghazwat Khaybar|Khaybar]] Jabbār was in charge of the division,[^s5.142] with [[Zayd b. Thābit]] ﵁ of [[Banū al-Najjār]]; the two were reckoners who made the shares.[^s5.143]
 
 [[ʿAbdullāh b. Rawāḥah]] ﵁ assessed the crop of the people of Khaybar for only one year before he was killed on the day of [[Ghazwat Muʾtah|Muʾtah]]. The Prophet ﷺ then used to send Jabbār to assess it.[^i1.559]
 
@@ -82,4 +85,5 @@ Jabbār died in the year 30, in the caliphate of [[ʿUthmān b. ʿAffān|ʿUthm�
 [^s5.143]: *Subul al-Hudā*, 5:143.
 [^s5.437]: *Subul al-Hudā*, 5:437.
 [^s6.123]: *Subul al-Hudā*, 6:123.
+[^s6.124]: *Subul al-Hudā*, 6:124.
 [^musl3010]: *Ṣaḥīḥ Muslim*, no. 3010.
