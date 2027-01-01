@@ -30,7 +30,7 @@ The Prophet ﷺ answered that, by Him in Whose hand is his soul, they were bette
 
 ### K3523.01 · matn · plain
 > «أسلم وغفار وشيء من مزينة وجهينة أو قال شيء من جهينة أو مزينة خير عند الله أو قال يوم القيامة من أسد وتميم وهوازن وغطفان.»
-Aslam, Ghifār and some of Muzaynah and Juhaynah are better with Allāh, or on the Day of Resurrection, than Asad, Tamīm, Hawāzin and Ghaṭafān.
+Aslam, Ghifār and some of Muzaynah and Juhaynah, or (the narrator says) some of Juhaynah or Muzaynah, are better with Allāh, or on the Day of Resurrection, than Asad, Tamīm, Hawāzin and Ghaṭafān.
 
 ### M2522.01 · matn · plain
 > أن الأقرع بن حابس جاء إلى رسول الله صلى الله عليه وآله وسلم. فقال: إنما بايعك سراق الحجيج من أسلم وغفار ومزينة. وأحسب جهينة
