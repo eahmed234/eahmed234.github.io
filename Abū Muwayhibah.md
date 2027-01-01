@@ -23,7 +23,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (7:32
 
 *Freedman of the Messenger of Allāh ﷺ*
 
-Abū Muwayhibah ﵁ was a freedman of the Messenger of Allāh ﷺ.[^i7.324] He is known for going out with him by night to [[Jannat al-Baqīʿ|al-Baqīʿ]], the night before the illness in which the Prophet ﷺ died began.[^s12.233]
+Abū Muwayhibah ﵁ was a freedman of the Messenger of Allāh ﷺ.[^i7.324] He went out with him by night to [[Jannat al-Baqīʿ|al-Baqīʿ]], and the next morning the illness in which the Prophet ﷺ died began.[^s12.233][^s12.235]
 
 ## Name and origin
 
@@ -35,7 +35,7 @@ He was present at the expedition of [[Ghazwat Banī al-Muṣṭaliq|al-Muraysī�
 
 ## The night at al-Baqīʿ
 
-The Messenger of Allāh ﷺ was commanded to pray for the people of al-Baqīʿ, and he prayed for them three times. On the second occasion he woke Abū Muwayhibah in the middle of the night and said: "O Abū Muwayhibah, I have been commanded to seek forgiveness for the people of al-Baqīʿ; saddle my mount for me." He rode and Abū Muwayhibah walked until he reached them, and Abū Muwayhibah held the mount when he dismounted. Standing among the graves, the Prophet ﷺ greeted their people and told them to be glad of their state compared with that of the living, for trials had come like pieces of a dark night, one following another, the last worse than the first.[^s12.233]
+The Messenger of Allāh ﷺ was commanded to pray for the people of al-Baqīʿ, and he prayed for them three times. On the second occasion he woke Abū Muwayhibah in the middle of the night and said: "O Abū Muwayhibah, I have been commanded to seek forgiveness for the people of al-Baqīʿ; saddle my mount for me." He rode and Abū Muwayhibah walked until he reached them, and Abū Muwayhibah held the mount when he dismounted. Standing among them, the Prophet ﷺ greeted the people of the graves and told them to be glad of their state compared with that of the people: if they knew what Allāh had saved them from! Trials had come like pieces of a dark night, one following another, the last worse than the first.[^s12.233]
 
 He then turned to his freedman and said: "O Abū Muwayhibah, I have been given the keys of the treasuries of this world and immortality in it, then Paradise; and I was given the choice between that and the meeting of my Lord and Paradise." Abū Muwayhibah said: "May my father and mother be your ransom; take the keys of this world and immortality in it, then Paradise." He replied: "No, by Allāh, O Abū Muwayhibah; I have chosen the meeting of my Lord and Paradise." He then sought forgiveness for the people of al-Baqīʿ and left. When morning came, [[Wafāt al-Nabī|the illness]] in which Allāh took him ﷺ began.[^s12.233][^s12.235]
 
@@ -49,7 +49,7 @@ When the Prophet ﷺ was taken round to his wives during his illness, he was car
 
 ## Differences over the chain
 
-The chains of the report differ. Al-Ḥākim's route through Ibrāhīm b. Saʿd names "ʿAbdullāh b. ʿUmar b. Ḥafṣ", which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers a mistake.[^i7.324][^i7.325] Abū Nuʿaym noted that [[Muḥammad b. Maslamah]] gave [[Ibn Isḥāq]] a different chain to ʿAbdullāh b. ʿAmr from that of most of Ibn Isḥāq's pupils, so that Ibn Isḥāq seems to have had two teachers for it, if the report is sound as preserved. Another of al-Ḥākim's versions has "ʿUbayd b. Abī al-Ḥakam", which Ibn Ḥajar corrects to "ʿUbayd, freedman of Abū al-Ḥakam". The name "ʿUbayd b. Ḥunayn" in this chain, asserted by Ibn ʿAbd al-Barr, has also been judged a miscopying of "ʿUbayd b. Jubayr".[^i7.325]
+The chains of the report differ. Al-Ḥākim's route through Ibrāhīm b. Saʿd names "ʿAbdullāh b. ʿUmar b. Ḥafṣ", which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers a mistake.[^i7.324][^i7.325] Abū Nuʿaym noted that most of [[Ibn Isḥāq]]'s pupils narrated it in this way, but that Muḥammad b. Maslamah differed from them, narrating from Ibn Isḥāq a different chain to ʿAbdullāh b. ʿAmr, through Abū Mālik b. Thaʿlabah from ʿUmar b. al-Ḥakam b. Thawbān; Ibn Isḥāq thus seems to have had two teachers for it, if the report is sound as preserved. Another of al-Ḥākim's versions has "ʿUbayd b. Abī al-Ḥakam", which Ibn Ḥajar corrects to "ʿUbayd, freedman of Abū al-Ḥakam". The name "ʿUbayd b. Ḥunayn" in this chain, asserted by Ibn ʿAbd al-Barr, has also been judged a miscopying of "ʿUbayd b. Jubayr".[^i7.325]
 
 ## References
 
