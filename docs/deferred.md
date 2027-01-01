@@ -5065,3 +5065,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I2.363.07 — «وابن عمر وفي أوله سنة أربع» is garbled as printed; reading taken: the one who died of the spear wound is Ibn ʿUmar, not applied to Rāfiʿ
 - 2027-01-01 · ledger · I2.364.04 — «تركت القطيفة» looks like a misprint; reading taken: *qaṭīfah* as printed, no other word supplied
 - 2027-01-01 · fix · I 2:364 — «فهذا شبه» after Yaḥyā b. Bukayr's 73 looks like a misprint (perhaps «أشبه»), and the same page calls the Muʿāwiyah date relied upon; reading taken: 73 reported as Ibn Bukayr's date, no preference added
+
+## Abān b. Saʿīd
+- 2027-01-01 · verify · I 1:169, K 4238 — al-Iṣābah (al-Wāqidī) has Abān present at Khaybar and then sent on the expedition, while al-Bukhārī has him reach Khaybar from the expedition after its conquest; reading taken: both as printed, Khaybar left out of any campaign list
+- 2027-01-01 · verify · B 8:323 — «وقيل أنه تأخر إلى أيام عثمان … أن يمل المصحف على زيد» follows the notice of Abān and his brother ʿAmr and does not name its subject; reading taken: Abān, as the subject of the notice, kept as "it is said"
