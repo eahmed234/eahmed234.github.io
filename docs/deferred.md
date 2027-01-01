@@ -4971,3 +4971,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Kaʿb b. ʿUjrah
 - 2027-01-01 · ledger · I5.448.08 — «ذكره ابن سعد بإسناده» does not say what it refers to; reading taken: "Ibn Saʿd mentioned it with his chain", referent not named
+- 2027-01-01 · verify · B 10:376–378 — Kaʿb's report that the Prophet ﷺ spoke of a fitnah and said ʿUthmān would be on the truth is on al-Bidāyah pages, and B is cited only for what followed the Prophet's ﷺ death; reading taken: the note leaves it out

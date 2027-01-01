@@ -40,7 +40,7 @@ He was Kaʿb b. ʿUjrah b. Umayyah b. ʿAdī b. ʿUbayd b. Khālid b. ʿAmr b. �
 
 Kaʿb was with the Messenger of Allāh ﷺ at [[al-Ḥudaybiyah]], in *iḥrām*, while the polytheists had hemmed the Muslims in. He had a thick head of hair, and lice began to fall on his face.[^bukh4191] In one report the Prophet ﷺ passed by him before entering [[Makkah]] while he was lighting a fire under a pot.[^musl1201] In another Kaʿb was carried to him with the lice scattering over his face, and the Prophet ﷺ said: "I did not think the pain had reached with you what I see."[^bukh1816] Another has the Prophet ﷺ come to him and ask, "Do the vermin of your head trouble you?", to which Kaʿb said that they did.[^bukh4190] A barber was called and shaved his head.[^bukh5665]
 
-The Prophet ﷺ told him to shave while he was still at al-Ḥudaybiyah. It had not been made clear to the Muslims that they would leave *iḥrām* there, and they were hoping to enter [[Makkah al-Mukarramah|Makkah]]. Allāh then sent down the *fidyah*:[^bukh4159] "Whoever of you is ill or has an ailment of the head, then a ransom of fasting, or charity, or sacrifice" ([[Sūrat al-Baqarah]] 2:196).[^bukh4191] The Prophet ﷺ told Kaʿb to shave his head and then fast three days, feed six poor people, or sacrifice a sheep.[^bukh1814] In another report he first asked whether Kaʿb could find a sheep; when Kaʿb said no, he told him to fast three days or feed six poor people, half a *ṣāʿ* to each.[^bukh1816]
+The Prophet ﷺ told him to shave while he was at al-Ḥudaybiyah. It had not been made clear to the Muslims that they would leave *iḥrām* there, and they were hoping to enter [[Makkah al-Mukarramah|Makkah]]. Allāh then sent down the *fidyah*:[^bukh4159] "Whoever of you is ill or has an ailment of the head, then a ransom of fasting, or charity, or sacrifice" ([[Sūrat al-Baqarah]] 2:196).[^bukh4191] The Prophet ﷺ told Kaʿb to shave his head and then fast three days, feed six poor people, or sacrifice a sheep.[^bukh1814] In another report he first asked whether Kaʿb could find a sheep; when Kaʿb said no, he told him to fast three days or feed six poor people, half a *ṣāʿ* to each.[^bukh1816]
 
 Kaʿb said that the verse was revealed about him in particular and that it applied to people in general.[^bukh1816]
 
@@ -66,7 +66,7 @@ He also narrated that the Prophet ﷺ said: "Do not revile [[ʿAlī b. Abī Ṭ�
 
 ## Later life and death
 
-Kaʿb's hand was cut off in one of the campaigns, and he then settled in al-Kūfah; [[Ibn Saʿd]] transmitted this with a good chain.[^i5.449] ʿAbdullāh b. Maʿqil sat with him in the mosque of al-Kūfah and asked him about the *fidyah*.[^bukh4517] On one occasion Kaʿb entered a mosque while ʿAbd al-Raḥmān b. Umm al-Ḥakam was delivering the sermon sitting. He rebuked him, citing the words of Allāh "and left you standing".[^musl864]
+Kaʿb's hand was cut off in one of the campaigns, and he then settled in al-Kūfah; [[Ibn Saʿd]] transmitted this with a good chain.[^i5.449] ʿAbdullāh b. Maʿqil sat with him in the mosque of al-Kūfah and asked him about the *fidyah*.[^bukh4517] On one occasion Kaʿb entered the mosque while ʿAbd al-Raḥmān b. Umm al-Ḥakam was delivering the sermon sitting. He rebuked him, citing the words of Allāh "and left you standing".[^musl864]
 
 It is said that he died in [[al-Madīnah al-Munawwarah|Madīnah]] in 51, 52 or 53 AH.[^i5.449] The year 51 is also cited from Khalīfah.[^s5.35n] He was seventy-five years old, or, it is said, seventy-seven.[^i5.449]
 
@@ -74,7 +74,7 @@ It is said that he died in [[al-Madīnah al-Munawwarah|Madīnah]] in 51, 52 or 5
 
 **Lineage.** A second lineage is also reported: (Kaʿb b. ʿUjrah b. Umayyah b. ʿAdī b. ʿUbayd) b. Khālid b. ʿAmr b. Zayd b. Layth b. Sawād b. Aslam al-Quḍāʿī.[^i5.448] The editors of *al-Iṣābah* note that two other works have "al-Ḥārith" in place of Khālid.[^i5.448n]
 
-**Anṣārī or ally.** Al-Wāqidī claimed that Kaʿb was an Anṣārī by descent. His scribe Muḥammad b. Saʿd rejected this, saying that he had searched for the lineage among the Anṣār and not found it. Al-Bukhārī also called him an Anṣārī without qualification, and described him as a Madīnan who had companionship.[^i5.448]
+**Anṣārī or ally.** Al-Wāqidī claimed that Kaʿb was an Anṣārī by descent. His scribe Muḥammad b. Saʿd rejected this, saying that he had searched for the lineage among the Anṣār and not found it. Al-Bukhārī also called him an Anṣārī without qualification, and described him as a Madīnan who had companionship.[^i5.448] He is also described as an ally of al-Qawāqil.[^s5.35n]
 
 **The sacrifice.** An unusual (*mustaghrab*) route of the story says that Kaʿb shaved his head and asked what he should sacrifice, and that the Prophet ﷺ told him to offer a cow, garlanded and taken to [[ʿArafāt|ʿArafah]].[^i5.449] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds this to be contradicted by a report in which Kaʿb, asked what his ransom had been, answered: "A sheep."[^i5.449]
 
