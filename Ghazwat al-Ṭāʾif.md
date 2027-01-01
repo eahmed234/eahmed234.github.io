@@ -19,7 +19,7 @@ duration: "Disputed: from ten-odd nights to forty"
 location: "[[al-Ṭāʾif]]"
 commanders_muslim: "[[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ"
 adversaries: "[[Banū Thaqīf|Thaqīf]]"
-forces_enemy: "A hundred archers, behind a fortress stocked for a year"
+forces_enemy: "Thaqīf, with a hundred archers, behind a fortress stocked for a year"
 casualties_muslim: "Twelve killed"
 technologies: "Catapult (*manjanīq*), testudo (*dabbābah*), caltrops"
 outcome: "Siege lifted without taking the fortress; Thaqīf accepted Islam afterwards"
@@ -60,7 +60,7 @@ The Prophet ﷺ had it proclaimed that any slave who came down from the fortress
 
 ## Lifting the siege
 
-The Prophet ﷺ told [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, it is reported, that he had [[Nawm al-Nabī|dreamed]] of being given a bowl of butter which a cock pecked, spilling it. Abū Bakr said that he did not think the Prophet ﷺ would get what he wanted from Thaqīf this time, and he answered that he did not think so either.[^s5.387] After fifteen nights of the siege he consulted Nawfal b. Muʿāwiyah al-Dīlī, who likened the enemy to a fox in its hole: by persisting he would take it, and if he left it, it would do him no harm.[^s5.387] When [[Khawlah bint Ḥakīm]] asked him for the jewellery of a woman of Thaqīf should the town fall, he told her that permission had not been given concerning Thaqīf. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked him about this and then, with his leave, announced the departure.[^s5.387]
+The Prophet ﷺ told [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, it is reported, that he had [[Nawm al-Nabī|dreamed]] of being given a bowl of butter which a cock pecked, spilling it. Abū Bakr said that he did not think the Prophet ﷺ would get what he wanted from Thaqīf this time, and he answered that he did not think so either.[^s5.387] After fifteen nights of the siege he consulted Nawfal b. Muʿāwiyah al-Dīlī, who likened the enemy to a fox in its hole: by persisting he would take it, and if he left it, it would do him no harm.[^s5.387] When [[Khawlah bint Ḥakīm]] asked him for the jewellery of a woman of Thaqīf should the town fall, he told her, it is narrated, that permission had not been given concerning Thaqīf. [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ asked him about this and then, with his leave, announced the departure.[^s5.387]
 
 Having gained nothing from the besieged, the Prophet ﷺ said, "We are returning, Allāh willing." This was hard on his Companions, so he told them to go out and fight in the morning. They did so and suffered wounds, and when he said again that they would return the next day, they were pleased, and he laughed.[^bukh4325][^musl1778] As he rode away he prayed, "O Allāh, guide them and spare us their burden."[^s5.388] In another report, when he was asked to pray against Thaqīf, whose fire had burned the Muslims, he said, "O Allāh, guide Thaqīf and bring them."[^s5.388b]
 
