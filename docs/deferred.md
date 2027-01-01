@@ -5194,3 +5194,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S4.49.71 — how far Ibn ʿUqbah's words extend; reading taken: the sword report is kept inside his statement
 - 2027-01-01 · ledger · I1.221.01 — *al-Iṣābah* gives his name as «العاص بن هاشم», against «بن هشام» by which he is known; reading taken: kept as printed, "al-ʿĀṣ b. Hāshim"
 - 2027-01-01 · rewrite · S2.437.04 — the man who struck Abū Jahl with a whip is named only «أبو البختري»; reading taken: told in this note as Abū al-Bakhtarī b. Hishām
+
+## Mikraz b. Ḥafṣ
+- 2027-01-01 · ledger · I6.163.06 — the verse line «بأذواد كرام … عربها لا المواليا» is unclear in print (manuscript أ has «عدتهن»); reading taken: only its general content, no full rendering
+- 2027-01-01 · ledger · I6.164.01 — the end of the second verse, «حتى تديروا الأمانيا», is unclear; reading taken: left unrendered
+- 2027-01-01 · ledger · I6.164.02 — «لما قتل عامر قتيل من رهط مكرز» is ungrammatical, and the man is ʿĀmir b. al-Mulawwaḥ here but ʿĀmir b. Yazīd at *Subul* 5:74; reading taken: ʿĀmir had killed a man of Mikraz's kin; the two names not identified with each other
+- 2027-01-01 · ledger · I6.164.03 — «اجعلوا القيد في رجل مكان رجليه», perhaps a misprint for «رجلي»; reading taken: as printed, Mikraz not said to have taken Suhayl's place
+- 2027-01-01 · ledger · M1807.01 — the Mikraz of al-ʿAbalāt brought in by ʿĀmir b. al-Akwaʿ is given no father's name, and Mikraz b. Ḥafṣ is of Banū ʿĀmir b. Luʾayy; reading taken: not stated to be the same man

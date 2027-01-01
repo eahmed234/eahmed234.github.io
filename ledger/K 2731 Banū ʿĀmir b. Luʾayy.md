@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī nos. 2731–2732, 3158, 3991, 6733; Muslim nos. 1484, 2237, 2961. These were found by the clan's name (`--find-report`), except no. 2731, the long report of al-Ḥudaybiyah. None of the numbers given by the editors' notes of the *Subul* pages names the clan.
 - taḥqīq: none used.
-- feeds: Banū ʿĀmir b. Luʾayy
+- feeds: Mikraz b. Ḥafṣ, Banū ʿĀmir b. Luʾayy
 - skipped: chains; from no. 2731 everything but the passages on ʿĀmir b. Luʾayy, Suhayl b. ʿAmr and Abū Jandal; from nos. 3158 and 2961 the report about the money of al-Baḥrayn; from nos. 3991 and 1484 the ruling on the waiting period.
 - unsettled: none.
 
