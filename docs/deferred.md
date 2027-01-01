@@ -5255,3 +5255,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Ḥārith b. Abī Shamir
 - 2027-01-01 · rewrite · S5.501.02 — «جبلة بن الأيهم، وهو الحرث بن أبي شمر» equates two men the letter chapter and *al-Bidāyah* 11:263 keep apart, and the letter to Kaʿb is of the time of Tabūk while al-Ḥārith is said to have died in the year of the Conquest (11:359); reading taken: the gloss quoted as printed among the disputed points, not reconciled
+
+## Banū Ḍamrah
+- 2027-01-01 · rewrite · S5.39.10 / S5.39.11 — the matn calls the rider on the red camel a man of Banū Ḍamrah, the editors' note names al-Jadd b. Qays (al-Anṣārī at 5:49); reading taken: the matn in the narrative, the identification given as the editors', not reconciled
+- 2027-01-01 · rewrite · M 2520, editor's note — «غفار هو ابن مليل بن ضمرة بن بكر»: whether this Ḍamrah b. Bakr is the forefather of Banū Ḍamrah b. ʿAbd Manāt (4:14) is not said; reading taken: Banū Ghifār not presented as a branch of Banū Ḍamrah
