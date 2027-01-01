@@ -49,7 +49,7 @@ When the Prophet ﷺ was taken round to his wives during his illness, he was car
 
 ## Differences over the chain
 
-The chains of the report differ. Al-Ḥākim's route through Ibrāhīm b. Saʿd names "ʿAbdullāh b. ʿUmar b. Ḥafṣ", which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers a mistake.[^i7.324][^i7.325] Abū Nuʿaym noted that most of [[Ibn Isḥāq]]'s pupils narrated it in this way, but that Muḥammad b. Maslamah differed from them, narrating from Ibn Isḥāq a different chain to ʿAbdullāh b. ʿAmr, through Abū Mālik b. Thaʿlabah from ʿUmar b. al-Ḥakam b. Thawbān; Ibn Isḥāq thus seems to have had two teachers for it, if the report is sound as preserved. Another of al-Ḥākim's versions has "ʿUbayd b. Abī al-Ḥakam", which Ibn Ḥajar corrects to "ʿUbayd, freedman of Abū al-Ḥakam". The name "ʿUbayd b. Ḥunayn" in this chain, asserted by Ibn ʿAbd al-Barr, has also been judged a miscopying of "ʿUbayd b. Jubayr".[^i7.325]
+The chains of the report differ. Al-Ḥākim's route through Ibrāhīm b. Saʿd names "ʿAbdullāh b. ʿUmar b. Ḥafṣ", which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers a mistake.[^i7.324][^i7.325] Abū Nuʿaym noted that Muḥammad b. Maslamah differed from most of [[Ibn Isḥāq]]'s pupils, narrating from Ibn Isḥāq a different chain to ʿAbdullāh b. ʿAmr, through Abū Mālik b. Thaʿlabah from ʿUmar b. al-Ḥakam b. Thawbān; Ibn Isḥāq thus seems to have had two teachers for it, if the report is sound as preserved. Another of al-Ḥākim's versions has "ʿUbayd b. Abī al-Ḥakam", which Ibn Ḥajar corrects to "ʿUbayd, freedman of Abū al-Ḥakam". The name "ʿUbayd b. Ḥunayn" in this chain, asserted by Ibn ʿAbd al-Barr, has also been judged a miscopying of "ʿUbayd b. Jubayr".[^i7.325]
 
 ## References
 
