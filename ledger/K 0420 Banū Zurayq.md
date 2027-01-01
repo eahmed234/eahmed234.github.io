@@ -16,6 +16,20 @@
 > وسابق بين الخيل التي لم تضمر، من الثنية إلى مسجد بني زريق
 (Muslim's wording of the same report:) he raced the horses that had not been trained from the Thaniyyah to the mosque of Banū Zurayq.
 
+### M1870.02 · matn · via
+> وزاد في حديث أيوب، من رواية حماد وابن علية: قال عبد الله: فجئت سابقا. فطفف بي الفرس المسجد
+(Muslim, in Ayyūb's version:) ʿAbdullāh said: "I came in first, and the horse leapt with me up to the mosque."
+
+## Lineage (added at verification)
+
+### S3.194.90 · matn · plain
+> ابن عامر بن زريق بن عبد حارثة بن
+(Banū Zurayq) b. ʿĀmir b. Zurayq b. ʿAbd Ḥārithah b. (continued on 3:195).
+
+### S3.195.90 · matn · plain
+> مالك بن غضب بن جشم بن الخزرج: رافع بن مالك بن العجلان
+Mālik b. Ghaḍb b. Jusham b. al-Khazraj: Rāfiʿ b. Mālik b. al-ʿAjlān.
+
 ## Rāfiʿ b. Mālik (al-Iṣābah, no. 2550)
 
 ### I2.369.01 · matn · plain
