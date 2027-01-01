@@ -33,7 +33,7 @@ Faḍālah b. ʿUbayd al-Anṣārī al-Awsī ﵁, Abū Muḥammad, was a Compani
 
 ## Lineage and family
 
-He was Faḍālah b. ʿUbayd b. Nāfidh b. Qays b. Ṣuhayb b. al-Aṣram b. Jaḥjabā b. Kulfah b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. [[al-Aws]]. His mother was ʿUqbah bint Muḥammad b. ʿUqbah b. al-Julāḥ al-Anṣāriyyah.[^i5.283] His father was a poet who is mentioned in the war of al-Aws and [[al-Khazraj]]. He used to outrun horses and to strike stone on stone to kindle fire.[^i5.284]
+He was Faḍālah b. ʿUbayd b. Nāfidh b. Qays b. Ṣuhayb b. al-Aṣram b. Jaḥjabā b. Kulfah b. ʿAwf b. ʿAmr b. ʿAwf b. Mālik b. [[al-Aws]]. His mother was ʿUqbah bint Muḥammad b. ʿUqbah b. al-Julāḥ al-Anṣāriyyah.[^i5.283] His father was a poet who is mentioned in the war of al-Aws and [[al-Khazraj]]. He used to outrun horses, and would strike stone on stone so that it kindled fire.[^i5.284]
 
 ## Life with the Prophet ﷺ
 
@@ -41,7 +41,7 @@ Faḍālah accepted Islām early. He was not present at [[Ghazwat Badr al-Kubrā
 
 At [[Ghazwat Khaybar|Khaybar]] a necklace of beads and gold from the spoils, which was being sold, was brought to the Prophet ﷺ. He ordered the gold to be removed and set apart, and said: "Gold for gold, weight for weight." In another report Faḍālah bought a necklace of gold and beads for twelve dīnārs on the day of Khaybar, separated them and found in it more than twelve dīnārs. When he mentioned this, the Prophet ﷺ said that it was not to be sold until it had been separated. Faḍālah also related that they were trading with the Jews that day, an ūqiyah of gold for two or three dīnārs, and that the Prophet ﷺ forbade selling gold for gold except weight for weight.[^musl1591]
 
-He narrated that on the expedition of [[Ghazwat Tabūk|Tabūk]] the mounts were badly exhausted, and the people complained of it to the Prophet ﷺ. He stood at a narrow pass as they went by, breathed on the animals and prayed to Allāh to bless them and to bear loads on them in His way. By the time "we entered [[al-Madīnah al-Munawwarah|Madīnah]]", he said, the mounts were pulling against them at the reins. The chain of this report has been graded sound.[^s9.516][^s5.465]
+He narrated that on the expedition of [[Ghazwat Tabūk|Tabūk]] the mounts were badly exhausted, and the people complained of it to the Prophet ﷺ. He stood at a narrow pass as they went by, breathed on the animals and prayed to Allāh to bless them and to bear loads on them in His way. By the time "we entered [[al-Madīnah al-Munawwarah|Madīnah]]", he said, the mounts were pulling against them at the reins. Al-Shaykh al-Suyūṭī declared the chain of this report sound and al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] graded it fair (*ḥasan*), against those who weakened it.[^s9.516][^s5.465]
 
 ## In al-Shām
 
