@@ -1379,6 +1379,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · ledger · I6.98.05 — «أجوده خلة» is perhaps a misprint of «حلة»; reading taken: "the finest of them in *khullah*", nothing built on clothing
 - 2026-12-23 · ledger · I6.98.07 — «في الصحيح عن حبان» is perhaps «خباب», who narrates it at K 1276; reading taken: as printed, a note cites K 1276 for the report
 - 2026-12-23 · ledger · S4.66.01 — Abū ʿAzīz is printed «بن عمير بن هشام», against «هاشم» in Muṣʿab's nasab; reading taken: as printed, a note should give him no nasab beyond "b. ʿUmayr"
+- 2027-01-01 · fix · S 4:208, S4.208.01 — «انتهى» after Ubayy's vow and the Prophet's ﷺ answer may close the report of al-Bayhaqī and Abū Nuʿaym before Muṣʿab's death is told; reading taken: "Another account", with no narrator or source named for the death
 
 ## Khālid b. al-Walīd
 - 2026-12-23 · ledger · I2.215.01 — the nasab is printed «عبد الله بن عمرو بن مخزوم»; reading taken: ʿAmr, as printed

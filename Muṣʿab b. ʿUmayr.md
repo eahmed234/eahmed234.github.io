@@ -36,7 +36,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (6:98
 # Muṣʿab b. ʿUmayr (مصعب بن عمير) ﵁
 *Abū ʿAbdillāh al-ʿAbdarī: early Muslim, teacher of the Qurʾān in Madīnah before the hijrah, and banner-bearer at Uḥud*
 
-Muṣʿab b. ʿUmayr b. Hāshim b. ʿAbd Manāf b. ʿAbd al-Dār b. Quṣayy b. Kilāb al-ʿAbdarī ﵁, whose kunyah was Abū ʿAbdillāh, was one of the foremost to accept Islam.[^i6.98] The Prophet ﷺ sent him to [[al-Madīnah al-Munawwarah|Madīnah]] before the [[al-Hijrah ilā al-Madīnah|hijrah]] to teach its people the Qurʾān and Islam.[^s3.197] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and was killed at [[Ghazwat Uḥud|Uḥud]] while carrying the banner.[^i6.98]
+Muṣʿab b. ʿUmayr b. Hāshim b. ʿAbd Manāf b. ʿAbd al-Dār b. Quṣayy b. Kilāb al-Qurashī al-ʿAbdarī[^i6.98][^s4.118] ﵁, whose kunyah was Abū ʿAbdillāh, was one of the foremost to accept Islam.[^i6.98] The Prophet ﷺ sent him to [[al-Madīnah al-Munawwarah|Madīnah]] before the [[al-Hijrah ilā al-Madīnah|hijrah]] to teach its people the Qurʾān and Islam.[^s3.197] He was [[Ahl Badr|present]] at [[Ghazwat Badr al-Kubrā|Badr]] and was killed at [[Ghazwat Uḥud|Uḥud]] while carrying the banner.[^i6.98]
 
 ## Islam and persecution
 
@@ -72,7 +72,7 @@ His full brother Abū ʿAzīz b. ʿUmayr was among the captives. Muṣʿab passe
 
 Before setting out for Uḥud the Prophet ﷺ gave the banner of the [[al-Muhājirūn|Muhājirūn]] to [[ʿAlī b. Abī Ṭālib]] ﵁.[^s4.186] On learning that Ṭalḥah b. Abī Ṭalḥah carried the banner of the polytheists, he said, "We have more right to be faithful than they," took the banner from ʿAlī and gave it to Muṣʿab.[^s4.190] When Ibn Qamiʾah made for the Messenger of Allāh ﷺ, Muṣʿab and [[Nusaybah bint Kaʿb|Umm ʿUmārah]] ﵂ stood in his way.[^s4.201]
 
-According to Muḥammad b. Shuraḥbīl al-ʿAbdarī, Muṣʿab's right hand was cut off while he carried the banner, and he took it in his left, saying, "Muḥammad is only a messenger; messengers have passed away before him" (Q 3:144). When his left hand was cut off too, he bent over the banner and held it to his chest with his upper arms, repeating the words, until he was killed and it fell. The verse had not yet been revealed that day; it was revealed afterwards.[^s4.219] Another account, from Saʿīd b. al-Musayyab and ʿUrwah, is that when [[Ubayy b. Khalaf]] rode up seeking the Prophet ﷺ, Muṣʿab faced him, shielding the Prophet with his own body, and Ubayy killed him.[^s4.208]
+According to Muḥammad b. Shuraḥbīl al-ʿAbdarī, Muṣʿab's right hand was cut off while he carried the banner, and he took it in his left, saying, "Muḥammad is only a messenger; messengers have passed away before him" (Q 3:144). When his left hand was cut off too, he bent over the banner and held it to his chest with his upper arms, repeating the words, until he was killed and it fell. The verse had not yet been revealed that day; it was revealed afterwards.[^s4.219] Another account is that when [[Ubayy b. Khalaf]] rode up seeking the Prophet ﷺ, Muṣʿab faced him, shielding the Prophet with his own body, and Ubayy killed him.[^s4.208]
 
 It is reported that when Muṣʿab was killed an angel in his form took the banner.[^s4.205] In one such report the Prophet ﷺ kept saying, "Forward, Muṣʿab," until the angel turned and said, "I am not Muṣʿab," and he knew that it was an angel sent to support him. In another, the Prophet ﷺ said, "Advance, Muṣʿab," and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ asked whether Muṣʿab had not been killed; he answered that he had, but that an angel had taken his place and been given his name.[^s4.206]
 
@@ -113,12 +113,13 @@ When the army returned from Uḥud, Ḥamnah met the Prophet ﷺ. She bore the n
 [^s4.24]: *Subul al-Hudā*, 4:24.
 [^s4.33]: *Subul al-Hudā*, 4:33.
 [^s4.66]: *Subul al-Hudā*, 4:66.
+[^s4.118]: *Subul al-Hudā*, 4:118.
 [^s4.186]: *Subul al-Hudā*, 4:186.
 [^s4.190]: *Subul al-Hudā*, 4:190.
 [^s4.201]: *Subul al-Hudā*, 4:201.
 [^s4.205]: *Subul al-Hudā*, 4:205, from al-Wāqidī.
 [^s4.206]: *Subul al-Hudā*, 4:206, from Ibn Saʿd and Ibn Abī Shaybah.
-[^s4.208]: *Subul al-Hudā*, 4:208, from al-Bayhaqī and Abū Nuʿaym.
+[^s4.208]: *Subul al-Hudā*, 4:208.
 [^s4.219]: *Subul al-Hudā*, 4:219, from Ibn Saʿd.
 [^s4.226]: *Subul al-Hudā*, 4:226, from al-Ḥākim, al-Bayhaqī and Ibn Mardawayh.
 [^s4.227]: *Subul al-Hudā*, 4:227.
