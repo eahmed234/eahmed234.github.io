@@ -4968,3 +4968,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.603.76 — the narrator is printed «سعيد» where the speaker calls ʿUmayr «أخي» (ʿUmayr's brother in the entry is Saʿd); reading taken: "his brother", not named
 - 2027-01-01 · rewrite · S4.75.91 — age "sixteen or seventeen" at 4:75 against "sixteen" at 4:23 and I 4:603; reading taken: both given
 - 2027-01-01 · rewrite · S4.75 — the list of Badr martyrs does not clearly mark which names are Muhājirūn; reading taken: the old `muhajir` tag removed and no emigration stated
+
+## Fāṭimah bint Qays
+- 2027-01-01 · rewrite · I8.276.05 — al-Iṣābah names the divorcing husband Abū Bakr b. Ḥafṣ, Muslim Abū ʿAmr (or Abū Ḥafṣ) b. al-Mughīrah; reading taken: Muslim's in the narrative, the other in the points of difference
+- 2027-01-01 · rewrite · I3.388.01 — «سنان بن محارب» in al-Iṣābah against «شيبان بن محارب» in al-Bidāyah 11:676; reading taken: Sinān as printed, Shaybān noted
