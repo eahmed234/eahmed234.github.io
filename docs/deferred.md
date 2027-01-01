@@ -4688,3 +4688,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S8.12.02 — «عند عبد الرحمن بن حسنة» is printed where «عن» is expected; reading taken: the report is ʿAbd al-Raḥmān b. Ḥasanah's
 - 2027-01-01 · ledger · S8.13.01 — the editors' footnote on the garment report gives the takhrīj and grading of the ring report; reading taken: no grading attached to the garment report
 - 2027-01-01 · ledger · S8.19.05 — the quotation from *Zād al-Maʿād* is not visibly closed; reading taken: the three explanations of urinating standing are stated as "it is said", with no speaker named
+- 2027-01-01 · ledger · S8.39.01 — «علي بن عمر رضي الله تعالى عنهما» is printed as the narrator; reading taken: name no narrator for the report
+- 2027-01-01 · ledger · S8.46.07 — the narrator is printed «ابن عامر الغسيل»; reading taken: the name kept as printed
+- 2027-01-01 · ledger · S8.50.08 — Ibn al-Samʿānī's «على من منع التعدد» may read the reverse of what the argument needs; reading taken: rendered as printed, so a note should omit that clause
+- 2027-01-01 · ledger · S8.52.13 — the gloss of «الناصية» is garbled; reading taken: "the front of the head"
