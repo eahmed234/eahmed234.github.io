@@ -542,7 +542,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Saʿd b. Wahb]] ﵁ — one of two men of Banū al-Naḍīr who accepted Islam[^i7.146]
 - [[Ḥuyayy b. Akhṭab]] — chief of Banū al-Naḍīr[^s11.212] and father of Ṣafiyyah ﵂[^s11.213], who brought Banū Qurayẓah to break their covenant[^s4.373]
 - [[Kaʿb b. Asad]] — chief of Banū Qurayẓah who broke their covenant during al-Khandaq[^s4.373]
-- [[Sallām b. Mishkam]] — entry in preparation
+- [[Sallām b. Mishkam]] — chief of Banū al-Naḍīr at the time of the raid of al-Suwayq[^s4.174], who argued with Ḥuyayy against war with the Prophet ﷺ[^s4.321]
 - [[Marḥab al-Yahūdī]] — entry in preparation
 
 ### Of other tribes and lands
@@ -1625,3 +1625,5 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i3.469]: *al-Iṣābah*, no. 4399 (3:469).
 [^bukh1253]: *Ṣaḥīḥ al-Bukhārī*, no. 1253.
 [^musl1812]: *Ṣaḥīḥ Muslim*, no. 1812.
+[^s4.174]: *Subul al-Hudā*, 4:174.
+[^s4.321]: *Subul al-Hudā*, 4:321.
