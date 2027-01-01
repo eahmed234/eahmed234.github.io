@@ -5211,3 +5211,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · B9.429.03 — «كهف خبان. في سبعمائة مقاتل» seems to lack words such as "he set out"; reading taken: the gap marked, no verb supplied
 - 2027-01-01 · ledger · B9.430.08 — the page does not mark where Sayf b. ʿUmar's words end in the account on 9:430–435; reading taken: no speaker given to the following entries unless the page names one
 - 2027-01-01 · ledger · B9.431.06 — «قيس بن مشكوح» beside «قيس بن مكشوح»; reading taken: Qays b. Makshūḥ
+- 2027-01-01 · ledger · S10.244.01 — *Subul* prints «الأسود بن قيس رضي الله عنه تنبأ باليمن» in the Abū Muslim al-Khawlānī report, a name and formula that do not fit al-ʿAnsī; reading taken: as printed, not identified with him by name
+- 2027-01-01 · ledger · I2.331.01 — al-Aswad's wife is al-Marzubānah here and Āzādh at *al-Bidāyah* 9:430; reading taken: both names reported, each from its page, not stated to be one name for the other
+- 2027-01-01 · ledger · I2.330.01 — al-Iṣābah says al-Aswad killed Bādhām; *Subul* 11:339 and *al-Bidāyah* 9:428–429 have Bādhān/Bādhām die and his son Shahr killed by al-Aswad; reading taken: lead with Shahr, report the other as a difference
+- 2027-01-01 · ledger · I2.331.06 — who cut off al-Aswad's head (Khurrazādh; Qays b. Makshūḥ) and who killed him (Fayrūz in the Ṣaḥīḥ); reading taken: Fayrūz killed him, the beheading left as a difference
