@@ -17,7 +17,7 @@ tags:
   - sahabi
   - muhajir
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:429–430, no. 5617); al-Bidāyah wa-l-Nihāyah (8:313–314; 9:587; 11:179); [[Subul al-Hudā war-Rashād]] (9:103–104; 11:420); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:429–430, no. 5617); al-Bidāyah wa-l-Nihāyah (8:313–314; 9:587; 11:179); [[Subul al-Hudā war-Rashād]] (5:451; 9:103–104; 11:420); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
 ---
 
 # ʿUqbah b. ʿĀmir al-Juhanī (عقبة بن عامر الجهني)
@@ -43,6 +43,8 @@ When the Messenger of Allāh ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]],
 The Prophet ﷺ gave him sheep to divide among his Companions as sacrifices. A young goat was left over, and when ʿUqbah mentioned it, the Prophet ﷺ told him to sacrifice it himself.[^bukh2300][^bukh5555]
 
 His sister vowed to walk to the House of Allāh and told him to ask the Prophet ﷺ for a ruling. The answer was, "Let her walk and ride."[^bukh1866] In other reports she had vowed to walk barefoot[^musl1644] and unveiled,[^s9.103] and the Prophet ﷺ said that she should also cover her head and fast three days, that Allāh had no need of her tormenting herself, and that she should ride and offer a camel.[^s9.104]
+
+ʿUqbah went out with the Prophet ﷺ on the expedition of [[Ghazwat Tabūk|Tabūk]]. He related that a night short of [[Tabūk]] the Prophet ﷺ lay down to sleep and did not wake until the sun was a spear's length high, and asked Bilāl whether he had not told him to keep watch for them for the dawn. Bilāl answered that sleep had taken him as it had taken the Prophet ﷺ. The Prophet ﷺ moved a short way from where he had halted and prayed, then travelled quickly for the rest of that day and night, and by morning was at Tabūk.[^s5.451]
 
 He saw the Messenger of Allāh ﷺ pray over the slain of [[Ghazwat Uḥud|Uḥud]] after eight years, like one bidding farewell to the living and the dead, and then go up the pulpit. That was the last ʿUqbah saw of him.[^bukh4042][^musl2296]
 
@@ -88,6 +90,7 @@ Khalīfah also mentions an ʿĀmir b. ʿUqbah b. ʿĀmir al-Juhanī, one of the 
 [^b8.314]: *al-Bidāyah*, 8:314, from Aḥmad; also in al-Nasāʾī and Abū Dāwūd.
 [^b9.587]: *al-Bidāyah*, 9:587.
 [^b11.179]: *al-Bidāyah*, 11:179.
+[^s5.451]: *Subul al-Hudā*, 5:451, from al-Bayhaqī.
 [^s9.103]: *Subul al-Hudā*, 9:103.
 [^s9.104]: *Subul al-Hudā*, 9:104.
 [^s11.420]: *Subul al-Hudā*, 11:420.
