@@ -28,7 +28,7 @@ Not everyone accepted a new name. The grandfather of Saʿīd b. al-Musayyab came
 
 A man called Shihāb was told, "You are Hishām."[^s9.359] Usāmah b. Akhdarī ﵁ related that an Abyssinian slave was bought and the Prophet ﷺ was asked to name him and pray for him. He asked, "What is your name?", was answered "Aḥram," and said, "Rather, Zurʿah." He then asked the master what he wanted the slave for; on hearing that it was as a herdsman, he closed his hand and said, "He is ʿĀṣim."[^s9.359]
 
-ʿAbd al-Raḥmān b. Abī Sabrah went with his father to the Prophet ﷺ, who asked the father his son's name. On hearing that it was ʿAzīz, he said, "Do not name him ʿAzīz; name him ʿAbd al-Raḥmān," and added that the best of names are ʿAbdullāh and ʿAbd al-Raḥmān, or, in one wording, that there is no ʿAzīz but Allāh.[^s9.359] In a report with a weak chain the boy's former name was al-Ḥubāb, and the Prophet ﷺ said that al-Ḥubāb is a devil.[^s9.360] In a report narrated by [[Ibn Saʿd]], it was [[ʿAbdullāh b. Ubayy b. Salūl]] who was called al-Ḥubāb, and the Prophet ﷺ changed the name, saying, "Ḥubāb is the name of a devil."[^s9.360]
+ʿAbd al-Raḥmān b. Abī Sabrah went with his father to the Prophet ﷺ, who asked the father his son's name. On hearing that it was ʿAzīz, he said, "Do not name him ʿAzīz; name him ʿAbd al-Raḥmān," and added that the best of names are ʿAbdullāh and ʿAbd al-Raḥmān, or, in one wording, that there is no ʿAzīz but Allāh.[^s9.359] In a report with a weak chain the boy's former name was al-Ḥubāb, and the Prophet ﷺ said that al-Ḥubāb is a devil.[^s9.360] In a report narrated by [[Ibn Saʿd]], the Prophet ﷺ also changed the name of [[ʿAbdullāh b. Ubayy b. Salūl]], who had been called al-Ḥubāb, saying, "Ḥubāb is the name of a devil."[^s9.360]
 
 Bashīr b. al-Khaṣāṣiyyah ﵁ was called Zaḥm when he came to the Prophet ﷺ, who named him Bashīr.[^s9.359] Muṭīʿ b. al-Aswad ﵁ had been called al-ʿĀṣ until the Prophet ﷺ named him Muṭīʿ.[^s9.360] At [[Ghazwat Ḥunayn|Ḥunayn]] he asked a man his name, was told "Ghurāb" (crow), and said, "No, your name is Muslim."[^s9.360] He named Masʿūd ﵁ Muṭāʿ (one obeyed), telling him that he was obeyed among his people; he mounted him on a piebald horse, gave him the banner and sent him to his companions, saying that whoever came under this banner of his was safe from punishment.[^s9.360]
 
@@ -38,7 +38,7 @@ Some names arose from an incident. Safīnah ﵁ would give no other name than th
 
 ## Places and clans
 
-He passed by a land called Ghadirah and named it Khaḍirah, in a report whose narrators are trustworthy. A barren land called Jadbah he named Mukhḍirah (green). The Ravine of Error (Shiʿb al-Ḍalālah) became the Ravine of Guidance (Shiʿb al-Hudā), and the clans of Banū al-Zīnah and Banū Mughwiyah were renamed Banū al-Rishdah and Banū Rishdah.[^s9.361]
+He passed by a land called Ghadirah and named it Khaḍirah, in a report whose narrators are trustworthy. A land called Jadbah (barren) he named Mukhḍirah (green). The Ravine of Error (Shiʿb al-Ḍalālah) became the Ravine of Guidance (Shiʿb al-Hudā), and the clans of Banū al-Zīnah and Banū Mughwiyah were renamed Banū al-Rishdah and Banū Rishdah.[^s9.361]
 
 ## Naming children
 
