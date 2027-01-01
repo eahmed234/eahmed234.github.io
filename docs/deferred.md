@@ -4728,3 +4728,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S8.344.05 — the reply «إنك لجريء. ألمضر؟» is printed as al-Mughīrah's, who is not otherwise in the report; reading taken: no speaker named
 - 2027-01-01 · rewrite · S9.442.01 — «أبو سفيان» who came for Muḍar is given no father's name; reading taken: "Abū Sufyān", not linked
 - 2027-01-01 · verify · S8.344.01 — the page reports the readings «بواكي», «هوازن» and «يواكي»; reading taken: "weeping women", with al-Ḥākim's "Hawāzin"; «يواكي» not given
+
+## al-Nabī wal-Aṭfāl
+- 2027-01-01 · ledger · S9.368.14 — al-Aqraʿ is printed «التيمي», al-Bukhārī no. 5997 has «التميمي»; reading taken: as printed for *Subul*, al-Tamīmī for al-Bukhārī
+- 2027-01-01 · ledger · S9.369.01 — al-Ḥasan and al-Ḥusayn are named, then one boy climbs; reading taken: as printed
+- 2027-01-01 · ledger · S9.369.13 — «فبقيت حتى ذكر» has no clear subject; reading taken: "it (or she) remained until it was mentioned"
+- 2027-01-01 · ledger · S9.371.03 — «وروى» before ʿAbdullāh b. Abī Awfā names no collector; reading taken: none named
+- 2027-01-01 · ledger · S9.371.04 — «وجب بغير أمان» may be a misprint; reading taken: the word left untranslated
+- 2027-01-01 · fix · S9.370.03 — «ويأخذ منها» may mean taking hold of the lock or trimming from it; reading taken: "a lock of hair" which he used to "draw out and take from"
