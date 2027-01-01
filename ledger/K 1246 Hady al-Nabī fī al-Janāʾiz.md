@@ -1,6 +1,6 @@
 # Hady al-Nabī fī al-Janāʾiz — *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
 
-- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1343, 1344, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315; M 916, 977 (added for gaps found by the blind audit); K 1269, 1319, 2298, 6820; M 1696 (added after a later blind audit) (each number in full, with the editors' notes).
+- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1343, 1344, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315; M 916, 977 (added for gaps found by the blind audit); K 1269, 1319, 2298, 6820; M 1696 (added after a later blind audit); K 1325, M 943, 970, 973 (added after a second blind audit) (each number in full, with the editors' notes).
 - taḥqīq: editors' notes in Muslim on 964, 968 and 974; other word glosses left out.
 - feeds: Hady al-Nabī fī al-Janāʾiz, Faḍālah b. ʿUbayd
 - skipped: isnāds; chapter headings printed under a number; K 4, 5, 6, 6511 and M 662, 666, 669 (not about this subject).
@@ -156,6 +156,26 @@ The editor's note: that is, remind those among you to whom death has come of the
 ### M977.01 · matn · plain
 > نهيتكم عن زيارة القبور، فزوروها
 From Buraydah, the Messenger of Allāh ﷺ: "I forbade you to visit graves; now visit them."
+
+### K1325.01 · matn · plain
+> من شهد الجنازة حتى يصلي فله قيراط، ومن شهد حتى تدفن كان له قيراطان. قيل: وما القيراطان؟ قال: مثل الجبلين العظيمين
+From Abū Hurayrah, the Messenger of Allāh ﷺ: "Whoever attends the funeral until he prays has a *qīrāṭ*, and whoever attends until it is buried has two *qīrāṭ*s." Asked what the two *qīrāṭ*s were, he said: "Like the two great mountains."
+
+### M943.01 · matn · plain
+> فزجر النبي صلى الله عليه وآله وسلم أن يقبر الرجل بالليل حتى يصلى عليه. إلا أن يضطر إنسان إلى ذلك
+From Jābir b. ʿAbdillāh: told of a Companion who was shrouded in a poor shroud and buried by night, the Prophet ﷺ sternly forbade that a man be buried by night until he had been prayed over, unless a person is compelled to that.
+
+### M943.02 · matn · plain
+> إذا كفن أحدكم أخاه فليحسن كفنه
+The Prophet ﷺ said: "When one of you shrouds his brother, let him shroud him well."
+
+### M970.01 · matn · plain
+> نهى رسول الله صلى الله عليه وآله وسلم أن يجصص القبر. وأن يقعد عليه. وأن يبنى عليه
+Jābir: the Messenger of Allāh ﷺ forbade that a grave be plastered, sat upon or built upon.
+
+### M973.01 · matn · plain
+> وما صلى رسول الله صلى الله عليه وآله وسلم على سهيل بن بيضاء إلا في جوف المسجد
+ʿĀʾishah: the Messenger of Allāh ﷺ did not pray over Suhayl b. Bayḍāʾ except inside the mosque.
 
 ### M950.01 · matn · plain
 > أن رسول الله صلى الله عليه وآله وسلم مر عليه بجنازة. فقال
