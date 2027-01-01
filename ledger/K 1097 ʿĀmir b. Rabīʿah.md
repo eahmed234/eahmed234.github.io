@@ -31,3 +31,7 @@ It is mentioned of ʿĀmir b. Rabīʿah that he said: I saw the Prophet ﷺ usin
 ### K4027.01 · matn · plain
 > باب تسمية من سمي من أهل بدر … عامر بن ربيعة العنزي
 Among those named of the people of Badr: ʿĀmir b. Rabīʿah al-ʿAnazī.
+
+### K3924.01 · matn · via
+> أول من قدم علينا مصعب بن عمير وابن أم مكتوم
+Al-Barāʾ: the first to come to us (in Madīnah) were Muṣʿab b. ʿUmayr and Ibn Umm Maktūm.
