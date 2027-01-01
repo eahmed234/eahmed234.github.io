@@ -48,13 +48,13 @@ The Prophet ﷺ was at Dhū al-Ḥulayfah in the morning. He mounted, and when h
 
 ### Where the ihlāl began
 
-[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ rejected al-Baydāʾ as the starting point: "This Baydāʾ of yours, about which you say what is untrue of the Messenger of Allāh ﷺ!" According to him, the Prophet ﷺ raised the *ihlāl* only from beside the mosque of Dhū al-Ḥulayfah,[^bukh1541] and in another wording only from beside the tree, when his camel stood up with him.[^musl1186]
+[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ rejected al-Baydāʾ as the starting point: "This Baydāʾ of yours, about which you say what is untrue of the Messenger of Allāh ﷺ!"[^musl1186] According to him, the Prophet ﷺ raised the *ihlāl* only from beside the mosque of Dhū al-Ḥulayfah,[^bukh1541] and in another wording only from beside the tree, when his camel stood up with him.[^musl1186]
 
 In a report narrated by al-Ṭabarānī from Abū Dāwūd al-Māzinī, the Prophet ﷺ raised the *ihlāl* in the mosque, again when he mounted, and again on al-Baydāʾ. Each group reported what it had heard, and all spoke truly.[^s8.454] The chain of this report contains a narrator judged unknown and others whom al-Haythamī did not know.[^s8.454t]
 
 Another account has the Prophet ﷺ raise the *ihlāl* in his place of prayer, again after mounting his she-camel, and again when it rose with him on al-Baydāʾ.[^s8.458]
 
-[[Ibn Kathīr]] gave precedence to Ibn ʿUmar's report that the Prophet ﷺ raised the *ihlāl* when his mount stood upright with him over the other report from him, since Ibn ʿUmar may have meant that the Prophet entered *iḥrām* from by the mosque when the mount stood upright. He also held that the reports of Anas and Jābir, and that of Ibn ʿAbbās in the Ṣaḥīḥ, are free of contradiction.[^s8.455]
+[[Ibn Kathīr]] gave precedence to Ibn ʿUmar's report that the Prophet ﷺ raised the *ihlāl* when his mount stood upright with him over the other report from him, since Ibn ʿUmar may have meant that the Prophet entered *iḥrām* from by the mosque when the mount stood upright. He also held that nothing opposes the reports of Anas and Jābir, and that of Ibn ʿAbbās in the Ṣaḥīḥ, that the Prophet ﷺ raised the *ihlāl* when his mount stood upright with him. In his judgement these routes show, certainly or most probably, that the Prophet ﷺ entered *iḥrām* after the prayer, after mounting, and when the mount had begun to move off with him.[^s8.455]
 
 ## The army to be swallowed up
 
