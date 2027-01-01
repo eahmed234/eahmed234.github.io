@@ -64,7 +64,6 @@ Budayl b. Warqāʾ al-Khuzāʿī
 Khālid b. al-Walīd
 ʿAbdullāh b. Ubayy b. Salūl
 Bilāl b. Rabāḥ
-Salmān al-Fārisī
 al-Miqdād b. ʿAmr
 ʿAmr b. al-ʿĀṣ
 Abū Jandal b. Suhayl
@@ -73,7 +72,6 @@ Thābit b. Aqram
 Abū Baṣīr (ʿUtbah b. Asīd)
 Sinān b. Abī Sinān al-Asadī
 Abū Quḥāfah
-al-Ḥārith b. Hishām
 Bashīr b. Saʿd
 Hind bint ʿUtbah
 Marthad b. Abī Marthad al-Ghanawī
@@ -96,7 +94,6 @@ Busr b. Sufyān al-Khuzāʿī
 Numaylah b. ʿAbdillāh al-Laythī
 Sālim Mawlā Abī Ḥudhayfah
 Zayd b. Arqam
-ʿUbaydah b. al-Ḥārith
 ʿUbādah b. al-Ṣāmit
 ʿUthmān b. Ṭalḥah
 Nusaybah bint Kaʿb
@@ -134,7 +131,6 @@ Maʿqil b. Yasār
 Khārijah b. Zayd
 Ruqayyah bint Rasūlillāh
 Zayd b. al-Khaṭṭāb
-Umm Ayman
 al-Mundhir b. Qudāmah
 ʿAbdullāh Dhū al-Bijādayn
 ʿAbdullāh b. Jaʿfar
@@ -523,9 +519,7 @@ Dār al-Nadwah
 Sūrat al-Jumuʿah
 Banū ʿAmr b. ʿAwf
 Banū Ḥārithah
-Wādī al-Qurā
 Banū al-Muṣṭaliq
-Muzaynah
 Juhaynah
 Khawlah bint Thaʿlabah
 Kisrā
@@ -541,7 +535,6 @@ Banū Bakr b. ʿAbd Manāt
 al-Tanʿīm
 ʿUsfān
 Zayd al-Khayr
-Najrān
 Abū ʿĀmir al-Rāhib
 ʿAbdullāh b. Saʿd b. Abī Sarḥ
 ʿUkāẓ
