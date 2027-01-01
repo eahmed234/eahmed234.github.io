@@ -4,6 +4,9 @@
 - 2027-01-01 · ledger · I4.487.03 / I8.404.12 — born in al-Ḥabashah «في السنة الثانية» (of what is not said) or earlier, against Ibn Isḥāq's account placing his birth after the move to Madīnah; reading taken: both reported, "the second year" kept as printed, no year tag or birth year
 - 2027-01-01 · ledger · I4.487.10 — whether «ووهم من قال: إنه قتل فيها» is al-Zubayr b. Bakkār's or Ibn Ḥajar's; reading taken: stated as a mistake, no one named
 - 2027-01-01 · verify · I8.404.11–12 — whether «قاله ابن إسحاق» covers Salamah's birth in al-Ḥabashah or only the births after the move to Madīnah; reading taken: Ibn Isḥāq named only for the births after the move to Madīnah
+## Thawbān
+- 2027-01-01 · rewrite · I1.528.04 — Thawbān's «أنا من أهل البيت» is printed without a question mark; reading taken: given as Thawbān's question, since the answer is «نعم» (changed by fix)
+- 2027-01-01 · rewrite · I1.528.02–03 — how far «قاله ابن سعد وغيره» reaches; reading taken: footnoted to Ibn Saʿd only for the moves and the death
 
 ## ʿĀmir b. Rabīʿah
 - 2027-01-01 · rewrite · S3.225 n. 1 (taḥqīq) — names «عبيد الله» as ʿĀmir's son by Laylā; reading taken: only ʿAbdullāh is named as his son
@@ -4983,3 +4986,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Fāṭimah bint Qays
 - 2027-01-01 · rewrite · I8.276.05 — al-Iṣābah names the divorcing husband Abū Bakr b. Ḥafṣ, Muslim Abū ʿAmr (or Abū Ḥafṣ) b. al-Mughīrah; reading taken: Muslim's in the narrative, the other in the points of difference
 - 2027-01-01 · rewrite · I3.388.01 — «سنان بن محارب» in al-Iṣābah against «شيبان بن محارب» in al-Bidāyah 11:676; reading taken: Sinān as printed, Shaybān noted
+## Thawbān
+- 2027-01-01 · ledger · I1.528.02 — it is not clear whether «قاله ابن سعد وغيره» (1:528) covers the whole account of his purchase, service, move and death or only its last sentence; reading taken: attached to the move and death
+- 2027-01-01 · ledger · I1.528.04 — «فقلت: أنا من أهل البيت» has no question mark; reading taken: rendered as a question, since the answer is «نعم» (changed by fix)
