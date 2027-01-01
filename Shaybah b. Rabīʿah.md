@@ -37,7 +37,7 @@ Shaybah b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf b. Quṣayy[^b10.398] was on
 
 ## Family
 
-His daughter Ramlah married [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ and bore him ʿĀʾishah, Umm Abān and Umm ʿAmr.[^b10.398] His other children included ʿUbaydullāh, whose mother was al-Fāriʿah bint Ḥarb b. Umayyah, and Zaynab.[^i4.329] Another daughter, Fāṭimah, married [[ʿAqīl b. Abī Ṭālib]], though it is also said that ʿAqīl's wife was Fāṭimah bint ʿUtbah.[^i8.272] [[ʿAddās]] was Shaybah's *mawlā* (freed slave or client).[^i4.385]
+His daughter Ramlah married [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ and bore him ʿĀʾishah, Umm Abān and Umm ʿAmr.[^b10.398] His other children included ʿUbaydullāh, whose mother was al-Fāriʿah bint Ḥarb b. Umayyah, and Zaynab.[^i4.329] Another daughter, Fāṭimah, married [[ʿAqīl b. Abī Ṭālib]], though [[al-Wāqidī]] relates of Fāṭimah bint al-Walīd b. ʿUtbah the story otherwise told of her and ʿAqīl after [[Ghazwat Ḥunayn|Ḥunayn]], and it is also said that ʿAqīl's wife was Fāṭimah bint ʿUtbah.[^i8.272] [[ʿAddās]] was Shaybah's *mawlā*.[^i4.385]
 
 ## In Makkah
 

@@ -3945,6 +3945,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Shaybah b. Rabīʿah
 - 2027-01-01 · verify · S4.35.76 — «وضرب شيبة رجل عبيدة» although ʿUbaydah fought ʿUtbah and Ḥamzah had killed Shaybah without delay; reading taken: ʿUbaydah's leg cut off, no striker named
 - 2027-01-01 · fix · S 4:35 — the blind audit raised the same point (the page names Shaybah; «شيبة» may be a slip); reading taken: note unchanged, no striker named
+- 2027-01-01 · fix · I 8:272 — ledger has no entry for al-Wāqidī telling the Ḥunayn episode of Fāṭimah bint al-Walīd b. ʿUtbah; reading taken: the note reports it beside the other view on ʿAqīl's wife
 
 ## Qiyām al-Nabī
 
