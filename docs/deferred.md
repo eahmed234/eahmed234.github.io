@@ -5322,3 +5322,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Wafd al-Dāriyyīn
 - 2027-01-01 · rewrite · S6.334.03 — «وأبو هند، والطيب ابنا ذر، وهو عبد الله بن رزين» leaves unclear whom «وهو» names, and the chapter says ten men but nine names are counted here; reading taken: the printed order kept ("the two sons of Dharr, who is ʿAbdullāh b. Razīn"), ten given as the total, the named introduced as "among them"
+
+## Wafd Balī
+- 2027-01-01 · verify · S6.282.03 — the print has «بني جديلة», while the gharīb of the next chapter (6:284) spells «بنو حديلة» with *ḥāʾ*; reading taken: "Banū Jadīlah", as printed on the cited page
