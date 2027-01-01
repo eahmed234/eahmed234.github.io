@@ -4755,3 +4755,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S12.170.10 — Al-Māzarī's «مما يمكن تعليله» seems at odds with the argument; reading taken: as printed
 - 2027-01-01 · verify · S12.95.04 — «كنت» looks defective; reading taken: "it was kept"
 - 2027-01-01 · verify · S12.128.02 — the travel saying is printed from Abū Hurayrah without naming the Prophet ﷺ; reading taken: as a saying of Abū Hurayrah
+- 2027-01-01 · verify · S12.130.01 — «وهو ضعيف» may judge the report on sun-heated water or only ʿĀmir's route; reading taken: "a weak report"
+- 2027-01-01 · verify · S12.169.08 — al-Māzarī's words may end before «وليست هي المؤثرة»; reading taken: the sentence on the spirit names no one
+- 2027-01-01 · verify · S12.168.06 — ʿĀmir's account of the cure and that of Muḥammad and al-Zuhrī are run together on the page; reading taken: the rebuke and washing are given as "another version of the account", without saying where that version ends

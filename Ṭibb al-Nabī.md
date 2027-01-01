@@ -59,9 +59,9 @@ He said: "Cover the vessel and tie the waterskin, for there is a night in the ye
 
 Diet (*ḥimyah*), abstaining from what harms, is of two kinds: that of the healthy, from what brings on illness, and that of the sick, from what increases it.[^s12.130] Umm al-Mundhir bint Qays ﵂ related that the Prophet ﷺ came to her with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who was recovering from an illness, and ate from bunches of dates hanging there. When ʿAlī rose to eat, he told him repeatedly that he was convalescing, until ʿAlī stopped. She then brought barley and chard, and the Prophet ﷺ said: "Take of this, for it is more beneficial for you."[^s12.129]
 
-[[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁ was eating dates with him when the Prophet ﷺ asked, "You eat dates when your eye is inflamed?" Ṣuhayb answered that he was chewing on the other side, and the Prophet ﷺ smiled. Al-Tirmidhī graded the report fair and solitary.[^s12.129] Ibn al-Qayyim took it to show that a small amount of a strongly craved food need not harm the sick.[^s12.131]
+[[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁ was eating dates with him when the Prophet ﷺ asked, "You eat dates when your eye is inflamed?" Ṣuhayb answered that he was chewing on the other side, and the Prophet ﷺ smiled. Al-Tirmidhī graded the report fair and solitary.[^s12.129] Ibn al-Qayyim took it to show that a small amount of a strongly craved food, no more than one can digest, need not harm the sick.[^s12.131]
 
-For grief and sickness there was *talbīnah*, a soup of flour or bran.[^musl2216b] When a death occurred in ʿĀʾishah's family, she had it cooked and poured over *tharīd* for those who remained, because she had heard him say: "*Talbīnah* gives rest to the heart of the sick person and takes away some of the grief."[^musl2216]
+*Talbīnah* is a soup of flour or bran.[^musl2216b] When a death occurred in ʿĀʾishah's family, she had it cooked and poured over *tharīd* for those who remained, because she had heard him say: "*Talbīnah* gives rest to the heart of the sick person and takes away some of the grief."[^musl2216]
 
 He is also reported to have disliked seven parts of a sheep (the gall bladder, bladder, vulva, penis, testicles, glands and blood), in a report with a weak narrator,[^s12.123] and the kidneys because of their nearness to urine.[^s12.123] He forbade engaging a foolish woman as a wet-nurse, in a report with a sound chain,[^s12.129] and another with a fair chain says that "suckling changes natures".[^s12.129]
 
@@ -77,11 +77,11 @@ A man told the Prophet ﷺ that his brother had a complaint of the belly, and wa
 
 [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ reported: "Cure is in three: a drink of honey, the cut of a cupper, and cauterising with fire; and I forbid my community cauterising."[^bukh5680] In another report: "If there is cure in anything, it is the cut of a cupper, a drink of honey, or a cautery by fire that reaches a pain; and I dislike cauterising and do not love it."[^s12.147] Anas reported: "The best of what you treat yourselves with is cupping and sea costus."[^s12.148]
 
-He said that on the night of his [[al-Isrāʾ wal-Miʿrāj|Night Journey]], the angels told him to use cupping.[^s12.146] When someone complained of his head he would tell him to be cupped, and when someone complained of his foot, to dye it with henna.[^s12.147] Abū Ṭaybah cupped him. [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] came in, and he was asked what this was; he answered that cupping was the best treatment they had.[^s12.146] On another occasion a cupper used cups of horn and made cuts with the tip of a blade. A Bedouin who did not know the practice was alarmed that he let the man cut his skin, and was given the same answer.[^s12.146][^s12.147]
+He said that on the night of his [[al-Isrāʾ wal-Miʿrāj|Night Journey]], the angels told him to use cupping.[^s12.146] When someone complained of his head he would tell him to be cupped, and when someone complained of his foot, to dye it with henna.[^s12.147] Abū Ṭaybah cupped him. [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] came in, and he was asked what this was; he answered that cupping was the best treatment they had.[^s12.146] Samurah b. Jundab ﵁ related that the Prophet ﷺ called a cupper, who used cups of horn and made cuts with the tip of a blade. A Bedouin who did not know the practice was alarmed that he let the man cut his skin, and was given the same answer.[^s12.146][^s12.147]
 
 ## The fly
 
-Abū Hurayrah reported: "When a fly falls into the vessel of one of you, let him dip it wholly and then throw it out, for in one of its wings is a cure and in the other a disease."[^s12.130] None of the reports says which wing holds the cure; one scholar, having watched the fly guard itself with its left wing, concluded that it is in the right.[^s12.131] A report with a passable chain adds that a fly lives mostly forty nights and that all flies are in the Fire except the bee.[^s12.131]
+Abū Hurayrah reported: "When a fly falls into the vessel of one of you, let him dip it wholly and then throw it out, for in one of its wings is a cure and in the other a disease." In one wording, the fly guards itself with the wing that carries the disease.[^s12.130] None of the reports says which wing holds the cure; one scholar, having watched the fly guard itself with its left wing, concluded that it is in the right.[^s12.131] Another report, with a passable chain, says that a fly lives mostly forty nights and that all flies are in the Fire except the bee.[^s12.131]
 
 ## The evil eye
 
@@ -89,11 +89,11 @@ Abū Hurayrah reported: "When a fly falls into the vessel of one of you, let him
 
 ### Incantation
 
-He commanded ʿĀʾishah to seek incantation against the evil eye.[^bukh5738][^musl2195] Seeing a girl with a discolouration (*safʿah*) on her face in Umm Salamah's house, he said: "Seek incantation for her, for she has the glance."[^bukh5739][^musl2197] He asked [[Asmāʾ bint ʿUmays]] ﵂ why his brother's sons were thin; she said that the evil eye was quick to affect them, and he told her to treat them with incantation.[^musl2198] [[ʿUbādah b. al-Ṣāmit|ʿUbādah]] ﵁ had treated the "sting of the evil eye" with an incantation before Islam; the Prophet ﷺ asked to hear it and said there was no harm in using it.[^s12.167] [[Jibrīl]] himself treated the Prophet ﷺ in illness with the words: "In the name of Allāh I treat you, from everything that harms you, from the evil of every soul or envious eye; may Allāh heal you."[^musl2186]
+He commanded ʿĀʾishah to seek incantation against the evil eye.[^bukh5738][^musl2195] Seeing a girl with a discolouration (*safʿah*) on her face in Umm Salamah's house, he said: "Seek incantation for her, for she has the glance."[^bukh5739][^musl2197] He asked [[Asmāʾ bint ʿUmays]] ﵂ why his brother's sons were thin; she said that the evil eye was quick to affect them, and he told her to treat them with incantation.[^musl2198] [[ʿUbādah b. al-Ṣāmit|ʿUbādah]] ﵁ had treated the "sting of the evil eye" with an incantation before Islam; the Prophet ﷺ asked to hear it and said there was no harm in using it.[^s12.167] [[Jibrīl]] treated the Prophet ﷺ in illness with the words: "In the name of Allāh I treat you, from everything that harms you, from the evil of every soul or envious eye; may Allāh heal you."[^musl2186]
 
 ### Washing
 
-He used to tell the one who had cast the eye to perform ablution, and the one struck washed with the water.[^s12.167] This happened to [[Sahl b. Ḥunayf]] ﵁ at the ravine of al-Kharrār in [[al-Juḥfah]]. [[ʿĀmir b. Rabīʿah]] ﵁ saw him bathing, admired his form, and Sahl was thrown down and seized with fever.[^s12.167][^s12.168] The Prophet ﷺ went to him, struck his chest and prayed for him. Then he rebuked ʿĀmir: "Why does one of you kill his brother? When one of you sees in his brother what pleases him, let him pray for blessing." He had ʿĀmir wash his face, hands, elbows, knees, feet and the inside of his waist-wrapper into a bowl, and the water was poured over Sahl's head and back. Sahl went off with the people with nothing wrong with him.[^s12.168]
+He used to tell the one who had cast the eye to perform ablution, and the one struck washed with the water.[^s12.167] This happened to [[Sahl b. Ḥunayf]] ﵁ at the ravine of al-Kharrār in [[al-Juḥfah]], when the Prophet ﷺ was travelling towards [[Makkah al-Mukarramah|Makkah]]. [[ʿĀmir b. Rabīʿah]] ﵁ saw him bathing and admired his form, and Sahl was thrown down and seized with fever.[^s12.167][^s12.168] The Prophet ﷺ went to him in the water, struck his chest and said, "O Allāh, take away its heat, its cold and its pain," and Sahl stood up. In another version of the account, the Prophet ﷺ asked whom they suspected, then summoned ʿĀmir and rebuked him: "Why does one of you kill his brother? When one of you sees in his brother what pleases him, let him pray for blessing." He had ʿĀmir wash his face, hands, elbows, knees, the ends of his feet and the inside of his waist-wrapper into a bowl, and the water was poured over Sahl's head and back. Sahl went off with the people with nothing wrong with him.[^s12.168]
 
 ### Prevention
 
@@ -101,9 +101,9 @@ Saying *mā shāʾa Llāh, lā quwwata illā bi-Llāh* ("what Allāh wills; ther
 
 ## Disputed points
 
-Scholars differ over water heated in the sun. A weak report forbids washing with it as causing leprosy.[^s12.130] Mālik did not dislike it at all, a view al-Nawawī held sound, while the school of al-Shāfiʿī dislikes its use in hot lands and seasons, in vessels of pressed metal.[^s12.131]
+Scholars differ over water heated in the sun. A weak report forbids washing with it as causing leprosy.[^s12.130] Mālik did not dislike it at all, a view al-Nawawī held sound, while the school of al-Shāfiʿī dislikes its use in hot lands and seasons and, on the sounder view, only in vessels of pressed metal.[^s12.131]
 
-Al-Māzarī said that the majority took the report on the reality of the evil eye in its apparent sense, and that groups of innovators denied it without reason.[^s12.169] On how it acts, some held that a poison passes through the air from the eye to the one struck.[^s12.169] Al-Māzarī held instead that harm arises, by a custom Allāh has established, when the one casting the eye looks at another, and that the effect belongs to the spirit and not to the eye itself.[^s12.169] The "inside of the waist-wrapper" was explained by al-Māzarī as the end hanging by the right flank; others took it as the private parts, the part of the wrapper next to the body, the place of the wrapper, or the hip.[^s12.170]
+Al-Māzarī said that the majority took the report on the reality of the evil eye in its apparent sense, and that groups of innovators denied it without reason.[^s12.169] On how it acts, some held that a poison passes through the air from the eye to the one struck.[^s12.169] Al-Māzarī held instead that harm arises, by a custom Allāh has established, when the one casting the eye looks at another. It is also explained that the effect belongs to the spirit and not to the eye itself.[^s12.169] The "inside of the waist-wrapper" was explained by al-Māzarī as the end hanging by the right flank; others took it as the private parts or the part of the wrapper next to the body, and it is also said to be the place of the wrapper or the hip.[^s12.170]
 
 ## References
 
@@ -114,7 +114,7 @@ Al-Māzarī said that the majority took the report on the reality of the evil ey
 [^bukh5678]: *Ṣaḥīḥ al-Bukhārī*, no. 5678.
 [^bukh5680]: *Ṣaḥīḥ al-Bukhārī*, no. 5680.
 [^bukh5684]: *Ṣaḥīḥ al-Bukhārī*, no. 5684.
-[^bukh5688]: *Ṣaḥīḥ al-Bukhārī*, no. 5688.
+[^bukh5688]: *Ṣaḥīḥ al-Bukhārī*, no. 5688; the explanation of the two words is Ibn Shihāb's.
 [^bukh5738]: *Ṣaḥīḥ al-Bukhārī*, no. 5738.
 [^bukh5739]: *Ṣaḥīḥ al-Bukhārī*, no. 5739.
 [^bukh5740]: *Ṣaḥīḥ al-Bukhārī*, no. 5740.
