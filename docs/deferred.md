@@ -4890,3 +4890,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · fix · S9.36.07 — «ثلاثة فراسخ», ascribed to the two Shaykhs, whose own text has «ثلثي فرسخ» (replaces the "both recorded" reading above); reading taken: the note gives only two thirds of a farsakh
 - 2027-01-01 · fix · S9.36.01 — «وكتب إلى أبي بن كعب» after the text of Bilāl's document, garbled; it is unclear whether Ubayy wrote it; reading taken: the note quotes the 9:35 text, written by Muʿāwiyah, and does not name Ubayy
 - 2027-01-01 · fix · S9.37.07 / S9.41.03 — «العميم» in Awfā's report, «الغميم» in the gharīb; reading taken: "al-ʿAmīm", as printed in the report
+
+## Qudāmah b. Maẓʿūn
+- 2027-01-01 · ledger · I5.323.09 — *al-Iṣābah*'s quotation of al-Bukhārī has «عبيد الله بن عمر», al-Bukhārī 4011 has «عبد الله»; reading taken: each as printed, al-Bukhārī leads
+- 2027-01-01 · ledger · I5.324.11 — «فغاضب عمر قدامة وهجره»: which of the two shunned the other is not plain; reading taken: they were at odds and one shunned the other
