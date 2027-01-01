@@ -31,7 +31,7 @@ Muzaynah was the mother of ʿUthmān b. ʿAmr, and his descendants were ascribed
 
 ## Standing
 
-The Prophet ﷺ said that Juhaynah, Muzaynah, Aslam and Ghifār were better than [[Banū Tamīm]], [[Banū Asad]], Banū ʿAbdullāh b. [[Ghaṭafān]] and [[Banū ʿĀmir b. Ṣaʿṣaʿah]].[^bukh3515] In another report, Aslam, Ghifār and some of Muzaynah and Juhaynah are better with Allāh, or on the Day of Resurrection, than Asad, Tamīm, [[Banū Hawāzin|Hawāzin]] and Ghaṭafān.[^bukh3523]
+The Prophet ﷺ said that Juhaynah, Muzaynah, Aslam and Ghifār were better than [[Banū Tamīm]], [[Banū Asad]], Banū ʿAbdullāh b. [[Ghaṭafān]] and [[Banū ʿĀmir b. Ṣaʿṣaʿah]].[^bukh3515] In another report, Aslam, Ghifār and some of Muzaynah and Juhaynah, or, as the narrator also has it, some of Juhaynah or Muzaynah, are better with Allāh, or on the Day of Resurrection, than Asad, Tamīm, [[Banū Hawāzin|Hawāzin]] and Ghaṭafān.[^bukh3523]
 
 [[al-Aqraʿ b. Ḥābis]] once said to the Prophet ﷺ that only the robbers of the pilgrims, from Aslam, Ghifār, Muzaynah and, as the narrator thought, Juhaynah, had pledged allegiance to him. The Prophet ﷺ asked him whether, if these were better than Banū Tamīm, Banū ʿĀmir, Asad and Ghaṭafān, those others had not failed and lost. Al-Aqraʿ agreed, and the Prophet ﷺ swore that they were indeed better than them.[^bukh3516]
 
@@ -46,6 +46,8 @@ The father of Muʿāwiyah b. Murrah related that he came to the Prophet ﷺ in a
 ## Expeditions
 
 Two men of Muzaynah fought at [[Ghazwat Badr al-Kubrā|Badr]] as allies of the Anṣār: ʿĀṣim b. al-ʿUkayr, an ally of the [[al-Khazraj|Khazraj]], and Mālik b. Thābit, an ally of Banū Muʿāwiyah.[^s4.106][^s4.115]
+
+Al-Ḥārith b. ʿUqbah b. Qābūs of Muzaynah and his uncle Wahb b. Qābūs came to [[al-Madīnah al-Munawwarah|Madīnah]] with some sheep, found it empty, and went to the Prophet ﷺ at Uḥud, where they accepted Islam and fought the polytheists until they were killed. ʿUmar ﵁ used to say that the death he would most love was that of the two men of Muzaynah.[^i1.680]
 
 Two men of the tribe were among the ten whom the Prophet ﷺ sent with [[Muḥammad b. Maslamah]] to Dhū al-Qaṣṣah.[^s6.79] On an expedition of [[Zayd b. Ḥārithah]] against [[Banū Sulaym]], the Muslims seized a woman of Muzaynah called Ḥalīmah, who led them to one of the Sulaym encampments, where they took livestock and captives, her husband among them. The Prophet ﷺ granted her her own freedom and her husband.[^s6.82] Bilāl b. al-Ḥārith and ʿAbdullāh b. ʿAmr b. ʿAwf, both of Muzaynah and counted among the [[al-Muhājirūn|Muhājirūn]], rode with the twenty horsemen sent after [[Sariyyat al-ʿUraniyyīn|the men of ʿUkl and ʿUraynah]],[^s6.116] who had killed Yasār, the freedman of the Prophet ﷺ.[^s6.115]
 
@@ -106,5 +108,6 @@ Forty men of Muzaynah were with Khālid b. al-Walīd on his expedition to Ukaydi
 [^s7.227]: *Subul al-Hudā*, 7:227, from Ibn Saʿd and al-Bukhārī.
 [^s7.295]: *Subul al-Hudā*, 7:295.
 [^s11.410]: *Subul al-Hudā*, 11:410.
+[^i1.680]: *al-Iṣābah*, no. 1456 (1:680), from al-Wāqidī.
 [^i5.443]: *al-Iṣābah*, no. 7426 (5:443).
 [^i6.146]: *al-Iṣābah*, no. 8160 (6:146).
