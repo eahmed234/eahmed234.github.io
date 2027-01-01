@@ -5152,3 +5152,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Jābir b. Samurah
 - 2027-01-01 · ledger · I1.543.07 — whether «نزل الكوفة… وتوفي… سنة أربع وسبعين» still belongs to Ibn al-Sakan's words is not marked; reading taken: stated by the entry, no speaker named
 - 2027-01-01 · ledger · I3.149.01 — *al-Iṣābah* 3:149 prints «زباب» where 1:542 has «رئاب» in the same lineage; reading taken: each kept as printed in the ledger, the note's nasab follows his own entry (1:542)
+## ʿAwf b. Mālik al-Ashjaʿī
+- 2027-01-01 · ledger · S7.115.01 — *Subul* 7:115 prints «عون بن مالك», evidently for «عوف»; reading taken: the entry keeps ʿAwn as printed; B8.489.01 names ʿAwf b. Mālik al-Ashjaʿī for the like report and is the one to cite for him
+- 2027-01-01 · rewrite · B8.489.01, S7.115.01 — the "All of me?" exchange at the tent stands under ʿAwf's name only in *al-Bidāyah*, which is cited only for events after the Prophet's ﷺ death; reading taken: the exchange is left out, and the tent at Tabūk rests on al-Bukhārī 3176
