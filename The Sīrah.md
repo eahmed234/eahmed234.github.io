@@ -652,7 +652,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū al-Bakhtarī b. Hishām]] — entry in preparation
 - [[ʿUmārah b. al-Walīd]] — entry in preparation
 - [[Mikraz b. Ḥafṣ]] — entry in preparation
-- [[ʿAmr b. ʿAbd Wudd]] — entry in preparation
+- [[ʿAmr b. ʿAbd Wudd]] — champion of the polytheists, killed by ʿAlī ﵁ on the day of al-Khandaq
 - [[ʿAmr b. al-Ḥaḍramī]] — entry in preparation
 - [[Durayd b. al-Ṣimmah]] — entry in preparation
 

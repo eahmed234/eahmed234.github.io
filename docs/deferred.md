@@ -5192,3 +5192,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAmr b. ʿAbd Wudd
 - 2027-01-01 · ledger · S4.378.22 — the page does not show where the words al-Balādhurī reports («ويقال: إن عليا لم يجرح قط») end; reading taken: only that sentence is his, and the striking of ʿAmr's shoulder is the narrative resuming
 - 2027-01-01 · ledger · S4.379.03 — «درعه» follows ʿAlī's approach and the owner is not named; reading taken: the coat of mail of the man ʿAlī did not strip (ʿAmr)
+- 2027-01-01 · rewrite · S4.379.03 — the same sentence in the note; reading taken: the note says only that ʿAlī did not strip ʿAmr and why, and leaves out the sentence about the coat of mail
