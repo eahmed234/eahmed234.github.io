@@ -5055,3 +5055,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · B11.681.01 — «فلما تمرون أهل حمص» is an unusual verb; reading taken: when the people of Ḥimṣ went over to Marwān
 - 2027-01-01 · verify · B11.682.02 — «فلما قتل ألقي في حجر امرأته هذه» does not name what was thrown; reading taken: his head, from the prediction in the sentence before
 - 2027-01-01 · verify · B11.679.03 — nine months as governor of al-Kūfah for Muʿāwiyah does not obviously fit an appointment in 59 (B 11:344) with removal by Yazīd (B 11:481); reading taken: each stated as printed, not reconciled
+
+## Abū al-Yasar
+- 2027-01-01 · ledger · I7.380.05 — print has «مشهور باسمه. وكنيته» with a stray full stop; reading taken: known by his name and his kunyah
+- 2027-01-01 · ledger · I7.381.04 — whose gloss «كأنه يعني أهل بدر» is; reading taken: the author's remark on Ibn Isḥāq's words, kept as "as though he means the people of Badr"
+- 2027-01-01 · ledger · M3006.16 — the editors' «وهو ابن عشرين سنة» does not say whether at al-ʿAqabah or Badr; reading taken: the age is not tied to either
