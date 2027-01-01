@@ -31,7 +31,7 @@ Her name was Nusaybah, in the diminutive form; it is also read Nasībah. She was
 
 ## With the Prophet ﷺ
 
-At the pledge the Prophet ﷺ took from the women an undertaking not to wail. Umm ʿAṭiyyah said that only five of them kept it: [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂, Umm al-ʿAlāʾ, the daughter of Abū Sabrah who was the wife of Muʿādh, and two other women. In another wording they are the daughter of Abū Sabrah, the wife of Muʿādh and another woman.[^bukh1306]
+At the pledge the Prophet ﷺ took from the women an undertaking not to wail. Umm ʿAṭiyyah said that only five of them kept it: [[Umm Sulaym bint Milḥān|Umm Sulaym]] ﵂, Umm al-ʿAlāʾ, the daughter of Abū Sabrah who was the wife of Muʿādh, and two other women. In another wording the list ends instead with the daughter of Abū Sabrah, and the wife of Muʿādh, and another woman.[^bukh1306]
 
 On her seven campaigns with him she stayed behind at the baggage, made food for the men, treated the wounded and tended the sick.[^musl1812]
 
