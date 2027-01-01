@@ -4367,6 +4367,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · ledger · S7.403.09 — «القدسي» and «رأيت أسنانها» look misprinted; reading taken: name kept as printed, the clause on the teeth left out
 - 2026-12-25 · ledger · S7.404.01 — «فروة بن نعامة»; reading taken: as printed
 - 2026-12-25 · ledger · S7.404.02 — «ابن أبي حميد الساعدي», elsewhere Abū Ḥumayd; reading taken: as printed
+
+## Ṭulayb b. ʿUmayr
+- 2027-01-01 · ledger · I3.439.07 — «بالتعدد» on who inherited from ʿAbd b. Quṣayy is unclear; reading taken: the note says only that the line died out
+- 2027-01-01 · rewrite · B 9:609 — al-Bidāyah has Abū Jahl as the man Ṭulayb first struck, and says Ṭulayb had grown old («وقد شاخ») at Ajnādayn; reading taken: not used (B is cited only for post-prophetic matter; the age remark is doubtful)
 - 2026-12-25 · ledger · S7.406.07 — referent of «وهو عفير المتقدم» unclear; reading taken: no referent supplied
 - 2026-12-25 · ledger · S7.407.01 — «روى ابن مسعود عن معاوية», probably Ibn Saʿd; reading taken: no collector named in the English
 - 2026-12-25 · ledger · S7.407.02 — sentence on the forty-five camels is disordered; reading taken: as printed, not for use without care
