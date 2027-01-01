@@ -5145,3 +5145,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I2.29.02 — «السلمي ثم الفهري» may be a misprint in the nisbah; reading taken: kept as printed, not to be repeated in a note beyond al-Sulamī
 - 2027-01-01 · ledger · I2.29.12 — the report of Wāthilah has him told the Prophet ﷺ is in al-Madīnah before his Islam, while Ibn Saʿd has him become Muslim at Khaybar; reading taken: both recorded as their own reports
 - 2027-01-01 · verify · B 11:38 against I 2:30 — *al-Bidāyah* gives verses of al-Ḥajjāj on ʿAlī's killing of the polytheists' standard-bearer on the day of Badr, while *al-Iṣābah* has him praise ʿAlī on the day of Uḥud; reading taken: the note follows *al-Iṣābah* (Uḥud) and does not cite *al-Bidāyah* for a prophetic-era event
+
+## Wāʾil b. Ḥujr
+- 2027-01-01 · ledger · I6.467.02 — Ibn Ḥibbān's «وبشّر به النبي … قبل موته» is probably a misprint (the tidings were before his arrival); reading taken: the note does not use «قبل موته» and takes the tidings from *Subul* 6:431

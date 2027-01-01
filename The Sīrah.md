@@ -603,7 +603,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿUrwah b. Masʿūd al-Thaqafī]] ﵁ — great man of Thaqīf[^i4.406] who was killed by his own people for calling them to Islam[^s6.296]
 - [[ʿUyaynah b. Ḥiṣn]] — chief of Fazārah who fought the Muslims at al-Khandaq[^s4.364] and later accepted Islam[^i4.639]
 - [[al-Ashʿath b. Qays]] ﵁ — king of Kindah who came in his people's delegation, apostatised and returned to Islam[^i1.239]
-- [[Wāʾil b. Ḥujr]] ﵁ — entry in preparation
+- [[Wāʾil b. Ḥujr]] ﵁ — chief of Ḥaḍramawt who came to the Prophet ﷺ and narrated how he prayed
 - [[Jarīr b. ʿAbdillāh al-Bajalī]] ﵁ — the Companion of Bajīlah who broke the house of Dhū al-Khalaṣah[^bukh3020]
 - [[al-ʿAbbās b. Mirdās]] ﵁ — poet of Banū Sulaym given a hundred camels after protesting his share of Ḥunayn[^i3.513][^musl1060]
 - [[Labīd b. Rabīʿah]] ﵁ — entry in preparation
