@@ -5169,3 +5169,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · M55.02 — the print has «وعاماهم», evidently for «وعامتهم»; reading taken: "their common folk", as the editor's note on the report prints it
 - 2027-01-01 · ledger · M2942.50 — who is meant in «فأخرجه رسول الله … إلى الناس فحدثهم قال»; reading taken: the Prophet ﷺ brought Tamīm out and the Prophet ﷺ spoke the words, from the order of the sentence
 - 2027-01-01 · verify · S11.332.08 — what «منهم» in «وعد ابن أبي داود منهم تميما الداري» refers back to (the reciters listed by Abū ʿUbayd, or those who collected the Qurʾān); reading taken: Tamīm counted among the Companions who were reciters
+
+## Wāʾil b. Ḥujr
+- 2027-01-01 · ledger · I6.467.02 — Ibn Ḥibbān's «وبشّر به النبي … قبل موته» is probably a misprint (the tidings were before his arrival); reading taken: the note does not use «قبل موته» and takes the tidings from *Subul* 6:431
+- 2027-01-01 · verify · S6.431.06 — «وفي دين بيته» ("the religion of His house") is perhaps a misprint; reading taken: the note says "the religion"
