@@ -28,7 +28,7 @@ Abū Ruhm al-Ghifārī ﵁, Kulthūm b. Ḥuṣayn, was a Companion who gave the
 
 ## Name
 
-His lineage is given as Kulthūm b. Ḥuṣayn b. Khālid b. al-Muʿaysir b. Zayd b. al-ʿUmays b. Aḥmas b. Ghifār, and also as Kulthūm b. Ḥuṣayn b. ʿUbayd b. Khalaf b. Ḥimās b. Ghifār.[^i7.119]
+His lineage is given as Kulthūm b. Ḥuṣayn b. Khālid b. al-Muʿaysir b. Zayd b. al-ʿUmays b. Aḥmas b. Ghifār, and it is also said to be Kulthūm b. Ḥuṣayn b. ʿUbayd b. Khalaf b. Ḥimās b. Ghifār.[^i7.119]
 
 ## Uḥud
 
@@ -40,21 +40,19 @@ According to one report he was among the twenty horsemen whom the Prophet ﷺ [[
 
 Who was left over Madīnah when the Prophet ﷺ set out for [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]] is disputed. Al-Wāqidī and [[Ibn Saʿd]] name [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]] ﵁, and [[Ibn Hishām]] names [[Numaylah b. ʿAbdillāh al-Laythī]]. It is also said that it was Abū Ruhm, and some say that the Prophet ﷺ left them all as deputies, with Ibn Umm Maktūm in charge of the prayer.[^s5.33]
 
-For the [[ʿUmrat al-Qaḍāʾ]], [[al-Wāqidī]] and Ibn Saʿd say that the Prophet ﷺ appointed Abū Ruhm over Madīnah. Ibn Hishām names ʿUwayf b. al-Aḍbaṭ, and al-Balādhurī names Abū Dharr, adding that it is also said to have been ʿUwayf.[^s5.189]
+For the [[ʿUmrat al-Qaḍāʾ]], [[al-Wāqidī]] and Ibn Saʿd say that the Prophet ﷺ appointed Abū Ruhm over Madīnah. Ibn Hishām names ʿUwayf b. al-Aḍbaṭ, and al-Balādhurī names Abū Dharr; it is also said to have been ʿUwayf.[^s5.189]
 
-At the Conquest the Prophet ﷺ left Abū Ruhm as deputy over Madīnah,[^i7.119] a report transmitted with a good chain from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄. It is also said that the deputy was Ibn Umm Maktūm, but [[al-Ṣāliḥī]] judges the appointment of Abū Ruhm to be the sound view.[^s5.212]
+At the Conquest the Prophet ﷺ left Abū Ruhm as deputy over Madīnah,[^i7.119] a report transmitted with a good chain from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄. It is also said that the deputy was Ibn Umm Maktūm, a view mentioned by Ibn Saʿd and al-Balādhurī, but [[al-Ṣāliḥī]] judges the appointment of Abū Ruhm to be the sound view.[^s5.212]
 
 ## Tabūk
 
-The Prophet ﷺ sent him to call out his people for the campaign of [[Ghazwat Tabūk|Tabūk]],[^i7.119] and Abū Ruhm himself said that he went with the Prophet ﷺ on that campaign.[^i7.119]
+The Prophet ﷺ sent him to call out his people for the campaign of [[Ghazwat Tabūk|Tabūk]], and Abū Ruhm himself said that he went with the Prophet ﷺ on that campaign.[^i7.119]
 
 ## Narration
 
-He narrated from the Prophet ﷺ a long ḥadīth about [[Tabūk]], which some transmitted in shortened form. Those who narrated from him were his brother's son and his *mawlā* (freedman or client) Abū Ḥāzim al-Tammār.[^i7.119] The account of the [[Hadam Masjid al-Ḍirār|Mosque of Harm (Masjid al-Ḍirār)]] is also narrated from him, among other routes.[^s5.470]
+He narrated from the Prophet ﷺ a long ḥadīth about that campaign, which some transmitted in shortened form. His brother's son and his *mawlā* (freedman or client) Abū Ḥāzim al-Tammār narrated from him.[^i7.119] The account of the [[Hadam Masjid al-Ḍirār|Mosque of Harm (Masjid al-Ḍirār)]] is also narrated from him, among other routes.[^s5.470]
 
 He also transmitted from a cousin of his an account of [[Ghazwat Badr al-Kubrā|Badr]]. In it the cousin tells how he and a cousin of his own were at a water there when a cloud covered them, and they heard the voices of men and weapons and a man saying to his horse, "Forward, Ḥayzūm". His companion died, while he himself held firm, told the Prophet ﷺ and embraced Islam.[^s4.39][^s4.39t]
-
-The date of Abū Ruhm's death is not recorded.[^i7.119]
 
 ## References
 
