@@ -1011,3 +1011,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2027-01-01 03:12	Ṭahārat al-Nabī	1	170	0	1	1	0	0	fixed
 2027-01-01 03:15	Zīnat al-Nabī	1	135	0	4	4	0	0	fixed
 2027-01-01 03:18	Kalām al-Nabī	1	150	0	6	5	0	1	fixed
+2027-01-01 03:26	Ṭibb al-Nabī	1	165	4	1	5	0	0	fixed, re-audit
+2027-01-01 03:27	Ṭibb al-Nabī	2	165	3	0	-	-	-	held

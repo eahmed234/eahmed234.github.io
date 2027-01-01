@@ -1,3 +1,4 @@
 # note	date	reason — delete a line to let the queue try that note again
 Asmāʾ al-Nabī	2027-01-01 02:57	1 major after the re-audit: GAP · MAJOR · The name Muḥammad (review/Asmāʾ al-Nabī.blind.md, .blind.1.md, .fixes.md)
 Hady al-Nabī fī al-Janāʾiz	2027-01-01 03:12	1 major after the re-audit: GAP · MAJOR · Burial (review/Hady al-Nabī fī al-Janāʾiz.blind.md, .blind.1.md, .fixes.md)
+Ṭibb al-Nabī	2027-01-01 03:28	3 major after the re-audit: GAP · MAJOR · Incantation; GAP · MAJOR · Remedies; GAP · MAJOR · Remedies (review/Ṭibb al-Nabī.blind.md, .blind.1.md, .fixes.md)

@@ -4814,3 +4814,25 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · fix · S7.137.02 — «فليشهد بجنبيه مضجعا» looks like a misprint, and no ruling covers it; reading taken: as printed, "let him witness with his sides a bed in the Fire"
 - 2027-01-01 · fix · M 573 — ledger has no entry for the wordings naming the prayer as ẓuhr or ʿaṣr; reading taken: the note gives ẓuhr, ʿaṣr and ʿishāʾ
 - 2027-01-01 · fix · S 7:140 — ledger has no entry for «زاد غيره: أو بسيف أو بثوب أو غير ذلك» (S7.140.04 stops before it); reading taken: the note adds that a sword, garment or other thing is also used
+
+## Ṭibb al-Nabī
+- 2027-01-01 · ledger · S12.96.06 — the print splits «والثانية» into «و / الثاني: / ة»; reading taken: the second of the four sayings
+- 2027-01-01 · ledger · S12.96.13 — the four elements are announced and only fire is printed, as «حارة يابسة باردة»; reading taken: as printed, said to be as printed
+- 2027-01-01 · ledger · S12.99.07 — «يعيق» may be a misprint for «يعين»; reading taken: "hinders (as printed)"
+- 2027-01-01 · ledger · S12.121.01, S12.122.06 — Ṭāriq b. Suwayd on 12:121, Suwayd b. Ṭāriq on 12:122; reading taken: each as printed
+- 2027-01-01 · ledger · S12.128.10 — the gloss of «الصحة» is garbled; reading taken: health is the opposite of sickness
+- 2027-01-01 · ledger · S12.130.03 — «وروى العقيلي نحوه عن أنس» has an unclear referent; reading taken: the sun-heated water report
+- 2027-01-01 · ledger · S12.165.05 — «وروى ابن قانع عن أبيه» does not say whose father; reading taken: "from his father", unidentified
+- 2027-01-01 · ledger · S12.166.08 — «استرقوا لها» has no antecedent here and is printed twice; reading taken: "for her", unidentified
+- 2027-01-01 · ledger · S12.167.06 — «ابن معين» among the collectors and a missing name «[...]» in one chain; reading taken: as printed
+- 2027-01-01 · ledger · S12.168.02 — «غير رابح معك» looks like a misprint; reading taken: "is not going with you"
+- 2027-01-01 · ledger · S12.168.06 — «من حلقه» perhaps for «من خلفه»; reading taken: the phrase is not rendered
+- 2027-01-01 · ledger · S12.169.02 — «ينشاب» is garbled; reading taken: the example is left untranslated
+- 2027-01-01 · ledger · S12.169.07 — «يحتسمه» for «يحتشمه»; reading taken: "before whom he is bashful"
+- 2027-01-01 · ledger · S12.170.04 — the editors' note on the bracketed name, «في أشهر بن ربيع», is garbled; reading taken: Sahl b. Ḥunayf as bracketed in the matn
+- 2027-01-01 · ledger · S12.170.10 — Al-Māzarī's «مما يمكن تعليله» seems at odds with the argument; reading taken: as printed
+- 2027-01-01 · verify · S12.95.04 — «كنت» looks defective; reading taken: "it was kept"
+- 2027-01-01 · verify · S12.128.02 — the travel saying is printed from Abū Hurayrah without naming the Prophet ﷺ; reading taken: as a saying of Abū Hurayrah
+- 2027-01-01 · verify · S12.130.01 — «وهو ضعيف» may judge the report on sun-heated water or only ʿĀmir's route; reading taken: "a weak report"
+- 2027-01-01 · verify · S12.169.08 — al-Māzarī's words may end before «وليست هي المؤثرة»; reading taken: the sentence on the spirit names no one
+- 2027-01-01 · verify · S12.168.06 — ʿĀmir's account of the cure and that of Muḥammad and al-Zuhrī are run together on the page; reading taken: the rebuke and washing are given as "another version of the account", without saying where that version ends
