@@ -5109,3 +5109,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I5.367.09 — the sense of «لأدعن عدتها قليلا» is unclear, the rest of the ḥadīth not being quoted; reading taken: rendered literally, "I will surely leave their number small"
 - 2027-01-01 · rewrite · S6.399.01 — the report of Ghālib b. Abjar in the chapter on Qays b. ʿĀṣim («ذكرت قيس») reads as speaking of the tribe Qays; reading taken: not used in the note
 - 2027-01-01 · verify · B11.177.02 — al-Aḥnaf is asked about *ḥilm* but the page prints «اختلفنا إليه في الحكم», perhaps a misprint; reading taken: as printed, "for judgment (al-ḥukm)"
+
+## al-Zibriqān b. Badr
+- 2027-01-01 · ledger · I2.454.03 — «التيمي» after a lineage running to Tamīm, perhaps for «التميمي»; reading taken: al-Taymī, as printed
+- 2027-01-01 · ledger · I2.455.05–07 — the sense of Qays b. ʿĀṣim's «تعرض» with the Messenger's camels and of the verses is not clear; reading taken: rendered literally, nothing said about what Qays did
+- 2027-01-01 · ledger · I2.455.10 — the kunyah «أبا عباس» is given nowhere else in the entry; reading taken: kept inside the quoted speech only, as printed
+- 2027-01-01 · rewrite · I2.454.03 — as above; reading taken in the note: «التيمي» left out, al-Saʿdī of Tamīm
+- 2027-01-01 · rewrite · I2.455.10 — as above; reading taken in the note: the address «أبا عباس», the remark on his roughness and his reply are left out; the lost sight is read as al-Zibriqān's
+- 2027-01-01 · rewrite · I4.69.06 — who «تفضل» at the water Thunyān and who complained is unclear; reading taken: a complaint about his water came before ʿUmar, no complainant named
+- 2027-01-01 · rewrite · I2.455.09, .12 — al-Zibriqān lived into Muʿāwiyah's caliphate, yet al-Kawkabī has a delegation to ʿAbd al-Malik; reading taken: both reported, ʿAbd al-Malik not called caliph
