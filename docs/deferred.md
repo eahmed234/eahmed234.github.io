@@ -5099,3 +5099,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.207.01 — it is not clear which name each «وقيل» in the lineage replaces; reading taken: the alternatives are kept in the order printed
 - 2027-01-01 · ledger · I4.207.03 — «من مشاهير الصحابة» follows the names of the sons Saʿīd and Ziyād and may be misplaced; reading taken: the two are named as children, the phrase is applied to no one
 - 2027-01-01 · ledger · I4.207.10 — «ومات سنة إحدى وستين» follows Abū Barzah's prayer; whose death it is and who says so is unclear; reading taken: the entry records that it then gives 61, without a speaker
+- 2027-01-01 · verify · S5.439.81 — *Subul* 5:439 prints «إني لأجد الرهط», apparently for «أحد»; reading taken: Ibn Mughaffal said he was one of the group named in al-Tawbah 9:92
