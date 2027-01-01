@@ -50,15 +50,17 @@ The Prophet ﷺ also taught the adhān to Abū Maḥdhūrah. Muslim's wording op
 
 ## The muʾadhdhins
 
-[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ reported that the Messenger of Allāh ﷺ had two muʾadhdhins, Bilāl and the blind [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]].[^musl380] The Prophet ﷺ said: "Bilāl gives the call by night, so eat and drink until Ibn Umm Maktūm calls." Ibn Umm Maktūm did not call until he was told, "It is morning, it is morning."[^bukh617]
+[[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵄ reported that the Messenger of Allāh ﷺ had two muʾadhdhins, Bilāl and the blind [[ʿAbdullāh b. Umm Maktūm|Ibn Umm Maktūm]], and the same is reported from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^musl380] The Prophet ﷺ said: "Bilāl gives the call by night, so eat and drink until Ibn Umm Maktūm calls." Ibn Umm Maktūm did not call until he was told, "It is morning, it is morning."[^bukh617]
 
-Other reports count differently. One from Ibn ʿUmar names Bilāl and Abū Maḥdhūrah; one from [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, with trustworthy narrators, names all three; and [[al-Sāʾib b. Yazīd]] said that there was only one muʾadhdhin for all the prayers, who gave both the adhān and the *iqāmah*.[^s8.87] Another reckoning gives four: Bilāl and Ibn Umm Maktūm in Madīnah, Saʿd al-Qaraẓ, the *mawlā* of [[ʿAmmār b. Yāsir]] ﵁, at [[Qubāʾ]], and Abū Maḥdhūrah in [[Makkah al-Mukarramah|Makkah]].[^s8.86] The Prophet ﷺ is reported to have told Saʿd to give the adhān when he did not see Bilāl with him.[^s8.88] The name of Ibn Umm Maktūm is ʿAmr in [[al-Bukhārī]]; he had been called al-Ḥuṣayn and the Prophet ﷺ named him ʿAbdullāh, and Ibn Ḥajar held that he may have had two names.[^s8.92]
+Other reports count differently. One from Ibn ʿUmar names Bilāl and Abū Maḥdhūrah; one from ʿĀʾishah, with trustworthy narrators, names all three; and [[al-Sāʾib b. Yazīd]] said that there was only one muʾadhdhin for all the prayers, who gave both the adhān and the *iqāmah*.[^s8.87] Another reckoning gives four: Bilāl and Ibn Umm Maktūm in Madīnah, Saʿd al-Qaraẓ, the *mawlā* of [[ʿAmmār b. Yāsir]] ﵁, at [[Qubāʾ]], and Abū Maḥdhūrah in [[Makkah al-Mukarramah|Makkah]].[^s8.86] The Prophet ﷺ is reported to have told Saʿd to give the adhān when he did not see Bilāl with him.[^s8.88] The name of Ibn Umm Maktūm is ʿAmr in [[al-Bukhārī]]; he had been called al-Ḥuṣayn and the Prophet ﷺ named him ʿAbdullāh, and Ibn Ḥajar held that he may have had two names.[^s8.92]
 
 Abū Maḥdhūrah was in a party on the road as the Prophet ﷺ was returning from [[Ghazwat Ḥunayn|Ḥunayn]]. Hearing the muʾadhdhin, they shouted in mockery, imitating him. The Prophet ﷺ sent for them, asked whose voice had been raised, let the others go and told him to give the adhān. Nothing, he said, was then more hateful to him than the Prophet ﷺ and his order, but the Prophet ﷺ dictated the words to him himself, gave him a purse with some silver, passed his hand from his forelock over his face and down to his navel and prayed for blessing on him. His dislike turned to love, and at his request he was ordered to give the adhān in Makkah, where he did so alongside the governor, [[ʿAttāb b. Asīd]].[^s8.87][^s8.88] He said that the Messenger of Allāh ﷺ had assigned the adhān to them and to their *mawālī*.[^s8.87]
 
 Bilāl gave the adhān and the *iqāmah* at [[Ghazwat Uḥud|Uḥud]] on the Saturday, while the Muslims could see the polytheists.[^s4.189] At the [[Fatḥ Makkah|conquest of Makkah]] the Prophet ﷺ ordered him to give the noon adhān on top of the Kaʿbah, to vex the polytheists, while [[Quraysh]] were on the mountain tops.[^s5.248] It has been said that he was given charge of the adhān as a reward for saying "One, One" under torture, since the adhān holds *tawḥīd* from beginning to end.[^s3.361]
 
 ## Giving the call
+
+The Prophet ﷺ told Mālik b. al-Ḥuwayrith and the party of his people with him, on their going back to their families, that when the time of prayer came one of them should give the call for them and the eldest of them should lead them.[^bukh628]
 
 [[Abū Saʿīd al-Khudrī]] ﵁ told a man who loved his sheep and the desert to raise his voice when he called, for he had heard the Messenger of Allāh ﷺ say that no jinn, man or thing hears the farthest reach of the muʾadhdhin's voice without bearing witness for him on the Day of Resurrection.[^bukh609] The Prophet ﷺ said that the muʾadhdhins will have the longest necks of the people on that Day,[^musl387] and that if people knew what there is in the call and the first row and could find no way but drawing lots for it, they would draw lots.[^bukh615]
 
@@ -127,6 +129,7 @@ Al-Qāḍī ʿIyāḍ described the adhān as a statement gathering the creed of
 [^bukh615]: *Ṣaḥīḥ al-Bukhārī*, no. 615.
 [^bukh616]: *Ṣaḥīḥ al-Bukhārī*, no. 616.
 [^bukh617]: *Ṣaḥīḥ al-Bukhārī*, no. 617.
+[^bukh628]: *Ṣaḥīḥ al-Bukhārī*, no. 628.
 [^bukh1673]: *Ṣaḥīḥ al-Bukhārī*, no. 1673.
 [^musl377]: *Ṣaḥīḥ Muslim*, no. 377.
 [^musl378]: *Ṣaḥīḥ Muslim*, no. 378.
