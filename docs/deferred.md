@@ -4894,3 +4894,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Qudāmah b. Maẓʿūn
 - 2027-01-01 · ledger · I5.323.09 — *al-Iṣābah*'s quotation of al-Bukhārī has «عبيد الله بن عمر», al-Bukhārī 4011 has «عبد الله»; reading taken: each as printed, al-Bukhārī leads
 - 2027-01-01 · ledger · I5.324.11 — «فغاضب عمر قدامة وهجره»: which of the two shunned the other is not plain; reading taken: they were at odds and one shunned the other
+- 2027-01-01 · rewrite · B 10:110 — al-Jārūd's obituary says ʿUmar removed Qudāmah from «اليمن», apparently a slip for al-Baḥrayn; reading taken: the passage is not used
