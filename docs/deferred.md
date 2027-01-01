@@ -1,5 +1,11 @@
 # Deferred points
 
+## Hadāyā al-Nabī
+- 2027-01-01 · rewrite · S9.25.05 — «وصححه ابن سعد» after al-Tirmidhī may be a slip; reading taken: no grader named for the report of Anas
+- 2027-01-01 · rewrite · S9.28.01, S9.31.08 — «البدر» (also «البدر دومة») is not explained; reading taken: the giver is not named
+- 2027-01-01 · rewrite · K3161.02 — the pronouns do not say who clothed whom and who wrote; reading taken: left impersonal, with Muslim's wording (via S9.28.10) beside it
+- 2027-01-01 · rewrite · S9.31.14 — unclear whether the judgement "stronger than the former" is still al-Ḥāfiẓ's; reading taken: no speaker named
+
 ## Banū Bakr b. ʿAbd Manāt
 - 2026-12-25 · rewrite · S5.201.83 — Suhayl b. ʿAmr's words are addressed to «نوفل بن الحرث» as printed, amid an account of Nawfal b. Muʿāwiyah; reading taken: the exchange is left out
 - 2026-12-25 · rewrite · S5.220.71–72 — al-ʿAbbās calls the contingent of Layth, Ḍamrah and Saʿd b. Bakr "Banū Bakr"; no cited page gives Ḍamrah's descent from Bakr b. ʿAbd Manāt; reading taken: the incident is told as printed and only al-Dīl and Layth are listed as branches
