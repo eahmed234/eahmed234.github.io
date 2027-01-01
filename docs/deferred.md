@@ -1,5 +1,10 @@
 # Deferred points
 
+## ʿĀmir b. Rabīʿah
+- 2027-01-01 · rewrite · S3.225 n. 1 (taḥqīq) — names «عبيد الله» as ʿĀmir's son by Laylā; reading taken: only ʿAbdullāh is named as his son
+- 2027-01-01 · rewrite · I3.469.05 / S2.363.08 — Laylā's father is «أبي خيثمة» in al-Iṣābah, «أبي حثمة» in Subul; reading taken: Abū Ḥathmah
+- 2027-01-01 · rewrite · I3.469.08 — «من طريق أبيه عبد الله» is garbled; reading taken: that transmitter left out
+
 ## Kalām al-Nabī
 - 2027-01-01 · ledger · S7.130.03 — the light seen between his teeth is attributed to «البخاري» and Ibn al-Jawzī with no work named; reading taken: as printed, not presented as a Ṣaḥīḥ report
 - 2027-01-01 · ledger · S7.133.05 — Umm Khālid's report opens «قالت: قال:»; reading taken: her words, as in K 3071

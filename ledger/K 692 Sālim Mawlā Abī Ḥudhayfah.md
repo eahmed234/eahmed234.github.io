@@ -2,7 +2,7 @@
 
 - pages read: K 692, 4000, 5088, 7175; M 1453, 1454; S 11:331–333; B 9:495.
 - taḥqīq: M 1453 (the scholars' views on suckling an adult).
-- feeds: Sālim Mawlā Abī Ḥudhayfah
+- feeds: Sālim Mawlā Abī Ḥudhayfah, ʿĀmir b. Rabīʿah
 - skipped: isnāds; the other wordings of M 1453 that repeat the same exchange.
 - unsettled: none.
 

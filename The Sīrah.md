@@ -343,7 +343,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Sumayyah bint Khayyāṭ]] ﵂ — mother of ʿAmmār ﵁ and the first woman martyr in Islam[^i8.190]
 - [[Khabbāb b. al-Aratt]] ﵁ — smith[^bukh2091] in Makkah, severely tortured for making his Islam known[^i2.221]
 - [[ʿĀmir b. Fuhayrah]] ﵁ — freedman of Abū Bakr ﵁ who went with the Prophet ﷺ on the hijrah[^bukh3905]
-- [[ʿĀmir b. Rabīʿah]] ﵁ — entry in preparation
+- [[ʿĀmir b. Rabīʿah]] ﵁ — one of the first forerunners, who emigrated to al-Ḥabashah and to Madīnah and attended Badr[^i3.469]
 - [[ʿUthmān b. Maẓʿūn]] ﵁ — early Muslim[^i4.381], the first of the Muhājirūn to die in al-Madīnah[^i4.382]
 - [[Qudāmah b. Maẓʿūn]] ﵁ — entry in preparation
 - [[Abū Salamah b. ʿAbd al-Asad]] ﵁ — early emigrant, the Prophet's ﷺ cousin and brother by nursing, husband of Umm Salamah ﵂[^i4.131]
@@ -1554,3 +1554,4 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^i8.114]: *al-Iṣābah*, nos. 11117–11118 (8:114).
 [^i8.115]: *al-Iṣābah*, no. 11118 (8:115).
 [^bukh4519]: *Ṣaḥīḥ al-Bukhārī*, no. 4519.
+[^i3.469]: *al-Iṣābah*, no. 4399 (3:469).
