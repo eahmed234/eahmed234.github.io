@@ -4928,3 +4928,23 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.337.08 — «أبي بريد بن أبي مريم» may be a misprint; reading taken: as printed
 - 2027-01-01 · verify · S9.153.03 — it is not clear whether «اقرأوا إن شئتم وظل ممدود» is the Prophet's ﷺ word or the narrator's; reading taken: "to which are joined the words", no speaker named
 - 2027-01-01 · verify · S9.330.01 — it is not clear whether «فساخ الجبل، وخر موسى صعقا» is part of the Prophet's ﷺ words or the narrator's; reading taken: told as what happened, not as his saying
+
+## al-Ṣalāh ʿalā al-Nabī
+
+- 2027-01-01 · ledger · S12.410.05 — the print has «رواه البخاري في أبي العالية», likely for «عن»; reading taken: al-Bukhārī transmitted it from Abū al-ʿĀliyah
+- 2027-01-01 · ledger · S12.411.11 — whether «قال ابن حزم وأبو بكر الرازي وغيرهما» belongs to the view before it or the words after; reading taken: they said the view before (obligatory once in a lifetime)
+- 2027-01-01 · ledger · S12.412.10 — the passage from Sahl b. Muḥammad has gaps; reading taken: not to be used, S12.415.03 gives the point whole
+- 2027-01-01 · ledger · S12.426.02 — «وقال له الملك، قيل: ما قال لك؟» is broken; reading taken: only the words about the angel charged with the one who invokes blessing
+- 2027-01-01 · ledger · S12.431.09 — «فليقل عبد من ذلك» against «فليقل عند ذلك» (12:424), a likely misprint; reading taken: the wording of 12:424
+- 2027-01-01 · ledger · S12.432.05 — the word «الشربة» glossed is not in the chapter as printed; reading taken: not to be used
+- 2027-01-01 · ledger · S12.434.01 — the author's al-Bukhārī wording differs from no. 6357; reading taken: quote al-Bukhārī from no. 6357 itself
+- 2027-01-01 · ledger · S12.444.08 — whose words «فنبي الله حي يرزق في قبره» are; reading taken: follows the report, no speaker named
+- 2027-01-01 · ledger · S12.447.04 — «ويجب» probably «ويحب»; reading taken: "liked"
+- 2027-01-01 · ledger · S12.449.10 — «بنجل خاص» unclear; reading taken: "a special distinction", better left unused
+- 2027-01-01 · ledger · S12.451.05 — «وشفيعا للمنافقين» a likely misprint; reading taken: the word is not used
+- 2027-01-01 · verify · S12.410.12–15 — whether «قاله ابن عبد السلام» covers the whole passage on the meaning of our blessing or only its close; reading taken: Ibn ʿAbd al-Salām named only for the part on repayment, which 12:411 also gives him
+- 2027-01-01 · verify · S12.435.10 — the wording with narrators of the Ṣaḥīḥ names no Companion on the page; reading taken: "another wording", attached to no one
+- 2027-01-01 · verify · S12.435.02 — which Khārijah b. Zayd is meant in Ibn Abī ʿĀṣim's chain is not stated; reading taken: named without a link
+- 2027-01-01 · rewrite · S12.428.03 — which narrator (Nuʿaym or ʿImrān) is called unknown, and whose «قلت» answers; reading taken: "one of its narrators", no speaker named for the answer
+- 2027-01-01 · rewrite · S12.434.01 — al-Bukhārī is said to read «على إبراهيم وعلى آل إبراهيم», no. 6357 reads «على آل إبراهيم»; reading taken: "another narration of al-Bukhārī"
+- 2027-01-01 · fix · S 12:429 (S12.429.01) — «من صلى صلاة» has no «علي», so it may mean any prayer or a word may have dropped from the print; reading taken: the *qīrāṭ* report is left out of the note
