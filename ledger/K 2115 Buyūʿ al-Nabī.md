@@ -4,7 +4,7 @@
 - taḥqīq: M 997, editors' note on the buyer's name.
 - feeds: Buyūʿ al-Nabī
 - skipped: isnāds; in M 1365, the Khaybar narrative, the marriage and the journey to Madinah; in K 2122 the note on witr.
-- unsettled: none.
+- unsettled: M997.01 («بني عزرة» as printed). Logged in `docs/deferred.md`.
 
 ## Ṣaḥīḥayn
 
@@ -35,6 +35,10 @@ Abū Hurayrah al-Dawsī: the Prophet ﷺ went out during part of the day, not sp
 ### K2122.02 · matn · plain
 > فجاء يشتد حتى عانقه وقبله، وقال: اللهم أحببه وأحب من يحبه
 (The one he had asked for) came running; he embraced him and kissed him and said, "O Allah, love him, and love whoever loves him."
+
+### K2122.03 · matn · plain
+> فقال: أثم لكع، أثم لكع، فحبسته شيئا
+He asked, "Is the little one there? Is the little one there?" and she held him back a while.
 
 ### K2306.01 · matn · plain
 > أن رجلا أتى النبي صلى الله عليه وآله وسلم يتقاضاه فأغلظ، فهم به أصحابه
@@ -80,6 +84,10 @@ In that of Abū Naḍrah from Jābir: he bought it for twenty dinars.
 > وقول الشعبي: بوقية أكثر الاشتراط، أكثر وأصح عندي. قاله أبو عبد الله
 Abū ʿAbdillāh (al-Bukhārī) judged that al-Shaʿbī's wording, "an *ūqiyyah*", is the more frequent, and that the stipulation (of riding the camel) is more frequent and sounder in his view.
 
+### K2718.09 · matn · verdict
+> وهذا يكون وقية على حساب الدينار بعشرة دراهم
+(Al-Bukhārī, on the four dinars:) this makes an *ūqiyyah*, reckoning the dinar at ten dirhams.
+
 ### K5884.01 · matn · plain
 > كنت مع رسول الله صلى الله عليه وآله وسلم في سوق من أسواق المدينة، فانصرف فانصرفت، فقال: أين لكع؟ ثلاثا ادع الحسن بن علي
 Abū Hurayrah: I was with the Messenger of Allah ﷺ in one of the markets of Madinah; he left and I left, and he asked three times, "Where is the little one? Call al-Ḥasan b. ʿAlī."
@@ -111,7 +119,7 @@ He said, "Why did you not put it on top of the food so that people could see it?
 
 ### M997.01 · matn · plain
 > أعتق رجل من بني عزرة عبدا له عن دبر. فبلغ ذلك رسول صلى الله عليه وآله وسلم
-Jābir: a man of Banū ʿUdhrah declared a slave of his free after his own death, and word of it reached the Messenger ﷺ.
+Jābir: a man of Banū ʿUzrah (as printed) declared a slave of his free after his own death, and word of it reached the Messenger ﷺ.
 - note: «بني عزرة» and «رسول صلى» as printed; other reports in the same number and K 6716 say "a man of the Anṣār".
 
 ### M997.02 · matn · plain
@@ -121,6 +129,10 @@ Jābir: a man of Banū ʿUdhrah declared a slave of his free after his own death
 ### M997.03 · matn · plain
 > ابدأ بنفسك فتصدق عليها. فإن فضل شيء فلأهلك. فإن فضل عن أهلك شيء فلذي قرابتك
 Then he said, "Begin with yourself and spend charity on it; if anything is left, it is for your family; if anything is left from your family, it is for your kin."
+
+### M997.08 · matn · plain
+> فإن فضل عن ذي قرابتك شيء فهكذا وهكذا
+"If anything is left from your kin, then thus and thus" (explained on the page as before you, on your right and on your left).
 
 ### M997.04 · matn · plain
 > أن رجلا من الأنصار (يقال له أبو مذكور) أعتق غلاما له عن دبر. يقال له يعقوب
