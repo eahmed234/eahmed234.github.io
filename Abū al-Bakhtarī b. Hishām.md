@@ -25,7 +25,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:378, 413–414; 4:49)"
 
 *Of Quraysh, who helped to annul the boycott document and was killed at Badr as an unbeliever*
 
-Abū al-Bakhtarī b. Hishām was a man of Banū Asad b. ʿAbd al-ʿUzzā of [[Quraysh]].[^s3.231] He was among those who rose to annul the document of boycott in [[Makkah al-Mukarramah|Makkah]]. At Badr the Prophet ﷺ forbade his Companions to kill him, but he refused to abandon a companion, fought, and was killed as an unbeliever.[^s4.49]
+Abū al-Bakhtarī b. Hishām, of Banū Asad b. ʿAbd al-ʿUzzā of [[Quraysh]],[^s3.231] was among those who rose to annul the document of boycott in [[Makkah al-Mukarramah|Makkah]]. At Badr the Prophet ﷺ forbade his Companions to kill him,[^s4.49] but he refused to abandon a companion, fought, and was killed as an unbeliever.[^s4.49][^i1.221]
 
 ## Name and family
 
@@ -43,9 +43,9 @@ While the Prophet ﷺ and [[Banū Hāshim]] were confined in the [[al-Ḥiṣār
 
 ### Other incidents
 
-After Abū Jahl had dung thrown on the Prophet ﷺ as he prayed, Abū al-Bakhtarī met him leaving the Mosque and would not let him go until he learned what had happened. He then went into the Mosque, asked Abū Jahl whether he had ordered it, and on hearing that he had, struck him on the head with his whip.[^s2.437]
+After Abū Jahl had dung thrown on the Prophet ﷺ, Abū al-Bakhtarī met the Prophet ﷺ leaving the Mosque and would not let him go until he learned what had happened. He then went into the Mosque with him, asked Abū Jahl whether he had ordered it, and on hearing that he had, struck him on the head with his whip.[^s2.437]
 
-After the [[Bayʿat al-ʿAqabah al-Thāniyah|second pledge of al-ʿAqabah]], Quraysh seized [[Saʿd b. ʿUbādah]] and dragged him into Makkah, beating him. A man among them took pity on him and asked whether he had a protection or pact with anyone of Quraysh; he then fetched the two men Saʿd named, and they freed him. The man is identified as Abū al-Bakhtarī.[^s3.207]
+After the [[Bayʿat al-ʿAqabah al-Thāniyah|pledge of al-ʿAqabah]], Quraysh seized [[Saʿd b. ʿUbādah]] and dragged him into Makkah, beating him. A man among them took pity on him and asked whether he had a protection or pact with anyone of Quraysh; he then fetched the two men Saʿd named, and they freed him. The man is identified as Abū al-Bakhtarī.[^s3.207]
 
 He was among the nobles of Quraysh who met in [[Dār al-Nadwah]] to decide what to do about the Prophet ﷺ.[^s3.231] He is said to have been the one who proposed shutting the Prophet ﷺ up in irons behind a door until death took him; the proposal was rejected by [[Iblīs]], who had come in the guise of an old man from Najd.[^s3.231]
 
@@ -63,7 +63,7 @@ When the news of the defeat reached Makkah, he was named among the slain.[^s4.66
 
 ## Disputes
 
-Who killed him is disputed. According to Ibn ʿUqbah, some claimed it was [[Abū al-Yasar]], while most people held that it was al-Mujadhdhar; in his own judgment it was without doubt Abū Dāwūd al-Māzinī. Abū Dāwūd took Abū al-Bakhtarī's sword as spoil, and it remained with his sons until some of them sold it to one of Abū al-Bakhtarī's children.[^s4.49]
+Who killed him is disputed. According to Ibn ʿUqbah, some claimed it was [[Abū al-Yasar]], while most people held that it was al-Mujadhdhar; in his own judgment it was without doubt Abū Dāwūd al-Māzinī, who took Abū al-Bakhtarī's sword as spoil; it remained with Abū Dāwūd's sons until some of them sold it to one of Abū al-Bakhtarī's children.[^s4.49]
 
 ## References
 
@@ -74,7 +74,7 @@ Who killed him is disputed. According to Ibn ʿUqbah, some claimed it was [[Abū
 [^s2.413]: *Subul al-Hudā*, 2:413, from Ibn Isḥāq.
 [^s2.414]: *Subul al-Hudā*, 2:414.
 [^s2.437]: *Subul al-Hudā*, 2:437, an addition reported by al-Bazzār and by al-Ṭabarānī in *al-Awsaṭ*.
-[^s3.207]: *Subul al-Hudā*, 3:207, from Ibn Isḥāq; the identification is Ibn Hishām's.
+[^s3.207]: *Subul al-Hudā*, 3:206–207, from Ibn Isḥāq; the identification is Ibn Hishām's.
 [^s3.231]: *Subul al-Hudā*, 3:231; the identification of the speaker is al-Suhaylī's, from Ibn Sallām.
 [^s4.23]: *Subul al-Hudā*, 4:23, from al-Bayhaqī, from Ibn Shihāb, Ibn ʿUqbah and ʿUrwah.
 [^s4.28]: *Subul al-Hudā*, 4:28.
