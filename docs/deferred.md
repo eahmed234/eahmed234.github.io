@@ -5357,3 +5357,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S6.307.03, S6.88.11 — the delegation is placed in the truce before Khaybar, the expedition that followed it in Jumādā al-Ākhirah of year 6; reading taken: both reported with the *Zād al-Maʿād* remark (S6.89.25), no year tag
 - 2027-01-01 · rewrite · S 6:307, 6:88, 6:90 — the raiders' clan is printed «الضليع» at 6:307 and «الصليع» at 6:88 and 6:90; reading taken: "al-Ḍulayʿ", as at 6:307
 - 2027-01-01 · verify · S 6:90 — the gloss vocalises «عوض» with a ḍād, while 6:88 and 6:307 print «عوص»; reading taken: "ʿAwṣ", as in the narrative
+## Wafd Banī ʿUdhrah
+- 2027-01-01 · ledger · S6.382.03 — the matn prints «رملة بنت الحديث», likely a misprint (other pages have «بنت الحدث» / «بنت الحارث»); reading taken: "the house of Ramlah"
+- 2027-01-01 · ledger · S6.382.16 — «وأن تشهدوا الصلوات» may be a slip; reading taken: "that you attend the prayers", as printed
+- 2027-01-01 · ledger · S6.382.19 — «امرأة كاهنة قريش والعرب يتحاكمون إليها» can be parsed two ways; reading taken: a woman soothsayer to whom Quraysh and the Arabs take their disputes
