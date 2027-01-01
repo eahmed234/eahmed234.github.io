@@ -5026,3 +5026,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I5.284.06 — whether «والأول أصح» is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "the first is sounder", no one named
 - 2027-01-01 · ledger · I5.284.07 — «بالرحلة» in Ibn al-Kalbī's account of the father is unclear; reading taken: left untranslated
 - 2027-01-01 · rewrite · S9.208.01 — the narrator of the report on the thief's severed hand is printed «فضالة بن عبيد الله», not «ابن عبيد»; reading taken: the report is left out of the note
+## Ḥārithah b. Surāqah
+- 2027-01-01 · ledger · I1.704.07 — «ثابت بن أنس» looks like a slip for «ثابت عن أنس»; reading taken: Thābit b. Anas, as printed; a note should not name this chain
+- 2027-01-01 · ledger · K2809.01 — his mother is «أم الربيع بنت البراء», where *al-Iṣābah* 1:704 has «الربيع بنت النضر»; reading taken: both as printed
+- 2027-01-01 · ledger · I1.705.06 — killed at Badr or at Uḥud; reading taken: Badr, the view Ibn Ḥajar relies on, with the Uḥud reports kept in the ledger
