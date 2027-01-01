@@ -4683,3 +4683,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I4.94.04 — «أمة أشعرية» is printed where «أمه» (his mother) is expected; reading taken: his mother was an Ashʿarī woman
 - 2026-12-25 · verify · B10.649.52, B10.226.52 — al-Andalus is credited to ʿAbdullāh in his obituary, but 10:226 has ʿUthmān send two other commanders there; reading taken: both stated, the first as "counted among his deeds"
 - 2026-12-25 · fix · B 10:225, B10.225.51 — the print does not mark where al-Wāqidī's and Abū Maʿshar's words end, before or after «وكان أخا عثمان لأمه»; reading taken: the kinship through the mother is stated with no speaker named
+
+## Istisqāʾ al-Nabī
+- 2027-01-01 · ledger · S8.339.01 — the supplication prints «للحامات», unclear; reading taken: that clause is not rendered
+- 2027-01-01 · ledger · S9.440.04 — 9:440 prints «قرحة» and «صبحا» where other wordings have «قزعة» and «سبتا»; reading taken: "no cloud", the other words not used
+- 2027-01-01 · ledger · S9.442.05 — «ويلك أن اشفع إلى ربي» looks misprinted; reading taken: rendered as a conditional, marked in the entry
+- 2027-01-01 · ledger · S9.443.05 — the print has «ابن سعيد» and «المزي»; reading taken: the names as printed
