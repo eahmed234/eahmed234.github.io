@@ -13,6 +13,11 @@
 - 2027-01-01 · rewrite · I3.469.05 / S2.363.08 — Laylā's father is «أبي خيثمة» in al-Iṣābah, «أبي حثمة» in Subul; reading taken: Abū Ḥathmah
 - 2027-01-01 · rewrite · I3.469.08 — «من طريق أبيه عبد الله» is garbled; reading taken: that transmitter left out
 
+## al-Miswar b. Makhramah
+- 2027-01-01 · ledger · I6.94.05–06 — «وأنا محتلم» (Muslim) against birth two years after the hijrah; reading taken: both sides kept, with the reading from ḥilm reported as some people's
+- 2027-01-01 · ledger · I6.94.09 — who splashed water in al-Miswar's face is not named; reading taken: "he"
+- 2027-01-01 · ledger · I6.95.04 / B11.634.01 — al-Iṣābah has him die of a catapult stone, al-Bidāyah killed fighting to defend Ibn al-Zubayr; reading taken: both recorded
+
 ## Kalām al-Nabī
 - 2027-01-01 · ledger · S7.130.03 — the light seen between his teeth is attributed to «البخاري» and Ibn al-Jawzī with no work named; reading taken: as printed, not presented as a Ṣaḥīḥ report
 - 2027-01-01 · ledger · S7.133.05 — Umm Khālid's report opens «قالت: قال:»; reading taken: her words, as in K 3071

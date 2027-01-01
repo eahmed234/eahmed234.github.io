@@ -2,7 +2,7 @@
 
 - pages read: K 3147, 4317, 4318–4319 (printed as one text), 4331, 4333 in full. The other numbers of the Ṣaḥīḥayn pass were read and are listed in `review/Banū Hawāzin.sahihayn.md`.
 - taḥqīq: none.
-- feeds: Banū Hawāzin
+- feeds: Banū Hawāzin, al-Miswar b. Makhramah
 - skipped: isnāds; in 3147 and 4331 the exchange with the Anṣār is kept only as far as it names the wealth of Hawāzin and whom the Prophet ﷺ gave it to.
 - unsettled: none.
 

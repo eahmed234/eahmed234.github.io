@@ -2,7 +2,7 @@
 
 - pages read: K 3767 (5:29); M 2449 in full (4:1902–1904); M 2450 in full (4:1904–1906).
 - taḥqīq: the editor's notes to M 2449 and M 2450, only where they bear on the reports' sense.
-- feeds: Fāṭimah al-Zahrāʾ
+- feeds: Fāṭimah al-Zahrāʾ, al-Miswar b. Makhramah
 - skipped: the isnāds; the word-study notes of the editor; no. 2449's last narration (another chain, "to the same effect").
 - unsettled: none.
 
