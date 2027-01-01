@@ -18,11 +18,11 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:77; 5:205, 224, 227–229, 23
 
 *A mountain in Makkah, where Quraysh resisted on the day of its conquest*
 
-Al-Khandamah is a mountain in [[Makkah al-Mukarramah|Makkah]].[^s4.77] On the day of the [[Fatḥ Makkah|conquest of Makkah]] a body of men gathered there to bar the way to [[Khālid b. al-Walīd]] ﵁; they were fought and routed.[^s5.227][^s5.228]
+Al-Khandamah is a mountain in [[Makkah al-Mukarramah|Makkah]].[^s4.77] On the day of the [[Fatḥ Makkah|conquest of Makkah]] a body of men gathered there to fight the Prophet ﷺ; they barred the way of [[Khālid b. al-Walīd]] ﵁, who fought them, and they were routed.[^s5.227][^s5.228]
 
 ## In the saying of al-ʿAbbās
 
-[[al-ʿAbbās b. ʿAbd al-Muṭṭalib|Al-ʿAbbās]] ﵁ was taken captive at [[Ghazwat Badr al-Kubrā|Badr]] by [[Abū al-Yasar]]. His son asked how this had happened, when al-ʿAbbās could have held his captor in the palm of his hand. He answered that when Abū al-Yasar met him, he was in his eyes greater than al-Khandamah.[^s4.77]
+[[al-ʿAbbās b. ʿAbd al-Muṭṭalib|Al-ʿAbbās]] ﵁ was taken captive at [[Ghazwat Badr al-Kubrā|Badr]] by [[Abū al-Yasar]]. His son [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] asked how this had happened, when al-ʿAbbās could have held his captor in the palm of his hand. He answered that when Abū al-Yasar met him, he was in his eyes greater than al-Khandamah.[^s4.77]
 
 ## The dream of Hind
 
@@ -36,7 +36,7 @@ Among them was Jimāsh b. Qays of Banū al-Dīl, who had told his wife, as he ma
 
 Jimāsh fled home and had his wife shut the door on him. When she mocked him about the promised servant, he answered in verses that speak of "the day of al-Khandamah", when Ṣafwān fled and ʿIkrimah fled.[^s5.228][^s5.229]
 
-Ibn Khaṭal, who had come out armed and on horseback, went as far as al-Khandamah. At the sight of the horsemen of Allāh and the fighting he was seized with terror, went back to the Kaʿbah, threw down his arms and slipped under its coverings.[^s5.224] When the Prophet ﷺ was told that he was clinging to them, he ordered that he be killed.[^s5.224]
+Ibn Khaṭal, who had come out armed and on horseback, went as far as al-Khandamah. At the sight of the horsemen of Allāh and the fighting he was seized with terror, went back to the Kaʿbah, threw down his arms and slipped under its coverings. When the Prophet ﷺ was told that he was clinging to them, he ordered that he be killed.[^s5.224]
 
 From Adhākhir the Prophet ﷺ saw the flashing of swords and asked whether he had not forbidden fighting. He was told that Khālid had been attacked, and would not have fought otherwise. He said: "What Allāh decrees is best."[^s5.229] Two men of Khālid's horse were killed that day, [[Ḥubaysh b. Khālid al-Khuzāʿī|Ḥubaysh b. al-Ashʿar]] and [[Kurz b. Jābir al-Fihrī]] ﵄.[^bukh4280]
 
@@ -48,7 +48,7 @@ Later that day, when the Prophet ﷺ mounted his she-camel to go to the Kaʿbah,
 
 Khālid was ordered to enter from the upper part of Makkah, from Kadāʾ;[^bukh4280] in another account he was to enter from al-Līṭ, in the lower part of the city.[^s5.227]
 
-The dead among Quraysh and their allies are given as twenty-four men of Quraysh and four of Hudhayl, while [[Ibn Isḥāq]] puts those struck down among the polytheists at about twelve or thirteen.[^s5.228]
+The dead are given as twenty-four men of Quraysh and four of Hudhayl, while [[Ibn Isḥāq]] puts those struck down among the polytheists at about twelve or thirteen.[^s5.228] In another report the man whom the Prophet ﷺ sent to stop Khālid told him instead to kill whom he could, and Khālid killed seventy.[^s5.229]
 
 The two Muslims killed are also said to have been companions of [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁, who missed the road and were killed on another.[^s5.229]
 
@@ -63,5 +63,5 @@ The two Muslims killed are also said to have been companions of [[al-Zubayr b. a
 [^s5.224]: *Subul al-Hudā*, 5:224, from al-Wāqidī; the order to kill him from Anas, also in al-Bukhārī and Muslim.
 [^s5.227]: *Subul al-Hudā*, 5:227, from Ibn Isḥāq and al-Wāqidī.
 [^s5.228]: *Subul al-Hudā*, 5:228.
-[^s5.229]: *Subul al-Hudā*, 5:229.
+[^s5.229]: *Subul al-Hudā*, 5:229; the report of the seventy is al-Ṭabarānī's, from Ibn ʿAbbās.
 [^s5.234]: *Subul al-Hudā*, 5:234.
