@@ -20,7 +20,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:262–263)"
 
 *The delegation of al-Azd led by Ṣurad b. ʿAbdillāh*
 
-The [[ʿĀm al-Wufūd|delegation]] of Azd Shanūʾah was a party of some ten or more men of al-Azd who came to the Messenger of Allāh ﷺ under Ṣurad b. ʿAbdillāh al-Azdī and accepted Islam. The Prophet ﷺ gave Ṣurad command of the Muslims of his people and ordered him to fight the neighbouring polytheists of al-Yaman. Ṣurad besieged and defeated the people of Jurash, who afterwards sent their own delegation and accepted Islam.[^s6.262]
+The [[ʿĀm al-Wufūd|delegation]] of Azd Shanūʾah was a party of some ten or more men of al-Azd who came to the Messenger of Allāh ﷺ under Ṣurad b. ʿAbdillāh al-Azdī and accepted Islam. The Prophet ﷺ gave Ṣurad command of the Muslims of his people and ordered him to fight the neighbouring polytheists of al-Yaman. Ṣurad besieged and defeated the people of Jurash, who afterwards sent their own delegation and accepted Islam.[^s6.262] These events are dated to the year 10 AH.[^i3.341]
 
 ## The delegation
 
@@ -51,6 +51,8 @@ Al-Azd is also pronounced al-Asd, which *al-Qāmūs* calls the more eloquent for
 ## References
 
 - *Subul al-Hudā war-Rashād*
+- *al-Iṣābah*
 
 [^s6.262]: *Subul al-Hudā*, 6:262; the delegation's arrival and the coming of the delegation of Jurash are reported from Ibn Saʿd.
 [^s6.263]: *Subul al-Hudā*, 6:263.
+[^i3.341]: *al-Iṣābah*, no. 4080 (3:341), from Ibn Isḥāq.
