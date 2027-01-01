@@ -12,7 +12,7 @@ tags:
   - idols
   - makkah
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (2:177–178); Ṣaḥīḥ al-Bukhārī, nos. 1212, 3520, 3521, 4623; Ṣaḥīḥ Muslim, no. 2856"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:288; 2:177–178; 6:196); Ṣaḥīḥ al-Bukhārī, nos. 1212, 3520, 3521, 4623; Ṣaḥīḥ Muslim, no. 2856"
 ---
 
 # ʿAmr b. Luḥayy (عمرو بن لحي)
@@ -23,7 +23,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:177–178); Ṣaḥīḥ al-B
 
 ## Lineage
 
-He was ʿAmr b. Luḥayy b. Qamaʿah b. Khindif.[^bukh3520] In another report the Prophet ﷺ called him ʿAmr b. ʿĀmir b. Luḥayy al-Khuzāʿī.[^bukh3521] It is also said that he was a descendant of Qamaʿah, as ʿAmr b. Luḥayy b. Qamaʿah b. [[Ilyās b. Muḍar|Ilyās]].[^s1.288]
+He was ʿAmr b. Luḥayy b. Qamaʿah b. Khindif.[^bukh3520] In another report the Prophet ﷺ called him ʿAmr b. ʿĀmir b. Luḥayy al-Khuzāʿī.[^bukh3521] Khindif was Laylā, the mother of the sons of [[Ilyās b. Muḍar|Ilyās]], and Qamaʿah was the name given to her son ʿUmayr. It is said that among the descendants of Qamaʿah was ʿAmr b. Luḥayy b. Qamaʿah b. Ilyās.[^s1.288]
 
 ## Change of the religion of Ismāʿīl
 
@@ -35,7 +35,7 @@ The Prophet ﷺ told Aktham b. al-Jawn al-Khuzāʿī that he had seen ʿAmr drag
 
 ʿAmr also set up the idol Manāt on the side of the sea, at al-Mushallal next to Qudayd.[^musl1277b] He told [[Quraysh]] and [[Banū Kinānah|Kinānah]] that the Lord passed the winter at [[al-Ṭāʾif]] with [[al-Lāt]] and the summer with al-ʿUzzā. They therefore venerated al-ʿUzzā, built a house for it and brought it offerings as they did to the Kaʿbah.[^s6.196]
 
-He was also the first to set loose the *sawāʾib*.[^bukh3521][^bukh4623] A *sāʾibah* was an animal let loose for the idols, on which nothing was loaded.[^bukh3521] The Prophet ﷺ, speaking after the prayer for an eclipse of the sun, said that he had seen in Jahannam ʿAmr b. Luḥayy, who had set loose the *sawāʾib*.[^bukh1212]
+He was also the first to set loose the *sawāʾib*.[^bukh3521][^bukh4623] A *sāʾibah* was an animal let loose for their gods, on which nothing was loaded.[^bukh3521] The Prophet ﷺ, speaking after the prayer for an eclipse of the sun, said that he had seen in Jahannam ʿAmr b. Luḥayy, who had set loose the *sawāʾib*.[^bukh1212]
 
 ## Other accounts of the origin of idol worship
 
