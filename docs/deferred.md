@@ -4691,3 +4691,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.443.05 — the print has «ابن سعيد» and «المزي»; reading taken: the names as printed
 - 2027-01-01 · ledger · K1014.06 — «ما رأينا الشمس ستا» names no unit; reading taken: "six (days)"
 - 2027-01-01 · ledger · M896.01 — «إليه» has no antecedent in the report; reading taken: "toward it", not identified
+- 2027-01-01 · rewrite · S8.344.05 — the reply «إنك لجريء. ألمضر؟» is printed as al-Mughīrah's, who is not otherwise in the report; reading taken: no speaker named
+- 2027-01-01 · rewrite · S9.442.01 — «أبو سفيان» who came for Muḍar is given no father's name; reading taken: "Abū Sufyān", not linked
