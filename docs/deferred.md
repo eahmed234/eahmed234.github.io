@@ -5091,3 +5091,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Nuʿmān b. Muqarrin
 - 2027-01-01 · ledger · I6.357.12 — how far «ذكر ذلك ابن سعد» reaches back into the words quoted from Ibn ʿAbd al-Barr; reading taken: Ibn Saʿd is recorded only after the death year, as printed
 - 2027-01-01 · ledger · I6.358.02 — «وهذا يعرف بالنعمان بن مقرن» may mean the man or the report; reading taken: rendered "this is known as al-Nuʿmān b. Muqarrin", neither named
+- 2027-01-01 · rewrite · I6.357.09, M1731.01 — the narrator is «مسلم بن الهيضم» in al-Iṣābah and «مسلم بن هيصم» in Muslim; reading taken: each written as its page prints it
