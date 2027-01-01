@@ -5149,3 +5149,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.48.06 — «شهد الجابية مع عمر» follows al-Qaʿqāʿ's name and may be said of either him or his father; reading taken: the note does not mention al-Jābiyah
 - 2027-01-01 · ledger · S6.186.08 — the chief is printed «رفاعة بن قبس», apparently for Qays; reading taken: the note calls him Rifāʿah
 - 2027-01-01 · ledger · I4.50.02 — the print of Ibn ʿAsākir's correction of al-Baghawī is muddled; reading taken: the note says only that he considered the attribution an error
+
+## Labīd b. Rabīʿah
+- 2027-01-01 · ledger · I5.501.04 — the speaker of «قال: وكان عمره» (al-ʿAskarī or al-Marzubānī) is not clear; reading taken: no speaker named
+- 2027-01-01 · ledger · I5.501.08 — «وهو القائل القصيدة» may or may not still be Abū ʿUmar's words; reading taken: «وهو» is Labīd, and the clause is not attributed to Abū ʿUmar
+- 2027-01-01 · ledger · I5.502.11 — «فلما أخذ لبيد عطاء آخر حتى مات» does not parse, apparently for «فما أخذ»; reading taken: not to be used in a note
