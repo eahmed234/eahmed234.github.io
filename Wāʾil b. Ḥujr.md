@@ -39,7 +39,7 @@ The Prophet ﷺ returned his greeting, spread his cloak and seated him on it, th
 
 ## Muʿāwiyah and the land
 
-The Prophet ﷺ told [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ to lodge Wāʾil at al-Ḥarrah. Wāʾil rode while Muʿāwiyah walked beside him, and Muʿāwiyah, suffering from the scorching ground, asked to ride behind him. Wāʾil answered that he was not one of those who ride behind kings. Muʿāwiyah then asked for his sandals and was refused them too; when he said that the ground had burned his feet, Wāʾil told him to walk in the shade of his she-camel, which was honour enough for him.[^s6.431][^s6.432]
+The Prophet ﷺ told [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ to lodge Wāʾil at al-Ḥarrah. Wāʾil rode while Muʿāwiyah walked beside him, and Muʿāwiyah, suffering from the scorching ground, asked to ride behind him. Wāʾil answered that Muʿāwiyah was not one of those who ride behind kings. Muʿāwiyah then asked for his sandals and was refused them too; when he said that the ground had burned his feet, Wāʾil told him to walk in the shade of his she-camel, which was honour enough for him.[^s6.431][^s6.432]
 
 Wāʾil had asked the Prophet ﷺ for land, and the Prophet ﷺ granted him land in Ḥaḍramawt and sent Muʿāwiyah with him to allot it.[^i6.466][^s9.35] In other reports it was on this errand that Muʿāwiyah asked to ride behind him.[^i6.467][^s9.35] When Wāʾil wished to return to his country, the Prophet ﷺ wrote him a document.[^s6.432]
 
