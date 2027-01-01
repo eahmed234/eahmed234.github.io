@@ -20,7 +20,7 @@ The Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ made gran
 
 ## Houses in Madīnah
 
-When the Prophet ﷺ came to Madīnah he granted people land for houses. A clan of [[Banū Zuhrah]] called Banū ʿAbd Zuhrah asked him to turn Ibn Umm ʿAbd away from them. He answered: "Why then did Allāh send me? Allāh does not sanctify a community in which the weak one's right is not taken for him."[^s9.35] ʿAmr b. Ḥurayth ﵁ related that he marked out ground in Madīnah with a bow, saying, "I will give you more, I will give you more."[^s9.37]
+When the Prophet ﷺ came to Madīnah he granted people land for houses. A clan of [[Banū Zuhrah]] called Banū ʿAbd Zuhrah asked him to turn Ibn Umm ʿAbd away from them. He answered: "Why then did Allāh send me? Allāh does not sanctify a community in which the weak one's right is not taken for him."[^s9.35] ʿAmr b. Ḥurayth ﵁ related that the Prophet ﷺ marked out ground in Madīnah with a bow, saying, "I will give you more, I will give you more."[^s9.37]
 
 The sons of Ṣuhayb, the freedman of Ibn Judʿān, claimed two houses and a room on the ground that the Messenger of Allāh ﷺ had given them to Ṣuhayb. Marwān asked who would testify for them, and they named [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵁. He testified to the gift, and Marwān ruled in their favour on his testimony.[^bukh2624]
 
@@ -33,8 +33,6 @@ The sons of Ṣuhayb, the freedman of Ibn Judʿān, claimed two houses and a roo
 ## The land of al-Zubayr
 
 The Prophet ﷺ granted [[al-Zubayr b. al-ʿAwwām|al-Zubayr]] ﵁ land from the property of Banū al-Naḍīr.[^bukh3151] [[Asmāʾ bint Abī Bakr]] ﵂, al-Zubayr's wife, related that when he married her he owned no property, slave or anything else on earth apart from a water camel and his horse, and that she used to feed the horse and draw water.[^bukh5224] She used to carry date stones on her head from the land that had been granted to him, which was two thirds of a *farsakh* away,[^bukh3151][^musl2182] a *farsakh* being three miles.[^musl2182e] One day, as she was carrying them, she met the Messenger of Allāh ﷺ with a group of the Anṣār. He called her and made his camel kneel to carry her behind him, but she was too shy to travel with the men.[^bukh5224]
-
-Another report from Asmāʾ puts the distance of the land at three *farsakhs*.[^s9.36]
 
 He also granted al-Zubayr date palms.[^s9.36] In another report he granted him the extent of his horse's run in a land called Dāwī. Al-Zubayr ran the horse until it stopped and then threw his whip, and the Prophet ﷺ said, "Give him up to where the whip reached."[^s9.36]
 

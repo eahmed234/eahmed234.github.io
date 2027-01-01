@@ -4868,3 +4868,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S9.39.10 — the Tamīm al-Dārī document prints «وأخواته» (sisters, or a slip for brothers); reading taken: "brothers", as the ledger has it
 - 2027-01-01 · rewrite · S9.36.03 — the letter to Qays prints «زبيب خيران» (ledger reads Khaywān); reading taken: the place is not named in the note
 - 2027-01-01 · verify · S9.39.10 — «وأخواته» again (replaces the "brothers" reading above); reading taken: the note says "his kin"
+- 2027-01-01 · fix · S9.36.07 — «ثلاثة فراسخ», ascribed to the two Shaykhs, whose own text has «ثلثي فرسخ» (replaces the "both recorded" reading above); reading taken: the note gives only two thirds of a farsakh
