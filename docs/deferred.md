@@ -5188,3 +5188,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Ṭuʿaymah b. ʿAdī
 - 2027-01-01 · fix · K 4072, I 1:570 — al-Bukhārī prints «طعيمة بن عدي بن الخيار», while *al-Iṣābah* gives the line of Ṭuʿaymah's brother's son as «جبير بن مطعم بن عدي بن نوفل بن عبد مناف», with no al-Khiyār; reading taken: the note calls him Ṭuʿaymah b. ʿAdī, without "b. al-Khiyār", and the `lineage` field is removed
+
+## Abū al-Bakhtarī b. Hishām
+- 2027-01-01 · ledger · S4.49.62 — whether the explanation of the prohibition is part of the report from Ibn Isḥāq or al-Ṣāliḥī's own; reading taken: no speaker named for it
+- 2027-01-01 · ledger · S4.49.71 — how far Ibn ʿUqbah's words extend; reading taken: the sword report is kept inside his statement
+- 2027-01-01 · ledger · I1.221.01 — *al-Iṣābah* gives his name as «العاص بن هاشم», against «بن هشام» by which he is known; reading taken: kept as printed, "al-ʿĀṣ b. Hāshim"
+- 2027-01-01 · rewrite · S2.437.04 — the man who struck Abū Jahl with a whip is named only «أبو البختري»; reading taken: told in this note as Abū al-Bakhtarī b. Hishām
