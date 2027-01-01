@@ -5013,3 +5013,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.476.07 — who «قالوا» are before the brotherhood, and whether the sentence on the son is theirs; reading taken: "they said", no one named
 - 2027-01-01 · ledger · I4.476.13 — the print has «قضى باليمن مع الشاهد»; reading taken: «باليمين», the oath together with the witness, not Yemen
 - 2027-01-01 · rewrite · B12.185.01 — the «عمارة بن حزم» whose head was sent to ʿAbd al-Malik cannot be the man killed at al-Yamāmah, and the page does not identify him; reading taken: not used in the note
+## al-Nuʿmān b. Bashīr
+- 2027-01-01 · ledger · B11.682.01 — the year of his death: 64 (*al-Bidāyah*), 65 (I6.347.06), 66, 60; reading taken: all views kept with whose they are
+- 2027-01-01 · ledger · B11.681.01 — «فلما تمرون أهل حمص» is an unusual verb; reading taken: when the people of Ḥimṣ went over to Marwān
