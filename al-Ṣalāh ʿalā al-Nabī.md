@@ -50,7 +50,7 @@ Other Companions report other forms:
 - Abū Ḥumayd al-Sāʿidī: "O Allāh, bless Muḥammad and his wives and offspring as You blessed the family of Ibrāhīm," and likewise with "send blessings".[^s12.434]
 - [[Ṭalḥah b. ʿUbaydillāh]], in a report of a man who asked the Prophet: blessing for Muḥammad "as You blessed Ibrāhīm", then blessings for Muḥammad and his family.[^s12.435]
 - [[Abū Hurayrah]]: a form that joins blessing and blessings upon Muḥammad and his family "as You blessed and sent blessings on Ibrāhīm and the family of Ibrāhīm in all the worlds".[^s12.435]
-- [[Zayd b. Khārijah]], who was told: "Invoke blessing on me, strive in supplication," and then a form like these.[^s9.278][^s12.435] The narrator's name is also given as [[Zayd b. Ḥārithah]], or as Khārijah b. Zayd; Aḥmad and ʿAlī b. al-Madīnī preferred the narration of Zayd over that of Khārijah.[^s12.435]
+- [[Zayd b. Khārijah]], who was told: "Invoke blessing on me, strive in supplication," and then a form like these.[^s9.278][^s12.435] The narrator's name is also given as Zayd b. Ḥārithah, or as Khārijah b. Zayd; Aḥmad and ʿAlī b. al-Madīnī preferred the narration of Zayd over that of Khārijah.[^s12.435]
 
 A man once asked how to bless him "when we are in our prayer", and was told to say: "O Allāh, bless Muḥammad, the unlettered Prophet, and the family of Muḥammad, as You blessed Ibrāhīm."[^s12.433] Kaʿb also reported that the Prophet himself used to say such a blessing in the prayer.[^s12.434]
 
@@ -84,7 +84,7 @@ Ibn al-Qayyim observed that the reward is of the same kind as the deed: whoever 
 
 In one report an angel given the hearing of all creatures stands at his grave and tells him the name of each person who blesses him and of that person's father.[^s12.427][^s12.428] Al-Sakhāwī noted that every chain of it runs through Nuʿaym b. Ḍamḍam from ʿImrān b. al-Ḥimyarī. One of its narrators is disputed: al-Mundhirī called him unknown, while it is answered that al-Bukhārī knew him and said he is not corroborated, and that Ibn Ḥibbān counted him among trustworthy Successors.[^s12.428]
 
-Other reports carry weak chains: that a man who complained of poverty was told that on entering his house he should give the greeting of peace, whether or not anyone was in it, then greet the Prophet and recite *Qul huwa Allāhu aḥad* once, and that Allāh then poured provision on him until it reached his neighbours and relatives; that blessing him benefits a person's child and grandchild;[^s12.428] and that a blessing earns a *qīrāṭ* of reward as great as Uḥud.[^s12.428][^s12.429]
+Other reports carry weak chains: that a man who complained of poverty was told that on entering his house he should give the greeting of peace, whether or not anyone was in it, then greet the Prophet and recite *Qul huwa Allāhu aḥad* once, and that Allāh then poured provision on him until it reached his neighbours and relatives; and that blessing him benefits the one who does it, his child and his grandchild.[^s12.428]
 
 ## His command to invoke it
 
@@ -118,7 +118,7 @@ The reason given for the command is that Friday is the best day of the week: sin
 
 ## Ruling
 
-The scholars differ on how far the command binds. Ibn Jarīr al-Ṭabarī held it recommended without restriction and claimed consensus; some scholars took this to concern what is above a single time, which must be its meaning, since Ibn al-Qaṣṣār and others transmitted a consensus that it is obligatory in general, once at least sufficing. Ibn ʿAbd al-Barr transmitted a consensus that it is an obligation on every believer. It is said to be obligatory once in a lifetime, like the declaration of Allāh's oneness. Al-Qurṭubī said there is no dispute about that much, and that at all times it is due as the emphasised sunnahs are, a view in which Ibn ʿAṭiyyah preceded him.[^s12.411] Obligation once in a lifetime is reported of the Ḥanafīs and transmitted from Mālik, al-Thawrī and al-Awzāʿī, and al-Qāḍī ʿIyāḍ and Ibn ʿAbd al-Barr called it the view of the majority of the community.[^s12.422]
+The scholars differ on how far the command binds. Ibn Jarīr al-Ṭabarī held it recommended without restriction and claimed consensus; some scholars took this to concern what is above a single time, and [[al-Suhaylī]] held that it must be so taken, since Ibn al-Qaṣṣār and others transmitted a consensus that it is obligatory in general, once at least sufficing. Ibn ʿAbd al-Barr transmitted a consensus that it is an obligation on every believer. It is said to be obligatory once in a lifetime, like the declaration of Allāh's oneness. Al-Qurṭubī said there is no dispute about that much, and that at all times it is due as the emphasised sunnahs are, a view in which Ibn ʿAṭiyyah preceded him.[^s12.411] Obligation once in a lifetime is reported of the Ḥanafīs and transmitted from Mālik, al-Thawrī and al-Awzāʿī, and al-Qāḍī ʿIyāḍ and Ibn ʿAbd al-Barr called it the view of the majority of the community.[^s12.422]
 
 It is also said to be obligatory in the last sitting of the prayer, the school of al-Shāfiʿī; or in the *tashahhud*, the view of al-Shaʿbī and Ibn Rāhawayh; or somewhere in the prayer without a fixed place. It is said that it must be invoked often, without a set number, and some Mālikīs held it a general obligation tied to no number or time. Al-Ṭaḥāwī, al-Ḥalīmī and others are reported to have held it obligatory whenever he is mentioned, which Ibn al-ʿArabī called the most cautious view; it is also said, once in each gathering, or in every supplication.[^s12.412]
 
@@ -160,7 +160,6 @@ In the words "a witness or an intercessor", the "or" is not a narrator's doubt, 
 [^s12.426]: *Subul al-Hudā*, 12:426.
 [^s12.427]: *Subul al-Hudā*, 12:427.
 [^s12.428]: *Subul al-Hudā*, 12:428.
-[^s12.429]: *Subul al-Hudā*, 12:429.
 [^s12.430]: *Subul al-Hudā*, 12:430.
 [^s12.431]: *Subul al-Hudā*, 12:431.
 [^s12.432]: *Subul al-Hudā*, 12:432.

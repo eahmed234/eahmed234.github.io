@@ -4874,3 +4874,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S12.435.02 — which Khārijah b. Zayd is meant in Ibn Abī ʿĀṣim's chain is not stated; reading taken: named without a link
 - 2027-01-01 · rewrite · S12.428.03 — which narrator (Nuʿaym or ʿImrān) is called unknown, and whose «قلت» answers; reading taken: "one of its narrators", no speaker named for the answer
 - 2027-01-01 · rewrite · S12.434.01 — al-Bukhārī is said to read «على إبراهيم وعلى آل إبراهيم», no. 6357 reads «على آل إبراهيم»; reading taken: "another narration of al-Bukhārī"
+- 2027-01-01 · fix · S 12:429 (S12.429.01) — «من صلى صلاة» has no «علي», so it may mean any prayer or a word may have dropped from the print; reading taken: the *qīrāṭ* report is left out of the note
