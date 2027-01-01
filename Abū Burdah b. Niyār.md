@@ -40,13 +40,17 @@ The name al-Ḥārith b. ʿAmr arose from al-Barāʾ's words "I met my maternal 
 
 There is also an Abū Burdah described as the maternal uncle of Jumayʿ b. ʿUmayr. In one chain Saʿīd b. ʿUmayr b. ʿUtbah b. Niyār narrates from his paternal uncle, who is Abū Burdah b. Niyār. Ibn Ḥajar did not know whether these were one man, about whose name there was disagreement, or two.[^i7.32]
 
+## The pledge of al-ʿAqabah
+
+Abū Burdah, an ally of [[Banū Ḥārithah]] of the Anṣār, was among those who gave the pledge on the night of the third ʿAqabah.[^s3.213][^s3.221]
+
 ## Campaigns
 
 At [[Ghazwat Badr al-Kubrā|Badr]] he brought the Prophet ﷺ three heads. He said that he had killed two of the men, and that he had seen a tall white man strike the third, whose head he then took. The Prophet ﷺ told him: "That was so-and-so of the angels."[^s4.41]
 
 On the march to [[Ghazwat Uḥud|Uḥud]] his horse swished its tail, which caught the hook of his sword and drew it. The Prophet ﷺ, who liked a good omen and did not draw bad ones, said: "Owner of the sword, sheathe your sword; I think the swords will be drawn today, and drawn often."[^s4.188] The Muslims had only two horses at Uḥud: the Prophet's ﷺ horse al-Sakb and a horse of Abū Burdah's called Mulāwiḥ.[^s7.396]
 
-At the beginning of Rabīʿ al-Ākhir of 6 AH he was one of ten men whom the Prophet ﷺ sent with [[Muḥammad b. Maslamah]] ﵁ to Dhū al-Qaṣṣah. They arrived by night, and the people there, a hundred men, lay in wait until they were asleep and then surrounded them.[^s6.79]
+At the beginning of Rabīʿ al-Ākhir of 6 AH he was one of ten men whom the Prophet ﷺ sent with [[Muḥammad b. Maslamah]] ﵁ to Dhū al-Qaṣṣah. They arrived by night, and the people there, a hundred men, lay in wait until they were asleep and then surrounded them. The two sides shot at one another for part of the night, then the Bedouin charged with spears and killed those who remained, and Muḥammad b. Maslamah fell wounded.[^s6.79]
 
 ### The man with the Prophet's ﷺ sword
 
@@ -83,6 +87,8 @@ He took part with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ in all his wars and die
 [^bukh955]: *Ṣaḥīḥ al-Bukhārī*, no. 955.
 [^bukh6848]: *Ṣaḥīḥ al-Bukhārī*, no. 6848; also *Ṣaḥīḥ Muslim*, no. 1708.
 [^musl1961]: *Ṣaḥīḥ Muslim*, no. 1961.
+[^s3.213]: *Subul al-Hudā*, 3:213.
+[^s3.221]: *Subul al-Hudā*, 3:221.
 [^s4.41]: *Subul al-Hudā*, 4:41, from al-Wāqidī and al-Bayhaqī.
 [^s4.188]: *Subul al-Hudā*, 4:188.
 [^s5.315]: *Subul al-Hudā*, 5:315–316, from al-Wāqidī.
