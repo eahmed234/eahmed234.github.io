@@ -5137,3 +5137,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.207.10 — «ومات سنة إحدى وستين» follows Abū Barzah's prayer; whose death it is and who says so is unclear; reading taken: the entry records that it then gives 61, without a speaker
 - 2027-01-01 · verify · S5.439.81 — *Subul* 5:439 prints «إني لأجد الرهط», apparently for «أحد»; reading taken: Ibn Mughaffal said he was one of the group named in al-Tawbah 9:92
 - 2027-01-01 · fix · I 4:206–207 — «ربيعة بن عدي، وقيل عدي بن ثعلبة»: the second form is printed like the first, so what differs is unclear; reading taken: the note says another form is also given at ʿAdī, without spelling it
+
+## Jābir b. Samurah
+- 2027-01-01 · ledger · I1.543.07 — whether «نزل الكوفة… وتوفي… سنة أربع وسبعين» still belongs to Ibn al-Sakan's words is not marked; reading taken: stated by the entry, no speaker named
