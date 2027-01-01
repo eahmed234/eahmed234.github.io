@@ -2,7 +2,7 @@
 
 - pages read: the reports of al-Bukhārī and Muslim whose numbers the editors give on *Subul* 8:409–441, as printed by `audit.py --page K` / `M`; those telling this note's subject are entered (the rest are listed in `review/Ṣawm al-Nabī.sahihayn.md`).
 - taḥqīq: Muslim editor's notes at nos. 1106 and 1174 only.
-- feeds: Ṣawm al-Nabī, ʿAbdullāh b. Abī Awfā
+- feeds: Ṣawm al-Nabī, ʿAbdullāh b. Abī Awfā, Jābir b. Samurah
 - skipped: isnāds; chapter headings and the unnumbered matter under them; repeated wordings that add nothing; the other editor's notes.
 - unsettled: M1156.01 (the print «إن صام معلوما» lacks a word for "month").
 

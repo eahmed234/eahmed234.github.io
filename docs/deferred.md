@@ -5149,3 +5149,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.48.06 — «شهد الجابية مع عمر» follows al-Qaʿqāʿ's name and may be said of either him or his father; reading taken: the note does not mention al-Jābiyah
 - 2027-01-01 · ledger · S6.186.08 — the chief is printed «رفاعة بن قبس», apparently for Qays; reading taken: the note calls him Rifāʿah
 - 2027-01-01 · ledger · I4.50.02 — the print of Ibn ʿAsākir's correction of al-Baghawī is muddled; reading taken: the note says only that he considered the attribution an error
+## Jābir b. Samurah
+- 2027-01-01 · ledger · I1.543.07 — whether «نزل الكوفة… وتوفي… سنة أربع وسبعين» still belongs to Ibn al-Sakan's words is not marked; reading taken: stated by the entry, no speaker named
+- 2027-01-01 · ledger · I3.149.01 — *al-Iṣābah* 3:149 prints «زباب» where 1:542 has «رئاب» in the same lineage; reading taken: each kept as printed in the ledger, the note's nasab follows his own entry (1:542)

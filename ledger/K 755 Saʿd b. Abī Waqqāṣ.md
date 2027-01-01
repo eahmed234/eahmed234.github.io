@@ -2,7 +2,7 @@
 
 - pages read: K 755 (1:151), 1295 (2:81), 3700 (5:15–18), 3925 (5:66), 4054–4057 (5:96–97), 4303 (5:151).
 - taḥqīq: none.
-- feeds: Saʿd b. Abī Waqqāṣ
+- feeds: Saʿd b. Abī Waqqāṣ, Jābir b. Samurah
 - skipped: isnāds; the parts of K 3700 about ʿUmar's stabbing, debt and burial; K 4056–4057 (the same report as K 3725).
 - unsettled: none.
 
