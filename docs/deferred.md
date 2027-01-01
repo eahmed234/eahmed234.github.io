@@ -5140,3 +5140,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Jābir b. Samurah
 - 2027-01-01 · ledger · I1.543.07 — whether «نزل الكوفة… وتوفي… سنة أربع وسبعين» still belongs to Ibn al-Sakan's words is not marked; reading taken: stated by the entry, no speaker named
+- 2027-01-01 · ledger · I3.149.01 — *al-Iṣābah* 3:149 prints «زباب» where 1:542 has «رئاب» in the same lineage; reading taken: each kept as printed in the ledger, the note's nasab follows his own entry (1:542)
