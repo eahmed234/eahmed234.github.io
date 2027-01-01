@@ -40,7 +40,7 @@ When the riders of Tamīm came to the Prophet ﷺ, [[Abū Bakr al-Ṣiddīq|Abū
 
 ## Ḥunayn
 
-At Ḥunayn the Prophet ﷺ prayed the noon prayer and sat by a tree, and ʿUyaynah came demanding vengeance for the blood of ʿĀmir b. al-Aḍbaṭ al-Ashjaʿī. Al-Aqraʿ defended the killer, Muḥallim b. Jaththāmah, because of his standing in Khindif.[^s5.339] In one report al-Aqraʿ reproached [[Quraysh]] for refusing the Prophet ﷺ a slain man through whom he might make peace between the people, and warned that they would incur the anger of the Prophet ﷺ and of Allāh; he swore that unless they gave way he would bring fifty men of Banū Layth to testify, and would have the blood go unavenged.[^s5.339][^s5.340] The blood-money was then accepted.[^s5.339][^s5.340]
+At Ḥunayn the Prophet ﷺ prayed the noon prayer and sat by a tree, and ʿUyaynah came demanding vengeance for the blood of ʿĀmir b. al-Aḍbaṭ al-Ashjaʿī. Al-Aqraʿ defended the killer, Muḥallim b. Jaththāmah, because of his standing in Khindif.[^s5.339] In one report al-Aqraʿ reproached those who were refusing the Prophet ﷺ a slain man through whom he might make peace between the people, and warned that they would incur the anger of the Prophet ﷺ and of Allāh; he swore that unless they gave way he would bring fifty men of Banū Layth to testify, and would have the blood go unavenged.[^s5.339][^s5.340] The blood-money was then accepted.[^s5.339][^s5.340]
 
 When the Prophet ﷺ returned the captives, al-Aqraʿ refused to give up his share for himself and Banū Tamīm.[^s5.393] The Prophet ﷺ then promised six camels for each captive, from the first spoils that Allāh would grant, to whoever held to his right, and the Muslims returned the women and children; none held back except ʿUyaynah.[^s5.393]
 
@@ -48,7 +48,7 @@ In the [[Qismat Ghanāʾim Ḥunayn bi-al-Jiʿrānah|division of the spoils]] th
 
 ## With the Prophet ﷺ
 
-When [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ sent a piece of unrefined gold from Yemen, the Prophet ﷺ divided it among four men, al-Aqraʿ among them. Quraysh and the [[al-Anṣār|Anṣār]] were angered that he gave to the chiefs of Najd and left them, and he said that he did so to win those men's hearts.[^bukh3344][^musl1064]
+When [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ sent a piece of unrefined gold from Yemen, the Prophet ﷺ divided it among four men, al-Aqraʿ among them. [[Quraysh]] and the [[al-Anṣār|Anṣār]] were angered that he gave to the chiefs of Najd and left them, and he said that he did so to win those men's hearts.[^bukh3344][^musl1064]
 
 Al-Aqraʿ said to the Prophet ﷺ that those who had pledged allegiance to him from Aslam, [[Banū Ghifār|Ghifār]] and [[Muzaynah]] were only robbers of the pilgrims, and the narrator adds [[Juhaynah]] with some doubt. The Prophet ﷺ asked whether, if those tribes were better than Banū Tamīm, Banū ʿĀmir, Asad and [[Ghaṭafān]], the latter would have lost. Al-Aqraʿ said yes, and the Prophet ﷺ swore that the former were indeed better than they.[^bukh3516][^musl2522]
 
@@ -66,7 +66,7 @@ There are differing accounts of his death. Ibn Durayd relates that ʿAbdullāh b
 
 ## Disputed points
 
-The report that al-Aqraʿ himself called from behind the chambers comes through [[Abū Salamah b. ʿAbd al-Raḥmān]]. Ibn Mandah holds it sounder that Abū Salamah related it without taking it from al-Aqraʿ. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that one version states that Abū Salamah heard it from al-Aqraʿ, which indicates that al-Aqraʿ lived to a late date.[^i1.253]
+One route of the report that al-Aqraʿ himself called from behind the chambers is through [[Abū Salamah b. ʿAbd al-Raḥmān]]. Ibn Mandah holds it sounder that Abū Salamah related it without taking it from al-Aqraʿ. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] notes that one version states that Abū Salamah heard it from al-Aqraʿ, which indicates that al-Aqraʿ lived to a late date.[^i1.253]
 
 The story of the land grant has a sound chain down to ʿAbīdah al-Salmānī, but ʿAlī b. al-Madīnī judges it broken, since ʿAbīdah did not witness the event.[^i1.254]
 
