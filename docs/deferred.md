@@ -5206,3 +5206,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I6.164.02 — «لما قتل عامر قتيل من رهط مكرز» is ungrammatical, and the man is ʿĀmir b. al-Mulawwaḥ here but ʿĀmir b. Yazīd at *Subul* 5:74; reading taken: ʿĀmir had killed a man of Mikraz's kin; the two names not identified with each other
 - 2027-01-01 · ledger · I6.164.03 — «اجعلوا القيد في رجل مكان رجليه», perhaps a misprint for «رجلي»; reading taken: as printed, Mikraz not said to have taken Suhayl's place
 - 2027-01-01 · ledger · M1807.01 — the Mikraz of al-ʿAbalāt brought in by ʿĀmir b. al-Akwaʿ is given no father's name, and Mikraz b. Ḥafṣ is of Banū ʿĀmir b. Luʾayy; reading taken: not stated to be the same man
+
+## Sallām b. Mishkam
+- 2027-01-01 · rewrite · S5.138.08 — the kunyah «أبا رافع» is given to Sallām b. Mishkam, elsewhere Abū Rāfiʿ is Sallām b. Abī al-Ḥuqayq; reading taken: reported as what al-Ḥārith called him, not used as his kunyah
+- 2027-01-01 · rewrite · S5.138.09 — it is unclear whether «وهو نبي مرسل … وآخر بخيابر» continues Sallām's words or al-Ḥārith's; reading taken: only the sentence on envy is attributed to Sallām, the rest left out
