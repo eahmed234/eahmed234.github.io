@@ -5185,3 +5185,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Mundhir b. Sāwā
 - 2027-01-01 · ledger · I6.170.09 — *al-Iṣābah* 6:170 prints «أبو جعفر الطبراني» as the authority for al-Mundhir's death near that of the Prophet ﷺ; reading taken: kept as printed, no correction
+
+## Mikraz b. Ḥafṣ
+- 2027-01-01 · ledger · I6.163.06 — the verse line «بأذواد كرام … عربها لا المواليا» is unclear in print (manuscript أ has «عدتهن»); reading taken: only its general content, no full rendering
+- 2027-01-01 · ledger · I6.164.01 — the end of the second verse, «حتى تديروا الأمانيا», is unclear; reading taken: left unrendered
+- 2027-01-01 · ledger · I6.164.02 — «لما قتل عامر قتيل من رهط مكرز» is ungrammatical, and the man is ʿĀmir b. al-Mulawwaḥ here but ʿĀmir b. Yazīd at *Subul* 5:74; reading taken: ʿĀmir had killed a man of Mikraz's kin; the two names not identified with each other
+- 2027-01-01 · ledger · I6.164.03 — «اجعلوا القيد في رجل مكان رجليه», perhaps a misprint for «رجلي»; reading taken: as printed, Mikraz not said to have taken Suhayl's place
+- 2027-01-01 · ledger · M1807.01 — the Mikraz of al-ʿAbalāt brought in by ʿĀmir b. al-Akwaʿ is given no father's name, and Mikraz b. Ḥafṣ is of Banū ʿĀmir b. Luʾayy; reading taken: not stated to be the same man
