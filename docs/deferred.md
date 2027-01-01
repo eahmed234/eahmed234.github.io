@@ -4855,3 +4855,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S12.130.01 — «وهو ضعيف» may judge the report on sun-heated water or only ʿĀmir's route; reading taken: "a weak report"
 - 2027-01-01 · verify · S12.169.08 — al-Māzarī's words may end before «وليست هي المؤثرة»; reading taken: the sentence on the spirit names no one
 - 2027-01-01 · verify · S12.168.06 — ʿĀmir's account of the cure and that of Muḥammad and al-Zuhrī are run together on the page; reading taken: the rebuke and washing are given as "another version of the account", without saying where that version ends
+
+## Iqṭāʿāt al-Nabī
+- 2027-01-01 · ledger · S9.35.03 — who asks for the sandal in Wāʾil's report is garbled («فقلت، أعطني نعلك»); reading taken: as printed
+- 2027-01-01 · ledger · S9.36.04 — name of al-Zubayr's land printed «داوي»; reading taken: "Dāwī", as printed
+- 2027-01-01 · ledger · S9.36.07 — al-Zubayr's land is "three farsakhs" away in Subul, two thirds of a farsakh in al-Bukhārī 3151 and Muslim 2182; reading taken: both recorded, the Ṣaḥīḥayn lead
+- 2027-01-01 · ledger · S9.37.02 / S9.38.02 — Mujjāʿah's land is printed «العوذة», «الغورة», «العورة»; reading taken: each as printed
+- 2027-01-01 · ledger · S9.38.10 — unclear where al-Baghawī's version ends and what «فلا إذن» answers; reading taken: as printed
+- 2027-01-01 · ledger · S9.39.05 — «البقيع» in Subul, «النقيع» in al-Bukhārī 2370; reading taken: each as printed
+- 2027-01-01 · ledger · S9.40.13 — gloss of «الحضر» printed «العدد»; reading taken: as printed, not to be used
+- 2027-01-01 · ledger · S9.41.02 / S9.41.03 — gharīb prints «العوزة» and «الغميم … رابع», against «العوذة» and «العميم» in the text; reading taken: as printed
