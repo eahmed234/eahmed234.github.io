@@ -44,7 +44,7 @@ When the delegates wished to leave, the Prophet ﷺ gave an order to [[Bilāl b.
 
 ## The funeral prayer
 
-The author of *al-Nūr* suggests that the dead man may have been Suhayl b. Bayḍāʾ, since the delegation came in the year 9 and Suhayl died in that year, on the return from [[Ghazwat Tabūk|Tabūk]]. To this is added the remark, "I do not know that he prayed a funeral prayer in the mosque except over him."[^s6.344]
+The author of *al-Nūr* suggests that the dead man may have been Suhayl b. Bayḍāʾ, since the delegation came in the year 9 and Suhayl died in that year, on the return from [[Ghazwat Tabūk|Tabūk]]. The same author adds, "I do not know that he prayed a funeral prayer in the mosque except over him."[^s6.344]
 
 [[Muslim|Ṣaḥīḥ Muslim]] has a report that the Prophet ﷺ prayed over Suhayl and his brother in the mosque. It is objected that the brother cannot be Sahl, who according to [[al-Wāqidī]] died after the Prophet ﷺ. Identifying him as Ṣafwān is also doubtful, since Ṣafwān was martyred at [[Ghazwat Badr al-Kubrā|Badr]]. The report in Muslim that mentions Suhayl alone has been judged the correct one, rather than the one that follows it.[^s6.344]
 
