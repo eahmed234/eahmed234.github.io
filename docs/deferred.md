@@ -4784,6 +4784,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.016.08 — «ثم نزل الكوفة سنة ست أو سبع وثمانين» joins the year to his settling there, though it seems to be the death year with a word dropped; reading taken: kept as printed in the entry, and a note should not give it as the date he settled
 - 2027-01-01 · ledger · I4.016.13 — unclear what «وقيل غير ذلك» differs from after his presence at Ḥunayn; reading taken: "something other than that has also been said", no alternative supplied
 - 2027-01-01 · ledger · B12.416.03 — al-Bukhārī is given as dating his death to 89 or 88, while *al-Iṣābah* 4:16 gives the year seven (87) from al-Bukhārī from Abū Nuʿaym; reading taken: both recorded as printed, neither preferred
+- 2027-01-01 · rewrite · S5.70.15 — the page does not make clear whose explanation of the figure 1,300 this is (al-Ḥāfiẓ's, quoted just before, or al-Ṣāliḥī's); reading taken: given as an explanation, no speaker named
 - 2027-01-01 · rewrite · S8.344.05 — the reply «إنك لجريء. ألمضر؟» is printed as al-Mughīrah's, who is not otherwise in the report; reading taken: no speaker named
 - 2027-01-01 · rewrite · S9.442.01 — «أبو سفيان» who came for Muḍar is given no father's name; reading taken: "Abū Sufyān", not linked
 - 2027-01-01 · verify · S8.344.01 — the page reports the readings «بواكي», «هوازن» and «يواكي»; reading taken: "weeping women", with al-Ḥākim's "Hawāzin"; «يواكي» not given
