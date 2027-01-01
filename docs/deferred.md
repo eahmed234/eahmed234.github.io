@@ -4599,6 +4599,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I8.102.01, I8.196.05, S11.165.08 — the pages do not say how Ibn Saʿd's two exchanges fit with ʿĀʾishah's account; reading taken: given as separate reports, no order stated
 - 2026-12-25 · fix · I 8:116, M 2708 — *al-Iṣābah* prints «بشر بن سعيد», Muslim «بسر بن سعيد» (Busr); no ruling covers it; reading taken: Bishr, as printed on the cited page
 
+## Bādhān
+- 2027-01-01 · rewrite · I1.632.02 — Bādhān's steward is printed «أبا نوه» at *al-Iṣābah* 1:632 and Bābawayh at 1:463; reading taken: the note leads with Bābawayh and gives «أبا نوه» as another version, as printed
+
 ## al-Muqawqis
 - 2026-12-25 · ledger · I6.295.02, I6.295.03 — the vowels of «قرقب / قرقوب» are not printed; reading taken: Qarqab and Qarqūb
 - 2026-12-25 · ledger · I6.296.04 — «ولهما أمثال هذا» does not name the two; reading taken: "the two of them", no names in the text
