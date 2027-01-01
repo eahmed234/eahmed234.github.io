@@ -53,7 +53,7 @@ Among his reports is that of the brotherhood the Prophet ﷺ made between [[Salm
 
 He asked ʿAlī whether they had any revelation other than what was in the Book of Allāh. ʿAlī swore that he knew of none, only an understanding of the Qurʾān that Allāh gives a man, and what was in a sheet: the blood-money, the freeing of the captive, and that a Muslim is not killed for an unbeliever.[^bukh3047]
 
-He narrated that [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ came to the Prophet ﷺ from [[Abyssinia|al-Ḥabashah]], and the Prophet ﷺ kissed him between the eyes and said that he did not know which delighted him more, Jaʿfar's arrival or the conquest of [[Khaybar]]. The narrators of this report are trustworthy except Anas b. Muslim, whose narrators still need to be checked.[^s11.106]
+He narrated that [[Jaʿfar b. Abī Ṭālib|Jaʿfar]] ﵁ came to the Prophet ﷺ from [[Abyssinia|al-Ḥabashah]], and the Prophet ﷺ kissed him between the eyes and said that he did not know which delighted him more, Jaʿfar's arrival or the conquest of [[Khaybar]]. The narrators of this report are trustworthy apart from Anas b. Muslim, and its chain still needs to be checked.[^s11.106]
 
 According to a report from him whose narrators are trustworthy except Muḥammad b. Khālid al-Kūfī, he came to the Prophet ﷺ belching after eating *tharīd* (broken bread in broth) with fat meat, and the Prophet ﷺ told him to keep his belching away, for those who eat their fill most in this world will be hungry longest on the Day of Resurrection. Abū Juḥayfah never ate his fill again as long as he lived: if he took a morning meal he took no evening meal, and if he took an evening meal he took no morning meal.[^s7.176]
 

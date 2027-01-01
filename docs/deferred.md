@@ -5154,3 +5154,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I3.149.01 — *al-Iṣābah* 3:149 prints «زباب» where 1:542 has «رئاب» in the same lineage; reading taken: each kept as printed in the ledger, the note's nasab follows his own entry (1:542)
 ## Abū Juḥayfah
 - 2027-01-01 · verify · I6.491.01 — «روى عنه ابنه، وعون» as printed, as though the son and ʿAwn were two (al-Bukhārī names ʿAwn as his son); reading taken: the note says "his son, ʿAwn"
+- 2027-01-01 · fix · S 11:106 — «برجال ثقات غير أنس بن مسلم فيحرر رجاله» is awkward: whether «رجاله» to be checked are the report's narrators or belong to Anas b. Muslim; reading taken: the narrators are trustworthy apart from Anas b. Muslim, and the chain still needs to be checked
