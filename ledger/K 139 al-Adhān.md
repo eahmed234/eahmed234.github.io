@@ -1,6 +1,6 @@
 # al-Adhān — the Ṣaḥīḥayn on the call at al-Muzdalifah
 
-- pages read: Ṣaḥīḥ al-Bukhārī nos. 139, 628, 1673; Ṣaḥīḥ Muslim nos. 1280, 1288 (the reports of the two Shaykhs that *Subul* 8:90–91 quotes and that break off in the print).
+- pages read: Ṣaḥīḥ al-Bukhārī nos. 139, 628, 912, 916, 1673; Ṣaḥīḥ Muslim nos. 1280, 1288 (the reports of the two Shaykhs that *Subul* 8:90–91 quotes and that break off in the print).
 - taḥqīq: the editor's note on Muslim no. 1288.
 - feeds: al-Adhān
 - skipped: isnāds; in Muslim no. 1280 the narrations that mention no call to the prayer, except as entered.
@@ -55,3 +55,17 @@ Saʿīd b. Jubayr: we moved off with Ibn ʿUmar until we came to Jamʿ, and he l
 ### M1288.05 · taḥqīq · verdict
 > وجوابه أنه يجوز أن أبا إسحاق سمعه بالطريقتين، فرواه بالوجهين. وكيف كان فالمتن صحيح لا مقدح فيه
 (Editor:) the answer to it is that Abū Isḥāq may have heard it by both routes and narrated it both ways; in any case the text is sound, with nothing to impugn it.
+
+## al-Sāʾib b. Yazīd: the Friday call
+
+### K912.01 · matn · plain
+> كان النداء يوم الجمعة، أوله إذا جلس الإمام على المنبر، على عهد النبي صلى الله عليه وآله وسلم وأبي بكر وعمر رضي الله عنهما
+al-Sāʾib b. Yazīd: the call on Friday, the first of it, was when the imam sat on the minbar, in the time of the Prophet ﷺ and of Abū Bakr and ʿUmar ﵄.
+
+### K912.02 · matn · plain
+> فلما كان عثمان رضي الله عنه، وكثر الناس، زاد النداء الثالث على الزوراء
+(al-Sāʾib:) when it was ʿUthmān ﵁, and the people had grown many, he added the third call at al-Zawrāʾ.
+
+### K916.01 · matn · plain
+> فلما كان في خلافة عثمان رضي الله عنه وكثروا، أمر عثمان يوم الجمعة بالأذان الثالث، فأذن به على الزوراء، فثبت الأمر على ذلك
+(al-Sāʾib, in another narration:) in the caliphate of ʿUthmān ﵁, when they had grown many, ʿUthmān ordered the third adhān on Friday; it was given at al-Zawrāʾ, and the matter stayed so.

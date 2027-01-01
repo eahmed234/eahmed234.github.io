@@ -1,6 +1,6 @@
 # Hady al-Nabī fī al-Janāʾiz — *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
 
-- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1343, 1344, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315; M 916, 977 (added for gaps found by the blind audit); K 1269, 1319, 2298, 6820; M 1696 (added after a later blind audit); K 1325, M 943, 970, 973 (added after a second blind audit) (each number in full, with the editors' notes).
+- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1343, 1344, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315; M 916, 977 (added for gaps found by the blind audit); K 1269, 1319, 2298, 6820; M 1696 (added after a later blind audit); K 1325, M 943, 970, 973 (added after a second blind audit); K 1280, 1281, 1286, 1287, 1288, 1294, 1296, 1297, 1306 (added after a third blind audit) (each number in full, with the editors' notes).
 - taḥqīq: editors' notes in Muslim on 964, 968 and 974; other word glosses left out.
 - feeds: Hady al-Nabī fī al-Janāʾiz, Faḍālah b. ʿUbayd
 - skipped: isnāds; chapter headings printed under a number; K 4, 5, 6, 6511 and M 662, 666, 669 (not about this subject).
@@ -352,3 +352,23 @@ Yūnus and Ibn Jurayj, from al-Zuhrī, did not say "and he prayed over him".
 ### M1696.01 · matn · plain
 > ثم أمر بها فرجمت. ثم صلى عليها. فقال له عمر: تصلي عليها؟ يا نبي الله! وقد زنت. فقال (لقد تابت توبة لو قسمت بين سبعين من أهل المدينة لوسعتهم
 ʿImrān b. Ḥuṣayn, of a woman of Juhaynah: she was stoned, then he prayed over her. ʿUmar said: "Do you pray over her, when she has committed adultery?" He said: "She has repented with a repentance that, divided among seventy of the people of Madīnah, would suffice them."
+
+### K1280.01 · matn · plain
+> لا يحل لامرأة تؤمن بالله واليوم الآخر أن تحد على ميت فوق ثلاث إلا على زوج، فإنها تحد عليه أربعة أشهر وعشرا
+Umm Ḥabībah heard the Prophet ﷺ say: "It is not lawful for a woman who believes in Allāh and the Last Day to mourn a dead person for more than three days, except a husband, for whom she mourns four months and ten days."
+
+### K1287.01 · matn · plain
+> فلما أصيب عمر، دخل صهيب يبكي، يقول: وا أخاه، وا صاحباه، فقال عمر رضي الله عنه: يا صهيب، أتبكي علي، وقد قال رسول الله صلى الله عليه وآله وسلم: إن الميت يعذب ببعض بكاء أهله عليه؟
+When ʿUmar was wounded, Ṣuhayb came in weeping; ʿUmar said: "Do you weep for me, when the Messenger of Allāh ﷺ has said, 'The dead person is punished for some of his family's weeping over him'?"
+
+### K1288.01 · matn · plain
+> فلما مات عمر رضي الله عنه، ذكرت ذلك لعائشة رضي الله عنها، فقالت: رحم الله عمر، والله ما حدث رسول الله صلى الله عليه وآله وسلم إن الله ليعذب المؤمن ببكاء أهله عليه، ولكن رسول الله صلى الله عليه وآله وسلم قال: إن الله ليزيد الكافر عذابا ببكاء أهله عليه. وقالت: حسبكم القرآن: ﴿ولا تزر وازرة وزر أخرى﴾
+Ibn ʿAbbās mentioned it to ʿĀʾishah after ʿUmar died; she said: "May Allāh have mercy on ʿUmar. By Allāh, the Messenger of Allāh ﷺ did not say that Allāh punishes the believer for his family's weeping over him, but he said that Allāh increases the unbeliever's punishment for his family's weeping over him." And she said: "The Qurʾān suffices you: 'No bearer of burdens bears the burden of another.'"
+
+### K1294.01 · matn · plain
+> ليس منا من لطم الخدود، وشق الجيوب، ودعا بدعوى الجاهلية
+ʿAbdullāh reported the Prophet ﷺ: "He is not one of us who strikes the cheeks, tears the garments and calls with the call of the Jāhiliyyah."
+
+### K1306.01 · matn · plain
+> أخذ علينا النبي صلى الله عليه وآله وسلم عند البيعة أن لا ننوح
+Umm ʿAṭiyyah said: at the pledge of allegiance the Prophet ﷺ took from us that we should not wail.

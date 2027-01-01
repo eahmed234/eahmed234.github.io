@@ -80,6 +80,8 @@ At al-Muzdalifah on the Ḥajj he joined the sunset and night prayers. [[Usāmah
 
 Reports with weak chains say that when the idolaters had kept him from four prayers until part of the night had passed, he had Bilāl give the adhān and the *iqāmah* for each as he made them up.[^s8.90] On the way to [[Ghazwat Tabūk|Tabūk]], after the company had slept until the sun was well up, he likewise told Bilāl to give both before they prayed.[^s8.90]
 
+On Friday, in the time of the Prophet ﷺ and of Abū Bakr and ʿUmar ﵄, the first call was given when the imam sat on the minbar.[^bukh912][^bukh916] When ʿUthmān ﵁ was caliph and the people had grown many, he added the "third" call, which was given at al-Zawrāʾ, and the matter stayed so.[^bukh912][^bukh916]
+
 ## On hearing the adhān
 
 The Prophet ﷺ said: "When you hear the call, say the like of what the muʾadhdhin says."[^bukh611][^musl383] At "come to prayer" and "come to success" the hearer says *lā ḥawla wa-lā quwwata illā billāh* (there is no power and no strength but by Allāh), and whoever answers the adhān phrase by phrase from his heart enters Paradise.[^musl385] [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ repeated the muʾadhdhin's words as far as the testimony to Muḥammad,[^bukh612] and answered "come to prayer" with the same *lā ḥawla*, saying, "Thus we heard your Prophet ﷺ say."[^bukh613]
@@ -98,7 +100,7 @@ It is also reported that a Jewish merchant, or in another version a Christian, u
 
 ## Its meaning
 
-Al-Qāḍī ʿIyāḍ described the adhān as a statement gathering the creed of faith: it affirms Allāh and His perfection, then His oneness, then the messengership of Muḥammad ﷺ; it calls to the prayer, whose obligation is known through the Prophet ﷺ, and then to success, which points to the resurrection and recompense.[^s3.354] It is said that the adhān is doubled and the *iqāmah* single because the first informs those who are absent and the second those already present; for this reason it was held desirable that the adhān be given from a high place and with a louder voice.[^s3.361] Another explanation is that the phrases of the *iqāmah* are single because the adhān has already established the oneness of Allāh and the messengership, so that they need no emphasis.[^s3.357]
+Al-Qāḍī described the adhān as a statement gathering the creed of faith: it affirms Allāh and His perfection, then His oneness, then the messengership of Muḥammad ﷺ; it calls to the prayer, whose obligation is known through the Prophet ﷺ, and then to success, which points to the resurrection and recompense.[^s3.354] It is said that the adhān is doubled and the *iqāmah* single because the first informs those who are absent and the second those already present; for this reason it was held desirable that the adhān be given from a high place and with a louder voice.[^s3.361] Another explanation is that the phrases of the *iqāmah* are single because the adhān has already established the oneness of Allāh and the messengership, so that they need no emphasis.[^s3.357]
 
 ## Disputed points
 
@@ -130,6 +132,8 @@ Al-Qāḍī ʿIyāḍ described the adhān as a statement gathering the creed of
 [^bukh616]: *Ṣaḥīḥ al-Bukhārī*, no. 616.
 [^bukh617]: *Ṣaḥīḥ al-Bukhārī*, no. 617.
 [^bukh628]: *Ṣaḥīḥ al-Bukhārī*, no. 628.
+[^bukh912]: *Ṣaḥīḥ al-Bukhārī*, no. 912.
+[^bukh916]: *Ṣaḥīḥ al-Bukhārī*, no. 916.
 [^bukh1673]: *Ṣaḥīḥ al-Bukhārī*, no. 1673.
 [^musl377]: *Ṣaḥīḥ Muslim*, no. 377.
 [^musl378]: *Ṣaḥīḥ Muslim*, no. 378.

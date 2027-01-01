@@ -3950,6 +3950,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S8.90.08 — the two Shaykhs' reports of Usāmah and Ibn ʿUmar (S8.91.01) break off in the print before the point of the heading; reading taken: not to be completed from the print
 - 2026-12-24 · rewrite · S3.357.09 — the year the adhān was instituted: «والراجح» first year, «وقيل» second; reading taken: both reported, no year tag
 - 2026-12-24 · fix · S 3:361 (S3.361.10) — the reach of «وهذا أصح» before the Ibn Isḥāq report is unclear as printed; reading taken: the report stands as "reported", with no verdict
+- 2027-01-01 · fix · S 3:361 (S3.361.10) — the second blind audit raised the same «وهذا أصح» (perhaps «أصح مما»); reading taken: note unchanged, no ranking of the two reports
 - 2027-01-01 · fix · M 380 — ledger has no entry for Muslim's report from ʿĀʾishah «مثله» (the same two muʾadhdhins); reading taken: the note says the same is reported from her
 - 2026-12-24 · fix · S 3:353 (S3.353.06) — «فأحرقته»: the pronoun may be the man or the house; reading taken: the spark "burned him, or the house"
 - 2026-12-24 · verify · S3.358.03 — it is unclear whether «وكان اللفظ الذي ينادي به بلال» is still al-Ḥāfiẓ's words or the author's; reading taken: not attributed to Ibn Ḥajar, given as Saʿīd b. al-Musayyab's *mursal* report
