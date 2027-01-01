@@ -5329,3 +5329,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S6.314.04 — mothers' tribe printed «جعفري»; reading taken: the note says "of Banū Ḥarīm" and omits the further affiliation
 - 2027-01-01 · rewrite · S6.315.05 — speaker of the request for the valley unnamed; reading taken: "He was then asked"
 - 2027-01-01 · rewrite · S6.315.08 — whether «والإسناد واه بمرة» grades this report's chain or that of the reports in the chapter on Āminah's death; reading taken: stated with the words «وأمي مع أمكما», without saying which chain
+- 2027-01-01 · fix · S 6:315 (S6.315.01) — «وابني مليكة بن حريم ومران» puts «بن» after a woman's name, though S 6:314 gives her as Mulaykah bint al-Ḥulw; the print looks wrong (perhaps «من»); reading taken: the quotation stops at "the two sons of Mulaykah …"

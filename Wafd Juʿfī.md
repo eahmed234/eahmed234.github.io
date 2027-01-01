@@ -27,7 +27,7 @@ The Messenger of Allāh ﷺ wrote a letter for Qays, appointing him over Marrān
 
 The two brothers then said that their mother Mulaykah used to free captives, feed the destitute and show mercy to the poor, but that she had died after burying alive a little daughter of hers, and they asked what her state was. He answered: "The woman who buries alive and the girl buried alive are in the Fire." They stood up angry. He called them back and said: "And my mother is with your mother." They refused and left, saying: "By Allāh, a man who has fed us the heart and claimed that our mother is in the Fire deserves not to be followed."[^s6.314]
 
-On the road they met one of the Companions who had with him camels of the ṣadaqah. They bound him and drove off the camels.[^s6.314] When this reached the Prophet ﷺ, he cursed them among those he used to curse, saying: "May Allāh curse Riʿl, Dhakwān, ʿUṣayyah, [[Banū Liḥyān|Liḥyān]], and the two sons of Mulaykah b. Ḥarīm and Marrān."[^s6.315]
+On the road they met one of the Companions who had with him camels of the ṣadaqah. They bound him and drove off the camels.[^s6.314] When this reached the Prophet ﷺ, he cursed them among those he used to curse, saying: "May Allāh curse Riʿl, Dhakwān, ʿUṣayyah, [[Banū Liḥyān|Liḥyān]], and the two sons of Mulaykah …"[^s6.315]
 
 ## Abū Sabrah and his sons
 
