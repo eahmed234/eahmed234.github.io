@@ -47,7 +47,7 @@ In a report from [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁, the Prophet ﷺ was a
 
 At the [[ʿUmrat al-Qaḍāʾ]] the Prophet ﷺ halted on his mount at [[Dhū Ṭuwā]], the Muslims around him, and then entered by the pass that brings one out over al-Ḥajūn.[^s5.191]
 
-In the year of the Conquest he ordered [[al-Zubayr b. al-ʿAwwām]] ﵁ to enter from Kadāʾ, in upper Makkah, to plant the banner at al-Ḥajūn and not to leave until he came to him.[^s5.227] [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|Al-ʿAbbās]] ﵁ was later heard asking al-Zubayr whether this was where the Messenger of Allāh ﷺ had ordered him to plant it.[^bukh4280] Al-Zubayr advanced with the Muslims under him until he reached al-Ḥajūn, at the Prophet's ﷺ camping place.[^s5.229]
+In the year of the Conquest he ordered [[al-Zubayr b. al-ʿAwwām]] ﵁ to enter from Kadāʾ, in upper Makkah, to plant the banner at al-Ḥajūn and not to leave until he came to him.[^s5.227] [[al-ʿAbbās b. ʿAbd al-Muṭṭalib|Al-ʿAbbās]] ﵁ was later heard asking al-Zubayr whether this was where the Messenger of Allāh ﷺ had ordered him to plant it.[^bukh4280] Al-Zubayr advanced with the Muslims under him until he reached al-Ḥajūn, at the Prophet's ﷺ camping place.[^s5.229] ʿUrwah's report also has [[Khālid b. al-Walīd]] ﵁ ordered on the day of the conquest to enter from Kadāʾ, in upper Makkah.[^bukh4280] This has been judged contrary to the sound reports, in which Khālid entered from the lower part of Makkah.[^s5.267]
 
 [[Abū Rāfiʿ]] ﵁ had pitched a leather tent for the Prophet ﷺ at al-Ḥajūn, and he came to it with his wives [[Umm Salamah]] and [[Maymūnah bint al-Ḥārith|Maymūnah]] ﵄.[^s5.230] He stayed encamped there, entering no house, and came from al-Ḥajūn to the Mosque for every prayer.[^s5.231]
 
@@ -61,7 +61,7 @@ Whenever [[Asmāʾ bint Abī Bakr]] ﵂ passed al-Ḥajūn she would say: "May A
 
 ## Later
 
-[[ʿAbdullāh b. al-Zubayr]] ﵁ was killed near al-Ḥajūn, though it is also said that he was killed while holding on to the coverings of the Kaʿbah. Al-Ḥajjāj buried him in the cemetery of the Jews; it is also said that he was buried at al-Ḥajūn, where he had been crucified.[^b12.212]
+[[ʿAbdullāh b. al-Zubayr]] ﵁ was killed near al-Ḥajūn, though it is also said that he was killed while holding on to the coverings of the Kaʿbah. Al-Ḥajjāj buried him in the cemetery of the Jews; it is also said that he was buried at al-Ḥajūn, where he had been crucified. It is also said that his mother Asmāʾ washed him, shrouded him, prayed over him and carried him to [[al-Madīnah al-Munawwarah|al-Madīnah]], where she buried him in the house of [[Ṣafiyyah bint Ḥuyayy]].[^b12.212]
 
 ## Disputed reports
 
@@ -104,6 +104,7 @@ Whenever [[Asmāʾ bint Abī Bakr]] ﵂ passed al-Ḥajūn she would say: "May A
 [^s5.229]: *Subul al-Hudā*, 5:229.
 [^s5.230]: *Subul al-Hudā*, 5:230, from Abū Jaʿfar, related by Muḥammad b. ʿUmar.
 [^s5.231]: *Subul al-Hudā*, 5:231, from Abū Rāfiʿ, related by Muḥammad b. ʿUmar.
+[^s5.267]: *Subul al-Hudā*, 5:267.
 [^s8.461]: *Subul al-Hudā*, 8:461.
 [^s9.500]: *Subul al-Hudā*, 9:500, from al-Bayhaqī.
 [^s10.258]: *Subul al-Hudā*, 10:258.
