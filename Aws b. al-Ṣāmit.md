@@ -32,15 +32,15 @@ He was Aws b. al-Ṣāmit b. Qays b. Aṣram b. Fihr b. Thaʿlabah b. Ghanm b. S
 
 ## The *ẓihār*
 
-[[al-Aws|Aws]] was married to [[Khawlah bint Thaʿlabah]] ﵂, his cousin.[^s9.190] According to a report with a weak narrator in its chain, a man of the Jāhiliyyah who told his wife "You are to me as my mother's back" made her forbidden to him, and the *ẓihār* of Aws was the first in Islam.[^i1.303]
+Aws was married to [[Khawlah bint Thaʿlabah]] ﵂, his cousin.[^s9.190] According to a report from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄ with a weak narrator in its chain, in the Jāhiliyyah a wife became forbidden to her husband when he told her, "You are to me as my mother's back", and the first *ẓihār* in Islam was that of Aws.[^i1.303]
 
-Khawlah related that he was by then a very old man whose temper had turned bad. One day she answered him back, and in anger he spoke the formula. He went out to sit for a while among his people, then came in wanting her. She refused to let him near her until Allāh and His Messenger had judged between them. He sprang at her, but she overcame him, as a woman overcomes a weak old man, and threw him off.[^i8.114][^i8.115]
+Khawlah related that he was a very old man whose temper had turned bad. One day she answered him back, and in anger he spoke the formula. He went out to sit for a while among his people, then came in wanting her. She refused to let him near her until Allāh and His Messenger had judged between them. He sprang at her, but she overcame him, as a woman overcomes a weak old man, and threw him off.[^i8.114][^i8.115]
 
 She went to the Prophet ﷺ and complained of her husband and his bad temper. He kept telling her to fear Allāh concerning him, for he was her cousin and a very old man. She did not leave before revelation came down: "Allāh has heard the words of her who disputes with you about her husband and complains to Allāh."[^i8.115][^s9.190]
 
 The Prophet ﷺ said that Aws should free a slave. She answered that he did not have the means. He should then fast two consecutive months, but she said that he was too old to fast. He should then feed sixty poor people, but he had nothing to give. The Prophet ﷺ said that he would help him with a basket of dates, and Khawlah said that she would help him with another. He told her that she had done well, and to go and give it in charity on her husband's behalf and to treat her cousin well, which she did.[^i8.115][^s9.190]
 
-It is also reported that she told the Prophet ﷺ that Aws had consumed her youth and that she had borne him children, and that when she grew old he pronounced *ẓihār* against her. Her children were small: left with him they would be lost, and kept with her they would go hungry.[^s9.190]
+It is also reported that she told the Prophet ﷺ that Aws had consumed her youth and that she had spread her womb for him, and that when she grew old he pronounced *ẓihār* against her. She had small children: if she left them to him they would be lost, and if she kept them with her they would go hungry.[^s9.190]
 
 ## Death
 
