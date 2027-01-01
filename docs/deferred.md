@@ -5000,3 +5000,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Kaʿb b. ʿUjrah
 - 2027-01-01 · ledger · I5.448.08 — «ذكره ابن سعد بإسناده» does not say what it refers to; reading taken: "Ibn Saʿd mentioned it with his chain", referent not named
 - 2027-01-01 · verify · B 10:376–378 — Kaʿb's report that the Prophet ﷺ spoke of a fitnah and said ʿUthmān would be on the truth is on al-Bidāyah pages, and B is cited only for what followed the Prophet's ﷺ death; reading taken: the note leaves it out
+## ʿAbdullāh b. ʿAtīk
+- 2027-01-01 · ledger · I4.144.01 — «قيل: وفيه نظر … لكن قال البخاريّ» on whether he is Jābir's brother; reading taken: the objection and al-Bukhārī's placing both reported, no conclusion drawn
+- 2027-01-01 · ledger · I4.144.07 — «أنج النبي» is a garbled print; reading taken: only the prohibition reported from him
+- 2027-01-01 · verify · S 2:97 n. 4 (taḥqīq) — the editors identify the reporter of «مات حتف أنفه» as «عبد الله بن عتيك أو ابن عتيق», from ʿUbādah b. al-Ṣāmit, with Ibn Sīrīn from him, which may be another man; reading taken: the saying kept as ʿAbdullāh b. ʿAtīk's, as the matn prints
