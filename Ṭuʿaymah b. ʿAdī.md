@@ -22,7 +22,7 @@ primary_source: "Ṣaḥīḥ al-Bukhārī, no. 4072; [[Subul al-Hudā war-Rash�
 
 *The noble of Quraysh slain at Badr, for whose death Ḥamzah was killed at Uḥud*
 
-Ṭuʿaymah b. ʿAdī b. al-Khiyār was one of the nobles of [[Quraysh]], of Banū Nawfal b. ʿAbd Manāf.[^bukh4072][^s3.231] He was killed at [[Ghazwat Badr al-Kubrā|Badr]], and his nephew [[Jubayr b. Muṭʿim]] later offered the slave [[Waḥshī b. Ḥarb|Waḥshī]] his freedom if he killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ in revenge.[^bukh4072]
+Ṭuʿaymah b. ʿAdī b. al-Khiyār was one of the nobles of [[Quraysh]], of Banū Nawfal b. ʿAbd Manāf.[^bukh4072][^s3.231] He was killed at [[Ghazwat Badr al-Kubrā|Badr]], and his nephew [[Jubayr b. Muṭʿim]] later offered [[Waḥshī b. Ḥarb|Waḥshī]] his freedom if he killed [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁ in revenge.[^bukh4072]
 
 ## Opposition to the Prophet ﷺ
 
@@ -38,7 +38,7 @@ It is disputed who killed the Companion [[Saʿd b. Khaythamah]] ﵁, who was mar
 
 ## Revenge for his death
 
-Waḥshī was a *mawlā* (client or freedman) of Banū Nawfal; it is said that he was the *mawlā* of Ṭuʿaymah, and also that he was that of Ṭuʿaymah's brother Muṭʿim.[^i6.470] By Waḥshī's own account, his master Jubayr b. Muṭʿim told him: "If you kill Ḥamzah for my uncle, you are free." When the people set out for [[Ghazwat Uḥud|Uḥud]], Waḥshī went with them, lay in wait for Ḥamzah under a rock and killed him with his javelin.[^bukh4072]
+Waḥshī was a *mawlā* of Banū Nawfal; it is said that he was the *mawlā* of Ṭuʿaymah, and also that he was that of Ṭuʿaymah's brother Muṭʿim.[^i6.470] By Waḥshī's own account, his master Jubayr b. Muṭʿim told him: "If you kill Ḥamzah for my uncle, you are free." When the people set out for [[Ghazwat Uḥud|Uḥud]], Waḥshī went with them, lay in wait for Ḥamzah under a rock and killed him with his javelin.[^bukh4072]
 
 ## References
 
