@@ -61,7 +61,7 @@ Rāfiʿ related that they set out with the Prophet ﷺ on the campaign of Anmār
 
 He was with the Prophet ﷺ at Dhū al-Ḥulayfah of Tihāmah[^musl1968] when the people, who were hungry, got camels and sheep, slaughtered them in haste and set up the pots. The Prophet ﷺ had the pots overturned and then divided the booty, counting ten sheep as equal to one camel. One of the camels ran off, and a man stopped it with an arrow. Rāfiʿ said that they expected to meet the enemy the next day and had no knives, and asked whether they might slaughter with reeds. The answer was that whatever made the blood flow, with the name of Allāh mentioned over it, could be eaten, but not what was slaughtered with a tooth or a nail.[^bukh2488]
 
-He related that when the direction of prayer [[Taḥwīl al-Qiblah|was changed]], a man came to them while they were praying among [[Banū ʿAbd al-Ashhal]] and told them that the Prophet ﷺ had been commanded to face the Kaʿbah; their imam turned them towards it.[^s3.371] He also reported that the Prophet ﷺ gave [[Abū Sufyān b. Ḥarb]], [[Ṣafwān b. Umayyah]], [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] a hundred camels each and [[al-ʿAbbās b. Mirdās|ʿAbbās b. Mirdās]] less,[^musl1060] and that he used to send [[Farwah b. ʿAmr al-Bayāḍī|Farwah b. ʿAmr]] to estimate the crop of the date palms.[^i5.278]
+He related that when the direction of prayer [[Taḥwīl al-Qiblah|was changed]], a man came to them while they were praying among [[Banū ʿAbd al-Ashhal]] and told them that the Prophet ﷺ had been commanded to face the Kaʿbah; their imam turned them towards it.[^s3.371] He also reported that the Prophet ﷺ gave [[Abū Sufyān b. Ḥarb]], [[Ṣafwān b. Umayyah]], [[ʿUyaynah b. Ḥiṣn]] and [[al-Aqraʿ b. Ḥābis]] a hundred camels each and [[al-ʿAbbās b. Mirdās|ʿAbbās b. Mirdās]] less; when ʿAbbās protested in verse, the Prophet ﷺ made his share up to a hundred.[^musl1060] Rāfiʿ also reported that the Prophet ﷺ used to send [[Farwah b. ʿAmr al-Bayāḍī|Farwah b. ʿAmr]] to estimate the crop of the date palms.[^i5.278]
 
 ## Transmission
 
@@ -103,7 +103,7 @@ Ibn Ḥajar considers it established that Ibn ʿUmar prayed over him.[^i2.363] A
 [^i2.363]: *al-Iṣābah*, no. 2532 (2:363), in part from al-Wāqidī.
 [^i2.364]: *al-Iṣābah*, no. 2532 (2:364), including reports from Ibn Shāhīn, Yaḥyā b. Bukayr, al-Bukhārī and Ibn Qāniʿ.
 [^i5.278]: *al-Iṣābah*, 5:278, by way of Sulaymān b. Shibl.
-[^s3.371]: *Subul al-Hudā*, 3:370–371, from Ibn Isḥāq, Ibn Saʿd and others.
+[^s3.371]: *Subul al-Hudā*, 3:370–371, from Yaḥyā b. al-Ḥasan al-ʿAlawī, *Akhbār al-Madīnah*.
 [^s4.187]: *Subul al-Hudā*, 4:187.
 [^s4.354]: *Subul al-Hudā*, 4:354, from al-Wāqidī.
 [^s6.177]: *Subul al-Hudā*, 6:177, from al-Wāqidī.
