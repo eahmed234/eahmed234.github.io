@@ -5013,3 +5013,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I5.283.08 — «حبيش بن عبد الله الصنعاني», where Muslim no. 1591 has «حنش الصنعاني»; reading taken: Ḥubaysh as printed; a note should not name this transmitter from the entry
 - 2027-01-01 · ledger · I5.284.06 — whether «والأول أصح» is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "the first is sounder", no one named
 - 2027-01-01 · ledger · I5.284.07 — «بالرحلة» in Ibn al-Kalbī's account of the father is unclear; reading taken: left untranslated
+- 2027-01-01 · rewrite · S9.208.01 — the narrator of the report on the thief's severed hand is printed «فضالة بن عبيد الله», not «ابن عبيد»; reading taken: the report is left out of the note
