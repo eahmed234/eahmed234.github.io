@@ -5319,3 +5319,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Yamāmah
 - 2027-01-01 · fix · I 5:273 — «وأقطعه أرضا بالبحرين» (al-Baghawī, subject unstated) beside Ibn al-Sakan's grant in al-Yamāmah; whether a rival account or a second grant is not said; reading taken: the note gives the grant in al-Yamāmah and adds that Furāt is also reported to have been granted land in al-Baḥrayn, naming no grantor for the second
+
+## Wafd Balī
+- 2027-01-01 · verify · S6.282.03 — the print has «بني جديلة», while the gharīb of the next chapter (6:284) spells «بنو حديلة» with *ḥāʾ*; reading taken: "Banū Jadīlah", as printed on the cited page
