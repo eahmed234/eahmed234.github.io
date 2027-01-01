@@ -4447,6 +4447,17 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · B11.309.22, B10.228.21 — Ibn Kathīr says the scholars mention no year but 27, while he himself reports Ibn Jarīr, after al-Wāqidī, putting the conquest of Cyprus, in which she died, under 28; reading taken: both years kept, the verdict given as his
 - 2026-12-25 · fix · I 8:376 / I8.376.09 — after «فلعل», «وهي أختها» may be a second possibility or a plain statement; reading taken: nickname and sisterhood both given as tentative («or»), with the writers of reports who state it firmly
 
+## Hadāyā al-Nabī
+- 2027-01-01 · ledger · S9.25.05 — «والترمذي وصححه ابن سعد» may be a slip for «وصححه، وابن سعد»; reading taken: kept as printed, a note should name no grader
+- 2027-01-01 · ledger · S9.27.04 — «الحجاج بن غلاط» as printed; reading taken: al-Ḥajjāj b. Ghilāṭ
+- 2027-01-01 · ledger · S9.27.06 — the heading prints «جرة» over reports of gifts of many kinds; reading taken: rendered as printed, "a jar"
+- 2027-01-01 · ledger · S9.28.01, S9.31.08 — «البدر» as the giver of the silk garment, not explained on the page; reading taken: "al-Badr" as printed, the giver not identified
+- 2027-01-01 · ledger · S9.29.02 — «رده الهدية لأمير» may be a slip for «لأمر»; reading taken: "his returning a gift", the word left out
+- 2027-01-01 · ledger · S9.29.03 — «بالأبراء» as printed; reading taken: al-Abrāʾ, not corrected
+- 2027-01-01 · ledger · S9.31.14, S9.32.02 — unclear where al-Ḥāfiẓ Ibn Ḥajar's words end in the first *tanbīh*; reading taken: the later verdicts are stated with no speaker named
+- 2027-01-01 · ledger · S9.34.02 — the heading on admonishing one who returned a gift has no report under it; reading taken: heading only
+- 2027-01-01 · ledger · S9.34.04 — the report of ʿAmr b. Thaʿlabah breaks off at «فبلغه»; reading taken: left incomplete, nothing supplied
+
 ## Shujāʿ b. Wahb
 - 2026-12-25 · ledger · I3.256.01 — the nasab has «كبير» where the editors' note at *Subul* 6:77 (S6.77.33) prints «كثير»; reading taken: Kabīr, as printed in *al-Iṣābah*
 - 2026-12-25 · ledger · I3.256.07 — the sense of «وكذا قال الواقدي: عن شمر، عن الزهري» is unclear; reading taken: al-Wāqidī said the like of the report that he was sent to Jabalah, the chain left as printed
