@@ -5319,3 +5319,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Yamāmah
 - 2027-01-01 · fix · I 5:273 — «وأقطعه أرضا بالبحرين» (al-Baghawī, subject unstated) beside Ibn al-Sakan's grant in al-Yamāmah; whether a rival account or a second grant is not said; reading taken: the note gives the grant in al-Yamāmah and adds that Furāt is also reported to have been granted land in al-Baḥrayn, naming no grantor for the second
+
+## Wafd Juʿfī
+- 2027-01-01 · ledger · S6.314.04 — «من بني حريم بن جعفري» looks like a misprint for «جعفي»; reading taken: kept as printed, marked "(as printed)"
+- 2027-01-01 · ledger · S6.314.10 — the gloss inside the letter opens «قال» with no speaker, and prints «جزء» and «صلاة»; reading taken: no speaker named, names as printed
+- 2027-01-01 · ledger · S6.314.11 — «ملكية» printed where the same page has «مليكة»; reading taken: Mulaykah
+- 2027-01-01 · ledger · S6.315.04 — «بقدح» may be an arrow-shaft or a cup; reading taken: arrow-shaft, since he taps the growth with it
+- 2027-01-01 · ledger · S6.315.05 — «وقال له» names no speaker for the request for the valley of Ḥardān; reading taken: "he said to him", no speaker named
