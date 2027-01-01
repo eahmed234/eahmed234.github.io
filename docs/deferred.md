@@ -5164,3 +5164,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I6.516.02–03 — the father's lineage at 6:516 differs from that at 3:22, with a second version, and «حليف بني أمية» may describe father or son; reading taken: both printed forms kept, the alliance given of the father
 - 2027-01-01 · rewrite · S2.116.09–10 — whether the «السائب بن يزيد» named as forefather of al-Shāfiʿī is this man (the next report has «السائب بن عبيد الله»); reading taken: left out of the note
 - 2027-01-01 · rewrite · I3.23.04 — who «حالف بني كنانة» refers to; reading taken: an alliance is mentioned, no one named as making it
+## Tamīm al-Dārī
+- 2027-01-01 · ledger · I1.488.07–09 — where Abū Nuʿaym's words end: whether «وهو أول من أسرج السراج» and «وأول من قص» are still his; reading taken: no speaker given for them beyond who narrated each
+- 2027-01-01 · ledger · M55.02 — the print has «وعاماهم», evidently for «وعامتهم»; reading taken: "their common folk", as the editor's note on the report prints it
+- 2027-01-01 · ledger · M2942.50 — who is meant in «فأخرجه رسول الله … إلى الناس فحدثهم قال»; reading taken: the Prophet ﷺ brought Tamīm out and the Prophet ﷺ spoke the words, from the order of the sentence
+- 2027-01-01 · verify · S11.332.08 — what «منهم» in «وعد ابن أبي داود منهم تميما الداري» refers back to (the reciters listed by Abū ʿUbayd, or those who collected the Qurʾān); reading taken: Tamīm counted among the Companions who were reciters

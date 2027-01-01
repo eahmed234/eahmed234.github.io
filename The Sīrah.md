@@ -591,7 +591,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿAbdullāh b. Saʿd b. Abī Sarḥ]] — scribe of the revelation who apostatised and returned to Islam at the Conquest[^i4.94]
 - [[Thumāmah b. Uthāl]] ﵁ — chief of al-Yamāmah who swore to withhold its wheat from the Makkans[^bukh4372]
 - [[ʿAdī b. Ḥātim al-Ṭāʾī]] ﵁ — Christian head of his people who came to the Prophet ﷺ and became Muslim[^i4.388][^i4.389]
-- [[Tamīm al-Dārī]] ﵁ — entry in preparation
+- [[Tamīm al-Dārī]] ﵁ — whose report of al-Dajjāl the Prophet ﷺ related from the pulpit
 - [[Zayd al-Khayr]] — chief of the delegation of Ṭayyiʾ, whom the Prophet ﷺ renamed from Zayd al-Khayl[^s6.358][^i2.513]
 - [[ʿUthmān b. Abī al-ʿĀṣ]] ﵁ — Companion of Thaqīf whom the Prophet ﷺ made governor of al-Ṭāʾif[^i4.374b]
 - [[Buraydah b. al-Ḥuṣayb]] ﵁ — Companion of Aslam who met the Prophet ﷺ on his emigration to Madīnah[^s3.251]
