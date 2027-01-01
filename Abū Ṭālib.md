@@ -93,7 +93,7 @@ Al-ʿAbbās ﵁ asked the Prophet ﷺ what he had availed his uncle, who used to
 According to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], Qurʾān 6:26, "They forbid others from it and keep away from it," came down about him: he forbade harm to the Prophet ﷺ and stayed away from what he had brought.[^s2.431]
 
 ## Remembered by the Prophet ﷺ
-The Prophet ﷺ told ʿAqīl ﵁ that he loved him with two loves, for his kinship and for the love he knew his uncle had for him.[^s11.114] He said that after Abū Ṭālib no one had been kinder to him than Fāṭimah bint Asad.[^i8.269] At [[Ghazwat Badr al-Kubrā|Badr]], when [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] was dragged to the well, he said that had Abū Ṭālib been alive he would have known that "our swords have become entangled with the fingers", recalling a line of his uncle's verse.[^s4.55]
+The Prophet ﷺ told ʿAqīl ﵁ that he loved him with two loves, for his kinship and for the love he knew his uncle had for him.[^s11.114] He said that after Abū Ṭālib no one had been kinder to him than Fāṭimah bint Asad.[^i8.269] It is reported that at [[Ghazwat Badr al-Kubrā|Badr]], when [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]] was dragged to the well, he said that had Abū Ṭālib been alive he would have known that "our swords have become entangled with the fingers", recalling a line of his uncle's verse.[^s4.55]
 
 ## Disputed points
 ### Whether he accepted Islam
