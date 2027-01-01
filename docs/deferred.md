@@ -4905,3 +4905,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Shammās b. ʿUthmān
 - 2027-01-01 · ledger · I3.288.08 — «ثم أنشدها لزوج أخته أبي سنان بن حريث، ومن طريق الضحاك بن عثمان» does not say which attribution al-Ḍaḥḥāk's route supports; reading taken: the verses are also cited as Abū Sinān b. Ḥurayth's, and the route is reported without assigning it
 - 2027-01-01 · ledger · I3.288.09 — the speaker of «فقال: ما شبهته يومئذ إلا بالجنة» (and of the added report) is not named; reading taken: "he said", no speaker named
+- 2027-01-01 · verify · I3.289.01 / S4.226.91 — al-Wāqidī is cited as saying Shammās died in Madīnah and was buried at al-Baqīʿ, and also as saying he alone of those carried to Madīnah was brought back, being reached before burial; the pages do not reconcile the two; reading taken: both are reported, unreconciled

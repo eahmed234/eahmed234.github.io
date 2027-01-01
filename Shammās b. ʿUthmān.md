@@ -23,7 +23,7 @@ burial: "Reported both at al-Baqīʿ and at Uḥud"
 battles:
   - "[[Ghazwat Badr al-Kubrā|Badr]]"
   - "[[Ghazwat Uḥud|Uḥud]]"
-primary_source: "*al-Iṣābah*, no. 3938 (3:288–289); *Subul al-Hudā*, 2:368, 397, 400; 3:366; 4:226, 256"
+primary_source: "*al-Iṣābah*, no. 3938 (3:288–289); *Subul al-Hudā*, 2:368, 396, 400; 3:366; 4:226, 256"
 ---
 
 # Shammās b. ʿUthmān (شماس بن عثمان) ﵁
@@ -33,13 +33,13 @@ primary_source: "*al-Iṣābah*, no. 3938 (3:288–289); *Subul al-Hudā*, 2:368
 
 ## Name and lineage
 
-He was the son of ʿUthmān b. al-Sharīd b. Harmī b. ʿĀmir b. Makhzūm, of [[Quraysh]], and his own name was also ʿUthmān.[^i3.288][^s2.400] He was among the most handsome of men.[^i3.288]
+He was the son of ʿUthmān b. al-Sharīd b. Harmī b. ʿĀmir b. Makhzūm, of [[Quraysh]], and his own name was also ʿUthmān.[^i3.288][^s2.400] He was among the people most handsome of face.[^i3.288]
 
-The name Shammās came from a visitor to [[Makkah al-Mukarramah|Makkah]] in the Jāhiliyyah, a handsome *shammās* (a Christian cleric who shaves the middle of his head and keeps to the church), at whose beauty the people marvelled. [[ʿUtbah b. Rabīʿah]], ʿUthmān's maternal uncle, said that he would bring them a *shammās* better looking than this one, and brought his sister's son ʿUthmān, who was called Shammās from then on.[^s2.400]
+The name Shammās came from a visitor to [[Makkah al-Mukarramah|Makkah]] in the Jāhiliyyah, a handsome *shammās* (one of the heads of the Christians, who shaves the middle of his head and keeps to the church), at whose beauty the people marvelled. [[ʿUtbah b. Rabīʿah]], ʿUthmān's maternal uncle, said that he would bring them a *shammās* better looking than this one, and brought his sister's son ʿUthmān, who was called Shammās from then on.[^s2.400]
 
 ## Emigration and brotherhood
 
-He was one of those who [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]] in the second emigration.[^s2.397][^s2.400] [[Ibn Isḥāq]] names him among the emigrants who came back to Makkah on hearing that its people had accepted Islam.[^s2.368] In the [[al-Muʾākhāh|brotherhood]] he was paired with [[Ḥanẓalah b. Abī ʿĀmir]] ﵁.[^s3.366]
+He was one of those who [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabashah]] in the second emigration.[^s2.396][^s2.400] [[Ibn Isḥāq]] names him among the emigrants who came back to Makkah on hearing that its people had accepted Islam.[^s2.368] In the [[al-Muʾākhāh|brotherhood]] he was paired with [[Ḥanẓalah b. Abī ʿĀmir]] ﵁.[^s3.366]
 
 ## Badr and Uḥud
 
@@ -47,9 +47,9 @@ He was present at Badr.[^i3.288] On the day of Uḥud he shielded the Messenger 
 
 ## Death and burial
 
-Shammās was one of the four Muhājirūn among the seventy killed at Uḥud, the others being [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]], [[Muṣʿab b. ʿUmayr]] and [[ʿAbdullāh b. Jaḥsh]] ﵃; this is reported from Abū al-Ḍuḥā without a Companion in the chain (*mursal*).[^s4.256]
+A report from Abū al-Ḍuḥā without a Companion in the chain (*mursal*) counts seventy killed at Uḥud, four of them Muhājirūn: [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]], [[Muṣʿab b. ʿUmayr]], [[ʿAbdullāh b. Jaḥsh]] ﵃ and Shammās.[^s4.256] A report from [[Ubayy b. Kaʿb]] ﵁ counts six Muhājirūn among the dead.[^s4.256]
 
-[[al-Wāqidī]] reported that after he was struck down he lived for a day, was carried to [[al-Madīnah al-Munawwarah|Madīnah]], died in the house of [[Umm Salamah]] ﵂ and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]], and that no one else who had been at Uḥud was buried there.[^i3.289] Others said that he was taken back to Uḥud and buried there.[^i3.289] The Prophet ﷺ had ordered that the dead who had been carried to Madīnah be returned and buried where they fell. According to al-Wāqidī, only one of them was brought back, because the crier reached him before he was buried: Shammās.[^s4.226]
+[[al-Wāqidī]] reported that after he was struck down he lived for a day, was carried to [[al-Madīnah al-Munawwarah|Madīnah]], died in the house of [[Umm Salamah]] ﵂ and was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]], and that no one else who had been at Uḥud was buried there.[^i3.289] Others said that he was taken back to Uḥud and buried there.[^i3.289] The Prophet ﷺ had ordered that the dead who had been carried to Madīnah be returned and buried where they fell. According to al-Wāqidī, only one of them was brought back, whom the crier reached before he was buried: Shammās.[^s4.226]
 
 [[Ḥassān b. Thābit]] ﵁ mourned him in verses that console Shammās's sister for his loss.[^i3.288] Al-Zubayr b. Bakkār cited them as Ḥassān's, and also cited them as the work of her husband, Abū Sinān b. Ḥurayth.[^i3.288]
 
@@ -65,8 +65,8 @@ That Shammās was martyred at Uḥud is agreed, except that Abū ʿUbayd said he
 [^i3.288]: *al-Iṣābah*, no. 3938 (3:288), from al-Zubayr b. Bakkār, Ibn Abī Ḥātim, Mūsā b. ʿUqbah, Ibn Isḥāq and others.
 [^i3.289]: *al-Iṣābah*, no. 3938 (3:289).
 [^s2.368]: *Subul al-Hudā*, 2:368.
-[^s2.397]: *Subul al-Hudā*, 2:397.
+[^s2.396]: *Subul al-Hudā*, 2:396.
 [^s2.400]: *Subul al-Hudā*, 2:400.
 [^s3.366]: *Subul al-Hudā*, 3:366.
 [^s4.226]: *Subul al-Hudā*, 4:226.
-[^s4.256]: *Subul al-Hudā*, 4:256, from Saʿīd b. Manṣūr.
+[^s4.256]: *Subul al-Hudā*, 4:256, from Saʿīd b. Manṣūr, and from Ibn Ḥibbān, al-Ḥākim and al-Bayhaqī.
