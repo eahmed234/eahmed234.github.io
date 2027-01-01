@@ -2344,6 +2344,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S11.412.01 — her grandfather's father is printed «حصين», against «حصن» at *al-Iṣābah* 8:358; reading taken: Ḥiṣn, from her own entry
 - 2026-12-23 · verify · S11.412.03 — unclear whether al-Ḥāfiẓ's words run on to her death early in ʿUthmān's caliphate and the two women being distinct; reading taken: stated without naming him
 - 2026-12-23 · fix · S 2:120 — ledger has no entry for the other ages given for him at his mother's death; reading taken: six "according to one report", the other figures listed as disputed
+- 2027-01-01 · fix · S 12:370 — ledger has no entry for Fāṭimah's claim and Abū Bakr's question before her answer (S12.370.07); reading taken: she claimed Fadak, Khaybar and the ṣadaqāt in Madīnah, he asked whether her father had given her these properties, and Umm Ayman's word is of Fadak
 ## Usayd b. Ḥuḍayr
 - 2026-12-23 · ledger · I1.234.09 — whether Ibn Saʿd's words run on past «كان شريفا كاملا» to the brotherhood and Uḥud (I1.234.10); reading taken: only «كان شريفا كاملا» is his, the rest stated with no speaker named
 - 2026-12-23 · ledger · I1.235.04 — Usayd's saying seems to lack words after «لكنت»; reading taken: left incomplete, nothing supplied

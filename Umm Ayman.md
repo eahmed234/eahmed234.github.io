@@ -80,7 +80,7 @@ During the Prophet's ﷺ final illness she asked him to let Usāmah stay in [[Sa
 
 After the Prophet's ﷺ death, Abū Bakr ﵁ said to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁: "Come with us to Umm Ayman, to visit her as the Messenger of Allāh ﷺ used to visit her." When they reached her she wept, and they asked her why, since what is with Allāh is better for His Messenger ﷺ. She answered: "I do not weep because I do not know that what is with Allāh is better for His Messenger ﷺ; I weep because the revelation from heaven has ceased." She moved them to tears, and they wept with her.[^musl2454]
 
-In a report whose narrators are trustworthy apart from [[al-Wāqidī]], when Abū Bakr asked Fāṭimah whether she knew that her father had given her [[Fadak]], she answered that Umm Ayman had come and told her so.[^s12.370]
+In a report whose narrators are trustworthy apart from [[al-Wāqidī]], when Fāṭimah claimed [[Fadak]], [[Khaybar]] and the Prophet's ﷺ *ṣadaqāt* in Madīnah as her inheritance, and Abū Bakr asked her whether she knew that her father had given her these properties, she answered that Umm Ayman had come and told her that he had given her Fadak.[^s12.370]
 
 When ʿUmar was killed she wept and said: "Today Islam has been weakened."[^i8.361]
 
