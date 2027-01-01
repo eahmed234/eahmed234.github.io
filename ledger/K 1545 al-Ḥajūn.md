@@ -1,6 +1,6 @@
 # al-Ḥajūn — Ṣaḥīḥayn reports (K 1545, 1796, 4280; M 1237)
 
-- pages read: al-Bukhārī nos. 1545, 1796, 4280; Muslim no. 1237 (with its editor's note). K 4280 is among the editors' numbers; K 1545, 1796 and M 1237 were found by the place's name (`--find-report الحجون`). The other numbers of the pass are listed in `review/al-Ḥajūn.sahihayn.md`.
+- pages read: al-Bukhārī nos. 1545, 1796, 4280; Muslim no. 1237 (with its editor's note). K 4280 is among the editors' numbers; K 1545, 1796 and M 1237 were found by the place's name (`--find-report الحجون`). The other numbers of the pass are listed in `review/al-Ḥajūn.sahihayn.md`. *Subul al-Hudā* 5:227, 5:229–231, for the sentences naming al-Ḥajūn at the Conquest.
 - taḥqīq: the Muslim editor's gloss on «بالحجون» at no. 1237.
 - feeds: al-Ḥajūn
 - skipped: chains; in each report, the matter that does not bear on al-Ḥajūn (from no. 1545 the dress and the rites apart from the halt; from no. 4280 the march, Abū Sufyān, the troops and the two entries into Makkah).
@@ -43,3 +43,25 @@ In Muslim's report, he used to hear Asmāʾ say, whenever she passed al-Ḥajūn
 ### K4280.62 · matn · via
 > قال عروة: وأخبرني نافع بن جبير بن مطعم قال: سمعت العباس يقول للزبير بن العوام: يا أبا عبد الله، ها هنا أمرك رسول الله صلى الله عليه وآله وسلم أن تركز الراية؟
 ʿUrwah: Nāfiʿ b. Jubayr b. Muṭʿim told me: I heard al-ʿAbbās say to al-Zubayr b. al-ʿAwwām, "Abū ʿAbdillāh, is it here that the Messenger of Allāh ﷺ ordered you to plant the banner?"
+
+## The Conquest in Subul al-Hudā (5:227–231)
+
+### S5.227.61 · matn · via
+> أمر الزبير بن العوام أن يدخل من كداء من أعلى مكة، وأن يغرز رايته بالحجون، ولا يبرح حتى يأتيه
+In the Ṣaḥīḥ and elsewhere, from ʿUrwah: the Messenger of Allāh ﷺ ordered al-Zubayr b. al-ʿAwwām to enter from Kadāʾ, in the upper part of Makkah, to plant his banner at al-Ḥajūn and not to leave until he came to him.
+
+### S5.229.61 · matn · plain
+> بمن معه من المسلمين حتى انتهى إلي الحجون عند منزل رسول الله
+Al-Zubayr came on with the Muslims who were with him until he reached al-Ḥajūn, at the camp of the Messenger of Allāh ﷺ.
+
+### S5.230.61 · matn · via
+> كان أبو رافع قد رب لرسول الله
+Muḥammad b. ʿUmar, from Abū Jaʿfar: Abū Rāfiʿ had pitched (the print has «رب») for the Messenger of Allāh ﷺ …
+
+### S5.230.62 · matn · via
+> قبة بالحجون من أدم
+… a tent of leather at al-Ḥajūn.
+
+### S5.231.61 · matn · via
+> مضطربا بالحجون لم يدخل بيتا، وكان يأتي المسجد لكل صلاة من الحجون
+Muḥammad b. ʿUmar, from Abū Rāfiʿ: the Messenger of Allāh ﷺ remained encamped at al-Ḥajūn, entering no house, and came to the Mosque from al-Ḥajūn for every prayer.
