@@ -58,7 +58,7 @@ Aws b. Ḥudhayfah came to the Prophet ﷺ in the [[Wafd Thaqīf|delegation of T
 
 Abū Hurayrah reported that he recited ten verses from the end of Āl ʿImrān every night.[^s8.503] One narrator of this report, Muẓāhir b. Aslam, was held trustworthy by Ibn Ḥibbān and weak by Ibn Maʿīn and others.[^s8.503b] ʿĀʾishah reported, through trustworthy narrators, that he recited Banī Isrāʾīl and al-Zumar every night.[^s8.503]
 
-Once, leading a prayer, he recited al-Rūm and hesitated over a verse. Afterwards he said that the Qurʾān became confused for them because some who prayed with them did not make ablution well, and he told whoever attended the prayer to make it well.[^s8.503]
+Once, leading a prayer, he recited al-Rūm and hesitated over a verse. Afterwards he said that the Qurʾān became confused for him because some who prayed with him did not make ablution well, and he told whoever attended the prayer to make it well.[^s8.503]
 
 ## Listening to others
 
@@ -82,7 +82,7 @@ Jibrīl met him every night of Ramaḍān until the month ended, and the Prophet
 
 ## Readings reported from him
 
-Al-Nuʿmān b. Bashīr narrated that he recited "so do not weaken and call for *al-salm*", which Muḥammad b. al-Muntashir read with a *fatḥah* on the *sīn*. Another report has him reciting "enter into *al-silm*" and "if they incline to *al-salm*", and supplicating. From [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ comes the reading *min al-ladhīna istaḥaqqa ʿalayhim al-awlayān*, and a further report has him reciting "and He knew that in you there is weakness".[^s8.497]
+Al-Nuʿmān b. Bashīr narrated that he recited "so do not weaken and call for *al-salm*", which Muḥammad b. al-Muntashir read with a *fatḥah* on the *sīn*. Another report has him reciting the same word in «ادخلوا في السلم» ("enter into" it) and «وإن جنحوا للسلم» ("if they incline to" it), and supplicating. From [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ comes the reading *min al-ladhīna istaḥaqqa ʿalayhim al-awlayān*, and a further report has him reciting "and He knew that in you there is weakness".[^s8.497]
 
 ## Disputes
 
