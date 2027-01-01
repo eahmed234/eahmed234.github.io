@@ -26,7 +26,7 @@ tags:
   - quraysh
   - badr
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (2:437–439; 3:231; 4:21–36, 66); al-Iṣābah (2:106; 4:329, 385–386; 8:272); Ṣaḥīḥ al-Bukhārī, nos. 240, 1889, 3966–3967; Ṣaḥīḥ Muslim, no. 2874"
+primary_source: "[[Subul al-Hudā war-Rashād]] (2:428, 437–439; 3:231; 4:21–36, 66); al-Iṣābah (2:106; 4:329, 385–386; 8:272); Ṣaḥīḥ al-Bukhārī, nos. 240, 1889, 3966–3967; Ṣaḥīḥ Muslim, no. 2874"
 ---
 
 # Shaybah b. Rabīʿah (شيبة بن ربيعة)
@@ -37,13 +37,15 @@ Shaybah b. Rabīʿah b. ʿAbd Shams b. ʿAbd Manāf b. Quṣayy[^b10.398] was on
 
 ## Family
 
-His daughter Ramlah married [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ and bore him [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]], Umm Abān and Umm ʿAmr.[^b10.398] His other children included ʿUbaydullāh, whose mother was al-Fāriʿah bint Ḥarb b. Umayyah, and Zaynab.[^i4.329] Another daughter, [[Fāṭimah al-Zahrāʾ|Fāṭimah]], married [[ʿAqīl b. Abī Ṭālib]], though it is also said that ʿAqīl's wife was Fāṭimah bint ʿUtbah.[^i8.272] [[ʿAddās]] was Shaybah's *mawlā* (freed slave or client).[^i4.385]
+His daughter Ramlah married [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ and bore him ʿĀʾishah, Umm Abān and Umm ʿAmr.[^b10.398] His other children included ʿUbaydullāh, whose mother was al-Fāriʿah bint Ḥarb b. Umayyah, and Zaynab.[^i4.329] Another daughter, Fāṭimah, married [[ʿAqīl b. Abī Ṭālib]], though it is also said that ʿAqīl's wife was Fāṭimah bint ʿUtbah.[^i8.272] [[ʿAddās]] was Shaybah's *mawlā* (freed slave or client).[^i4.385]
 
 ## In Makkah
 
 Shaybah, of Banū ʿAbd Shams, was among the nobles of Quraysh who gathered in [[Dār al-Nadwah]] to decide what to do about the Prophet ﷺ.[^s3.231]
 
-Once, as the Prophet ﷺ prayed at the House, the offal of a camel was put on his back. When it had been removed and he had finished, he prayed against Quraysh, naming [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], ʿUtbah, Shaybah, [[al-Walīd b. ʿUtbah]], [[Umayyah b. Khalaf]] and [[ʿUqbah b. Abī Muʿayṭ]]. [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], who reports it, swore that he saw those the Prophet ﷺ had counted lying slain in the well of Badr.[^bukh240]
+Once, as the Prophet ﷺ prayed at the House, the offal of a camel was put on his back. When it had been removed, he raised his head and prayed against Quraysh, naming [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], ʿUtbah, Shaybah, [[al-Walīd b. ʿUtbah]], [[Umayyah b. Khalaf]] and [[ʿUqbah b. Abī Muʿayṭ]]. [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]], who reports it, swore that he saw those the Prophet ﷺ had counted lying slain in the well of Badr.[^bukh240]
+
+When [[Abū Ṭālib]] fell ill and Quraysh heard how grave his illness was, Shaybah was among their nobles who went to him. They asked him to take pledges between them and his nephew, so that each side would leave the other and its religion alone. The Prophet ﷺ asked them to say that there is no god but Allāh and to cast off what they worshipped besides Him. They clapped their hands, told one another to carry on in their religion until Allāh judged between them and him, and dispersed.[^s2.428]
 
 ## The garden at al-Ṭāʾif
 
@@ -61,7 +63,7 @@ When captured water-carriers of Quraysh[^s4.27] named to the Prophet ﷺ the nob
 
 ʿUtbah came out between his brother Shaybah and his son al-Walīd, and when they were clear of the line they called for single combat. Three of the [[al-Anṣār|Anṣār]] came out to them, but they asked for their equals from their own people. The Prophet ﷺ then called on [[ʿUbaydah b. al-Ḥārith]], [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] and [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵃. Ḥamzah fought Shaybah and killed him without giving him any respite, and ʿAlī likewise killed al-Walīd. ʿUbaydah, who fought ʿUtbah, had his leg cut off, and Ḥamzah and ʿAlī finished off ʿUtbah.[^s4.35] Of the two brothers, Ḥamzah killed Shaybah and shared in the killing of ʿUtbah, or it was the reverse.[^i2.106]
 
-The Prophet ﷺ left the slain of Badr for three days, then stood over them and called: "Umayyah b. Khalaf! ʿUtbah b. Rabīʿah! Shaybah b. Rabīʿah! Have you not found what your Lord promised to be true? For I have found what my Lord promised me to be true."[^musl2874] The first to reach Makkah with the news, al-Ḥaysumān b. Iyās al-Khuzāʿī, named ʿUtbah and Shaybah among the dead.[^s4.66]
+The Prophet ﷺ left the slain of Badr for three days, then stood over them and called: "… Umayyah b. Khalaf! ʿUtbah b. Rabīʿah! Shaybah b. Rabīʿah! Have you not found what your Lord promised to be true? For I have found what my Lord promised me to be true."[^musl2874] The first to reach Makkah with the news, al-Ḥaysumān b. Iyās al-Khuzāʿī, named ʿUtbah and Shaybah among the dead.[^s4.66]
 
 ## The Qurʾān and Bilāl's curse
 
@@ -82,6 +84,7 @@ After the emigration, [[Bilāl b. Rabāḥ|Bilāl]] ﵁, ill with fever in [[al-
 [^bukh3966]: *Ṣaḥīḥ al-Bukhārī*, no. 3966.
 [^bukh3967]: *Ṣaḥīḥ al-Bukhārī*, no. 3967.
 [^musl2874]: *Ṣaḥīḥ Muslim*, no. 2874.
+[^s2.428]: *Subul al-Hudā*, 2:428.
 [^s2.437]: *Subul al-Hudā*, 2:437.
 [^s2.438]: *Subul al-Hudā*, 2:438, from Ibn ʿUqbah.
 [^s2.439]: *Subul al-Hudā*, 2:439.
