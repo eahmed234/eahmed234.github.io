@@ -5255,3 +5255,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Ḥārith b. Abī Shamir
 - 2027-01-01 · rewrite · S5.501.02 — «جبلة بن الأيهم، وهو الحرث بن أبي شمر» equates two men the letter chapter and *al-Bidāyah* 11:263 keep apart, and the letter to Kaʿb is of the time of Tabūk while al-Ḥārith is said to have died in the year of the Conquest (11:359); reading taken: the gloss quoted as printed among the disputed points, not reconciled
+## al-Jadd b. Qays
+- 2027-01-01 · ledger · I1.576.06 — *al-Iṣābah* prints «والجد بن قيس لم يتب عليهم», which does not fit as it stands; reading taken: Qatādah's verse report names al-Jadd among those it came down about, and nothing is said from these words about whether he was forgiven
+- 2027-01-01 · ledger · I1.576.08 — whether «ومات في خلافة عثمان» falls under «يقال» in Abū ʿUmar's words; reading taken: kept under "it is said"
+- 2027-01-01 · fix · I 1:576 — the blind audit asks for «لم يتب عليهم» after al-Jadd's name, lest the reader take him to be among the pardoned; the print does not fit and S 5:478 has no such clause; reading taken: note unchanged, neither pardon nor its refusal is stated
+- 2027-01-01 · fix · S5.437.03 — «ذو ضبعة وعلة» can be read as printed (*ḍabʿah*, desire) or as a misprint of «ضيعة» (property); reading taken: the note says only that he had an ailment that excused him
