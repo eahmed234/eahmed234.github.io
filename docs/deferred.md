@@ -5182,3 +5182,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Juḥayfah
 - 2027-01-01 · verify · I6.491.01 — «روى عنه ابنه، وعون» as printed, as though the son and ʿAwn were two (al-Bukhārī names ʿAwn as his son); reading taken: the note says "his son, ʿAwn"
 - 2027-01-01 · fix · S 11:106 — «برجال ثقات غير أنس بن مسلم فيحرر رجاله» is awkward: whether «رجاله» to be checked are the report's narrators or belong to Anas b. Muslim; reading taken: the narrators are trustworthy apart from Anas b. Muslim, and the chain still needs to be checked
+
+## al-Mundhir b. Sāwā
+- 2027-01-01 · ledger · I6.170.09 — *al-Iṣābah* 6:170 prints «أبو جعفر الطبراني» as the authority for al-Mundhir's death near that of the Prophet ﷺ; reading taken: kept as printed, no correction
