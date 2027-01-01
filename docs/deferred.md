@@ -4702,3 +4702,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S8.382.06 — a list of narrators with no report after it; reading taken: no report attributed to them
 - 2027-01-01 · ledger · K1342.01 — «لم يقارف»: Fulayḥ says "I think he means sin" (K 1342); reading taken: given only as Fulayḥ's supposition
 - 2027-01-01 · verify · S8.352.09 — the editors' weak grading (8:352 n. 7) is given for al-Ṭabarānī's route, while the matn cites Isḥāq; reading taken: al-Sāʾib's report given without a grading
+- 2027-01-01 · fix · S 8:352 n. 7 — the blind audit asked for the caveat; the page does not settle whether the weak narrator is in Isḥāq's chain too; reading taken: the note says al-Ṭabarānī's transmission of the report has a weak narrator (replaces the reading in the line above); ledger has no entry for this grading
