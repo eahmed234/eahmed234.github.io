@@ -4720,3 +4720,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S8.501.08 — the two explanations of the sound are introduced by «ثم قالوا» in the editors' note, the speakers unnamed; reading taken: "has been judged", no one named
 - 2027-01-01 · rewrite · S8.497.07–08 — the sūrahs of the readings are not named on the page; reading taken: the words given without sūrah or verse
 - 2027-01-01 · verify · S8.502.02 — «التمام» (*laylat al-tamām*) is not glossed on the page; reading taken: "the night of *al-tamām*"
+
+## Kalām al-Nabī
+- 2027-01-01 · rewrite · S7.130.03 — the light between the teeth is ascribed to «البخاري» with no work named, and is not among the Ṣaḥīḥ numbers read; reading taken: reported from Ibn ʿAbbās, al-Bukhārī not named
+- 2027-01-01 · rewrite · S7.137.07, M2789.01 — *Subul* ascribes «شبك بيدي أبو القاسم» to Muslim with no Companion named; Muslim as read has "took my hand"; reading taken: Muslim's wording given first, the interlacing as "another wording" without attribution to Muslim
