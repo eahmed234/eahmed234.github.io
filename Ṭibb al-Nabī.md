@@ -59,7 +59,7 @@ He said: "Cover the vessel and tie the waterskin, for there is a night in the ye
 
 ## Diet
 
-Diet (*ḥimyah*), abstaining from what harms, is of two kinds: that of the healthy, from what brings on illness, and that of the sick, from what increases it.[^s12.130] Umm al-Mundhir bint Qays ﵂ related that the Prophet ﷺ came to her with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who was recovering from an illness, and ate from bunches of dates hanging there. When ʿAlī rose to eat, he told him repeatedly that he was convalescing, until ʿAlī stopped. She then brought barley and chard, and the Prophet ﷺ said: "Take of this, for it is more beneficial for you."[^s12.129]
+Diet (*ḥimyah*), abstaining from what harms, is of two kinds: that of the healthy, from what brings on illness, and that of the sick, from what increases it.[^s12.130] Umm al-Mundhir bint Qays ﵂ related that the Prophet ﷺ came to her with [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who was recovering from an illness, and ate from bunches of dates hanging there. When ʿAlī rose to eat, he told him repeatedly that he was convalescing, until ʿAlī stopped. She then brought barley and chard, and the Prophet ﷺ said to ʿAlī: "Take of this, for it is more beneficial for you."[^s12.129]
 
 [[Ṣuhayb b. Sinān|Ṣuhayb]] ﵁ was eating dates with him when the Prophet ﷺ asked, "You eat dates when your eye is inflamed?" Ṣuhayb answered that he was chewing on the other side, and the Prophet ﷺ smiled. Al-Tirmidhī graded the report fair and solitary.[^s12.129] Ibn al-Qayyim took it to show that a small amount of a strongly craved food, no more than one can digest, need not harm the sick.[^s12.131]
 
@@ -115,7 +115,7 @@ Saying *mā shāʾa Llāh, lā quwwata illā bi-Llāh* ("what Allāh wills; ther
 
 ## Disputed points
 
-Scholars differ over water heated in the sun. A weak report forbids washing with it as causing leprosy.[^s12.130] Mālik did not dislike it at all, a view al-Nawawī held sound, while the school of al-Shāfiʿī dislikes its use in hot lands and seasons and, on the sounder view, only in vessels of pressed metal.[^s12.131]
+Scholars differ over water heated in the sun. A report forbids washing with it as causing leprosy; its narration through ʿĀmir is weak.[^s12.130] Mālik did not dislike it at all, a view al-Nawawī held sound, while the school of al-Shāfiʿī dislikes its use in hot lands and seasons and, on the sounder view, only in vessels of pressed metal.[^s12.131]
 
 Al-Māzarī said that the majority took the report on the reality of the evil eye in its apparent sense, and that groups of innovators denied it without reason.[^s12.169] On how it acts, some held that a poison passes through the air from the eye to the one struck.[^s12.169] Al-Māzarī held instead that harm arises, by a custom Allāh has established, when the one casting the eye looks at another. It is also explained that the effect belongs to the spirit and not to the eye itself.[^s12.169] The "inside of the waist-wrapper" was explained by al-Māzarī as the end hanging by the right flank; others took it as the private parts or the part of the wrapper next to the body, and it is also said to be the place of the wrapper or the hip.[^s12.170]
 
