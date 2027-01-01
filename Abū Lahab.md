@@ -73,7 +73,7 @@ At the pilgrimage seasons, as the Prophet ﷺ offered himself to the tribes for 
 
 When Quraysh were preparing to march out, anyone who stayed behind sent a man in his place, but Abū Lahab refused to go or to send anyone. What kept him back was a dream of ʿĀtikah, for he used to say that her dream was as good as something taken by the hand. It is also said that he sent al-ʿĀṣ b. Hishām in his place, hiring him for four thousand dirhams that al-ʿĀṣ owed him and could not pay.[^s4.21] None of the nobles of Quraysh stayed behind except him.[^s4.22]
 
-[[Abū Rāfiʿ]] ﵁, then a servant of al-ʿAbbās, related that the news of the defeat humbled Abū Lahab, while the Muslims of al-ʿAbbās's household found strength in it. He sat by the chamber of [[Zamzam]] where Abū Rāfiʿ was shaping cups, and asked [[Abū Sufyān b. al-Ḥārith]], who had just arrived, how the people had fared. Abū Sufyān said that they had turned their backs to the enemy, and that they had met white men on piebald horses between sky and earth. Abū Rāfiʿ said, "Those, by Allāh, were the angels." Abū Lahab struck him hard in the face, threw him to the ground and knelt on him, beating him. [[Umm al-Faḍl]] ﵂ struck Abū Lahab with one of the poles of the chamber, wounding him badly in the head, and said, "You thought him weak because his master was away." He went off humiliated.[^s4.67]
+[[Abū Rāfiʿ]] ﵁, then a servant of al-ʿAbbās, related that the news of the defeat humbled Abū Lahab, while the Muslims of al-ʿAbbās's household found strength in it.[^s4.66][^s4.67] He sat by the chamber of [[Zamzam]] where Abū Rāfiʿ was shaping cups, and asked [[Abū Sufyān b. al-Ḥārith]], who had just arrived, how the people had fared. Abū Sufyān said that they had turned their backs to the enemy, and that they had met white men on piebald horses between sky and earth. Abū Rāfiʿ said, "Those, by Allāh, were the angels." Abū Lahab struck him hard in the face, threw him to the ground and knelt on him, beating him. [[Umm al-Faḍl]] ﵂ struck Abū Lahab with one of the poles of the chamber, wounding him badly in the head, and said, "You thought him weak because his master was away." He went off humiliated.[^s4.67]
 
 ## Death
 
@@ -89,7 +89,7 @@ Ibn al-Jazarī relates that Abū Lahab was seen after his death in a dream and s
 
 Durrah accepted Islam, was married to al-Ḥārith b. Nawfal b. al-Ḥārith b. ʿAbd al-Muṭṭalib, and narrated from the Prophet ﷺ.[^s11.141] Khālidah, whose mother was Umm Jamīl, married Awfā b. Ḥakīm al-Sulamī.[^s11.141]
 
-ʿUtaybah died an unbeliever. After divorcing Umm Kulthūm he assailed the Prophet ﷺ and tore his shirt as ʿUtaybah was setting out to trade in al-Shām, and the Prophet ﷺ asked Allāh to set His dog on him. A lion killed him at night among his companions at al-Zarqāʾ.[^s11.141] In another account of the lion, which names the son ʿUtbah, Abū Lahab had feared the Prophet's ﷺ prayer and told those with his son to guard him; when he heard of the death he said, "Did I not tell you that I feared Muḥammad's prayer for him?"[^s10.216]
+ʿUtaybah died an unbeliever. After divorcing Umm Kulthūm he assailed the Prophet ﷺ and tore his shirt as ʿUtaybah was setting out to trade in al-Shām, and the Prophet ﷺ asked Allāh to set His dog on him. A lion killed him at night among his companions at al-Zarqāʾ.[^s11.141] In another account of the lion, which names the son ʿUtbah, Abū Lahab had feared the Prophet's ﷺ prayer and told those with his son to guard him; when he heard of the death he said, "Did I not tell you that I feared Muḥammad's prayer against him?"[^s10.216]
 
 ## Points of dispute
 
@@ -101,7 +101,7 @@ Durrah accepted Islam, was married to al-Ḥārith b. Nawfal b. al-Ḥārith b. 
 
 **Who followed the Prophet ﷺ.** One report names Abū Jahl as the man behind the Prophet ﷺ at Dhū al-Majāz. [[Ibn Kathīr]] holds that the preserved report is Abū Lahab, and that "Abū Jahl" may be a mistake, or the two may have taken turns. Al-Ṣāliḥī considers this the apparent view.[^s2.452]
 
-**The prostration at al-Najm.** Abū Ḥayyān names Abū Lahab as the exception when all who heard, believers and polytheists, prostrated with the Prophet ﷺ at al-Najm, the first sūrah he recited aloud in the Ḥaram. Al-Ṣāliḥī finds the mention of him there strange.[^s3.23]
+**The prostration at al-Najm.** Abū Ḥayyān names Abū Lahab as the exception when all who heard, believers and polytheists, prostrated with the Prophet ﷺ at al-Najm, the first sūrah he recited aloud in the Ḥaram. Al-Ṣāliḥī finds the mention of him there strange. Al-Bukhārī and Muslim report from [[ʿAbdullāh b. Masʿūd|Ibn Masʿūd]] that all the people prostrated except one man, who took a handful of dust and prostrated on it: [[Umayyah b. Khalaf]].[^s3.23]
 
 ## References
 
@@ -132,6 +132,7 @@ Durrah accepted Islam, was married to al-Ḥārith b. Nawfal b. al-Ḥārith b. 
 [^s3.23]: *Subul al-Hudā*, 3:23.
 [^s4.21]: *Subul al-Hudā*, 4:21.
 [^s4.22]: *Subul al-Hudā*, 4:22.
+[^s4.66]: *Subul al-Hudā*, 4:66.
 [^s4.67]: *Subul al-Hudā*, 4:67.
 [^s5.250]: *Subul al-Hudā*, 5:250.
 [^s10.216]: *Subul al-Hudā*, 10:216.
