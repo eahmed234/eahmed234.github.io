@@ -5325,3 +5325,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Wafd Balī
 - 2027-01-01 · verify · S6.282.03 — the print has «بني جديلة», while the gharīb of the next chapter (6:284) spells «بنو حديلة» with *ḥāʾ*; reading taken: "Banū Jadīlah", as printed on the cited page
+
+## Wifādat Qays b. ʿĀṣim
+- 2027-01-01 · rewrite · S6.399.01 — the report of Ghālib b. Abjar ("May Allāh have mercy on Qays") stands in this chapter but reads as speaking of the tribe Qays, not of Qays b. ʿĀṣim; reading taken: left out of the note
