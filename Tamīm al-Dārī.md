@@ -10,6 +10,7 @@ nisbah: "al-Dārī"
 father: "Aws"
 siblings:
   - "Nuʿaym"
+  - "Abū Hind al-Dārī (disputed)"
 burial: "Bayt Jibrīn, Palestine"
 death_place: "al-Shām"
 tags:
@@ -17,7 +18,7 @@ tags:
   - sahabi
   - wufud
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:487–489, no. 838); [[Subul al-Hudā war-Rashād]] (6:334; 9:39–40; 10:242–243); Ṣaḥīḥ al-Bukhārī, no. 2780; Ṣaḥīḥ Muslim, nos. 55, 2942"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:487–489, no. 838; 6:238); [[Subul al-Hudā war-Rashād]] (6:334; 9:39–40; 10:242–243; 11:332; 12:405); Ṣaḥīḥ al-Bukhārī, no. 2780; Ṣaḥīḥ Muslim, nos. 55, 2942"
 ---
 
 # Tamīm al-Dārī (تميم الداري)
@@ -52,9 +53,13 @@ The Messenger of Allāh ﷺ struck the pulpit with his staff and said three time
 
 Tamīm narrated that the Prophet ﷺ said, "Religion is *naṣīḥah* (sincere good will)." Asked to whom, he said, "To Allāh, His Book, His Messenger, the leaders of the Muslims and their common folk."[^musl55]
 
-He was the monk and worshipper of the people of Palestine. He prayed much at night, and one night he stood until morning with a single verse: "Or do those who commit evil deeds think…" (al-Jāthiyah 45:21). In a report with a sound chain as far as Masrūq, a man of Makkah told him, "This is the standing-place of your brother Tamīm." He was the first to light a lamp in the mosque, and the first to preach by telling stories (*qaṣṣa*), which was in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i1.488] Ibn Abī Dāwūd counted him among those who [[Qurrāʾ al-Ṣaḥābah|collected the Qurʾān]].[^s11.332]
+He was the monk and worshipper of the people of Palestine. He prayed much at night, and one night he stood until morning with a single verse: "Or do those who commit evil deeds think…" (al-Jāthiyah 45:21). In a report with a sound chain as far as Masrūq, a man of Makkah told Masrūq, "This is the standing-place of your brother Tamīm." He was the first to light a lamp in the mosque, and the first to preach by telling stories (*qaṣṣa*), which was in the time of [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁.[^i1.488]
+
+On who [[Qurrāʾ al-Ṣaḥābah|collected the Qurʾān]] in the lifetime of the Prophet ﷺ, Ibn Sīrīn is reported to have said that four are undisputed and that there is a difference over two of three others; it is also said that the difference is over [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ and Tamīm. Ibn Abī Dāwūd counted Tamīm among the Companions who were reciters.[^s11.332]
 
 He gave the Prophet ﷺ a horse called al-Ward, which the Prophet ﷺ gave to ʿUmar.[^s11.418] ʿUmar mounted a man on it in the way of Allāh and later found it being sold cheaply.[^s7.398] Tamīm also narrated from the Prophet ﷺ that whoever keeps a horse in the way of Allāh and prepares its fodder with his own hand has a good deed for every grain.[^s7.388]
+
+He also related that while they were sitting with the Prophet ﷺ a camel came running and stopped by his head. It had fled from its owners, who meant to slaughter it, and the Prophet ﷺ bought it and set it free.[^s12.405]
 
 ## The grant of land in al-Shām
 
@@ -64,13 +69,11 @@ Accounts have repeatedly come down that the Prophet ﷺ granted Tamīm, Nuʿaym,
 
 ## The fire in the time of ʿUmar
 
-A story of Tamīm with ʿUmar is narrated in which there is a clear *karāmah* of Tamīm and great esteem of ʿUmar for him.[^i1.488]
-
-A fire came out of the *ḥarrah*, and ʿUmar came to Tamīm and told him to go to it. The two went, and Tamīm drove the fire with his hand until it entered a ravine, and he went in after it. ʿUmar said three times, "One who has seen is not like one who has not."[^s10.242] In another report Tamīm pushed the fire back with his cloak until it entered a cave.[^s10.243]
+Ibn Ḥajar sees in a story of Tamīm with ʿUmar a clear *karāmah* of Tamīm and great esteem of ʿUmar for him.[^i1.488] A fire came out of the *ḥarrah*, and ʿUmar came to Tamīm and told him to go to it. The two went, and Tamīm drove the fire with his hand until it entered a ravine, and he went in after it. ʿUmar said three times, "One who has seen is not like one who has not."[^s10.242] In another report Tamīm drove the fire until he made it go in at the door from which it had come out, rushed in after it, and came out unharmed.[^i6.238] In another he pushed it back with his cloak until it entered a cave.[^s10.243]
 
 ## Later life and death
 
-After the killing of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ he moved to al-Shām and lived in Palestine.[^i1.488] According to one report, he was governor of Bayt al-Maqdis, and was found there cleaning barley for his horse himself.[^s11.419] He died in al-Shām, and his grave is at Bayt Jibrīn, in Palestine.[^i1.488]
+After the killing of ʿUthmān ﵁ he moved to al-Shām and lived in Palestine.[^i1.488] According to one report, he was governor of Bayt al-Maqdis and was found cleaning barley for his horse himself.[^s11.419] He died in al-Shām, and his grave is at Bayt Jibrīn, in Palestine.[^i1.488]
 
 ## Disputed points
 
@@ -78,7 +81,7 @@ In the lineage, Khārijah b. Sūd is also given, and Sawād b. Jadhīmah.[^i1.48
 
 Al-Bukhārī said that Abū Hind al-Dārī was his brother, which has been objected to; Ibn Ḥibbān said that Abū Hind was his brother by his mother.[^i1.488]
 
-In most reports of al-Jassāsah, Tamīm himself was aboard the ship; in one, those who sailed and were wrecked were some of his people, and he told the Prophet ﷺ of it.[^musl2942]
+In some reports of al-Jassāsah, Tamīm himself was aboard the ship. In others those who sailed were some of his people, called in one of them his cousins; in one of these the ship broke up, and Tamīm told the Prophet ﷺ of it.[^musl2942]
 
 Al-Dhahabī asserted, on the authority of Muqātil b. Ḥayyān, that the man concerned in the affair of the cup was not Tamīm al-Dārī. Ibn Ḥajar rejects this, since al-Tirmidhī and others report from Ibn ʿAbbās that it was Tamīm al-Dārī.[^i1.489]
 
@@ -95,6 +98,7 @@ Al-Dhahabī asserted, on the authority of Muqātil b. Ḥayyān, that the man co
 [^i1.487]: *al-Iṣābah*, no. 838 (1:487).
 [^i1.488]: *al-Iṣābah*, no. 838 (1:488), with reports from Ibn al-Sakan, Ibn Isḥāq, Abū Nuʿaym, al-Ṭabarānī, al-Baghawī, Ibn Ḥibbān and others.
 [^i1.489]: *al-Iṣābah*, no. 838 (1:488–489).
+[^i6.238]: *al-Iṣābah*, no. 8455 (6:238), from al-Baghawī, from Muʿāwiyah b. Ḥarmal.
 [^s6.334]: *Subul al-Hudā*, 6:334.
 [^s7.388]: *Subul al-Hudā*, 7:388, from Ibn Abī ʿĀṣim and Ibn Mājah.
 [^s7.398]: *Subul al-Hudā*, 7:398, from Ibn Saʿd.
@@ -102,6 +106,7 @@ Al-Dhahabī asserted, on the authority of Muqātil b. Ḥayyān, that the man co
 [^s9.40]: *Subul al-Hudā*, 9:40.
 [^s10.242]: *Subul al-Hudā*, 10:242, from al-Bayhaqī, from Muʿāwiyah b. Ḥarmal.
 [^s10.243]: *Subul al-Hudā*, 10:243, from Abū Nuʿaym, from Marzūq.
-[^s11.332]: *Subul al-Hudā*, 11:332.
+[^s11.332]: *Subul al-Hudā*, 11:332, from al-Bayhaqī and Ibn Abī Dāwūd.
 [^s11.418]: *Subul al-Hudā*, 11:418.
 [^s11.419]: *Subul al-Hudā*, 11:419.
+[^s12.405]: *Subul al-Hudā*, 12:405, from Ibn al-Nuʿmān's *Miṣbāḥ al-Ẓalām*.

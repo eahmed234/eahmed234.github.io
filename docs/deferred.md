@@ -5142,3 +5142,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I1.488.07–09 — where Abū Nuʿaym's words end: whether «وهو أول من أسرج السراج» and «وأول من قص» are still his; reading taken: no speaker given for them beyond who narrated each
 - 2027-01-01 · ledger · M55.02 — the print has «وعاماهم», evidently for «وعامتهم»; reading taken: "their common folk", as the editor's note on the report prints it
 - 2027-01-01 · ledger · M2942.50 — who is meant in «فأخرجه رسول الله … إلى الناس فحدثهم قال»; reading taken: the Prophet ﷺ brought Tamīm out and the Prophet ﷺ spoke the words, from the order of the sentence
+- 2027-01-01 · verify · S11.332.08 — what «منهم» in «وعد ابن أبي داود منهم تميما الداري» refers back to (the reciters listed by Abū ʿUbayd, or those who collected the Qurʾān); reading taken: Tamīm counted among the Companions who were reciters
