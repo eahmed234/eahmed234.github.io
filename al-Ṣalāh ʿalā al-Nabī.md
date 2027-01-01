@@ -11,22 +11,22 @@ tags:
   - prayer
   - quran
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (12:409–417, 424–435, 444–451); Ṣaḥīḥ al-Bukhārī, nos. 6357; Ṣaḥīḥ Muslim, nos. 384, 405, 406, 408"
+primary_source: "[[Subul al-Hudā war-Rashād]] (12:409–440, 444–451); Ṣaḥīḥ al-Bukhārī, no. 6357; Ṣaḥīḥ Muslim, nos. 384, 405, 406, 408"
 ---
 
 # al-Ṣalāh ʿalā al-Nabī (الصلاة على النبي ﷺ)
 
 *The invoking of blessing and peace upon the Prophet ﷺ*
 
-*Al-ṣalāh ʿalā al-Nabī* is the invoking of blessing upon the Prophet ﷺ, which the Qurʾān commands the believers together with the greeting of peace (al-Aḥzāb 56).[^s12.416] His Companions asked him how to do it, and he taught them a wording that asks Allāh to bless Muḥammad and his family as He blessed Ibrāhīm's.[^bukh6357] He said that whoever invokes blessing on him once, Allāh blesses him ten times.[^musl408]
+*Al-ṣalāh ʿalā al-Nabī* is the invoking of blessing upon the Prophet ﷺ, which the Qurʾān commands the believers together with the greeting of peace (al-Aḥzāb 56).[^s12.416] His Companions asked him how to do it, and he taught them a wording that asks Allāh to bless Muḥammad and his family as He blessed Ibrāhīm's.[^bukh6357] He said that whoever invokes blessing on him once, Allāh blesses him ten times.[^musl408] He called the one before whom he is mentioned and who does not bless him a miser.[^s12.420]
 
 ## The command in the Qurʾān
 
 The verse is Madīnan. It tells the believers of the Prophet's rank in the highest assembly, where Allāh praises him before the angels brought near and the angels bless him, and then commands the people of the lower world to bless him and greet him, so that praise of him rises from both worlds together. There is consensus that it honours him as no other verse does. The present tense of "they bless" indicates that Allāh and all the angels bless him continually.[^s12.409]
 
-One report places its revelation in [[Sūrat al-Aḥzāb]] after his marriage to [[Zaynab bint Jaḥsh]] and after he gave his wives the choice.[^s12.414] Al-Ḥāfiẓ Abū Dharr al-Harawī dated it to the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]]; it is also said to have been revealed on the night of the Isrāʾ, or on the night of mid-Shaʿbān.[^s12.414] It is narrated from [[Kaʿb b. ʿUjrah]] that the verse came down after the Prophet was told, "We know the greeting of peace upon you, but how do we invoke blessing?"[^s12.413] A report with a good chain has the reverse order: a man asked how to bless him when the verse had been revealed.[^s12.434] The verse follows a passage on the rights by which Allāh singled him out, among them the prohibition on marrying his wives after him.[^s12.413]
+One report places its revelation in [[Sūrat al-Aḥzāb]] after his marriage to [[Zaynab bint Jaḥsh]] and after he gave his wives the choice.[^s12.414] Al-Ḥāfiẓ Abū Dharr al-Harawī dated it to the second year of the [[al-Hijrah ilā al-Madīnah|hijrah]]; it is also said to have been revealed on the night of the Isrāʾ, or on the night of mid-Shaʿbān.[^s12.414] It is narrated from [[Kaʿb b. ʿUjrah]] that the verse came down after the Prophet was told, "We know the greeting of peace upon you, but how do we invoke blessing?"[^s12.413] In a report with a good chain, it was when the verse had been revealed that a man came and asked how to bless him.[^s12.434] The verse follows a passage on the rights by which Allāh singled him out, among them the prohibition on marrying his wives after him.[^s12.413]
 
-The scholars drew several points from its wording. It speaks of "the Prophet" and not of "Muḥammad", although other prophets are addressed by name, which marks his rank above them.[^s12.412] The blessing of all the angels is among the things peculiar to him among the prophets.[^s12.413] Allāh put His own blessing first to encourage the believers and to warn them against neglecting it,[^s12.415] and it is a greater honour than that given to Ādam when the angels were commanded to prostrate to him.[^s12.415] The address is to "you who believe" because blessing him is among the greatest acts of nearness to Allāh, and many hold that the name Allāh is used because it is the Greatest Name.[^s12.414] The ten readers read "His angels" in the accusative; a nominative reading from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], transmitted from Abū ʿAmr, is irregular.[^s12.413]
+The scholars drew several points from its wording. It speaks of "the Prophet" and not of "Muḥammad", although other prophets are addressed by name, which marks his rank above them.[^s12.412] The blessing of all the angels is among the things peculiar to him among the prophets.[^s12.413] Allāh put His own blessing first to encourage the believers and to warn them against neglecting it,[^s12.415] and to be honoured by that blessing is loftier than the honour given to Ādam when the angels were commanded to prostrate to him.[^s12.415] The address is to "you who believe" because blessing him is among the greatest acts of nearness to Allāh, and the verse uses the name Allāh rather than another of the Beautiful Names because it is the Greatest Name, as many have preferred.[^s12.414] The ten readers read "His angels" in the accusative; a nominative reading from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], transmitted from Abū ʿAmr, is irregular.[^s12.413]
 
 Peace is emphasised by a verbal noun in the verse and blessing is not. Al-Fākihānī answered that the blessing was already emphasised by being the blessing of Allāh and His angels; al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]], that peace, being mentioned second, was emphasised lest it be thought less important.[^s12.413]
 
@@ -36,7 +36,7 @@ In Arabic *ṣalāh* means supplication and the invoking of blessing, and also w
 
 The blessing of Allāh, of the angels and of people has been explained in several ways. One view, which [[al-Bukhārī]] transmits from Abū al-ʿĀliyah, is that Allāh's *ṣalāh* is His *ṣalāh* upon the Prophet before His angels, and that of the angels is supplication for him. It is said that Allāh's is mercy and the angels' is seeking forgiveness; al-Māwardī considered it most apparent that Allāh's is mercy, the angels' seeking forgiveness and the believers' supplication. Al-Qarāfī preferred that from Allāh it is forgiveness. It is also said that Allāh's *ṣalāh* is the words "All-glorified, All-holy, Lord of the angels and the Spirit". Abū Bakr al-Qushayrī held that upon the Prophet it is an ennobling and an increase of honour, and upon others mercy.[^s12.410]
 
-Ibn ʿAbd al-Salām explained that to say "O Allāh, bless Muḥammad" is to ask that his mention be raised, his religion made to triumph and his law to last in this world, and that in the Hereafter his intercession for his community be accepted, his reward made abundant and his merit shown by the Praised Station. It is not an intercession by the believer on his behalf. Rather, a person who cannot repay a benefactor repays him with supplication, and so Allāh guided people, unable to repay the Prophet, to ask Him to bless him.[^s12.410][^s12.411] Ibn al-ʿArabī said that the benefit returns to the one who invokes it, since it shows sound belief, pure intention and love.[^s12.411]
+The believers' blessing is meant to magnify him. To say "O Allāh, bless Muḥammad" is to ask that his mention be raised, his religion made to triumph and his law to last in this world, and that in the Hereafter his intercession for his community be accepted, his reward made abundant and his merit shown by the Praised Station. Ibn ʿAbd al-Salām explained that this is not an intercession by the believer on his behalf. Rather, a person who cannot repay a benefactor repays him with supplication, and so Allāh guided people, unable to repay the Prophet, to ask Him to bless him.[^s12.410][^s12.411] Ibn al-ʿArabī said that the benefit returns to the one who invokes it, since it shows sound belief, pure intention and love.[^s12.411]
 
 ## The wording he taught
 
@@ -50,11 +50,17 @@ Other Companions report other forms:
 - Abū Ḥumayd al-Sāʿidī: "O Allāh, bless Muḥammad and his wives and offspring as You blessed the family of Ibrāhīm," and likewise with "send blessings".[^s12.434]
 - [[Ṭalḥah b. ʿUbaydillāh]], in a report of a man who asked the Prophet: blessing for Muḥammad "as You blessed Ibrāhīm", then blessings for Muḥammad and his family.[^s12.435]
 - [[Abū Hurayrah]]: a form that joins blessing and blessings upon Muḥammad and his family "as You blessed and sent blessings on Ibrāhīm and the family of Ibrāhīm in all the worlds".[^s12.435]
-- [[Zayd b. Khārijah]], who was told: "Invoke blessing on me, strive in supplication," and then a form like these.[^s9.278][^s12.435] The narrator's name is also given as [[Zayd b. Ḥārithah]], or as [[Khārijah b. Zayd]]; Aḥmad and ʿAlī b. al-Madīnī preferred the narration of Zayd over that of Khārijah.[^s12.435]
+- [[Zayd b. Khārijah]], who was told: "Invoke blessing on me, strive in supplication," and then a form like these.[^s9.278][^s12.435] The narrator's name is also given as [[Zayd b. Ḥārithah]], or as Khārijah b. Zayd; Aḥmad and ʿAlī b. al-Madīnī preferred the narration of Zayd over that of Khārijah.[^s12.435]
 
 A man once asked how to bless him "when we are in our prayer", and was told to say: "O Allāh, bless Muḥammad, the unlettered Prophet, and the family of Muḥammad, as You blessed Ibrāhīm."[^s12.433] Kaʿb also reported that the Prophet himself used to say such a blessing in the prayer.[^s12.434]
 
-Among the longer forms, [[ʿAbdullāh b. Masʿūd]] is reported to have asked Allāh to set His blessings and mercy on the "lord of the messengers, leader of the God-fearing and seal of the prophets" and to raise him to a praised station, through a chain containing al-Masʿūdī, who was trustworthy but became confused.[^s12.434] In a report some of whose chains are good, Ruwayfiʿ b. Thābit related that whoever says, "O Allāh, bless Muḥammad and set him in the seat brought near to You on the Day of Resurrection," is due the Prophet's intercession.[^s12.435] A version with narrators of the *Ṣaḥīḥ* adds a prayer for mercy on Muḥammad and his family, with the promise that the Prophet will testify and intercede for the one who says it.[^s12.435]
+Among the longer forms is one reported from [[ʿAbdullāh b. Masʿūd]], in answer to the question how to bless him. It asks Allāh to set His blessings and mercy on the "lord of the messengers, leader of the God-fearing and seal of the prophets" and to raise him to a praised station; its chain contains al-Masʿūdī, who was trustworthy but became confused.[^s12.434] In a report some of whose chains are good, Ruwayfiʿ b. Thābit related that the Prophet said that whoever says, "O Allāh, bless Muḥammad and set him in the seat brought near to You on the Day of Resurrection," is due his intercession.[^s12.435] Another wording, with narrators of the *Ṣaḥīḥ*, joins to the blessing a prayer for mercy on Muḥammad and his family, and promises that the Prophet will testify and intercede for the one who says it.[^s12.435]
+
+### Points on the wording
+
+The greeting of peace that the Companions said they knew is taken to be the one he had taught them in the *tashahhud*: "Peace be on you, O Prophet, and the mercy of Allāh and His blessings". It has also been suggested that the greeting which ends the prayer is meant, but Ibn ʿAbd al-Barr judged the first more apparent.[^s12.436] His family (*āl*) are, in the school of al-Shāfiʿī, [[Banū Hāshim]] and al-Muṭṭalib, and in that of Mālik, Banū Hāshim only. The family of Ibrāhīm are his descendants through Ismāʿīl and Isḥāq, those meant being the Muslims, indeed the God-fearing, among them.[^s12.437]
+
+A well-known question concerns "as You blessed Ibrāhīm": what is compared is normally below what it is compared to, and here it is the reverse. One answer is that he said it before he knew that he was superior to Ibrāhīm, to which it is objected that he would then have changed the wording. Others are that he said it out of humility and so that his community should gain the merit, or that one blessing is likened to the other as such, not in amount, which al-Qurṭubī preferred.[^s12.437] Ibn al-Qayyim held it better to say that the Prophet is himself of the family of Ibrāhīm, so that it is as though the believers were commanded to bless him and his family in particular as much as they bless him with that family in general; his family then receive what befits them and all the rest remains for him.[^s12.438]
 
 ## Merit
 
@@ -85,6 +91,12 @@ Other reports carry weak chains: that a man who complained of poverty was told t
 He told his community to bless him wherever they were, because their blessing reaches him, and to bless him whenever he is mentioned.[^s12.416] Al-Ṭabarānī's narration of the second has the narrators of the *Ṣaḥīḥ*.[^s12.417] He also asked them to seek for him *al-wasīlah*, the highest degree in Paradise, which only one man will attain, "and I hope that I am he".[^s12.417]
 
 He is reported, with a good *mursal* chain from Qatādah, to have said that those who bless the messengers should bless him with them, "for I am a messenger from the Lord of the worlds".[^s12.416] Among other reports, [[Abū Dharr al-Ghifārī|Abū Dharr]] ﵁ said that the Prophet charged him to pray the forenoon prayer, not to sleep before *witr*, and to bless the Prophet.[^s12.416][^s12.417] A report that the first thing asked about in the grave is the Prophet has no chain that al-Sakhāwī could find.[^s12.417]
+
+## Neglecting it
+
+Kaʿb b. ʿUjrah related that the Prophet said *āmīn* on each of three steps of the pulpit. On the second, [[Jibrīl]] ﵇ had said, "Away with one before whom you are mentioned and who does not invoke blessing on you." Al-Ḥākim judged its chain sound.[^s12.418] In another report the Prophet said, "May the nose be in the dust of a man before whom I am mentioned and who does not invoke blessing on me"; al-Ḥākim graded it sound and al-Tirmidhī *ḥasan gharīb*.[^s12.419] With a chain graded good, [[Abū Hurayrah]] reported that whoever forgets to bless him has forgotten the way to Paradise.[^s12.419] Since forgetfulness is excused, "forgets" has been explained as "leaves".[^s12.421]
+
+He called the one who hears him mentioned and does not bless him a miser. Al-Tirmidhī graded the report from [[ʿAlī b. Abī Ṭālib|ʿAlī]] *ḥasan ṣaḥīḥ*, or *ḥasan gharīb* in one copy of his book.[^s12.420] Al-Fākihānī called this the ugliest miserliness, and said that it strengthens the view that blessing him is obligatory.[^s12.421] [[Abū Hurayrah]] also said that when people sit in a gathering without remembering Allāh or blessing His Prophet, it becomes a cause of regret against them; if Allāh wills He punishes them, and if He wills He forgives them. Al-Tirmidhī graded it *ḥasan*.[^s12.420][^s12.423]
 
 ## Occasions
 
@@ -137,6 +149,11 @@ In the words "a witness or an intercessor", the "or" is not a narrator's doubt, 
 [^s12.415]: *Subul al-Hudā*, 12:415.
 [^s12.416]: *Subul al-Hudā*, 12:416.
 [^s12.417]: *Subul al-Hudā*, 12:417.
+[^s12.418]: *Subul al-Hudā*, 12:418.
+[^s12.419]: *Subul al-Hudā*, 12:419.
+[^s12.420]: *Subul al-Hudā*, 12:420.
+[^s12.421]: *Subul al-Hudā*, 12:421.
+[^s12.423]: *Subul al-Hudā*, 12:423.
 [^s12.424]: *Subul al-Hudā*, 12:424.
 [^s12.425]: *Subul al-Hudā*, 12:425.
 [^s12.426]: *Subul al-Hudā*, 12:426.
@@ -149,6 +166,9 @@ In the words "a witness or an intercessor", the "or" is not a narrator's doubt, 
 [^s12.433]: *Subul al-Hudā*, 12:433.
 [^s12.434]: *Subul al-Hudā*, 12:434.
 [^s12.435]: *Subul al-Hudā*, 12:435.
+[^s12.436]: *Subul al-Hudā*, 12:436.
+[^s12.437]: *Subul al-Hudā*, 12:437.
+[^s12.438]: *Subul al-Hudā*, 12:438.
 [^s12.444]: *Subul al-Hudā*, 12:444.
 [^s12.445]: *Subul al-Hudā*, 12:445.
 [^s12.446]: *Subul al-Hudā*, 12:446.

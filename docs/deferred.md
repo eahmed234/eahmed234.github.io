@@ -4869,5 +4869,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S12.447.04 — «ويجب» probably «ويحب»; reading taken: "liked"
 - 2027-01-01 · ledger · S12.449.10 — «بنجل خاص» unclear; reading taken: "a special distinction", better left unused
 - 2027-01-01 · ledger · S12.451.05 — «وشفيعا للمنافقين» a likely misprint; reading taken: the word is not used
+- 2027-01-01 · verify · S12.410.12–15 — whether «قاله ابن عبد السلام» covers the whole passage on the meaning of our blessing or only its close; reading taken: Ibn ʿAbd al-Salām named only for the part on repayment, which 12:411 also gives him
+- 2027-01-01 · verify · S12.435.10 — the wording with narrators of the Ṣaḥīḥ names no Companion on the page; reading taken: "another wording", attached to no one
+- 2027-01-01 · verify · S12.435.02 — which Khārijah b. Zayd is meant in Ibn Abī ʿĀṣim's chain is not stated; reading taken: named without a link
 - 2027-01-01 · rewrite · S12.428.03 — which narrator (Nuʿaym or ʿImrān) is called unknown, and whose «قلت» answers; reading taken: "one of its narrators", no speaker named for the answer
 - 2027-01-01 · rewrite · S12.434.01 — al-Bukhārī is said to read «على إبراهيم وعلى آل إبراهيم», no. 6357 reads «على آل إبراهيم»; reading taken: "another narration of al-Bukhārī"
