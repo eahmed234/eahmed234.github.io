@@ -18,7 +18,6 @@ death_hijri: 71
 battles:
   - "[[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]"
   - "[[Ghazwat Khaybar|Khaybar]]"
-  - "[[Ghazwat Ḥunayn|Ḥunayn]]"
 primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:48–50, no. 4640); [[Subul al-Hudā war-Rashād]] (5:115–116, 313; 6:185–188, 190, 201–202); Ṣaḥīḥ al-Bukhārī, nos. 457, 2424; Ṣaḥīḥ Muslim, no. 1558"
 ---
 
@@ -46,7 +45,7 @@ When the Muslims were preparing for [[Khaybar]], the Jews of Madīnah who had cl
 
 A man of Banū Jusham settled with his people at al-Ghābah, a valley below Madīnah,[^s6.188] meaning to gather Qays for war on the Prophet ﷺ. The Prophet ﷺ sent ʿAbdullāh with two other Muslims to bring news of him.[^s6.185] ʿAbdullāh lay in ambush on one side of the encampment and placed his two companions on another. When their chief, Rifāʿah, came out, ʿAbdullāh shot him through the heart, cut off his head and charged the camp shouting the *takbīr*, and his companions did the same. They drove off many camels, sheep and goats.[^s6.186] He brought Rifāʿah's head to the Prophet ﷺ, who gave him thirteen of the camels, and he then took his wife home.[^s6.187]
 
-He also went with Abū Qatādah's party of sixteen men to [[Ghaṭafān]], towards Najd, in Shaʿbān of the year 8.[^s6.185] The raid was to Khaḍirah, a land of Muḥārib in Najd.[^s6.187] In the fighting he pursued and killed a tall man who was fighting as he retreated, and took his sword.[^s6.186]
+He went with Abū Qatādah's party of sixteen men to [[Ghaṭafān]], towards Najd, in Shaʿbān of the year 8.[^s6.185] In the fighting he pursued and killed a tall man who was fighting as he retreated, and took his sword.[^s6.186] The raid was to Khaḍirah, a land of Muḥārib in Najd. The author of *al-ʿUyūn* treats it and the raid of ʿAbdullāh on which he had asked for help with his wife's dower as two; [[al-Wāqidī]] treats them as one.[^s6.187]
 
 ### Iḍam
 
@@ -74,9 +73,7 @@ He narrated from the Prophet ﷺ and from ʿUmar. Those who narrated from him in
 
 Ibn Mandah said that there was no disagreement that he was a Companion, and [[al-Bukhārī]], Ibn Abī Ḥātim and Ibn Ḥibbān counted him one.[^i4.48] Abū Aḥmad al-Ḥākim held that it was not sound to list him among the Companions and that what was narrated from him directly from the Prophet ﷺ was not tenable; [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects this.[^i4.50] Al-Baghawī cited under his name the ḥadīth «تمعددوا واخشوشنوا» ("Live hardily and be rough"), and Ibn ʿAsākir considered this an error.[^i4.50]
 
-A report that Abū Ḥadrad sought the Prophet's ﷺ help with a dower is, according to [[al-Wāqidī]], a mistake: it was Ibn Abī Ḥadrad who did so.[^i4.49]
-
-The author of *al-ʿUyūn* treats Abū Qatādah's raid on Khaḍirah and the raid of ʿAbdullāh b. Abī Ḥadrad, on which he had asked for help with his wife's dower, as two; al-Wāqidī treats them as one.[^s6.187]
+A report that Abū Ḥadrad sought the Prophet's ﷺ help with a dower is, according to al-Wāqidī, a mistake: it was Ibn Abī Ḥadrad who did so.[^i4.49]
 
 ## References
 
