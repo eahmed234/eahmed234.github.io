@@ -5244,3 +5244,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · B 9:425–436 — the chapter narrates al-Aswad's rising and killing, before the Prophet's ﷺ death, while *al-Bidāyah* is ruled for what follows it (pages from 8:79); reading taken: used, as the finished notes Muʿādh b. Jabal and Khālid b. Saʿīd do
 - 2027-01-01 · rewrite · I5.405.02 / B9.436.05 — whether the Prophet ﷺ died after the news reached Madīnah or that morning; reading taken: he told of the killing on its night, and the arrival of the news to Abū Bakr told with both reports
 - 2027-01-01 · verify · S3.378.01 — whether «ويقال» (al-Nuʿmān killed by al-Aswad) is al-Wāqidī's or al-Ṣāliḥī's; reading taken: the narrower one, footnoted as in al-Wāqidī's account and kept "it is said"
+
+## Hawdhah b. ʿAlī
+- 2027-01-01 · ledger · S11.358.13 — «وقرأ كتابه» does not say who read Hawdhah's letter; reading taken: "his letter was read", no reader named
+- 2027-01-01 · ledger · S11.358.15 — «فلما انصرف من عام الفتح … قد مات» names no one; reading taken: the Prophet ﷺ returned and Jibrīl told him that Hawdhah had died
