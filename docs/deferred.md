@@ -5082,3 +5082,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I2.454.03 — «التيمي» after a lineage running to Tamīm, perhaps for «التميمي»; reading taken: al-Taymī, as printed
 - 2027-01-01 · ledger · I2.455.05–07 — the sense of Qays b. ʿĀṣim's «تعرض» with the Messenger's camels and of the verses is not clear; reading taken: rendered literally, nothing said about what Qays did
 - 2027-01-01 · ledger · I2.455.10 — the kunyah «أبا عباس» is given nowhere else in the entry; reading taken: kept inside the quoted speech only, as printed
+- 2027-01-01 · rewrite · I2.454.03 — as above; reading taken in the note: «التيمي» left out, al-Saʿdī of Tamīm
+- 2027-01-01 · rewrite · I2.455.10 — as above; reading taken in the note: the address «أبا عباس», the remark on his roughness and his reply are left out; the lost sight is read as al-Zibriqān's
+- 2027-01-01 · rewrite · I4.69.06 — who «تفضل» at the water Thunyān and who complained is unclear; reading taken: a complaint about his water came before ʿUmar, no complainant named
+- 2027-01-01 · rewrite · I2.455.09, .12 — al-Zibriqān lived into Muʿāwiyah's caliphate, yet al-Kawkabī has a delegation to ʿAbd al-Malik; reading taken: both reported, ʿAbd al-Malik not called caliph
