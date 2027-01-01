@@ -44,6 +44,8 @@ As the Prophet ﷺ lay under a tree while his rain-soaked clothes dried, Duʿth�
 
 The expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]] is also called the expedition of Muḥārib and Banū Thaʿlabah.[^s5.175] According to one report the Prophet ﷺ fought Muḥārib Khaṣafah in it.[^bukh4136] In another he met a body of Ghaṭafān and there was no fighting; each side feared the other, and he led his Companions in the [[Ṣalāt al-Khawf|Prayer of Fear]].[^bukh4127][^s5.175] [[Jābir b. ʿAbdillāh]] ﵄ refers to the occasion as the day of Muḥārib and Thaʿlabah.[^bukh4126]
 
+## Yasār
+
 A slave named Yasār came into the Prophet's ﷺ possession in the expedition against Banū Muḥārib and Banū Thaʿlabah.[^s6.115]
 
 ## The raid on Dhū al-Qaṣṣah
@@ -66,7 +68,7 @@ The Prophet ﷺ looked long at one of them and recognised him. The man confirmed
 
 Banū Muḥārib b. Fihr were a clan of [[Quraysh]], counted among Quraysh al-Ẓawāhir, those of the outskirts of [[Makkah al-Mukarramah|Makkah]]; Banū Kaʿb b. Luʾayy and [[Banū ʿĀmir b. Luʾayy]], as they grew numerous, had moved them out of al-Baṭḥāʾ.[^s1.420] The poet Ḍirār b. al-Khaṭṭāb belonged to them,[^s3.207] and [[Fāṭimah bint Qays]] ﵂ is also assigned to them.[^musl2942b]
 
-Abān al-Muḥāribī, also called al-ʿAbdī, was of Banū Muḥārib b. ʿAmr of ʿAbd al-Qays.[^i1.171] His report "I was in the delegation" appears in the account of the delegation of Muḥārib.[^s6.409]
+Abān al-Muḥāribī, also called al-ʿAbdī, was of Banū Muḥārib b. ʿAmr of ʿAbd al-Qays, and was in the delegation of ʿAbd al-Qays that came to the Prophet ﷺ.[^i1.171] His report "I was in the delegation" appears in the account of the delegation of Muḥārib.[^s6.409]
 
 ## Disputes
 

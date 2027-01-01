@@ -5271,3 +5271,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S6.409.08 / I1.171.51 — the report of Abān al-Muḥāribī stands in the account of the delegation of Muḥārib, but *al-Iṣābah* makes him of Muḥārib of ʿAbd al-Qays; reading taken: both stated, and he is not listed as a member
 - 2027-01-01 · rewrite · I 3:180 (no. 3591) — whether Sawāʾ b. al-Ḥārith b. Ẓālim is the Sawāʾ of the delegation is left open on the page; reading taken: no fuller lineage given
 - 2027-01-01 · rewrite · S6.115.02 — which expedition against Muḥārib and Thaʿlabah brought Yasār is not said; reading taken: no expedition identified
+- 2027-01-01 · fix · I 1:171 — ledger has no entry for al-Baghawī's report that Abān came in the delegation of ʿAbd al-Qays («وكان من الوفد الذين وفدوا على رسول الله … من عبد القيس»); reading taken: the note says he was in that delegation, cited to I 1:171
