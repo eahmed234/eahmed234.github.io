@@ -4736,3 +4736,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.371.03 — «وروى» before ʿAbdullāh b. Abī Awfā names no collector; reading taken: none named
 - 2027-01-01 · ledger · S9.371.04 — «وجب بغير أمان» may be a misprint; reading taken: the word left untranslated
 - 2027-01-01 · fix · S9.370.03 — «ويأخذ منها» may mean taking hold of the lock or trimming from it; reading taken: "a lock of hair" which he used to "draw out and take from"
+
+## Ṭibb al-Nabī
+- 2027-01-01 · ledger · S12.96.06 — the print splits «والثانية» into «و / الثاني: / ة»; reading taken: the second of the four sayings
+- 2027-01-01 · ledger · S12.96.13 — the four elements are announced and only fire is printed, as «حارة يابسة باردة»; reading taken: as printed, said to be as printed
+- 2027-01-01 · ledger · S12.99.07 — «يعيق» may be a misprint for «يعين»; reading taken: "hinders (as printed)"
+- 2027-01-01 · ledger · S12.121.01, S12.122.06 — Ṭāriq b. Suwayd on 12:121, Suwayd b. Ṭāriq on 12:122; reading taken: each as printed
+- 2027-01-01 · ledger · S12.128.10 — the gloss of «الصحة» is garbled; reading taken: health is the opposite of sickness
+- 2027-01-01 · ledger · S12.130.03 — «وروى العقيلي نحوه عن أنس» has an unclear referent; reading taken: the sun-heated water report
