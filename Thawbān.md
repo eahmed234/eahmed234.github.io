@@ -31,7 +31,7 @@ He was Thawbān b. Bujdud, or, it is said, b. Jaḥdar. Accounts of his origin d
 
 Thawbān had been taken captive. The Prophet ﷺ bought him, freed him and let him choose between returning to his people and staying as one of the household. He stayed as the Prophet's freedman and did not leave him, whether at home or travelling.[^s11.406]
 
-Thawbān related that the Prophet ﷺ once prayed for his family, and that he said, "I am of the people of the house." At the third time the Prophet ﷺ answered: "Yes, so long as you do not stand at the door of a *suddah* or go to a commander to ask of him."[^i1.528] The Prophet ﷺ also asked who would guarantee him not to ask people for anything, in return for his guarantee of Paradise. Thawbān said, "I will," and he used not to ask anyone for anything.[^i1.528b]
+Thawbān related that the Prophet ﷺ once prayed for his family, and that Thawbān asked whether he himself was of the people of the house. At the third time the Prophet ﷺ answered: "Yes, so long as you do not stand at the door of a *suddah* or go to a commander to ask of him."[^i1.528] The Prophet ﷺ also asked who would guarantee him not to ask people for anything, in return for his guarantee of Paradise. Thawbān said, "I will," and he used not to ask anyone for anything.[^i1.528b]
 
 He was once standing beside the Prophet ﷺ when a Jewish rabbi came and greeted him as "Muḥammad". Thawbān pushed the man so hard that he nearly fell, and told him to say "O Messenger of Allāh". The rabbi replied that they called him only by the name his family had given him, and the Prophet ﷺ said, "My name is Muḥammad, which my family named me." The rabbi then put questions to him, beginning with where people would be on the day the earth is changed for another earth, and at the end declared, "You have spoken the truth, and you are indeed a prophet," and went away.[^musl315]
 
@@ -41,7 +41,7 @@ When the Prophet ﷺ once vomited and broke his fast, it was Thawbān who poured
 
 ### The final illness
 
-When the Prophet ﷺ was taken round to his wives during his illness, he was carried in a cloth whose four corners were held by his freedmen [[Abū Muwayhibah]], [[Shuqrān]], Thawbān and [[Abū Rāfiʿ]] ﵃.[^s12.237] One report also names al-Faḍl and Thawbān among those who supported him when he went out to the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; other reports name other men.[^s12.237]
+When the Prophet ﷺ was taken round to his wives during his illness, he was carried in a cloth whose four corners were held by his freedmen [[Abū Muwayhibah]], [[Shuqrān]], Thawbān and [[Abū Rāfiʿ]] ﵃.[^s12.237] One report also names al-Faḍl and Thawbān among those who supported him when he went out to the house of [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂; other reports name others.[^s12.237]
 
 ## Later life and death
 
