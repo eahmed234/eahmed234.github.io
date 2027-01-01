@@ -2,7 +2,7 @@
 
 - pages read: K 3695, 3696, 3697, 3698, 3699 (5:13–15); M 2401, 2402, 2403 (4:1866–1870), with the editors' notes printed under the Muslim reports.
 - taḥqīq: the editors' notes to M 2401–2403 (only the glosses and explanations that bear on the reports' content).
-- feeds: ʿUthmān b. ʿAffān
+- feeds: ʿUthmān b. ʿAffān, al-Miswar b. Makhramah
 - skipped: isnāds; the follow-up chains; the chapter heading printed after K 3699; the editors' vocalisation and grammar notes.
 - unsettled: none.
 

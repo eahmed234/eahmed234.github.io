@@ -35,6 +35,14 @@ Al-Miswar b. Makhramah: ʿAlī proposed to the daughter of Abū Jahl; Fāṭimah
 
 ## After the Prophet ﷺ
 
+### K3110.02 · matn · plain
+> لَقِيَهُ الْمِسْوَرُ بْنُ مَخْرَمَةَ، فَقَالَ لَهُ: هَلْ لَكَ إِلَيَّ مِنْ حَاجَةٍ تَأْمُرُنِي بِهَا؟
+(ʿAlī b. Ḥusayn:) when they came to Madīnah from Yazīd b. Muʿāwiyah, at the time of the killing of Ḥusayn b. ʿAlī, al-Miswar b. Makhramah met him and said: "Have you any need of me that you would charge me with?"
+
+### K3110.03 · matn · plain
+> فَهَلْ أَنْتَ مُعْطِيَّ سَيْفَ رَسُولِ اللهِ صلى الله عليه وآله وسلم، فَإِنِّي أَخَافُ أَنْ يَغْلِبَكَ الْقَوْمُ عَلَيْهِ
+"Will you give me the sword of the Messenger of Allāh ﷺ? For I fear that the people will take it from you by force." He swore that if it were given to him it would not be reached while he lived.
+
 ### K7207.02 · matn · plain
 > طرقني عبد الرحمن بعد هجع من الليل، فضرب الباب حتى استيقظت، فقال: أراك نائما، فوالله ما اكتحلت هذه الليلة بكبير نوم، انطلق فادع الزبير وسعدا، فدعوتهما له فشاورهما
 Al-Miswar said (of the night before the pledge to ʿUthmān): "ʿAbd al-Raḥmān knocked for me after part of the night had passed, and beat on the door until I woke. He said: 'I see you sleeping; by Allāh, I have had little sleep this night. Go and call al-Zubayr and Saʿd.' So I called them for him, and he consulted them."
