@@ -5267,3 +5267,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S11.358.13 — «وقرأ كتابه» does not say who read Hawdhah's letter; reading taken: "his letter was read", no reader named
 - 2027-01-01 · ledger · S11.358.15 — «فلما انصرف من عام الفتح … قد مات» names no one; reading taken: the Prophet ﷺ returned and Jibrīl told him that Hawdhah had died
 - 2027-01-01 · rewrite · S11.234.02 / S11.358.15 — 11:234 has Ḍubāʿah's husband Hawdhah die and ʿAbdullāh b. Judʿān, then Hishām b. al-Mughīrah, marry her after him, which is hard to square with news of Hawdhah's death in the year of the Conquest (11:358); reading taken (revised by fix, 2027-01-01, after the blind audit): both told in the note and its infobox, not reconciled
+## ʿAmr b. Luḥayy
+- 2027-01-01 · ledger · S2.177.07 — whether «عمرو بن ربيعة» with the familiar of the jinn is ʿAmr b. Luḥayy; the page does not say so; reading taken: the name kept as printed
+- 2027-01-01 · ledger · S2.177.11 — where Ibn Isḥāq's words, opened with «ويزعمون», end (through the *talbiyah* on 2:178); reading taken: the passage kept as his, marked as reported
+- 2027-01-01 · ledger · S2.178.06 — the sentence on Yaghūth repeats Kalb and seems to have lost words; reading taken: only that the people of Jurash of Madhḥij took Yaghūth
