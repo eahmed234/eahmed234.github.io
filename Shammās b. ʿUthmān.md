@@ -43,7 +43,7 @@ He was one of those who [[al-Hijrah ilā al-Ḥabashah|emigrated to al-Ḥabasha
 
 ## Badr and Uḥud
 
-He was present at Badr.[^i3.288] On the day of Uḥud he shielded the Messenger of Allāh ﷺ with himself, and it was said of him: "I likened him that day to nothing but a *junnah*", a shield. Another version adds: "I was not come at from any side but he shielded me with himself."[^i3.288]
+He was present at Badr.[^i3.288] On the day of Uḥud he shielded the Messenger of Allāh ﷺ with himself, and the one he shielded said: "I likened him that day to nothing but a *junnah*", a shield. Another version adds: "I was not come at from any side but he shielded me with himself."[^i3.288]
 
 ## Death and burial
 
