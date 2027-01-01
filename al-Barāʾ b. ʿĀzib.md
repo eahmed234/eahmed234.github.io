@@ -74,7 +74,7 @@ The Prophet ﷺ taught him a supplication for going to bed: to make ablution as 
 
 ## Narration
 
-Al-Barāʾ narrated a number of ḥadīths from the Prophet ﷺ, and also from his father, Abū Bakr, ʿUmar and other senior Companions.[^i1.412] He also narrated from [[Abū Ayyūb al-Anṣārī]] ﵁,[^i2.200] [[Zayd b. Ḥārithah]] ﵁[^i2.498] and ʿAlī.[^i4.465] Abū Isḥāq heard ḥadīth from him.[^bukh4349] He explained that he had not heard from the Messenger of Allāh ﷺ himself everything he related from him: some of it his companions had told him, as the herding of the camels used to occupy them.[^i1.412]
+Al-Barāʾ narrated a number of ḥadīths from the Prophet ﷺ, and also from his father, Abū Bakr, ʿUmar and other senior Companions.[^i1.412] He also narrated from [[Abū Ayyūb al-Anṣārī]] ﵁,[^i2.200] [[Zayd b. Ḥārithah]] ﵁[^i2.498] and ʿAlī.[^i4.465] Abū Isḥāq heard ḥadīth from him.[^bukh4349] He explained that he had not heard from the Messenger of Allāh ﷺ himself everything he related from him: some of it his companions had told him, as, in his words, "the herding of the camels used to occupy us".[^i1.412]
 
 His reports include the Prophet's ﷺ prayer toward [[Bayt al-Maqdis]] for sixteen or seventeen months before the [[Taḥwīl al-Qiblah|change of the qiblah]],[^bukh399] that [[ʿAlī b. Abī Ṭālib|ʿAlī]] wrote the treaty between the Prophet ﷺ and [[Suhayl b. ʿAmr|Suhayl]],[^s5.76] and that he saw [[al-Ḥasan b. ʿAlī]] ﵁ on the Prophet's ﷺ shoulder as the Prophet said, "O Allāh, I love him, so love him."[^musl2422]
 
@@ -90,7 +90,7 @@ He settled in al-Kūfah, built a house there, and died during the governorship o
 
 The number of his campaigns with the Prophet ﷺ is given as fifteen by al-Barāʾ himself,[^bukh4472] and in reports from him with a sound chain as fourteen, or in one version fifteen.[^i1.411] In another report he said that he travelled with the Prophet ﷺ on eighteen journeys.[^i1.412]
 
-At al-Ḥudaybiyah, al-Barāʾ is reported to have said that it was he who went down into the well with the arrow.[^s5.41] Who did so is disputed: according to men of Aslam, cited by [[Ibn Isḥāq]], it was Nājiyah b. Jundub; some of the learned claimed, as Ibn Isḥāq relates, that it was al-Barāʾ; and [[al-Wāqidī]] narrates that Khālid b. ʿUbādah al-Ghifārī said he was the one. The reports may be reconciled on the view that they helped one another in it.[^s5.73]
+At al-Ḥudaybiyah, al-Barāʾ is reported to have said that it was he who went down into the well with the arrow.[^s5.41] Who did so is disputed: according to men of Aslam, cited by [[Ibn Isḥāq]], it was Nājiyah b. Jundub; some of the learned claimed, as Ibn Isḥāq relates, that it was al-Barāʾ; and [[al-Wāqidī]] narrates that Khālid b. ʿUbādah al-Ghifārī said he was the one. The reports may be reconciled on the view that they helped one another in it.[^s5.73] Al-Wāqidī also narrates from fourteen men of Aslam that it was Nājiyah b. al-Aʿjam.[^s5.41]
 
 ## References
 
