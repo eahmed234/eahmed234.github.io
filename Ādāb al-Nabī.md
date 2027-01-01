@@ -40,7 +40,7 @@ It is related from [[Qays b. Saʿd b. ʿUbādah|Qays]] ﵁ that the Prophet ﷺ 
 
 Anas passed by some children, greeted them and said that the Prophet ﷺ used to do so.[^bukh6247][^musl2168] Anas also related that the Messenger of Allāh ﷺ came upon him when he was a boy among other boys, greeted them, took him by the hand and sent him with a message, then sat against a wall until he returned.[^s7.146]
 
-He greeted women too. Asmāʾ bint Yazīd ﵂ said that he passed by her while she was among girls of her own age, and greeted them. She also described him passing a group of women sitting in the mosque and waving his hand in greeting,[^s7.146] his right hand in one report.[^s7.147] [[Jarīr b. ʿAbdillāh al-Bajalī|Jarīr b. ʿAbdillāh]] ﵁ likewise reported that he greeted women as he passed them.[^s7.146]
+He greeted women too. Asmāʾ bint Yazīd ﵂ said that he passed by her while she was among girls of her own age, and greeted them. She also described him passing a group of women sitting in the mosque and waving his hand in greeting,[^s7.146] his right hand in one report.[^s7.147] [[Jarīr b. ʿAbdillāh al-Bajalī|Jarīr b. ʿAbdillāh]] ﵁ likewise reported that he passed some women and greeted them.[^s7.146]
 
 ### Returning and conveying greetings
 
