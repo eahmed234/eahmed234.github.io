@@ -5232,3 +5232,15 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sallām b. Mishkam
 - 2027-01-01 · rewrite · S5.138.08 — the kunyah «أبا رافع» is given to Sallām b. Mishkam, elsewhere Abū Rāfiʿ is Sallām b. Abī al-Ḥuqayq; reading taken: reported as what al-Ḥārith called him, not used as his kunyah
 - 2027-01-01 · rewrite · S5.138.09 — it is unclear whether «وهو نبي مرسل … وآخر بخيابر» continues Sallām's words or al-Ḥārith's; reading taken: only the sentence on envy is attributed to Sallām, the rest left out
+
+## al-Aswad al-ʿAnsī
+- 2027-01-01 · ledger · B9.429.03 — «كهف خبان. في سبعمائة مقاتل» seems to lack words such as "he set out"; reading taken: the gap marked, no verb supplied
+- 2027-01-01 · ledger · B9.430.08 — the page does not mark where Sayf b. ʿUmar's words end in the account on 9:430–435; reading taken: no speaker given to the following entries unless the page names one
+- 2027-01-01 · ledger · B9.431.06 — «قيس بن مشكوح» beside «قيس بن مكشوح»; reading taken: Qays b. Makshūḥ
+- 2027-01-01 · ledger · S10.244.01 — *Subul* prints «الأسود بن قيس رضي الله عنه تنبأ باليمن» in the Abū Muslim al-Khawlānī report, a name and formula that do not fit al-ʿAnsī; reading taken: as printed, not identified with him by name
+- 2027-01-01 · ledger · I2.331.01 — al-Aswad's wife is al-Marzubānah here and Āzādh at *al-Bidāyah* 9:430; reading taken: both names reported, each from its page, not stated to be one name for the other
+- 2027-01-01 · ledger · I2.330.01 — al-Iṣābah says al-Aswad killed Bādhām; *Subul* 11:339 and *al-Bidāyah* 9:428–429 have Bādhān/Bādhām die and his son Shahr killed by al-Aswad; reading taken: lead with Shahr, report the other as a difference
+- 2027-01-01 · ledger · I2.331.06 — who cut off al-Aswad's head (Khurrazādh; Qays b. Makshūḥ) and who killed him (Fayrūz in the Ṣaḥīḥ); reading taken: Fayrūz killed him, the beheading left as a difference
+- 2027-01-01 · rewrite · B 9:425–436 — the chapter narrates al-Aswad's rising and killing, before the Prophet's ﷺ death, while *al-Bidāyah* is ruled for what follows it (pages from 8:79); reading taken: used, as the finished notes Muʿādh b. Jabal and Khālid b. Saʿīd do
+- 2027-01-01 · rewrite · I5.405.02 / B9.436.05 — whether the Prophet ﷺ died after the news reached Madīnah or that morning; reading taken: he told of the killing on its night, and the arrival of the news to Abū Bakr told with both reports
+- 2027-01-01 · verify · S3.378.01 — whether «ويقال» (al-Nuʿmān killed by al-Aswad) is al-Wāqidī's or al-Ṣāliḥī's; reading taken: the narrower one, footnoted as in al-Wāqidī's account and kept "it is said"
