@@ -31,7 +31,7 @@ Sixteen miles lie between Marr and the Sacred House.[^s5.92] It has also been de
 
 It is reported that a monk from the people of al-Shām named ʿAyṣ lived at Marr al-Ẓahrān. He kept to his cell, would go into Makkah to meet the people, and spoke of a child soon to be born among them. On the morning of the Prophet's ﷺ birth [[ʿAbd al-Muṭṭalib]] came to him, and ʿAyṣ told him that the child had been born.[^s1.339][^s1.340]
 
-On the Prophet's ﷺ journey of trade to al-Shām for [[Khadījah bint Khuwaylid|Khadījah]] ﵂, her servant Maysarah proposed at Marr al-Ẓahrān that the Prophet ﷺ go ahead and tell her what had happened, and he rode on to Makkah.[^s2.159]
+On the Prophet's ﷺ journey of trade to al-Shām for [[Khadījah bint Khuwaylid|Khadījah]] ﵂,[^s2.158] her servant Maysarah proposed at Marr al-Ẓahrān that the Prophet ﷺ go ahead and tell her what had happened, and he rode on to Makkah.[^s2.159]
 
 ʿAbdullāh b. Ṭāriq, one of the men of the expedition of [[Sariyyat al-Rajīʿ|al-Rajīʿ]],[^s6.39] was buried at Marr al-Ẓahrān according to one account. In the *Ṣaḥīḥ*'s version he refused to go with his captors, and they dragged him and killed him.[^s6.41] [[Ibn Isḥāq]] relates that he had surrendered, and that at al-Ẓahrān he freed his hand from his bonds and took his sword; his captors drew back, stoned him to death and buried him there.[^s6.41] Al-Ẓahrān here is Marr al-Ẓahrān.[^s6.51]
 
@@ -98,6 +98,7 @@ On the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] he was at Marr al-Ẓahrān o
 [^musl2050]: *Ṣaḥīḥ Muslim*, no. 2050, editor's note (taḥqīq).
 [^s1.339]: *Subul al-Hudā*, 1:339, from Abū Nuʿaym and Ibn ʿAsākir.
 [^s1.340]: *Subul al-Hudā*, 1:340.
+[^s2.158]: *Subul al-Hudā*, 2:158.
 [^s2.159]: *Subul al-Hudā*, 2:159.
 [^s2.162]: *Subul al-Hudā*, 2:162.
 [^s4.364]: *Subul al-Hudā*, 4:364.
