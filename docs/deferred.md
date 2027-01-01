@@ -4728,3 +4728,19 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S8.344.05 — the reply «إنك لجريء. ألمضر؟» is printed as al-Mughīrah's, who is not otherwise in the report; reading taken: no speaker named
 - 2027-01-01 · rewrite · S9.442.01 — «أبو سفيان» who came for Muḍar is given no father's name; reading taken: "Abū Sufyān", not linked
 - 2027-01-01 · verify · S8.344.01 — the page reports the readings «بواكي», «هوازن» and «يواكي»; reading taken: "weeping women", with al-Ḥākim's "Hawāzin"; «يواكي» not given
+
+## Zīnat al-Nabī
+- 2027-01-01 · ledger · S7.340.04 — «ثم قالت» where the narration is about Ibn ʿUmar; reading taken: the closing words, no speaker named
+- 2027-01-01 · ledger · S7.341.03 — «جنب إلي من دنياكم» and «السابق» look like misprints; reading taken: the ḥadīth «حبب إلي» cited earlier
+- 2027-01-01 · ledger · S7.342.11 — *Subul* has Anas answer «نعم» to whether he dyed, against al-Bukhārī 5894 and Muslim 2341; reading taken: as printed in the ledger; a note follows the Ṣaḥīḥayn
+- 2027-01-01 · ledger · S7.343.07 — «عبد الرحمن الثماني»; reading taken: as printed
+- 2027-01-01 · ledger · S7.344.12 — unclear whether al-Ḥāfiẓ is still speaking at «وأما ما رواه الحاكم»; reading taken: no speaker named
+- 2027-01-01 · ledger · S7.345.07 — odd wording («لا يفارق مسجد رسول الله»); reading taken: as printed
+- 2027-01-01 · ledger · S7.346.02 — «ابن جرير», perhaps Ibn Jurayj; reading taken: as printed
+- 2027-01-01 · ledger · S7.347.03 — the report of Jābir b. Samurah looks corrupt and is incomplete; reading taken: not to be used for a claim beyond its words
+- 2027-01-01 · ledger · S7.347.11 — sense of «عند القراء»; reading taken: "among the reciters"
+- 2027-01-01 · ledger · S7.348.03 — «عبد الله بن بشير», perhaps Ibn Busr; reading taken: as printed
+- 2027-01-01 · ledger · S7.348.06 — «لكن أبي أمرني», perhaps «ربي»; reading taken: as printed, "my father"
+- 2027-01-01 · ledger · S7.348.10 — al-Tirmidhī's remark and the al-Bayhaqī report from Abū Hurayrah are cut off; reading taken: only "gharīb"
+- 2027-01-01 · ledger · S7.349.07 — «قال رجل في زاد المعاد»; reading taken: "In Zād al-Maʿād"
+- 2027-01-01 · ledger · S7.352.01 — «وسائر جسده أهلة», perhaps «أهله»; reading taken: who coated the rest of the body is not stated
