@@ -46,7 +46,7 @@ On the return (from Khaybar) the Messenger of Allāh ﷺ saw Salamah pale and as
 
 ### K6148.02 · matn · plain
 > إن له لأجرين وجمع بين إصبعيه إنه لجاهد مجاهد
-The Prophet ﷺ said: "He has two rewards," joining two fingers, "he strove hard and was a fighter in Allāh's way."
+The Prophet ﷺ said: "He has two rewards," joining two fingers, "he strove hard and was a fighter."
 
 ### K7087.01 · matn · plain
 > لما قتل عثمان بن عفان، خرج سلمة بن الأكوع إلى الربذة، وتزوج هناك امرأة، وولدت له أولادا، فلم يزل بها، حتى قبل أن يموت بليال، فنزل المدينة
