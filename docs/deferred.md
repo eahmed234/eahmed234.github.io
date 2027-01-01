@@ -1,5 +1,10 @@
 # Deferred points
 
+## ʿUmar b. Abī Salamah
+- 2027-01-01 · ledger · I4.487.03 / I8.404.12 — born in al-Ḥabashah «في السنة الثانية» (of what is not said) or earlier, against Ibn Isḥāq's account placing his birth after the move to Madīnah; reading taken: both reported, "the second year" kept as printed, no year tag or birth year
+- 2027-01-01 · ledger · I4.487.10 — whether «ووهم من قال: إنه قتل فيها» is al-Zubayr b. Bakkār's or Ibn Ḥajar's; reading taken: stated as a mistake, no one named
+- 2027-01-01 · verify · I8.404.11–12 — whether «قاله ابن إسحاق» covers Salamah's birth in al-Ḥabashah or only the births after the move to Madīnah; reading taken: Ibn Isḥāq named only for the births after the move to Madīnah
+
 ## ʿĀmir b. Rabīʿah
 - 2027-01-01 · rewrite · S3.225 n. 1 (taḥqīq) — names «عبيد الله» as ʿĀmir's son by Laylā; reading taken: only ʿAbdullāh is named as his son
 - 2027-01-01 · rewrite · I3.469.05 / S2.363.08 — Laylā's father is «أبي خيثمة» in al-Iṣābah, «أبي حثمة» in Subul; reading taken: Abū Ḥathmah
