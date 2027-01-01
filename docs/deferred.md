@@ -1,5 +1,9 @@
 # Deferred points
 
+## Thawbān
+- 2027-01-01 · rewrite · I1.528.04 — Thawbān's «أنا من أهل البيت» is printed without a question mark; reading taken: given as his words, with the Prophet's ﷺ answer "at the third time"
+- 2027-01-01 · rewrite · I1.528.02–03 — how far «قاله ابن سعد وغيره» reaches; reading taken: footnoted to Ibn Saʿd only for the moves and the death
+
 ## ʿĀmir b. Rabīʿah
 - 2027-01-01 · rewrite · S3.225 n. 1 (taḥqīq) — names «عبيد الله» as ʿĀmir's son by Laylā; reading taken: only ʿAbdullāh is named as his son
 - 2027-01-01 · rewrite · I3.469.05 / S2.363.08 — Laylā's father is «أبي خيثمة» in al-Iṣābah, «أبي حثمة» in Subul; reading taken: Abū Ḥathmah
