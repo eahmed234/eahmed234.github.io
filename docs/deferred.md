@@ -4710,3 +4710,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S8.501.08 — the two explanations of the sound are introduced by «ثم قالوا» in the editors' note, the speakers unnamed; reading taken: "has been judged", no one named
 - 2027-01-01 · rewrite · S8.497.07–08 — the sūrahs of the readings are not named on the page; reading taken: the words given without sūrah or verse
 - 2027-01-01 · verify · S8.502.02 — «التمام» (*laylat al-tamām*) is not glossed on the page; reading taken: "the night of *al-tamām*"
+## Asmāʾ al-Nabī
+- 2027-01-01 · ledger · S1.405.09 — «فيه لبس من لفظ النبي» is perhaps a misprint for «ليس»; reading taken: "confusion (labs)", as printed
+- 2027-01-01 · ledger · S1.410.04 — «الكناني ثم الليثي» and ʿAbdān's "first to be so named" follow an Awsī lineage, as if a name had dropped out; reading taken: the words are given without saying whom they describe
+- 2027-01-01 · ledger · S1.411.03 — «محمد الأسدي» is vocalised as al-Usayyidī (the verse has «الأسيدي»); reading taken: al-Usayyidī, with the print noted
+- 2027-01-01 · ledger · S1.411.07 — «ومحمد بن مسلمة هو محمد بن الحارث» looks garbled; reading taken: as printed, not to be used in the note
+- 2027-01-01 · rewrite · S1.402.04 — *Subul* prints «خمسة» in Sufyān's wording, yet says only Mālik and Muḥammad b. Maysarah have the word, and M 2354 has no number in Sufyān's report; reading taken: "five" is given to Mālik and Ibn Maysarah only
+- 2027-01-01 · rewrite · S1.404.07 — the wording *Subul* gives as Muslim's for Abū Mūsā (with al-ʿĀqib and al-Malḥamah) is not that of M 2355; reading taken: M 2355's wording only
+- 2027-01-01 · fix · S 1:410 — ʿAbdān’s «بلغني إنه أول من سمي بذلك» follows an Awsī lineage that ends in «الكناني ثم الليثي», so whom it names is unclear (the audit reads it of Ibn Uḥayḥah); reading taken: another report gives the priority to someone else, unnamed
