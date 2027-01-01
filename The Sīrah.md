@@ -347,7 +347,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿUthmān b. Maẓʿūn]] ﵁ — early Muslim[^i4.381], the first of the Muhājirūn to die in al-Madīnah[^i4.382]
 - [[Qudāmah b. Maẓʿūn]] ﵁ — entry in preparation
 - [[Abū Salamah b. ʿAbd al-Asad]] ﵁ — early emigrant, the Prophet's ﷺ cousin and brother by nursing, husband of Umm Salamah ﵂[^i4.131]
-- [[Shammās b. ʿUthmān]] ﵁ — entry in preparation
+- [[Shammās b. ʿUthmān]] ﵁ — early emigrant of Banū Makhzūm who shielded the Prophet ﷺ with himself at Uḥud and was martyred there[^i3.288]
 - [[ʿAbdullāh b. Jaḥsh]] ﵁ — commander of the expedition to Baṭn Nakhlah, killed at Uḥud[^s6.16][^i4.32]
 - [[Ḥamnah bint Jaḥsh]] ﵂ — sister of Zaynab ﵂ and wife of Muṣʿab b. ʿUmayr ﵁, who tended the wounded at Uḥud[^i8.88]
 - [[Abū Fukayhah]] ﵁ — early Muslim tortured for his faith until Abū Bakr ﵁ freed him[^i7.268]
@@ -1541,6 +1541,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 [^s1.375]: *Subul al-Hudā*, 1:375.
 [^s5.438]: *Subul al-Hudā*, 5:438, from Ibn ʿUqbah, Ibn Isḥāq and others.
 [^i4.131]: *al-Iṣābah*, no. 4801 (4:131), from Ibn Isḥāq and others; the visit is from al-Baghawī with a sound chain to Qabīṣah b. Dhuʾayb.
+[^i3.288]: *al-Iṣābah*, no. 3938 (3:288).
 [^i6.74]: *al-Iṣābah*, no. 7953 (6:74); the report of the flogging there is from Abū Dāwūd.
 [^i5.443]: *al-Iṣābah*, no. 7426 (5:443); the account of the two brothers is from Ibn Abī ʿĀṣim, *al-Āḥād wa-l-mathānī*, with a chain through Kaʿb's descendants.
 [^i5.444]: *al-Iṣābah*, no. 7426 (5:444); the account of Saʿīd b. al-Musayyab is from Ibn Qāniʿ, and the story of al-Nābighah from Ibn Abī al-Dunyā, from al-Shaʿbī.

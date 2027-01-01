@@ -2,7 +2,7 @@
 
 - pages read: al-Bukhārī 1, 3926, 7244 (the other numbers of the pass were read and are not about this subject: `review/al-Muhājirūn.sahihayn.md`).
 - taḥqīq: none.
-- feeds: al-Muhājirūn
+- feeds: al-Muhājirūn, Shammās b. ʿUthmān
 - skipped: chains; the verses of Abū Bakr and Bilāl in 3926.
 - unsettled: none.
 
