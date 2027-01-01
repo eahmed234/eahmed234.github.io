@@ -53,8 +53,8 @@ Fāṭimah, on hearing it: "Between me and you is the Qurʾān" — "Do not turn
 "My husband divorced me thrice, and the Prophet ﷺ permitted me to observe the waiting period among my family."
 
 ### M1480.22 · matn · via
-> قال عمر: لا نترك كتاب الله وسنة نبينا صلى الله عليه وآله وسلم لقول امرأة. لا ندري لعلها حفظت أو نسيت
-ʿUmar (cited by al-Aswad): "We will not leave the Book of Allāh and the Sunnah of our Prophet ﷺ for the word of a woman; we do not know whether she remembered or forgot."
+> قال عمر: لا نترك كتاب الله وسنة نبينا صلى الله عليه وآله وسلم لقول امرأة. لا ندري لعلها حفظت أو نسيت لها السكنى والنفقة
+ʿUmar (cited by al-Aswad): "We will not leave the Book of Allāh and the Sunnah of our Prophet ﷺ for the word of a woman; we do not know whether she remembered or forgot. She has lodging and maintenance."
 
 ### M1480.23 · matn · plain
 > فقالت بيدها هكذا: أسامة! أسامة! فقال لها رسول الله صلى الله عليه وآله وسلم: &quot;طاعة الله وطاعة رسوله خير لك&quot;
@@ -99,6 +99,42 @@ From the pulpit: Tamīm al-Dārī, a Christian, had come, pledged and accepted I
 ### M2942.16 · matn · plain
 > فقالت: أنا الجساسة
 (In Tamīm's report, the hairy beast on the island said:) "I am al-Jassāsah."
+
+### M1480.26 · matn · plain
+> فخرج في غزوة نجران
+(Abū Bakr b. Abī al-Jahm, from her:) Her husband Abū ʿAmr b. Ḥafṣ went out on the expedition of Najrān.
+
+### M1480.27 · matn · plain
+> فخطبها معاوية وأبو جهم وأسامة بن زيد
+Muʿāwiyah, Abū Jahm and Usāmah b. Zayd proposed to her.
+
+### M1480.28 · matn · plain
+> وأما أبو جهم فرجل ضراب للنساء
+(The Prophet ﷺ:) "As for Abū Jahm, he is a man who beats women."
+
+### M1480.29 · matn · plain
+> ابن عمك عمرو بن أم مكتوم
+"Your cousin, ʿAmr b. Umm Maktūm."
+
+### M2942.17 · matn · plain
+> وكنت قد حدثت؛ أن رسول الله صلى الله عليه وآله وسلم قال &quot;من أحبني فليحب أسامة&quot;
+She had been told that the Messenger of Allāh ﷺ had said: "Whoever loves me, let him love Usāmah."
+
+### M2942.18 · matn · plain
+> وهو من البطن الذي هي منه
+(Of Ibn Umm Maktūm:) he was of the same branch (baṭn) as she.
+
+### M2942.19 · matn · plain
+> إني أنا المسيح
+(The chained man:) "I am al-Masīḥ."
+
+### M2942.20 · matn · plain
+> إن بني عم لتميم
+(In another report:) cousins of Tamīm al-Dārī sailed on the sea.
+
+### M2942.21 · matn · plain
+> حدثني تميم الداري؛ أن أناسا من قومه كانوا في البحر
+(In another report:) Tamīm al-Dārī told me that some of his people were at sea.
 
 ## Editor's notes
 
