@@ -52,13 +52,13 @@ Readings of [[al-Bukhārī]] were also held with him: in one series, six sitting
 
 ## Works
 
-His history, *al-Bidāyah wa-l-Nihāyah*, records events year by year, and he writes of himself in it.[^b18.5][^b18.15] In one such passage, on a grave south of Damascus popularly called the grave of Kathīr, he reports reading on it the name of the Companion [[Abū Marthad al-Ghanawī|Kannāz b. al-Ḥuṣayn]] ﵁.[^b9.539] He also wrote a commentary on the *Ṣaḥīḥ* of al-Bukhārī, which opened with a full biography of al-Bukhārī[^b14.526] and included one of al-Mizzī.[^b18.428]
+His history, *al-Bidāyah wa-l-Nihāyah*, records events year by year, and he writes of himself in it.[^b18.5][^b18.15] In one such passage, on a grave south of Damascus popularly called the grave of Kathīr, he reports reading on it the name of the Companion [[Abū Marthad al-Ghanawī|Kannāz b. al-Ḥuṣayn]] ﵁.[^b9.539] In the history he refers to his own Qurʾān commentary, *al-Tafsīr*.[^b8.547] He also wrote a commentary on the *Ṣaḥīḥ* of al-Bukhārī, which opened with a full biography of al-Bukhārī[^b14.526] and included one of al-Mizzī.[^b18.428]
 
 ## Views on the Sīrah
 
 Some of the judgements quoted from him concern dates. He stated that the well-known view of the majority is that the Prophet's ﷺ [[Mabʿath al-Nabī|mission]] began in Ramaḍān.[^s2.226] He held that the expulsion of [[Banū al-Naḍīr]] came after [[Ghazwat Uḥud|Uḥud]], against its placing before that battle by al-Bukhārī and al-Bayhaqī, on the ground that wine was still lawful at Uḥud and was forbidden during the siege of [[Ghazwat Banī al-Naḍīr|Banū al-Naḍīr]].[^s4.181] For [[Ghazwat Badr al-Mawʿid]] he preferred [[Ibn Isḥāq]]'s date of Shaʿbān to [[al-Wāqidī]]'s Dhū al-Qaʿdah.[^s4.339] He, [[al-Suhaylī]] and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] stated that there is no disagreement that the Prophet ﷺ [[Wafāt al-Nabī|died]] on a Monday in Rabīʿ al-Awwal.[^s12.305]
 
-Others concern the content of reports. He judged from the course of the story that the monk Baḥīrā was a Christian, not a Jew.[^s2.145] He thought it apparent that the Prophet's ﷺ wet-nurse [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] ﵂ did not live to the beginning of his mission, a view rejected on the strength of [[ʿAbdullāh b. Jaʿfar]] ﵁, born after the mission began, reporting "Ḥalīmah told me". The report is also transmitted in other wordings, and Ibn Kathīr's ground has been identified as the form "I was told about Ḥalīmah"; to this it has been answered that ʿAbdullāh may have heard part of the story from her and part from someone who had heard it from her.[^s1.382] He held it the sound interpretation that the one who drew near "at two bows' length or nearer" was [[Jibrīl]].[^s3.43] In the chapter of *Subul al-Hudā* on the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], an unexplained dual such as "the two said" stands for him and Ibn al-Qayyim.[^s8.450]
+Others concern the content of reports. He judged from the course of the story that the monk Baḥīrā was a Christian, not a Jew.[^s2.145] He thought it apparent that the Prophet's ﷺ wet-nurse [[Ḥalīmah al-Saʿdiyyah|Ḥalīmah]] ﵂ did not live to the beginning of his mission, a view rejected on the strength of [[ʿAbdullāh b. Jaʿfar]] ﵁, born after the mission began, reporting "Ḥalīmah told me". The report is also transmitted in other wordings. Ibn Ḥajar placed Ibn Kathīr's ground in the many variations in its transmission from Ibn Isḥāq; al-Ṣāliḥī holds that the ground is rather the form "I was told about Ḥalīmah", and to this it has been answered that ʿAbdullāh may have heard part of the story from her and part from someone who had heard it from her.[^s1.382] He held it the sound interpretation that the one who drew near "at two bows' length or nearer" was [[Jibrīl]].[^s3.43] In the chapter of *Subul al-Hudā* on the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]], an unexplained dual such as "the two said" stands for him and Ibn al-Qayyim.[^s8.450]
 
 On the period after the Prophet ﷺ, he described the days of [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁ as the beginning of kingship, and Muʿāwiyah as the first and best of the kings of Islam.[^b11.143]
 
@@ -67,6 +67,7 @@ On the period after the Prophet ﷺ, he described the days of [[Muʿāwiyah b. A
 - *al-Bidāyah wa-l-Nihāyah*, Ibn Kathīr
 - *Subul al-Hudā war-Rashād*, al-Ṣāliḥī
 
+[^b8.547]: *al-Bidāyah wa-l-Nihāyah*, 8:547.
 [^b9.539]: *al-Bidāyah wa-l-Nihāyah*, 9:539.
 [^b11.143]: *al-Bidāyah wa-l-Nihāyah*, 11:143.
 [^b14.526]: *al-Bidāyah wa-l-Nihāyah*, 14:526.
