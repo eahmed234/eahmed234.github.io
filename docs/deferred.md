@@ -4736,3 +4736,22 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S9.371.03 — «وروى» before ʿAbdullāh b. Abī Awfā names no collector; reading taken: none named
 - 2027-01-01 · ledger · S9.371.04 — «وجب بغير أمان» may be a misprint; reading taken: the word left untranslated
 - 2027-01-01 · fix · S9.370.03 — «ويأخذ منها» may mean taking hold of the lock or trimming from it; reading taken: "a lock of hair" which he used to "draw out and take from"
+## Hady al-Nabī fī al-Janāʾiz
+- 2027-01-01 · ledger · S8.349.05 — «خناف» printed for «خفاف» (M 925); reading taken: "khuffs", as in Muslim
+- 2027-01-01 · ledger · S8.351.09 — the report from Umm Salamah is broken in the print; reading taken: marked not usable
+- 2027-01-01 · ledger · S8.352.03 — words seem missing before «سبع مرات»; reading taken: "seven times" with the words as printed
+- 2027-01-01 · ledger · S8.353.01 — «وأجلك في أجلك» is unclear; reading taken: left out
+- 2027-01-01 · ledger · S8.353.06 — «يا عفان» is said to ʿUthmān; reading taken: the name is not repeated
+- 2027-01-01 · ledger · S8.353.08 — «وخير إلي أن أقولها», apparently «وخير لي»; reading taken: "whether it was better for him to say it"
+- 2027-01-01 · ledger · S8.359.10 — the gloss of «المقعد» (a seat) does not fit the crippled man of the report; reading taken: gloss not to be used
+- 2027-01-01 · ledger · S8.365.07 — the narrator is not named; reading taken: no narrator named
+- 2027-01-01 · ledger · S8.378.04 — «لم يقارف الليلة» is not glossed on the page; reading taken: the word left as *yuqārif*, not interpreted
+- 2027-01-01 · ledger · S8.378.05 — a question mark closes the report after «ماء»; reading taken: read as a statement
+- 2027-01-01 · ledger · S8.379.02 — the sentence on ʿAbdullāh b. Khirāsh appears broken; reading taken: rendered as printed, not to be used beyond that
+- 2027-01-01 · ledger · S8.379.08 — «سعيد بن المسيب … عن أبيه» at a funeral with Ibn ʿUmar; reading taken: as printed
+- 2027-01-01 · ledger · S8.380.01 — whether the words "I heard the Messenger of Allāh ﷺ" are al-Lajlāj's; reading taken: given as the end of the father's words
+- 2027-01-01 · ledger · S8.381.11 — «فحثا عليه», perhaps «فجثا» ("knelt"); reading taken: "threw earth on it", as printed
+- 2027-01-01 · ledger · S8.382.06 — a list of narrators with no report after it; reading taken: no report attributed to them
+- 2027-01-01 · ledger · K1342.01 — «لم يقارف»: Fulayḥ says "I think he means sin" (K 1342); reading taken: given only as Fulayḥ's supposition
+- 2027-01-01 · verify · S8.352.09 — the editors' weak grading (8:352 n. 7) is given for al-Ṭabarānī's route, while the matn cites Isḥāq; reading taken: al-Sāʾib's report given without a grading
+- 2027-01-01 · fix · S 8:352 n. 7 — the blind audit asked for the caveat; the page does not settle whether the weak narrator is in Isḥāq's chain too; reading taken: the note says al-Ṭabarānī's transmission of the report has a weak narrator (replaces the reading in the line above); ledger has no entry for this grading
