@@ -2,7 +2,7 @@
 
 - pages read: K 5321–5328; M 1480, 1481, 2942.
 - taḥqīq: Muslim, editor's notes to nos. 1480 and 2942.
-- feeds: Fāṭimah bint Qays
+- feeds: Fāṭimah bint Qays, Banū Muḥārib
 - skipped: chains; repeated wordings; editor's glosses not bearing on her.
 - unsettled: her husband is «أبا عمرو بن حفص» and «أبا حفص بن المغيرة» in Muslim.
 

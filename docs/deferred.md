@@ -5267,3 +5267,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S11.358.13 — «وقرأ كتابه» does not say who read Hawdhah's letter; reading taken: "his letter was read", no reader named
 - 2027-01-01 · ledger · S11.358.15 — «فلما انصرف من عام الفتح … قد مات» names no one; reading taken: the Prophet ﷺ returned and Jibrīl told him that Hawdhah had died
 - 2027-01-01 · rewrite · S11.234.02 / S11.358.15 — 11:234 has Ḍubāʿah's husband Hawdhah die and ʿAbdullāh b. Judʿān, then Hishām b. al-Mughīrah, marry her after him, which is hard to square with news of Hawdhah's death in the year of the Conquest (11:358); reading taken (revised by fix, 2027-01-01, after the blind audit): both told in the note and its infobox, not reconciled
+## Banū Muḥārib
+- 2027-01-01 · rewrite · S6.409.08 / I1.171.51 — the report of Abān al-Muḥāribī stands in the account of the delegation of Muḥārib, but *al-Iṣābah* makes him of Muḥārib of ʿAbd al-Qays; reading taken: both stated, and he is not listed as a member
+- 2027-01-01 · rewrite · I 3:180 (no. 3591) — whether Sawāʾ b. al-Ḥārith b. Ẓālim is the Sawāʾ of the delegation is left open on the page; reading taken: no fuller lineage given
+- 2027-01-01 · rewrite · S6.115.02 — which expedition against Muḥārib and Thaʿlabah brought Yasār is not said; reading taken: no expedition identified
