@@ -24,7 +24,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (4:176–177; 5:175–185; 6:81,
 
 *The sons of Muḥārib b. Khaṣafah, against whom the Prophet ﷺ marched and whose delegation accepted Islam in the tenth year*
 
-Banū Muḥārib b. Khaṣafah b. Qays ʿAylān were an Arab tribe, cousins of [[Ghaṭafān]].[^s5.183] With [[Banū Thaʿlabah]] of Ghaṭafān they gathered against the Muslims, and the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ marched against them.[^s4.176][^bukh4136] A [[ʿĀm al-Wufūd|delegation]] of ten of their men came to him in year 10 and accepted Islam.[^s6.409]
+Banū Muḥārib b. Khaṣafah b. Qays ʿAylān were a tribe, cousins of [[Ghaṭafān]].[^s5.183] With [[Banū Thaʿlabah]] of Ghaṭafān they gathered against the Muslims, and the Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ marched against them.[^s4.176][^bukh4136] A [[ʿĀm al-Wufūd|delegation]] of ten of their men came to him in year 10 and accepted Islam.[^s6.409]
 
 ## Lineage
 
@@ -32,7 +32,7 @@ The tribe is called Muḥārib Khaṣafah to distinguish it from others of the s
 
 ## Before the hijrah
 
-[[al-Wāqidī]] names Banū Muḥārib among the tribes to which the Prophet ﷺ offered himself.[^s2.453] In the seasons when he did so, calling the tribes to Allāh and asking their support, none was harsher or rougher to him than they.[^s6.409] One of their men later recalled that at [[ʿUkāẓ]], as the Prophet ﷺ was going round the people, he had spoken to him in the ugliest words.[^s6.409] Ṭāriq b. ʿAbdillāh, of the tribe, saw him before the [[al-Hijrah ilā al-Madīnah|hijrah]] at [[Dhū al-Majāz]], in a report that also involves the Prophet's uncle [[Abū Lahab]].[^i3.415]
+Banū Muḥārib were among the tribes to which the Prophet ﷺ offered himself.[^s2.453] In the seasons when he did so, calling the tribes to Allāh and asking their support, none was harsher or rougher to him than they.[^s6.409] One of their men later recalled that at [[ʿUkāẓ]], as the Prophet ﷺ was going round the people, he had spoken to him in the ugliest words.[^s6.409] Ṭāriq b. ʿAbdillāh, of the tribe, saw him before the [[al-Hijrah ilā al-Madīnah|hijrah]] at [[Dhū al-Majāz]], and related an episode between him and his uncle [[Abū Lahab]].[^i3.415]
 
 ## Dhū Amr
 
@@ -42,7 +42,7 @@ As the Prophet ﷺ lay under a tree while his rain-soaked clothes dried, Duʿth�
 
 ## Dhāt al-Riqāʿ
 
-The expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]] is also called the expedition of Muḥārib and Banū Thaʿlabah.[^s5.175] In it the Prophet ﷺ fought Muḥārib Khaṣafah.[^bukh4136] He met a body of Ghaṭafān; there was no fighting, each side feared the other, and he led his Companions in the [[Ṣalāt al-Khawf|Prayer of Fear]].[^bukh4127][^s5.175] [[Jābir b. ʿAbdillāh]] ﵄ refers to the occasion as the day of Muḥārib and Thaʿlabah.[^bukh4126]
+The expedition of [[Ghazwat Dhāt al-Riqāʿ|Dhāt al-Riqāʿ]] is also called the expedition of Muḥārib and Banū Thaʿlabah.[^s5.175] According to one report the Prophet ﷺ fought Muḥārib Khaṣafah in it.[^bukh4136] In another he met a body of Ghaṭafān and there was no fighting; each side feared the other, and he led his Companions in the [[Ṣalāt al-Khawf|Prayer of Fear]].[^bukh4127][^s5.175] [[Jābir b. ʿAbdillāh]] ﵄ refers to the occasion as the day of Muḥārib and Thaʿlabah.[^bukh4126]
 
 A slave named Yasār came into the Prophet's ﷺ possession in the expedition against Banū Muḥārib and Banū Thaʿlabah.[^s6.115]
 
@@ -66,11 +66,11 @@ The Prophet ﷺ looked long at one of them and recognised him. The man confirmed
 
 Banū Muḥārib b. Fihr were a clan of [[Quraysh]], counted among Quraysh al-Ẓawāhir, those of the outskirts of [[Makkah al-Mukarramah|Makkah]]; Banū Kaʿb b. Luʾayy and [[Banū ʿĀmir b. Luʾayy]], as they grew numerous, had moved them out of al-Baṭḥāʾ.[^s1.420] The poet Ḍirār b. al-Khaṭṭāb belonged to them,[^s3.207] and [[Fāṭimah bint Qays]] ﵂ is also assigned to them.[^musl2942b]
 
-Abān al-Muḥāribī, also called al-ʿAbdī, was of Banū Muḥārib b. ʿAmr of ʿAbd al-Qays.[^i1.171] His report "I was in the delegation" appears in the account of the delegation of Muḥārib Khaṣafah.[^s6.409]
+Abān al-Muḥāribī, also called al-ʿAbdī, was of Banū Muḥārib b. ʿAmr of ʿAbd al-Qays.[^i1.171] His report "I was in the delegation" appears in the account of the delegation of Muḥārib.[^s6.409]
 
 ## Disputes
 
-- **One expedition or two.** Most authorities on the campaigns, [[Ibn Isḥāq]] among them, hold that Dhāt al-Riqāʿ is the expedition of Muḥārib; al-Wāqidī holds that they are two.[^s5.185] The date of Dhāt al-Riqāʿ is itself disputed.[^s5.180]
+- **One expedition or two.** Most authorities on the campaigns, [[Ibn Isḥāq]] among them, hold that Dhāt al-Riqāʿ is the expedition of Muḥārib; [[al-Wāqidī]] holds that they are two.[^s5.185] The date of Dhāt al-Riqāʿ is itself disputed.[^s5.180]
 - **The man with the sword.** A similar story is told of Dhāt al-Riqāʿ, where the man was Ghawrath b. al-Ḥārith.[^bukh4136] Al-Bayhaqī thought these were perhaps two stories.[^s4.176][^s4.177] [[Ibn Kathīr]] held that, if the account of Duʿthūr is sound, it is certainly distinct, since Ghawrath did not accept Islam.[^s4.177]
 - **Thaʿlabah and Muḥārib.** A chapter heading of the *Ṣaḥīḥ* of [[al-Bukhārī]] reads "Muḥārib b. Khaṣafah of Banū Thaʿlabah b. Ghaṭafān". [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] objected that this makes Thaʿlabah an ancestor of Muḥārib, which is not so. Jābir's ḥadīth, in its sound wording, has "Muḥārib and Thaʿlabah".[^s5.182][^s5.183]
 
@@ -86,7 +86,7 @@ Abān al-Muḥāribī, also called al-ʿAbdī, was of Banū Muḥārib b. ʿAmr 
 [^bukh4136]: *Ṣaḥīḥ al-Bukhārī*, no. 4136.
 [^musl2942b]: *Ṣaḥīḥ Muslim*, no. 2942, editor's note (taḥqīq), from al-Qāḍī.
 [^s1.420]: *Subul al-Hudā*, 1:420.
-[^s2.453]: *Subul al-Hudā*, 2:453.
+[^s2.453]: *Subul al-Hudā*, 2:453, from al-Wāqidī.
 [^s3.207]: *Subul al-Hudā*, 3:207, from Ibn Isḥāq.
 [^s4.176]: *Subul al-Hudā*, 4:176.
 [^s4.177]: *Subul al-Hudā*, 4:177.
