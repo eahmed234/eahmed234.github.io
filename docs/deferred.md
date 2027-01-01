@@ -5323,3 +5323,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Yamāmah
 - 2027-01-01 · fix · I 5:273 — «وأقطعه أرضا بالبحرين» (al-Baghawī, subject unstated) beside Ibn al-Sakan's grant in al-Yamāmah; whether a rival account or a second grant is not said; reading taken: the note gives the grant in al-Yamāmah and adds that Furāt is also reported to have been granted land in al-Baḥrayn, naming no grantor for the second
+
+## Wafd Azd Shanūʾah
+- 2027-01-01 · rewrite · S6.262.03–04 — the subject of «فحباهم وأكرمهم» is not named, nor whom «عنده» refers to (Farwah b. ʿAmr is the nearest antecedent); reading taken: they lodged with Farwah, were honoured and stayed ten days, no host named for either
+- 2027-01-01 · rewrite · S6.262.15 — «بذلم» is printed, apparently a misprint; reading taken: only that the people of Jurash call the mountain Kashar
