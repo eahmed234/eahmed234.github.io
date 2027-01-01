@@ -4718,3 +4718,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S1.402.04 — *Subul* prints «خمسة» in Sufyān's wording, yet says only Mālik and Muḥammad b. Maysarah have the word, and M 2354 has no number in Sufyān's report; reading taken: "five" is given to Mālik and Ibn Maysarah only
 - 2027-01-01 · rewrite · S1.404.07 — the wording *Subul* gives as Muslim's for Abū Mūsā (with al-ʿĀqib and al-Malḥamah) is not that of M 2355; reading taken: M 2355's wording only
 - 2027-01-01 · fix · S 1:410 — ʿAbdān’s «بلغني إنه أول من سمي بذلك» follows an Awsī lineage that ends in «الكناني ثم الليثي», so whom it names is unclear (the audit reads it of Ibn Uḥayḥah); reading taken: another report gives the priority to someone else, unnamed
+## Istisqāʾ al-Nabī
+- 2027-01-01 · ledger · S8.339.01 — the supplication prints «للحامات», unclear; reading taken: that clause is not rendered
+- 2027-01-01 · ledger · S9.440.04 — 9:440 prints «قرحة» and «صبحا» where other wordings have «قزعة» and «سبتا»; reading taken: "no cloud", the other words not used
+- 2027-01-01 · ledger · S9.442.05 — «ويلك أن اشفع إلى ربي» looks misprinted; reading taken: rendered as a conditional, marked in the entry
+- 2027-01-01 · ledger · S9.443.05 — the print has «ابن سعيد» and «المزي»; reading taken: the names as printed
+- 2027-01-01 · ledger · K1014.06 — «ما رأينا الشمس ستا» names no unit; reading taken: "six (days)"
+- 2027-01-01 · ledger · M896.01 — «إليه» has no antecedent in the report; reading taken: "toward it", not identified
+- 2027-01-01 · rewrite · S8.344.05 — the reply «إنك لجريء. ألمضر؟» is printed as al-Mughīrah's, who is not otherwise in the report; reading taken: no speaker named
+- 2027-01-01 · rewrite · S9.442.01 — «أبو سفيان» who came for Muḍar is given no father's name; reading taken: "Abū Sufyān", not linked
+- 2027-01-01 · verify · S8.344.01 — the page reports the readings «بواكي», «هوازن» and «يواكي»; reading taken: "weeping women", with al-Ḥākim's "Hawāzin"; «يواكي» not given
