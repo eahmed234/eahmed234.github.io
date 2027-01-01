@@ -33,7 +33,7 @@ His maternal aunt took him to the Prophet ﷺ and said: "O Messenger of Allāh, 
 
 He was taken on the pilgrimage with the Messenger of Allāh ﷺ when he was seven years old,[^bukh1858] among the Prophet's baggage.[^bukh1859] He also remembered going out with the boys to Thaniyyat al-Wadāʿ to meet the Prophet ﷺ on his way from [[Ghazwat Tabūk|Tabūk]].[^bukh4426][^i3.23]
 
-He also related that when he had a complaint he was carried to the Prophet ﷺ, who spent the night treating him with *ruqyah* from the Qurʾān and blowing on him.[^s8.352]
+He also related that when he had a complaint he was carried to the Prophet ﷺ, who spent the night treating him with *ruqyah* from the Qurʾān and blowing on him.[^s8.352] In al-Ṭabarānī's transmission of this report there is a weak narrator.[^s8.352n]
 
 ## Reports and transmission
 
@@ -41,7 +41,7 @@ Al-Sāʾib narrated from the Prophet ﷺ, and from his father, [[ʿUmar b. al-Kh
 
 He said that he kept company with Ṭalḥah, Saʿd, [[al-Miqdād b. ʿAmr|al-Miqdād]] and [[ʿAbd al-Raḥmān b. ʿAwf]] ﵃, and heard none of them narrate from the Messenger of Allāh ﷺ, except that he heard Ṭalḥah speak about [[Ghazwat Uḥud|Uḥud]].[^bukh2824]
 
-Among his reports are that the Prophet ﷺ wore two coats of mail, one over the other, on the day of Uḥud,[^s7.368] and that he had only one [[al-Adhān|muʾadhdhin]] for all the prayers, Friday included.[^s8.87] He also reported that in the Prophet's ﷺ time, under [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and early in ʿUmar's caliphate, when a man was brought for drinking they would set upon him with their hands, sandals and cloaks.[^bukh6779]
+Among his reports are that the Prophet ﷺ wore two coats of mail, one over the other, on the day of Uḥud,[^s7.368] and that he had only one [[al-Adhān|muʾadhdhin]] for all the prayers, Friday included; other reports give him two muʾadhdhins, or three.[^s8.87] He also reported that in the Prophet's ﷺ time, under [[Abū Bakr al-Ṣiddīq|Abū Bakr]] and early in ʿUmar's caliphate, when a man was brought for drinking they would set upon him with their hands, sandals and cloaks.[^bukh6779]
 
 ## After the Prophet's ﷺ death
 
@@ -84,5 +84,6 @@ On his age at the pilgrimage, the report that he was taken on it at seven[^bukh1
 [^musl2345]: *Ṣaḥīḥ Muslim*, no. 2345.
 [^musl2345b]: *Ṣaḥīḥ Muslim*, no. 2345, editor's note (taḥqīq).
 [^s7.368]: *Subul al-Hudā*, 7:368, from al-Shāfiʿī, Aḥmad, Abū Dāwūd and Ibn Mājah.
-[^s8.87]: *Subul al-Hudā*, 8:87, from Aḥmad.
+[^s8.87]: *Subul al-Hudā*, 8:87, from Aḥmad; two from Musaddad on Ibn ʿUmar, also in Muslim and Abū Dāwūd with other names; three from Ibn Abī Shaybah on ʿĀʾishah, with trustworthy narrators.
 [^s8.352]: *Subul al-Hudā*, 8:352, from Isḥāq.
+[^s8.352n]: *Subul al-Hudā*, 8:352 n. 7 (taḥqīq), from al-Haythamī.
