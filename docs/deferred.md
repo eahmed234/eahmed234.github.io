@@ -1856,6 +1856,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S11.71.02 — day of birth (five nights of Shaʿbān); reading taken: given in the body, month and year only in the infobox
 - 2026-12-23 · verify · S11.56.02 — «وكنى الحسن أبا محمد، والحسين أبا عبد الله» does not clearly say who gave the kunyahs; reading taken: "al-Ḥusayn was given the kunyah", no giver named
 - 2026-12-23 · verify · I2.68.01 — «وليس بشيء» after «وقيل سنة ست وقيل سنة سبع» could reject year 7 alone or both; reading taken: Ibn Ḥajar rejects both
+- 2027-01-01 · fix · S 11:77, S11.77.02 — «لا أرى الموت إلا ساعة» does not fit the contrast with «ندامة» and may be a misprint; reading taken: the note leaves out the clause about death
 
 ## ʿUbaydah b. al-Ḥārith
 - 2026-12-23 · ledger · I4.352.01 — the entry's heading prints «عبيد» under the names «عبيدة»; reading taken: ʿUbaydah, as at 4:353 and 5:56
