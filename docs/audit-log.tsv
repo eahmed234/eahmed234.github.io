@@ -939,3 +939,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2027-01-01 02:12	Abū Jahl (ʿAmr b. Hishām)	1	118	0	2	2	0	0	fixed
 2027-01-01 02:12	Ahl Badr	1	165	0	2	2	0	0	fixed
 2027-01-01 02:12	Mūsā b. ʿUqbah	1	41	0	0	-	-	-	clean
+2027-01-01 02:09	Abū Sufyān b. Ḥarb	1	150	1	1	1	0	1	fixed, re-audit
+2027-01-01 02:12	Abū Sufyān b. Ḥarb	2	165	0	3	3	0	0	passed, fixed
