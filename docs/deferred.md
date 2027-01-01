@@ -5185,3 +5185,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Mundhir b. Sāwā
 - 2027-01-01 · ledger · I6.170.09 — *al-Iṣābah* 6:170 prints «أبو جعفر الطبراني» as the authority for al-Mundhir's death near that of the Prophet ﷺ; reading taken: kept as printed, no correction
+
+## Shaybah b. Rabīʿah
+- 2027-01-01 · ledger · S4.35.76 — «وضرب شيبة رجل عبيدة فقطعها», though the same page has ʿUbaydah fighting ʿUtbah and Ḥamzah killing Shaybah without delay; reading taken: as printed, possibly a slip for «عتبة», not to be stated as Shaybah's act without the print being settled
+- 2027-01-01 · ledger · S2.437.71 — «الوليد بن عقبة» in the prayer in Makkah; reading taken: as printed, al-Bukhārī's al-Walīd b. ʿUtbah leads
