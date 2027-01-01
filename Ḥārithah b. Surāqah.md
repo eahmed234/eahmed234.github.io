@@ -46,7 +46,7 @@ Aḥmad, al-Ṭabarānī, [[al-Bukhārī]], al-Nasāʾī and al-Tirmidhī transm
 
 In one narration his mother is called Umm al-Rubayyiʿ bint al-Barāʾ.[^bukh2809]
 
-A Ḥārithah b. al-Rabīʿ al-Anṣārī is also listed among the Companions. Ibn Ḥajar suspects that this is Ḥārithah b. Surāqah under his mother's name.[^i1.704]
+A Ḥārithah b. al-Rubayyiʿ al-Anṣārī is also listed among the Companions. Ibn Ḥajar suspects that this is Ḥārithah b. Surāqah under his mother's name.[^i1.704]
 
 ## References
 
