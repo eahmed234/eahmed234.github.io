@@ -4693,3 +4693,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S8.353.08 — «وخير إلي أن أقولها», apparently «وخير لي»; reading taken: "whether it was better for him to say it"
 - 2027-01-01 · ledger · S8.359.10 — the gloss of «المقعد» (a seat) does not fit the crippled man of the report; reading taken: gloss not to be used
 - 2027-01-01 · ledger · S8.365.07 — the narrator is not named; reading taken: no narrator named
+- 2027-01-01 · ledger · S8.378.04 — «لم يقارف الليلة» is not glossed on the page; reading taken: the word left as *yuqārif*, not interpreted
+- 2027-01-01 · ledger · S8.378.05 — a question mark closes the report after «ماء»; reading taken: read as a statement
+- 2027-01-01 · ledger · S8.379.02 — the sentence on ʿAbdullāh b. Khirāsh appears broken; reading taken: rendered as printed, not to be used beyond that
+- 2027-01-01 · ledger · S8.379.08 — «سعيد بن المسيب … عن أبيه» at a funeral with Ibn ʿUmar; reading taken: as printed
+- 2027-01-01 · ledger · S8.380.01 — whether the words "I heard the Messenger of Allāh ﷺ" are al-Lajlāj's; reading taken: given as the end of the father's words
+- 2027-01-01 · ledger · S8.381.11 — «فحثا عليه», perhaps «فجثا» ("knelt"); reading taken: "threw earth on it", as printed
+- 2027-01-01 · ledger · S8.382.06 — a list of narrators with no report after it; reading taken: no report attributed to them
