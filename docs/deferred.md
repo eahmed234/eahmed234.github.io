@@ -5363,3 +5363,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S6.382.19 — «امرأة كاهنة قريش والعرب يتحاكمون إليها» can be parsed two ways; reading taken: a woman soothsayer to whom Quraysh and the Arabs take their disputes
 ## Wifādat Qays b. ʿĀṣim
 - 2027-01-01 · rewrite · S6.399.01 — the report of Ghālib b. Abjar ("May Allāh have mercy on Qays") stands in this chapter but reads as speaking of the tribe Qays, not of Qays b. ʿĀṣim; reading taken: left out of the note
+
+## Wafd Jarm
+- 2027-01-01 · ledger · S6.309.11 — the print has «فانطلق بأبي»; reading taken: "my father went off"
+- 2027-01-01 · ledger · S6.309.18 — «قميصا من معقد البحرين» is not glossed on the page; reading taken: "a shirt of maʿqid al-Baḥrayn", left transliterated
