@@ -4874,3 +4874,19 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S1.96.02 — the print has ʿAbdullāh b. ʿUmar where al-Bukhārī (no. 2125) has ʿAbdullāh b. ʿAmr, and «أنه رأى» is garbled; reading taken: as printed in the ledger, the report to be cited from al-Bukhārī
 - 2027-01-01 · ledger · S1.99.05 — «فلم يعلمها» evidently for «يعملها»; reading taken: "does not do it", the print noted
 - 2027-01-01 · fix · S 1:92 (S1.92.04) — ledger has no entry for the rest of al-Subkī's sentence on precedence («إما على سبيل التخصيص وإما على سبيل النسخ أو لا نسخ ولا تخصيص…»); reading taken: the note gives it as the page has it, both alternatives
+
+## Iqṭāʿāt al-Nabī
+- 2027-01-01 · ledger · S9.35.03 — who asks for the sandal in Wāʾil's report is garbled («فقلت، أعطني نعلك»); reading taken: as printed
+- 2027-01-01 · ledger · S9.36.04 — name of al-Zubayr's land printed «داوي»; reading taken: "Dāwī", as printed
+- 2027-01-01 · ledger · S9.36.07 — al-Zubayr's land is "three farsakhs" away in Subul, two thirds of a farsakh in al-Bukhārī 3151 and Muslim 2182; reading taken: both recorded, the Ṣaḥīḥayn lead
+- 2027-01-01 · ledger · S9.37.02 / S9.38.02 — Mujjāʿah's land is printed «العوذة», «الغورة», «العورة»; reading taken: each as printed
+- 2027-01-01 · ledger · S9.38.10 — unclear where al-Baghawī's version ends and what «فلا إذن» answers; reading taken: as printed
+- 2027-01-01 · ledger · S9.39.05 — «البقيع» in Subul, «النقيع» in al-Bukhārī 2370; reading taken: each as printed
+- 2027-01-01 · ledger · S9.40.13 — gloss of «الحضر» printed «العدد»; reading taken: as printed, not to be used
+- 2027-01-01 · ledger · S9.41.02 / S9.41.03 — gharīb prints «العوزة» and «الغميم … رابع», against «العوذة» and «العميم» in the text; reading taken: as printed
+- 2027-01-01 · rewrite · S9.39.10 — the Tamīm al-Dārī document prints «وأخواته» (sisters, or a slip for brothers); reading taken: "brothers", as the ledger has it
+- 2027-01-01 · rewrite · S9.36.03 — the letter to Qays prints «زبيب خيران» (ledger reads Khaywān); reading taken: the place is not named in the note
+- 2027-01-01 · verify · S9.39.10 — «وأخواته» again (replaces the "brothers" reading above); reading taken: the note says "his kin"
+- 2027-01-01 · fix · S9.36.07 — «ثلاثة فراسخ», ascribed to the two Shaykhs, whose own text has «ثلثي فرسخ» (replaces the "both recorded" reading above); reading taken: the note gives only two thirds of a farsakh
+- 2027-01-01 · fix · S9.36.01 — «وكتب إلى أبي بن كعب» after the text of Bilāl's document, garbled; it is unclear whether Ubayy wrote it; reading taken: the note quotes the 9:35 text, written by Muʿāwiyah, and does not name Ubayy
+- 2027-01-01 · fix · S9.37.07 / S9.41.03 — «العميم» in Awfā's report, «الغميم» in the gharīb; reading taken: "al-ʿAmīm", as printed in the report
