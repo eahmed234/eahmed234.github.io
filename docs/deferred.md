@@ -5304,3 +5304,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Baydāʾ
 
 - 2027-01-01 · rewrite · S3.201.21 — «بظاهر البيداء» on the way to the second pledge is glossed only as «المفازة» (3:209), so it may not be this place; reading taken: left out of the note
+- 2027-01-01 · verify · S8.458.03 — «قال» (three *ihlāl*s, the last on al-Baydāʾ) has no antecedent on the page; reading taken: added as "another account", no speaker named
