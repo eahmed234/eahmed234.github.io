@@ -797,7 +797,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Dhū al-Ḥulayfah]] — place the Prophet ﷺ fixed for the people of Madīnah to enter *iḥrām*[^bukh1524]
 - [[Qubāʾ]] — place in the upper part of al-Madīnah where the Prophet ﷺ stayed when he arrived on the Hijrah[^bukh3932]
 - [[al-Baydāʾ]] — entry in preparation
-- [[al-Ghābah]] — entry in preparation
+- [[al-Ghābah]] — valley below Madīnah where the Prophet's ﷺ milch camels grazed
 
 ### Elsewhere
 - [[al-Rawḥāʾ]] — village[^s4.136] on the road the Prophet ﷺ took to Badr[^s4.25]

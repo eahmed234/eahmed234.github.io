@@ -2,7 +2,7 @@
 
 - pages read: K 3041 in full.
 - taḥqīq: none.
-- feeds: Banū Fazārah
+- feeds: Banū Fazārah, al-Ghābah
 - skipped: the isnād and Salamah's *rajaz*. Muslim 1755 (the raid on Fazārah) is ledgered in `ledger/M 1755 Sariyyat Wādī al-Qurā.md` and is not repeated.
 - unsettled: none.
 

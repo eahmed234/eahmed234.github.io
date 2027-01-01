@@ -6,6 +6,16 @@
 - skipped: chains of transmission.
 - unsettled: none. (Neither report names al-Ghābah: both put the milch camels at Dhū Qarad. K 3041, ledgered in `ledger/K 3041 Banū Fazārah.md`, has Salamah heading towards al-Ghābah.)
 
+## The pulpit, and the Jushamī expedition (added at rewrite)
+
+### K377.01 · matn · plain
+> هُوَ مِنْ أَثْلِ الْغَابَةِ
+(Sahl b. Saʿd, asked what the pulpit was made of:) it is of the *athl* (tamarisk) of al-Ghābah.
+
+### S6.187.90 · matn · khilāf
+> الأول: جعل في العيون سرية أبي قتادة إلى خضرة غير سرية عبد الله بن أبي حدرد التي سأل فيها رسول الله صلى الله عليه وآله وسلم الإعانة على مهر امرأته. وجعلهما محمد بن عمر [سرية] واحدة
+*Al-ʿUyūn* treats Abū Qatādah's expedition to Khaḍirah as other than ʿAbdullāh b. Abī Ḥadrad's, in which he asked the Messenger of Allāh ﷺ for help with his wife's dower; Muḥammad b. ʿUmar makes them one expedition.
+
 ## Ṣaḥīḥayn
 
 ### K4194.01 · matn · plain
