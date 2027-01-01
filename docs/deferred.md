@@ -4610,6 +4610,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Sūrat al-Kahf
 - 2026-12-25 · verify · K4729.01 — «وقال: اقرؤوا» does not make clear who says "Recite" (the Prophet ﷺ or the narrator); reading taken: "With this come the words", no speaker named
 
+## Durayd b. al-Ṣimmah
+- 2027-01-01 · ledger · I2.387.05 — the print has Muslim's report from Abū Mūsā say that he killed Durayd after Durayd had killed Abū ʿĀmir, which M 2498 (M2498.01) does not say; reading taken: kept as *al-Iṣābah* prints it, not to be cited as Muslim's wording
+
 ## Sūrat al-ʿAlaq
 - 2026-12-25 · verify · S10.256.02 (S 10.255 Sūrat al-ʿAlaq) — whose is the oath «فو الله لو دعا ناديه» after Jibrīl's words; reading taken: stated without naming a speaker
 
