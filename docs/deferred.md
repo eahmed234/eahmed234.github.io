@@ -5316,3 +5316,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## al-Ghābah
 - 2027-01-01 · verify · I2.337.01 / S 5:95 — al-Iṣābah has the herdsman's wife captured; Subul 5:95 «وكانت معه امرأته وثلاثة نفر فنجوا» may mean she escaped with the three; reading taken: captured, as al-Iṣābah states it
 - 2027-01-01 · verify · S5.106.04 — «قبل خيبر بثلاث» prints no unit; reading taken: three nights, as in Salamah's report on the same page
+
+## al-Yamāmah
+- 2027-01-01 · fix · I 5:273 — «وأقطعه أرضا بالبحرين» (al-Baghawī, subject unstated) beside Ibn al-Sakan's grant in al-Yamāmah; whether a rival account or a second grant is not said; reading taken: the note gives the grant in al-Yamāmah and adds that Furāt is also reported to have been granted land in al-Baḥrayn, naming no grantor for the second
