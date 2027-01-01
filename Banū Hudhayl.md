@@ -58,7 +58,7 @@ The Prophet ﷺ grieved intensely for those killed at al-Rajīʿ. Giving out tha
 In another report, the Prophet ﷺ sent a force to Banū Liḥyān of Hudhayl and said that one of every two men should go out, the reward being shared between them.[^musl1896]
 
 ## The Conquest and after
-On the day of the [[Fatḥ Makkah|Conquest of Makkah]], some of Hudhayl joined the men of Quraysh and Banū Bakr who gathered in arms at al-Khandamah, swearing that Muḥammad ﷺ would never enter Makkah by force. [[Khālid b. al-Walīd]] ﵁ fought them, and four men of Hudhayl were among the dead. [[Ibn Isḥāq]] puts the dead of the polytheists at about twelve or thirteen in all.[^s5.228]
+On the day of the [[Fatḥ Makkah|Conquest of Makkah]], some of Hudhayl joined the men of Quraysh and Banū Bakr who gathered in arms at al-Khandamah, swearing that Muḥammad ﷺ would never enter Makkah by force. [[Khālid b. al-Walīd]] ﵁ fought them; in one account twenty-four men of Quraysh and four of Hudhayl among them were killed. [[Ibn Isḥāq]] puts the dead of the polytheists at about twelve or thirteen in all.[^s5.228]
 
 In the year of the Conquest [[Banū Khuzāʿah|Khuzāʿah]] killed a man of Banū Layth in return for one of their own.[^bukh112] In another report, the day after the Conquest they killed a man of Hudhayl, a polytheist.[^s5.256] Junaydib b. al-Adlaʿ of Hudhayl, who had killed a man of Aslam in the Jāhiliyyah, entered Makkah the day after the Conquest, and [[Khirāsh b. Umayyah]] ﵁ stabbed him to death.[^s5.255][^s5.256] The Prophet ﷺ told Khuzāʿah to stop killing, said that he would pay the dead man's blood money, and reproached Khirāsh.[^s5.256]
 
