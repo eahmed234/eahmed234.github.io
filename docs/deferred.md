@@ -4753,3 +4753,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S12.169.07 — «يحتسمه» for «يحتشمه»; reading taken: "before whom he is bashful"
 - 2027-01-01 · ledger · S12.170.04 — the editors' note on the bracketed name, «في أشهر بن ربيع», is garbled; reading taken: Sahl b. Ḥunayf as bracketed in the matn
 - 2027-01-01 · ledger · S12.170.10 — Al-Māzarī's «مما يمكن تعليله» seems at odds with the argument; reading taken: as printed
+- 2027-01-01 · verify · S12.95.04 — «كنت» looks defective; reading taken: "it was kept"
+- 2027-01-01 · verify · S12.128.02 — the travel saying is printed from Abū Hurayrah without naming the Prophet ﷺ; reading taken: as a saying of Abū Hurayrah
