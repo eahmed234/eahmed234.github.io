@@ -78,6 +78,8 @@ He and those with him resolved to turn back and wipe out what remained of the Mu
 
 When a group of Quraysh gathered to see the captive Zayd b. al-Dathinnah put to death after [[Sariyyat al-Rajīʿ|al-Rajīʿ]], Abū Sufyān asked him whether he would wish Muḥammad ﷺ to be in his place to be beheaded while he himself was among his family. Zayd answered that he would not wish even a thorn to hurt Muḥammad ﷺ where he was while he himself sat among his family. Abū Sufyān said that he had not seen anyone love another as the companions of Muḥammad loved Muḥammad.[^s6.42]
 
+It is reported that Abū Sufyān sent a Bedouin with a dagger to assassinate the Prophet ﷺ; Usayd b. al-Ḥuḍayr seized him, and the man disclosed the plot and accepted Islam.[^s6.123] Before Abū Sufyān's own Islam, the Prophet ﷺ sent [[ʿAmr b. Umayyah al-Ḍamrī]] and a companion to kill him if they found him off his guard; ʿAmr was recognised in Makkah, and the two had to flee.[^s6.123][^s6.124]
+
 As the appointment at Badr drew near, Abū Sufyān did not wish to keep it, and engaged [[Nuʿaym b. Masʿūd]] to discourage the Muslims from marching. He went out with two thousand men as far as Majannah and turned back, saying that it was a year of drought. The Prophet ﷺ waited for him at [[Ghazwat Badr al-Mawʿid|Badr]].[^s4.337][^s4.338]
 
 ### al-Khandaq
@@ -197,6 +199,8 @@ He died in the caliphate of ʿUthmān; the year and his age are disputed.[^i3.33
 [^s6.13]: *Subul al-Hudā*, 6:13.
 [^s6.32]: *Subul al-Hudā*, 6:32.
 [^s6.42]: *Subul al-Hudā*, 6:42.
+[^s6.123]: *Subul al-Hudā*, 6:123.
+[^s6.124]: *Subul al-Hudā*, 6:124.
 [^s6.226]: *Subul al-Hudā*, 6:226.
 [^s6.227]: *Subul al-Hudā*, 6:227.
 [^s6.297]: *Subul al-Hudā*, 6:297.
