@@ -3,7 +3,7 @@
 - source: *Ṣaḥīḥ al-Bukhārī*, nos. 4234, 6707; *Ṣaḥīḥ Muslim*, no. 115
 - pages read: K 5:138; K 8:143–144; M 1:108
 - taḥqīq: M 1:108 (editors' gloss, on words only; nothing taken)
-- feeds: Wādī al-Qurā
+- feeds: Wādī al-Qurā, Wafd Judhām
 - skipped: isnāds
 - unsettled: none
 

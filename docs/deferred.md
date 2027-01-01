@@ -5326,3 +5326,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S6.307.22 — «بكراع الغميم» beside Wādī Madār on the side of the Ḥarrah may be a misprint, and the last sentence's division is unclear; reading taken: as printed
 - 2027-01-01 · rewrite · S6.307.03, S6.88.11 — the delegation is placed in the truce before Khaybar, the expedition that followed it in Jumādā al-Ākhirah of year 6; reading taken: both reported with the *Zād al-Maʿād* remark (S6.89.25), no year tag
 - 2027-01-01 · rewrite · S 6:307, 6:88, 6:90 — the raiders' clan is printed «الضليع» at 6:307 and «الصليع» at 6:88 and 6:90; reading taken: "al-Ḍulayʿ", as at 6:307
+- 2027-01-01 · verify · S 6:90 — the gloss vocalises «عوض» with a ḍād, while 6:88 and 6:307 print «عوص»; reading taken: "ʿAwṣ", as in the narrative
