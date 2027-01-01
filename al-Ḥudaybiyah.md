@@ -42,7 +42,9 @@ One night in the year of al-Ḥudaybiyah rain fell, and after the dawn prayer th
 
 [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ was sent to the people of Makkah, and when word reached the Prophet ﷺ that he had been killed, he called the people to pledge.[^s5.48][^s5.50] They pledged to him under a tree.[^musl1856] [[Salamah b. al-Akwaʿ|Salamah]] ﵁ said that they pledged on death,[^bukh4169] while [[Jābir b. ʿAbdillāh|Jābir]] ﵁ said that they pledged not to flee, not on death.[^musl1856] The Qurʾān speaks of Allāh's good pleasure with the believers when they pledged under the tree (al-Fatḥ 48:18).[^s5.67] The number present is given as 1,400,[^bukh4154] 1,500[^bukh4153] or 1,300;[^bukh4155] a report from al-Zuhrī has 1,800, and al-Bayhaqī judged 1,400 the stronger figure.[^s5.70]
 
-The settlement was then made with Quraysh, whose negotiator was [[Suhayl b. ʿAmr]]: war was to cease, and the Prophet ﷺ was to go back that year and enter Makkah the next for three days.[^s5.52] While the parties were still there, [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁ came from Makkah, hobbling in his fetters, and threw himself among the Muslims.[^bukh2731]
+Word then came that what had been said about ʿUthmān was false;[^s5.51] Quraysh had sent him back.[^s5.48]
+
+The settlement was then made with Quraysh, whose negotiator was [[Suhayl b. ʿAmr]]: war was to be laid down between the two sides for ten years, and the Prophet ﷺ was to go back that year and enter Makkah the next for three days.[^s5.52] While the parties were still there, [[Abū Jandal b. Suhayl|Abū Jandal]] ﵁ came from Makkah, hobbling in his fetters, and threw himself among the Muslims.[^bukh2731]
 
 ## The sacrifice and the departure
 
@@ -82,7 +84,7 @@ On the day of al-Ḥudaybiyah the Prophet ﷺ told those with him that they were
 [^s5.42]: *Subul al-Hudā*, 5:42, from al-Bukhārī on the water and from Ibn Saʿd on the light rain.
 [^s5.48]: *Subul al-Hudā*, 5:48.
 [^s5.50]: *Subul al-Hudā*, 5:50, from al-Bayhaqī and Ibn Isḥāq on ʿUthmān, and from Ibn Abī Shaybah and Ibn Saʿd on the tree.
-[^s5.51]: *Subul al-Hudā*, 5:51, from Aḥmad, Abū Dāwūd, al-Tirmidhī and Muslim.
+[^s5.51]: *Subul al-Hudā*, 5:51, from Aḥmad, Abū Dāwūd, al-Tirmidhī and Muslim on those who pledged.
 [^s5.52]: *Subul al-Hudā*, 5:52.
 [^s5.57]: *Subul al-Hudā*, 5:57.
 [^s5.58]: *Subul al-Hudā*, 5:58.

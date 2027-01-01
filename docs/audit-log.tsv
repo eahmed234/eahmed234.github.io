@@ -954,3 +954,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2027-01-01 02:17	ʿAbd al-Muṭṭalib	1	155	1	1	1	0	1	fixed, re-audit
 2027-01-01 02:19	ʿAbd al-Muṭṭalib	2	150	0	2	2	0	0	passed, fixed
 2027-01-01 02:19	Abū Ṭālib	1	150	0	1	1	0	0	fixed
+2027-01-01 02:19	al-Ḥudaybiyah	1	66	1	1	2	0	0	fixed, re-audit
+2027-01-01 02:19	al-Ḥudaybiyah	2	75	0	0	-	-	-	passed
