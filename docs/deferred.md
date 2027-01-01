@@ -5350,3 +5350,10 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S6.262.03–04 — the subject of «فحباهم وأكرمهم» is not named, nor whom «عنده» refers to (Farwah b. ʿAmr is the nearest antecedent); reading taken: they lodged with Farwah, were honoured and stayed ten days, no host named for either
 - 2027-01-01 · rewrite · S6.262.15 — «بذلم» is printed, apparently a misprint; reading taken: only that the people of Jurash call the mountain Kashar
 - 2027-01-01 · verify · S 6:262 — «روى ابن سعد» opens the account and «قال ابن سعد» resumes before the Jurash delegation, so whose words lie between can be read two ways; reading taken: the footnote attributes to Ibn Saʿd only the arrival and the coming of the Jurash delegation
+## Wafd Judhām
+- 2027-01-01 · ledger · S6.307.05 — the document prints «يدعوهم إلى رسوله» with no mention of Allāh before it; reading taken: "calling them to His Messenger", as printed
+- 2027-01-01 · ledger · S6.307.17 — «وعلمه أم الكتاب» does not say whether Diḥyah taught Ḥassān or the reverse; reading taken: neither is named as teacher
+- 2027-01-01 · ledger · S6.307.22 — «بكراع الغميم» beside Wādī Madār on the side of the Ḥarrah may be a misprint, and the last sentence's division is unclear; reading taken: as printed
+- 2027-01-01 · rewrite · S6.307.03, S6.88.11 — the delegation is placed in the truce before Khaybar, the expedition that followed it in Jumādā al-Ākhirah of year 6; reading taken: both reported with the *Zād al-Maʿād* remark (S6.89.25), no year tag
+- 2027-01-01 · rewrite · S 6:307, 6:88, 6:90 — the raiders' clan is printed «الضليع» at 6:307 and «الصليع» at 6:88 and 6:90; reading taken: "al-Ḍulayʿ", as at 6:307
+- 2027-01-01 · verify · S 6:90 — the gloss vocalises «عوض» with a ḍād, while 6:88 and 6:307 print «عوص»; reading taken: "ʿAwṣ", as in the narrative
