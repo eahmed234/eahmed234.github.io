@@ -5155,3 +5155,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAwf b. Mālik al-Ashjaʿī
 - 2027-01-01 · ledger · S7.115.01 — *Subul* 7:115 prints «عون بن مالك», evidently for «عوف»; reading taken: the entry keeps ʿAwn as printed; B8.489.01 names ʿAwf b. Mālik al-Ashjaʿī for the like report and is the one to cite for him
 - 2027-01-01 · rewrite · B8.489.01, S7.115.01 — the "All of me?" exchange at the tent stands under ʿAwf's name only in *al-Bidāyah*, which is cited only for events after the Prophet's ﷺ death; reading taken: the exchange is left out, and the tent at Tabūk rests on al-Bukhārī 3176
+## al-Sāʾib b. Yazīd
+- 2027-01-01 · ledger · I3.23.06–08 / K1858.01 — al-Iṣābah has «وأنا ابن ست سنين» and «حج أبي» (one manuscript «حج بي»), al-Bukhārī no. 1858 «حج بي … وأنا ابن سبع سنين»; reading taken: al-Bukhārī's wording leads, six given as another report
+- 2027-01-01 · ledger · I3.23.11 — «أم أم السائب أم العلاء بنت شريح» may double «أم»; reading taken: as printed, the mother of his mother
+- 2027-01-01 · ledger · I3.23.13 — «وخاله [نصر]» (against al-ʿAlāʾ as his uncle) and «حويطب بن عبد العزيز»; reading taken: the ledger keeps the print; a note names neither this uncle nor that nasab
+- 2027-01-01 · ledger · I3.23.17 — «سنة إحدى» and «سنة أربع» have no decade; reading taken: rendered as printed, presumably within the nineties but not stated
+- 2027-01-01 · ledger · I3.23.19 — whether the remark on Yaʿqūb b. Sufyān is Ibn Abī Dāwūd's or Ibn Ḥajar's; reading taken: stated as a mistake, no one named
+- 2027-01-01 · ledger · I6.516.02–03 — the father's lineage at 6:516 differs from that at 3:22, with a second version, and «حليف بني أمية» may describe father or son; reading taken: both printed forms kept, the alliance given of the father
+- 2027-01-01 · rewrite · S2.116.09–10 — whether the «السائب بن يزيد» named as forefather of al-Shāfiʿī is this man (the next report has «السائب بن عبيد الله»); reading taken: left out of the note
+- 2027-01-01 · rewrite · I3.23.04 — who «حالف بني كنانة» refers to; reading taken: an alliance is mentioned, no one named as making it
