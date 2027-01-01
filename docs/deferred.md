@@ -3110,6 +3110,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · fix · S 5:183 — the print «لم يغير» gives no clear sense and no ruling covers it; reading taken: note unchanged, "had not ascribed it to the *Ṣaḥīḥ*"
 - 2026-12-24 · verify · I 1:128–129 — these pages are the editors' modern introduction, but `ledger/I 1.123b Ibn Ḥajar al-ʿAsqalānī.md` marks them (I1.128.06–I1.129.04 and possibly others) as matn; reading taken: this note cites Ibn Ḥajar's own preface at 1:154; the Ibn Ḥajar ledger and note are unchanged and need a tier check
 
+## al-Ḥajjāj b. ʿIlāṭ
+- 2027-01-01 · rewrite · I2.29.02 — the nasab ends «السلمي ثم الفهري», where «الفهري» may be a misprint; reading taken: the note calls him al-Sulamī only
+
 ## al-Suhaylī
 - 2026-12-24 · ledger · B16.574.03 — «أنه أملى عليه نسبه»: the pronouns do not say who dictated the lineage to whom; reading taken: Ibn Khallikān related from Ibn Diḥyah "that he dictated his lineage to him", no names put to the pronouns
 ## al-Ṣāliḥī
