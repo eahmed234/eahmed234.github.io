@@ -62,7 +62,7 @@ Kaʿb narrated ḥadīth from the Prophet ﷺ and from [[ʿUmar b. al-Khaṭṭ�
 
 He met ʿAbd al-Raḥmān b. Abī Laylā and offered him a "gift" that he had heard from the Prophet ﷺ. The Companions had asked how to invoke blessing upon the people of the house, since Allāh had taught them how to greet with peace. The Prophet ﷺ answered: "Say: O Allāh, bless Muḥammad and the family of Muḥammad as You blessed Ibrāhīm and the family of Ibrāhīm; You are Praiseworthy, Glorious. O Allāh, send blessings on Muḥammad and the family of Muḥammad as You sent blessings on Ibrāhīm and the family of Ibrāhīm; You are Praiseworthy, Glorious."[^bukh3370] It is also narrated from Kaʿb that the verse of [[Sūrat al-Aḥzāb]] on invoking blessing upon the Prophet ﷺ was revealed upon this question.[^s12.413]
 
-He also narrated that the Prophet ﷺ said: "Do not revile [[ʿAlī b. Abī Ṭālib|ʿAlī]], for he was one touched to the utmost in what concerns Allāh."[^s11.295]
+He also narrated that the Prophet ﷺ said: "Do not revile [[ʿAlī b. Abī Ṭālib|ʿAlī]], for he was one touched in what concerns Allāh."[^s11.295]
 
 ## Later life and death
 
@@ -76,7 +76,7 @@ It is said that he died in [[al-Madīnah al-Munawwarah|Madīnah]] in 51, 52 or 5
 
 **Anṣārī or ally.** Al-Wāqidī claimed that Kaʿb was an Anṣārī by descent. His scribe Muḥammad b. Saʿd rejected this, saying that he had searched for the lineage among the Anṣār and not found it. Al-Bukhārī also called him an Anṣārī without qualification, and described him as a Madīnan who had companionship.[^i5.448] He is also described as an ally of al-Qawāqil.[^s5.35n]
 
-**The sacrifice.** An unusual (*mustaghrab*) route of the story says that Kaʿb shaved his head and asked what he should sacrifice, and that the Prophet ﷺ told him to offer a cow, garlanded and taken to [[ʿArafāt|ʿArafah]].[^i5.449] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds this to be contradicted by a report in which Kaʿb, asked what his ransom had been, answered: "A sheep."[^i5.449]
+**The sacrifice.** An unusual (*mustaghrab*) route of the story says that Kaʿb shaved his head and asked what he should sacrifice, and that the Prophet ﷺ told him to offer a cow, garlanded and taken to [[ʿArafāt|ʿArafah]].[^i5.448][^i5.449] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds this to be contradicted by a report in which Kaʿb, asked what his ransom had been, answered: "A sheep."[^i5.449]
 
 ## References
 
