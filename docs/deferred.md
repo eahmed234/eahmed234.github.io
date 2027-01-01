@@ -5041,3 +5041,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S6.79 — Abū Burdah is listed among the ten sent to Dhū al-Qaṣṣah, and the report says those who remained were killed and Muḥammad b. Maslamah lay wounded, against his death in Muʿāwiyah's caliphate (I7.32.08); reading taken: his being sent and the surrounding of the party, nothing on the outcome for the men
 - 2027-01-01 · verify · I7.31.03 — «كذا ذكر المزي عن ابن معين» may cover both reported names (Mālik b. Hubayrah, al-Ḥārith b. ʿAmr) or only the second; reading taken: al-Mizzī's report from Ibn Maʿīn is attached to al-Ḥārith b. ʿAmr only
 - 2027-01-01 · fix · S6.79 — ledger has no entry for the outcome at Dhū al-Qaṣṣah (the exchange of shots, «فقتلوا من بقي», Muḥammad b. Maslamah wounded); supersedes the rewrite line on S6.79 above; reading taken: the outcome given of the party as the page has it, nothing said of Abū Burdah's own fate
+
+## Abū al-Yasar
+- 2027-01-01 · ledger · I7.380.05 — print has «مشهور باسمه. وكنيته» with a stray full stop; reading taken: known by his name and his kunyah
+- 2027-01-01 · ledger · I7.381.04 — whose gloss «كأنه يعني أهل بدر» is; reading taken: the author's remark on Ibn Isḥāq's words, kept as "as though he means the people of Badr"
+- 2027-01-01 · ledger · M3006.16 — the editors' «وهو ابن عشرين سنة» does not say whether at al-ʿAqabah or Badr; reading taken: the age is not tied to either
