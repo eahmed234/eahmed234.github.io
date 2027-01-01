@@ -61,17 +61,27 @@ Abū Barāʾ was grieved that his nephew had broken his protection.[^s6.63] Rab�
 
 ## The two men of Banū ʿĀmir
 
-On his way back from Biʾr Maʿūnah [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ met two men of Banū ʿĀmir, who were of Banū Kilāb or of Banū Salamah. They had a pact and protection from the Prophet ﷺ, of which ʿAmr did not know. He killed them as they slept, thinking that he was taking revenge on the tribe for the Companions. The Prophet ﷺ said that he would pay their blood-money.[^s6.63] [[Banū al-Naḍīr]] had a pact and alliance with Banū ʿĀmir, and the Prophet ﷺ went to them to ask their help with this payment. The [[Ghazwat Banī al-Naḍīr|expedition against them]] followed.[^s4.318]
+On his way back from Biʾr Maʿūnah [[ʿAmr b. Umayyah al-Ḍamrī]] ﵁ met two men of Banū ʿĀmir, who were of Banū Kilāb or of Banū Salamah. They had a pact and protection from the Prophet ﷺ, of which ʿAmr did not know. He killed them as they slept, thinking that he was taking revenge on the tribe for the Companions. The Prophet ﷺ said that he would pay their blood-money.[^s6.63] [[Banū al-Naḍīr]] had a pact and alliance with Banū ʿĀmir, and the Prophet ﷺ went to them to ask their help with this payment.[^s4.318] Later the Prophet's ﷺ crier called for the [[Ghazwat Banī al-Naḍīr|march against them]].[^s4.321]
 
-## The raid at al-Siyy
+## Expeditions against them
+
+In al-Muḥarram of the year 6 the Prophet ﷺ sent [[Muḥammad b. Maslamah]] with thirty riders against Banū Bakr b. Kilāb, of al-Quraṭāʾ. He raided them, killed some of them and drove off camels and sheep.[^s6.71]
 
 In Rabīʿ al-Awwal of the year 8 [[Shujāʿ b. Wahb]] ﵁ led a raid against Banū ʿĀmir at al-Siyy. The Prophet ﷺ sent him with twenty-four men against a gathering of Hawāzin there, five nights from [[al-Madīnah al-Munawwarah|Madīnah]]. Marching by night and hiding by day, he fell upon them in the morning while they were off their guard, and drove many camels and sheep to Madīnah.[^s6.142]
+
+The Prophet ﷺ also sent an army under al-Ḍaḥḥāk b. Sufyān al-Kilābī to al-Quraṭāʾ of Banū Kilāb. It met them at al-Zujj in Najd and called them to Islam, and when they refused it fought and defeated them. The expedition is dated to the year 9, and also to the end of the year 8.[^s6.215]
+
+## At Ḥunayn
+
+When Hawāzin gathered against the Prophet ﷺ before [[Ghazwat Ḥunayn|Ḥunayn]], neither Kaʿb nor Kilāb joined them, for a son of Abū Barāʾ went among them and forbade them to attend. A few men of Banū Hilāl did join.[^s5.310] ʿAmr b. ʿĀmir and ʿAwf b. ʿĀmir were also present, and [[Durayd b. al-Ṣimmah]] dismissed these two of Banū ʿĀmir as able neither to help nor to harm.[^s5.312]
 
 ## The delegation and Islam
 
 The delegation of Banū ʿĀmir included ʿĀmir b. al-Ṭufayl, Arbad and Jabbār.[^s6.361] ʿĀmir's people had urged him to accept Islam, saying that the people had done so, but he refused. He plotted with Arbad to kill the Prophet ﷺ, and the attempt failed. The Prophet ﷺ told ʿĀmir that the command after him was "not for you, nor for your people". ʿĀmir left threatening war[^s6.361] and died of the plague, and Arbad was killed by a thunderbolt.[^s6.362] Jabbār accepted Islam along with those of Banū ʿĀmir who did.[^s6.361] The story of ʿĀmir b. al-Ṭufayl is placed after [[Fatḥ Makkah|the Conquest]] by [[Ibn Isḥāq]] and al-Bayhaqī, but the apparent view is that it was earlier.[^s6.363]
 
 In another report twenty-five men of Banū Jaʿfar and Banū Bakr came to the Prophet ﷺ, Abū Barāʾ among them. The Prophet ﷺ appointed al-Ḍaḥḥāk b. Sufyān al-Kilābī over them, told Abū Barāʾ that he was over Banū Jaʿfar, and told al-Ḍaḥḥāk to treat him well. Al-Ḥāfiẓ [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] concluded that Abū Barāʾ later came as a Muslim. Al-Dhahabī held that the sound view is that he did not accept Islam, a judgement that is open to question.[^s6.64]
+
+In the year 9 a delegation of Banū Kilāb came to the Prophet ﷺ, thirteen men among whom were [[Labīd b. Rabīʿah]] and Jabbār b. Sulmā, and greeted him with the greeting of Islam. They said that al-Ḍaḥḥāk b. Sufyān had called them to Allāh and they had answered, and that he had taken the *ṣadaqah* from their rich and given it to their poor.[^s6.401]
 
 [[Abū Juḥayfah]] ﵁ related that they came to the Prophet ﷺ at al-Abṭaḥ, and when they said that they were Banū ʿĀmir he said: "Welcome, you are of me." The narrators of this report are those of the *Ṣaḥīḥ* except al-Ḥajjāj b. Arṭāh, who is a *mudallis*.[^s6.364]
 
@@ -91,7 +101,13 @@ In another report twenty-five men of Banū Jaʿfar and Banū Bakr came to the Pr
 [^s2.455]: *Subul al-Hudā*, 2:455, from al-Umawī and Abū Nuʿaym.
 [^s2.456]: *Subul al-Hudā*, 2:456.
 [^s4.318]: *Subul al-Hudā*, 4:318.
+[^s4.321]: *Subul al-Hudā*, 4:321.
 [^s4.332]: *Subul al-Hudā*, 4:332.
+[^s5.310]: *Subul al-Hudā*, 5:310.
+[^s5.312]: *Subul al-Hudā*, 5:312.
+[^s6.71]: *Subul al-Hudā*, 6:71.
+[^s6.215]: *Subul al-Hudā*, 6:215.
+[^s6.401]: *Subul al-Hudā*, 6:401, from Ibn Saʿd.
 [^s6.57]: *Subul al-Hudā*, 6:57.
 [^s6.58]: *Subul al-Hudā*, 6:58.
 [^s6.59]: *Subul al-Hudā*, 6:59.
