@@ -8,7 +8,7 @@ kunya: "Abū ʿAbdillāh"
 father: "[[Bashīr b. Saʿd]]"
 mother: "ʿAmrah bint Rawāḥah"
 lineage: "al-Nuʿmān b. Bashīr b. Saʿd b. Thaʿlabah b. Julās (or Khallās) b. Zayd b. Mālik b. Thaʿlabah b. Kaʿb b. al-Khazraj"
-birth: "fourteen months after the hijrah, or Jumādā al-Ūlā 2 AH"
+birth: "Jumādā al-Ūlā 2 AH; fourteen months after the hijrah"
 death_hijri: "64 (also reported as 60, 65 and 66)"
 children:
   - "Muḥammad"
@@ -41,7 +41,7 @@ During the digging of the trench before [[Ghazwat al-Khandaq|al-Khandaq]], his s
 
 ## Birth and childhood
 
-He was the first child born to the [[al-Anṣār|Anṣār]] after the hijrah.[^i6.346][^b11.679] His mother carried him to the Prophet ﷺ, who rubbed his palate with chewed food and gave her the good news that he would live praised, be killed a martyr and enter Paradise.[^b11.679]
+He was the first child born to the [[al-Anṣār|Anṣār]] after the hijrah, in Jumādā al-Ūlā of the year 2;[^b11.679] [[al-Wāqidī]] places the birth fourteen months after the hijrah.[^i6.346] Ibn al-Zubayr said that al-Nuʿmān was six months older than he.[^i6.346] His mother carried him to the Prophet ﷺ, who rubbed his palate with chewed food and gave her the good news that he would live praised, be killed a martyr and enter Paradise.[^b11.679]
 
 While he was still a boy his mother asked his father to give him a gift from his property. Bashīr put her off for a year and then agreed,[^musl1623] giving him a slave.[^bukh2586] ʿAmrah would not be content until the Messenger of Allāh ﷺ witnessed it,[^bukh2587] so Bashīr took his son by the hand to him.[^bukh2650] The Prophet ﷺ asked whether Bashīr had other children and whether he had given each of them the same. Told that he had not, he said: "Do not ask me to witness, for I do not witness an injustice."[^musl1623] He also said: "Fear Allāh and deal justly between your children." Bashīr went back and took back the gift.[^bukh2587]
 
@@ -66,6 +66,8 @@ He further related, in a letter to Umm ʿAbdullāh bint Abī Hāshim, that [[Zay
 
 Muʿāwiyah sent him with a letter to ʿĀʾishah.[^b10.295] In a report with a weak and broken chain, he went with [[Ḥassān b. Thābit]] and [[Kaʿb b. Mālik]] to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and debated with him about the matter of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁; they then went to Muʿāwiyah, who treated them with honour.[^i5.458]
 
+In 39 Muʿāwiyah sent him with two thousand horsemen to ʿAyn al-Tamr, where Mālik b. Kaʿb was posted with a thousand horsemen as a garrison for ʿAlī. When they heard of the Syrians' approach, Mālik's men scattered from him until only a hundred remained. These fought fiercely against al-Nuʿmān's force, and when fifty men arrived to reinforce them, the Syrians took them for a great army and fled.[^b10.674]
+
 In 59 Muʿāwiyah removed Ibn Umm al-Ḥakam from al-Kūfah for his bad conduct and appointed al-Nuʿmān in his place.[^b11.344] He governed al-Kūfah for Muʿāwiyah for nine months, and also deputised for him at Ḥimṣ.[^b11.679] Simāk b. Ḥarb counted him among the most eloquent speakers he had heard.[^i6.347] He was also *qāḍī* of Damascus after [[Faḍālah b. ʿUbayd]].[^i6.347]
 
 ## Under Yazīd
@@ -82,7 +84,6 @@ He was in al-Shām when Yazīd died.[^i6.347] After Muʿāwiyah b. Yazīd was ma
 
 ## Points of disagreement
 
-- **Date of birth.** Al-Wāqidī places it fourteen months after the hijrah.[^i6.346] It is also given as Jumādā al-Ūlā of the year 2.[^b11.679] Ibn al-Zubayr said that al-Nuʿmān was six months older than he.[^i6.346]
 - **Year of death.** [[Ibn Kathīr]] holds the year 64 to be the sound view.[^b11.679][^b11.682] The year 65 is also given.[^i6.347][^b11.682] Abū Sulaymān b. Zabr says that he was killed at Salamyah in 66,[^b11.682] and it is said that he died in 60, although the more apparent view is that he died later.[^b11.466]
 - **His killer.** He is named as Khālid b. Khalī al-Kalāʿī; it is also said that it was Khalī b. Dāwūd.[^b11.679]
 
@@ -123,6 +124,7 @@ He was in al-Shām when Yazīd died.[^i6.347] After Muʿāwiyah b. Yazīd was ma
 [^b9.056]: *al-Bidāyah wa-l-Nihāyah*, 9:56.
 [^b9.057]: *al-Bidāyah wa-l-Nihāyah*, 9:57.
 [^b10.295]: *al-Bidāyah wa-l-Nihāyah*, 10:295, from Aḥmad.
+[^b10.674]: *al-Bidāyah wa-l-Nihāyah*, 10:674–675.
 [^b11.344]: *al-Bidāyah wa-l-Nihāyah*, 11:344.
 [^b11.466]: *al-Bidāyah wa-l-Nihāyah*, 11:466.
 [^b11.480]: *al-Bidāyah wa-l-Nihāyah*, 11:480.
