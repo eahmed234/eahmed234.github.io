@@ -15,3 +15,13 @@ Al-Aqraʿ b. Ḥābis came to the Messenger of Allāh ﷺ and said: "Only the ro
 ### M2522.02 · matn · plain
 > خيرا من بني تميم وبني عامر وأسد وغطفان، أخابوا وخسروا؟
 The Prophet ﷺ asked him whether, if Aslam, Ghifār and Muzaynah (and, as one narrator thought, Juhaynah) were better than Banū Tamīm, Banū ʿĀmir, Asad and Ghaṭafān, these had failed and lost. He said yes; the Prophet ﷺ swore that the former were better than they.
+
+### M2522.03 · matn · plain
+> فوالذي نفسي بيده! إنهم لأخير منهم
+(The Prophet ﷺ:) "By Him in whose hand is my soul, they are better than they."
+
+## Al-Bukhārī's report
+
+### K3515.02 · matn · plain
+> فقال رجل خابوا وخسروا فقال هم خير من بني تميم
+A man said, "They have failed and lost"; he (the Prophet ﷺ) said, "They are better than Banū Tamīm …".

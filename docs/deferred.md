@@ -5247,3 +5247,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## al-Ḥārith b. Abī Shamir
 - 2027-01-01 · rewrite · S5.501.02 — «جبلة بن الأيهم، وهو الحرث بن أبي شمر» equates two men the letter chapter and *al-Bidāyah* 11:263 keep apart, and the letter to Kaʿb is of the time of Tabūk while al-Ḥārith is said to have died in the year of the Conquest (11:359); reading taken: the gloss quoted as printed among the disputed points, not reconciled
+
+## Banū ʿĀmir b. Ṣaʿṣaʿah
+- 2027-01-01 · verify · S4.332.06, S6.66.01, M677.03 — Maʿūnah is a water of Banū ʿĀmir, Biʾr Maʿūnah is placed in the lands of Hudhayl, and an editor of Muslim puts it in the land of Banū Sulaym; reading taken: all three reported, not reconciled
+- 2027-01-01 · verify · S6.64.07–08 — whether the delegation of twenty-five is the delegation of ʿĀmir b. al-Ṭufayl, and «فيه نظر» is al-Ṣāliḥī's or al-Ḥāfiẓ's; reading taken: told as "another report", the objection to al-Dhahabī stated without a speaker
