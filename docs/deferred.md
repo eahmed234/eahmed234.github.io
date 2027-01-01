@@ -5325,3 +5325,14 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## Wafd Balī
 - 2027-01-01 · verify · S6.282.03 — the print has «بني جديلة», while the gharīb of the next chapter (6:284) spells «بنو حديلة» with *ḥāʾ*; reading taken: "Banū Jadīlah", as printed on the cited page
+
+## Wafd Juʿfī
+- 2027-01-01 · ledger · S6.314.04 — «من بني حريم بن جعفري» looks like a misprint for «جعفي»; reading taken: kept as printed, marked "(as printed)"
+- 2027-01-01 · ledger · S6.314.10 — the gloss inside the letter opens «قال» with no speaker, and prints «جزء» and «صلاة»; reading taken: no speaker named, names as printed
+- 2027-01-01 · ledger · S6.314.11 — «ملكية» printed where the same page has «مليكة»; reading taken: Mulaykah
+- 2027-01-01 · ledger · S6.315.04 — «بقدح» may be an arrow-shaft or a cup; reading taken: arrow-shaft, since he taps the growth with it
+- 2027-01-01 · ledger · S6.315.05 — «وقال له» names no speaker for the request for the valley of Ḥardān; reading taken: "he said to him", no speaker named
+- 2027-01-01 · rewrite · S6.314.04 — mothers' tribe printed «جعفري»; reading taken: the note says "of Banū Ḥarīm" and omits the further affiliation
+- 2027-01-01 · rewrite · S6.315.05 — speaker of the request for the valley unnamed; reading taken: "He was then asked"
+- 2027-01-01 · rewrite · S6.315.08 — whether «والإسناد واه بمرة» grades this report's chain or that of the reports in the chapter on Āminah's death; reading taken: stated with the words «وأمي مع أمكما», without saying which chain
+- 2027-01-01 · fix · S 6:315 (S6.315.01) — «وابني مليكة بن حريم ومران» puts «بن» after a woman's name, though S 6:314 gives her as Mulaykah bint al-Ḥulw; the print looks wrong (perhaps «من»); reading taken: the quotation stops at "the two sons of Mulaykah …"
