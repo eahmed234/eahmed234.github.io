@@ -3001,6 +3001,16 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · ledger · S1.291.01 — «خزيمة» in Ibn ʿAbbās's list of those who died upon Islam has no nasab; reading taken: as printed, not identified (S1.287.15 says it of Khuzaymah by the section's own placing)
 - 2026-12-24 · fix · S 1:287 (S1.287.12) — «أسد المكنى» may mean the Asad by whom Khuzaymah had his kunyah («به» not printed) rather than a byname; reading taken: the note says "Asad" alone, with no byname and no count of sons
 
+## Ādāb al-Nabī
+- 2027-01-01 · ledger · S7.149.02 — the print has «سعيد بن عبادة», where the same story is of Saʿd (7:145); reading taken: the name as printed, the note to tell it from the Saʿd reports
+- 2027-01-01 · ledger · S7.149.07 — the gloss «السام … الحجارة» is very likely a misprint; reading taken: no meaning of *al-sām* taken from it
+- 2027-01-01 · ledger · S7.150.06 — Abū Dharr's report ends «فكأنه تلك أجوب أجود», garbled; reading taken: not rendered
+- 2027-01-01 · ledger · S7.151.02 — «وأبو يعلى وابن عمر», evidently «عن ابن عمر»; reading taken: Ibn ʿUmar as narrator
+- 2027-01-01 · ledger · S7.151.04 — «فقبل ذلك رسول الله», probably «فقيل ذاك»; reading taken: only the arrival and the kissing of hands and feet
+- 2027-01-01 · ledger · S7.153.05 — «فيجر رجاله» is garbled; reading taken: no verdict taken on Abū ʿArūbah
+- 2027-01-01 · ledger · S7.154.01 — «حوائط الحاجة» is likely a misprint; reading taken: "one of the walled gardens"
+- 2027-01-01 · ledger · S7.159.08 — the narrator is printed «عبد الله بن عمر [و] عمر»; reading taken: the note names no narrator
+
 ## Kilāb b. Murrah
 - 2026-12-24 · ledger · S1.277.03 — what «والصحيح الأول» (Ibn al-Hāʾim) refers to; reading taken: "the first is the correct one", taken in the ledger note to be the first of the names, Ḥakīm
 - 2026-12-24 · ledger · S1.277.10 — whether «وهو جد النبي … من قبل أمه» is said of Zuhrah or of Kilāb; reading taken: left as "he", both lines of descent being given at S1.239.02
