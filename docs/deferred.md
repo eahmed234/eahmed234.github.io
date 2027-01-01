@@ -1,5 +1,10 @@
 # Deferred points
 
+## ʿĀmir b. Rabīʿah
+- 2027-01-01 · rewrite · S3.225 n. 1 (taḥqīq) — names «عبيد الله» as ʿĀmir's son by Laylā; reading taken: only ʿAbdullāh is named as his son
+- 2027-01-01 · rewrite · I3.469.05 / S2.363.08 — Laylā's father is «أبي خيثمة» in al-Iṣābah, «أبي حثمة» in Subul; reading taken: Abū Ḥathmah
+- 2027-01-01 · rewrite · I3.469.08 — «من طريق أبيه عبد الله» is garbled; reading taken: that transmitter left out
+
 ## Kalām al-Nabī
 - 2027-01-01 · ledger · S7.130.03 — the light seen between his teeth is attributed to «البخاري» and Ibn al-Jawzī with no work named; reading taken: as printed, not presented as a Ṣaḥīḥ report
 - 2027-01-01 · ledger · S7.133.05 — Umm Khālid's report opens «قالت: قال:»; reading taken: her words, as in K 3071
@@ -4948,3 +4953,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S12.428.03 — which narrator (Nuʿaym or ʿImrān) is called unknown, and whose «قلت» answers; reading taken: "one of its narrators", no speaker named for the answer
 - 2027-01-01 · rewrite · S12.434.01 — al-Bukhārī is said to read «على إبراهيم وعلى آل إبراهيم», no. 6357 reads «على آل إبراهيم»; reading taken: "another narration of al-Bukhārī"
 - 2027-01-01 · fix · S 12:429 (S12.429.01) — «من صلى صلاة» has no «علي», so it may mean any prayer or a word may have dropped from the print; reading taken: the *qīrāṭ* report is left out of the note
+## ʿĀmir b. Rabīʿah
+- 2027-01-01 · ledger · I3.469.08 — «من طريق أبيه عبد الله» calls ʿAbdullāh ʿĀmir's "father", while a footnote gives «ابنه» from manuscript أ (I3.469.09); reading taken: ʿAbdullāh named with no kinship
+- 2027-01-01 · ledger · I3.469.08 — «أبي أسامة بن سهل», where the footnote's manuscript أ has «أبي أمامة»; reading taken: Abū Usāmah, as printed
+- 2027-01-01 · ledger · I3.469.13 — «يحيى بن سعد الأنصاري», perhaps a slip for «يحيى بن سعيد»; reading taken: Yaḥyā b. Saʿd, as printed
+- 2027-01-01 · ledger · I3.469.05 — «ليلى بنت أبي خيثمة», against «أبي حثمة» at Subul 2:363 (S2.363.08); reading taken: each ledger keeps its print
+- 2027-01-01 · fix · I 3:469 / S 12:167 — «أبي أسامة بن سهل» is probably Abū Umāmah b. Sahl (3:469 n. 6 «أبي أمامة»; 12:167 «أبي أمامة بن سهل بن حنيف»), but the print has Abū Usāmah; reading taken: the name is left out of the note's list of transmitters
