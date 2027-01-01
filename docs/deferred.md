@@ -4979,3 +4979,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I7.325.05 — «العقيلي … العقيلات» looks like al-ʿAbalī / al-ʿAbalāt; reading taken: as printed
 - 2027-01-01 · ledger · I7.325.07 — where al-Baghawī's words end; reading taken: the verdict on Ḥunayn/Jubayr is not attributed to al-Baghawī
 - 2027-01-01 · rewrite · I7.324.02 — whom «وهو قول الواقدي» covers; reading taken: both variant kunyahs given with no speaker named
+
+## Fāṭimah bint Qays
+- 2027-01-01 · rewrite · I8.276.05 — al-Iṣābah names the divorcing husband Abū Bakr b. Ḥafṣ, Muslim Abū ʿAmr (or Abū Ḥafṣ) b. al-Mughīrah; reading taken: Muslim's in the narrative, the other in the points of difference
+- 2027-01-01 · rewrite · I3.388.01 — «سنان بن محارب» in al-Iṣābah against «شيبان بن محارب» in al-Bidāyah 11:676; reading taken: Sinān as printed, Shaybān noted
