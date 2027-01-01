@@ -20,7 +20,7 @@ tags:
   - person
   - sahabi
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (7:370–371, no. 10701); [[Subul al-Hudā war-Rashād]] (3:183; 5:220; 8:158–159); Ṣaḥīḥ al-Bukhārī, nos. 66, 474; Ṣaḥīḥ Muslim, nos. 891, 2176"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (7:370–371, nos. 10701, 10703); [[Subul al-Hudā war-Rashād]] (3:183; 5:220; 8:158–159); Ṣaḥīḥ al-Bukhārī, nos. 66, 474; Ṣaḥīḥ Muslim, nos. 891, 2176"
 ---
 
 # Abū Wāqid al-Laythī (أبو واقد الليثي)
@@ -43,7 +43,7 @@ The time of his Islam is disputed. [[Ibn Saʿd]] and Abū ʿUmar held that he ac
 
 Whether he was at [[Ghazwat Badr al-Kubrā|Badr]] is also disputed. Al-Bukhārī, Ibn Ḥibbān, al-Bāwardī and Abū Aḥmad al-Ḥākim held that he was; Abū ʿUmar said that it is reported but not established, and Abū Nuʿaym rejected it.[^i7.370] Its support is a report from him that he was pursuing a polytheist on the day of Badr when the man's head fell before his sword reached it, so that he knew someone else had killed him. Ibn ʿAsākir faulted the chain of this report for containing an unknown narrator, and it has been judged that the incident belongs to Abū Wāqid at Yarmūk.[^i7.371]
 
-Al-Wāqidī's statement that he died in 68 AH at the age of seventy-five has also been set against his presence at Badr. It is also said that he died aged seventy-five, on which he would have been twelve at Badr; this agrees with Abū Ḥassān al-Ziyādī's statement that he was born in the same year as [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]]. Al-Dhahabī allowed that the man whom [[al-Bukhārī]] and others placed at Badr may be a different Abū Wāqid.[^i7.371]
+Al-Wāqidī's statement that he died in 68 AH at the age of seventy-five has also been set against his presence at Badr. Abū Ḥassān al-Ziyādī held that he was born in the same year as [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]]. Al-Dhahabī allowed that the man whom [[al-Bukhārī]] and others placed at Badr may be a different Abū Wāqid.[^i7.371]
 
 ### The Conquest, Ḥunayn and Tabūk
 
@@ -53,7 +53,7 @@ At the Conquest the contingent of [[Banū Kinānah|Kinānah]], made up of Banū 
 
 Abū Wāqid related that while the Messenger of Allāh ﷺ was sitting in the mosque with the people, three men came; two approached him and one went away. One of the two saw a gap in the circle and sat in it, the other sat behind the people, and the third turned and left. The Prophet ﷺ then said: "One of them sought refuge with Allāh, so Allāh gave him refuge; another was shy, so Allāh was shy of him; and the other turned away, so Allāh turned away from him."[^bukh66][^musl2176]
 
-[[ʿUmar b. al-Khaṭṭāb]] ﵁ asked him what the Messenger of Allāh ﷺ used to recite at al-Aḍḥā and al-Fiṭr, and he answered that he recited *Qāf* and *Iqtarabat al-sāʿah* (al-Qamar) in them.[^musl891] He also related that the Messenger of Allāh ﷺ was the briefest of people in prayer when leading others and the longest when praying alone,[^s8.158] and that when leading them he lengthened the first *rakʿah* and shortened the second, and did the same at dawn.[^s8.159]
+[[ʿUmar b. al-Khaṭṭāb]] ﵁ asked him what the Messenger of Allāh ﷺ used to recite at al-Aḍḥā and al-Fiṭr, and he answered that he recited *Qāf* and *Iqtarabat al-sāʿah* (al-Qamar) in them.[^musl891] He also related that the Messenger of Allāh ﷺ was the briefest of people in prayer when leading others and the longest when praying alone,[^s8.158] and that when leading them he lengthened the first *rakʿah* and shortened the second, and did the same at dawn,[^s8.159] though the editors' reference for this last report is to a ḥadīth of [[Abū Qatādah al-Anṣārī|Abū Qatādah]].[^s8.159n]
 
 He related too that he was sitting with the Prophet ﷺ when someone spoke into his ear and his face changed. The Prophet ﷺ said that this was the messenger of [[ʿĀmir b. al-Ṭufayl]], threatening him, and that Allāh had sufficed him against ʿĀmir with the two houses of the children of Ismāʿīl, meaning the [[al-Anṣār|Anṣār]].[^s3.183]
 
@@ -81,5 +81,6 @@ He went to [[Makkah al-Mukarramah|Makkah]], lived there near the sanctuary for a
 [^s5.220]: *Subul al-Hudā*, 5:220.
 [^s8.158]: *Subul al-Hudā*, 8:158, from Aḥmad.
 [^s8.159]: *Subul al-Hudā*, 8:159, from Ibn Mājah.
+[^s8.159n]: *Subul al-Hudā*, 8:159 n. 2 (taḥqīq).
 [^i7.370]: *al-Iṣābah*, no. 10701 (7:370).
-[^i7.371]: *al-Iṣābah*, no. 10701 (7:371).
+[^i7.371]: *al-Iṣābah*, nos. 10701 and 10703 (7:371).
