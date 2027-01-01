@@ -624,7 +624,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Muqawqis]] — ruler of Alexandria who answered the Prophet's ﷺ letter with gifts[^i6.296][^s11.348]
 - [[al-Ḥārith b. Abī Shamir]] — entry in preparation
 - [[Hawdhah b. ʿAlī]] — entry in preparation
-- [[ʿAmr b. Luḥayy]] — entry in preparation
+- [[ʿAmr b. Luḥayy]] — the first to lead the Arabs to worship idols
 
 ### A Successor
 - [[Abū Salamah b. ʿAbd al-Raḥmān]] — senior Successor[^i8.235] who was appointed judge of Madīnah in 49 AH[^b11.180]
