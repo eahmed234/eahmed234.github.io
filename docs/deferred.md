@@ -5137,3 +5137,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.207.10 — «ومات سنة إحدى وستين» follows Abū Barzah's prayer; whose death it is and who says so is unclear; reading taken: the entry records that it then gives 61, without a speaker
 - 2027-01-01 · verify · S5.439.81 — *Subul* 5:439 prints «إني لأجد الرهط», apparently for «أحد»; reading taken: Ibn Mughaffal said he was one of the group named in al-Tawbah 9:92
 - 2027-01-01 · fix · I 4:206–207 — «ربيعة بن عدي، وقيل عدي بن ثعلبة»: the second form is printed like the first, so what differs is unclear; reading taken: the note says another form is also given at ʿAdī, without spelling it
+
+## Tamīm al-Dārī
+- 2027-01-01 · ledger · I1.488.07–09 — where Abū Nuʿaym's words end: whether «وهو أول من أسرج السراج» and «وأول من قص» are still his; reading taken: no speaker given for them beyond who narrated each
+- 2027-01-01 · ledger · M55.02 — the print has «وعاماهم», evidently for «وعامتهم»; reading taken: "their common folk", as the editor's note on the report prints it
+- 2027-01-01 · ledger · M2942.50 — who is meant in «فأخرجه رسول الله … إلى الناس فحدثهم قال»; reading taken: the Prophet ﷺ brought Tamīm out and the Prophet ﷺ spoke the words, from the order of the sentence
