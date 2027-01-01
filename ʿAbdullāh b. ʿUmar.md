@@ -96,7 +96,7 @@ He freed a slave-girl, Rimthah, whom he loved, citing the verse that righteousne
 
 ## What was said of him
 
-[[ʿAbdullāh b. Masʿūd]] ﵁ said that the most self-restrained of the young men of [[Quraysh]] with regard to this world was ʿAbdullāh b. ʿUmar,[^i4.157] and Jābir ﵁ that there was none of them who attained the world but it swayed him, except Ibn ʿUmar.[^i4.157] Saʿīd b. al-Musayyab said that if he were to testify for anyone that he was of the people of Paradise, it would be for Ibn ʿUmar.[^i4.158] [[Abū Salamah b. ʿAbd al-Raḥmān]] said that ʿUmar lived in a time when he had peers, while Ibn ʿUmar lived in a time when he had none, and Ṭāwūs that he never saw a more scrupulous man.[^i4.158]
+[[ʿAbdullāh b. Masʿūd]] ﵁ said that the most self-restrained of the young men of [[Quraysh]] with regard to this world was ʿAbdullāh b. ʿUmar,[^i4.157] and Jābir ﵁ said, "There was none of us who attained the world but it swayed him, except Ibn ʿUmar."[^i4.157] Saʿīd b. al-Musayyab said that if he were to testify for anyone that he was of the people of Paradise, it would be for Ibn ʿUmar.[^i4.158] [[Abū Salamah b. ʿAbd al-Raḥmān]] said that ʿUmar lived in a time when he had peers, while Ibn ʿUmar lived in a time when he had none, and Ṭāwūs that he never saw a more scrupulous man.[^i4.158]
 
 ## Appearance, wives and children
 
@@ -116,7 +116,7 @@ He died at Makkah.[^b12.237] Saʿīd b. Jubayr was with him at Minā when the po
 
 **The two pledges.** The reason he pledged before his father is differently reported.[^s5.75] One reconciliation is that ʿUmar, having sent him for the horse, also told him to see why the people had gathered, and that he pledged, brought the horse, and pledged again when his father did.[^s5.75]
 
-**His death.** Ḍamrah b. Rabīʿah gave the year as 72 or 73, and once affirmed 73, as did Abū Nuʿaym, Yaḥyā b. Bukayr and the majority; some added that it was in Dhū al-Ḥijjah. Al-Fallās once said 74, which Khalīfah, Saʿīd b. Jubayr and Ibn Zabr affirmed.[^i4.161] [[Ibn Kathīr]] considers 74 the firmer date over 73.[^b12.236][^b12.237] His age is given as eighty-seven by Mālik and as eighty-four by others, the former being called the firmer;[^i4.161] eighty-four is also the age in an account that places his death at the end of the year, after the Ḥajj.[^b12.237]
+**His death.** Ḍamrah b. Rabīʿah gave the year as 72 or 73, and once affirmed 73, as did Abū Nuʿaym, Yaḥyā b. Bukayr and the majority; some added that it was in Dhū al-Ḥijjah. Al-Fallās once said 74, which Khalīfah, Saʿīd b. Jubayr and Ibn Zabr affirmed.[^i4.161] [[Ibn Kathīr]] considers 74 the firmer date over 73.[^b12.236][^b12.237] His age is given as eighty-seven by Mālik and as eighty-four by others, the former being called the firmer;[^i4.161] Mālik's figure also appears as eighty-six,[^b12.236] and eighty-four is also the age in an account that places his death at the end of the year, after the Ḥajj.[^b12.237]
 
 ## References
 
