@@ -149,6 +149,16 @@ Names are written in the IJMES system of transliteration. The search box also fi
   - [[Wafd Kindah]] (10 AH[^i1.239]) — horsemen of Kindah, among them al-Ashʿath b. Qays[^i1.239]
   - [[Wafd Hamdān]] — the delegation that accepted Islam and received a letter from the Prophet ﷺ[^s6.427]
   - [[Wafd Ḥimyar]] (9 AH[^s6.323]) — the envoy of the kings of Ḥimyar, bringing word of their Islam[^s6.323]
+  - [[Wafd Azd Shanūʾah]] — entry in preparation
+  - [[Wafd Balī]] — entry in preparation
+  - [[Wafd Judhām]] — entry in preparation
+  - [[Wafd Jarm]] — entry in preparation
+  - [[Wafd Juʿfī]] — entry in preparation
+  - [[Wafd al-Dāriyyīn]] — entry in preparation
+  - [[Wafd Banī Saʿd Hudhaym]] — entry in preparation
+  - [[Wafd Banī ʿUdhrah]] — entry in preparation
+  - [[Wafd Banī ʿUqayl]] — entry in preparation
+  - [[Wifādat Qays b. ʿĀṣim]] — entry in preparation
 - [[Ḥajjat Abī Bakr al-Ṣiddīq]] (9 AH[^s12.74]) — the pilgrimage led by Abū Bakr ﵁, at which Sūrat Barāʾah was announced[^bukh369]
 - [[Sariyyat Dhī al-Khalaṣah]] — [[Jarīr b. ʿAbdillāh al-Bajalī|Jarīr b. ʿAbdillāh]] ﵁ breaks and burns the house called the Yemeni Kaʿbah[^bukh3020]
 - [[Sariyyat ʿAlī b. Abī Ṭālib ilā al-Yaman]] (the second in Ramaḍān[^s6.238]) — ʿAlī's ﵁ two missions to Yemen, on which Hamdān and then Madhḥij accepted Islam[^s6.235][^s6.238]
