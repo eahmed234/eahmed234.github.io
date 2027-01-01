@@ -4683,3 +4683,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I4.94.04 — «أمة أشعرية» is printed where «أمه» (his mother) is expected; reading taken: his mother was an Ashʿarī woman
 - 2026-12-25 · verify · B10.649.52, B10.226.52 — al-Andalus is credited to ʿAbdullāh in his obituary, but 10:226 has ʿUthmān send two other commanders there; reading taken: both stated, the first as "counted among his deeds"
 - 2026-12-25 · fix · B 10:225, B10.225.51 — the print does not mark where al-Wāqidī's and Abū Maʿshar's words end, before or after «وكان أخا عثمان لأمه»; reading taken: the kinship through the mother is stated with no speaker named
+
+## Ṭahārat al-Nabī
+- 2027-01-01 · ledger · S8.12.02 — «عند عبد الرحمن بن حسنة» is printed where «عن» is expected; reading taken: the report is ʿAbd al-Raḥmān b. Ḥasanah's
+- 2027-01-01 · ledger · S8.13.01 — the editors' footnote on the garment report gives the takhrīj and grading of the ring report; reading taken: no grading attached to the garment report
+- 2027-01-01 · ledger · S8.19.05 — the quotation from *Zād al-Maʿād* is not visibly closed; reading taken: the three explanations of urinating standing are stated as "it is said", with no speaker named
