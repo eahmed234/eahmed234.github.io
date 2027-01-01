@@ -36,7 +36,7 @@ The Prophet ﷺ saw in a dream that he was emigrating from Makkah to a land of d
 
 The Prophet ﷺ sent Salīṭ b. ʿAmr with a letter to [[Hawdhah b. ʿAlī]],[^s11.357] the chief of al-Yamāmah.[^i3.136] Hawdhah honoured the envoy and asked for some share of the command as the price of following the Prophet ﷺ,[^s11.357][^s11.358] who refused.[^s11.358]
 
-The Prophet ﷺ granted [[Furāt b. Ḥayyān]] land in al-Yamāmah,[^i5.273] and granted Mujjāʿah b. Murārah land there called al-ʿAwdhah, with a document for it.[^s9.37]
+The Prophet ﷺ granted [[Furāt b. Ḥayyān]] land in al-Yamāmah; Furāt is also reported to have been granted land in [[al-Baḥrayn]].[^i5.273] The Prophet ﷺ also granted Mujjāʿah b. Murārah land in al-Yamāmah called al-ʿAwdhah, with a document for it.[^s9.37]
 
 ## Thumāmah and the grain of Makkah
 
@@ -96,7 +96,7 @@ Khalīfah b. Khayyāṭ, Muḥammad b. Jarīr and many early authorities placed 
 [^i1.526]: *al-Iṣābah*, no. 963 (1:526), from Ibn Isḥāq.
 [^i2.500]: *al-Iṣābah*, 2:500.
 [^i3.136]: *al-Iṣābah*, 3:136, from Ibn Isḥāq.
-[^i5.273]: *al-Iṣābah*, 5:273, from Ibn al-Sakan.
+[^i5.273]: *al-Iṣābah*, 5:273, from Ibn al-Sakan and al-Baghawī.
 [^b9.159]: *al-Bidāyah wa-l-Nihāyah*, 9:159.
 [^b9.465]: *al-Bidāyah wa-l-Nihāyah*, 9:465.
 [^b9.468]: *al-Bidāyah wa-l-Nihāyah*, 9:468.

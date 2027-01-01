@@ -5306,4 +5306,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · I8.322.12 — «بعد أن أحل من عمرته بالتنعيم» can put al-Tanʿīm with leaving iḥrām or with the consummation; reading taken: the note keeps the Arabic order, "after he had come out of the iḥrām of his ʿumrah, at al-Tanʿīm"
 
 ## al-Yamāmah
-- 2027-01-01 · fix · I 5:273 — «وأقطعه أرضا بالبحرين» (al-Baghawī, subject unstated) beside Ibn al-Sakan's grant in al-Yamāmah; whether a rival account or a second grant is not said; reading taken: the note keeps the grant in al-Yamāmah, footnoted to Ibn al-Sakan
+- 2027-01-01 · fix · I 5:273 — «وأقطعه أرضا بالبحرين» (al-Baghawī, subject unstated) beside Ibn al-Sakan's grant in al-Yamāmah; whether a rival account or a second grant is not said; reading taken: the note gives the grant in al-Yamāmah and adds that Furāt is also reported to have been granted land in al-Baḥrayn, naming no grantor for the second
