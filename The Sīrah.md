@@ -188,7 +188,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ṣalāt al-Nabī]] — his prayer, from the opening *takbīr*[^bukh735] to the greeting of peace[^musl498]
 - [[Ṭahārat al-Nabī]] — entry in preparation
 - [[Qiyām al-Nabī]] — his prayer by night, in which he stood until his feet swelled[^bukh4836]
-- [[Tilāwat al-Nabī]] — entry in preparation
+- [[Tilāwat al-Nabī]] — how he recited the Qurʾān and listened to it
 - [[Tafsīr al-Nabī]] — entry in preparation
 - [[Ṣalāt al-Khawf]] — the prayer in the face of an enemy, part of the army guarding while part prays[^bukh942][^musl840]
 - [[Istisqāʾ al-Nabī]] — entry in preparation

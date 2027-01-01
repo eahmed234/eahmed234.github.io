@@ -4693,3 +4693,5 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S8.504.05 — unclear whether Abū al-Ḥasan's words continue into the reconciliation; reading taken: no speaker named
 - 2027-01-01 · ledger · S8.505.04 — «وروى أيضا» names no collector in the text; reading taken: none named
 - 2027-01-01 · ledger · S8.506.02, S8.506.05 — «أن قرأ» and «ذات الدين» as printed; reading taken: "to recite", and "the religion"
+- 2027-01-01 · rewrite · S8.501.08 — the two explanations of the sound are introduced by «ثم قالوا» in the editors' note, the speakers unnamed; reading taken: "has been judged", no one named
+- 2027-01-01 · rewrite · S8.497.07–08 — the sūrahs of the readings are not named on the page; reading taken: the words given without sūrah or verse
