@@ -5203,3 +5203,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · M1807.01 — the Mikraz of al-ʿAbalāt brought in by ʿĀmir b. al-Akwaʿ is given no father's name, and Mikraz b. Ḥafṣ is of Banū ʿĀmir b. Luʾayy; reading taken: not stated to be the same man
 ## ʿAmr b. al-Ḥaḍramī
 - 2027-01-01 · ledger · S4.31.01 — «وقد أصابوا بالأمس عمرو بن الحضرمي»: literally "yesterday", of the earlier sariyyah of Nakhlah; reading taken: "earlier", and a note gives no interval
+- 2027-01-01 · rewrite · I4.445.01 — «وكان اسمه عبد الله بن عماد …» does not say outright whether it names al-ʿAlāʾ's father; reading taken: the father (the next sentence calls him ʿAbdullāh al-Ḥaḍramī), given beside the other forms at B 8:350
