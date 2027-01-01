@@ -21,7 +21,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (1:159–160, 2:414–444, 5:227
 
 *A mountain in the upper part of Makkah*
 
-**Al-Ḥajūn** is a place in the upper part of [[Makkah al-Mukarramah|Makkah]],[^s1.160] a mountain of the city.[^s5.199] [[Khadījah bint Khuwaylid|Khadījah]] ﵂ was buried there.[^i8.103] At the [[Fatḥ Makkah|conquest of Makkah]] the Prophet ﷺ had his banner planted there,[^bukh4280] and on the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] he halted there.[^bukh1545]
+**Al-Ḥajūn** is a place in the upper part of [[Makkah al-Mukarramah|Makkah]],[^s1.160] a mountain of the city.[^s5.199] [[Khadījah bint Khuwaylid|Khadījah]] ﵂ was buried there.[^i8.103] At the [[Fatḥ Makkah|conquest of Makkah]] the Prophet ﷺ ordered his banner to be planted there,[^bukh4280] and on the [[Ḥajjat al-Wadāʿ|Farewell Pilgrimage]] he halted there.[^bukh1545]
 
 ## Location
 
@@ -53,7 +53,9 @@ In the year of the Conquest he ordered [[al-Zubayr b. al-ʿAwwām]] ﵁ to enter
 
 ## The Farewell Pilgrimage
 
-The Prophet ﷺ reached Makkah when four nights of Dhū al-Ḥijjah had passed, went round the House and ran between [[al-Ṣafā]] and [[al-Marwah]]. He then halted in the upper part of Makkah at al-Ḥajūn, in *iḥrām* for the ḥajj, and did not come near the Kaʿbah again until he returned from [[ʿArafāt|ʿArafah]].[^bukh1545]
+On this pilgrimage the Prophet ﷺ went from [[Dhū Ṭuwā]] into Makkah by the upper pass that overlooks al-Ḥajūn.[^s8.461]
+
+He reached Makkah when four nights of Dhū al-Ḥijjah had passed, went round the House and ran between [[al-Ṣafā]] and [[al-Marwah]]. He then halted in the upper part of Makkah at al-Ḥajūn, in *iḥrām* for the ḥajj, and did not come near the Kaʿbah again until he returned from [[ʿArafāt|ʿArafah]].[^bukh1545]
 
 Whenever [[Asmāʾ bint Abī Bakr]] ﵂ passed al-Ḥajūn she would say: "May Allāh bless Muḥammad; we halted with him here." She recalled that they had then been lightly laden, with few mounts and little provision. She, her sister [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, al-Zubayr ﵁ and others had performed ʿumrah, left *iḥrām*, and entered it again for the ḥajj in the afternoon.[^bukh1796][^musl1237]
 
@@ -63,11 +65,11 @@ Whenever [[Asmāʾ bint Abī Bakr]] ﵂ passed al-Ḥajūn she would say: "May A
 
 ## Disputed reports
 
-**The grave of Āminah.** It is said that the Prophet's ﷺ mother, [[Āminah bint Wahb]], was buried in the ravine of Abū Dubb at al-Ḥajūn. Al-Balādhurī considered this claim of some Basrans unestablished, and [[Ibn Saʿd]] called it a mistake: her grave is at [[Ghazwat al-Abwāʾ|al-Abwāʾ]].[^s2.120]
+**The grave of Āminah.** It is said that the Prophet's ﷺ mother, [[Āminah bint Wahb]], was buried in the ravine of Abū Dubb at al-Ḥajūn. Al-Balādhurī considered this claim of some Basrans unestablished, and [[Ibn Saʿd]] called it a mistake: her grave is at al-Abwāʾ.[^s2.120]
 
-**The pass of al-Ḥajūn.** A report attributed to ʿĀʾishah ﵂ says that on the Farewell Pilgrimage the Prophet ﷺ passed the pass of al-Ḥajūn with her, weeping, and that Allāh then revived his mother, who believed in him.[^s2.122] Al-Dāraquṭnī called it a lie against Mālik, and Ibn Nāṣir, al-Jawzaqānī, Ibn al-Jawzī, [[al-Dhahabī]] and Ibn Diḥyah judged it fabricated.[^s2.123]
+**The pass of al-Ḥajūn.** A report attributed to ʿĀʾishah ﵂ says that on the Farewell Pilgrimage the Prophet ﷺ passed the pass of al-Ḥajūn with her, weeping, and that Allāh then revived his mother, who believed in him.[^s2.122] Al-Dāraquṭnī called it a lie against Mālik, and Ibn Nāṣir, al-Jawzaqānī, Ibn al-Jawzī, [[al-Dhahabī]] and Ibn Diḥyah judged it fabricated, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] agreed. Al-Qurṭubī answered Ibn Diḥyah's objection, holding that the revival of the Prophet's ﷺ parents and their belief in him are impossible neither by reason nor by revelation.[^s2.123]
 
-**The burial of Abū Ṭālib.** A report has [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ say that he carried [[Abū Ṭālib]] to al-Ḥajūn and buried him in the grave of ʿAbd al-Muṭṭalib. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] rejects it: its chain is of extreme Shīʿah, and it is contradicted by what is sounder.[^i7.202]
+**The burial of Abū Ṭālib.** A report has [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ say that he carried [[Abū Ṭālib]] to al-Ḥajūn and buried him in the grave of ʿAbd al-Muṭṭalib. Ibn Ḥajar rejects it: its chain is of extreme Shīʿah, and it is contradicted by what is sounder.[^i7.202]
 
 ## References
 
@@ -100,7 +102,7 @@ Whenever [[Asmāʾ bint Abī Bakr]] ﵂ passed al-Ḥajūn she would say: "May A
 [^s5.199]: *Subul al-Hudā*, 5:199.
 [^s5.227]: *Subul al-Hudā*, 5:227, from ʿUrwah, in the *Ṣaḥīḥ* and elsewhere.
 [^s5.229]: *Subul al-Hudā*, 5:229.
-[^s5.230]: *Subul al-Hudā*, 5:230, from Muḥammad b. ʿUmar.
+[^s5.230]: *Subul al-Hudā*, 5:230, from Abū Jaʿfar, related by Muḥammad b. ʿUmar.
 [^s5.231]: *Subul al-Hudā*, 5:231, from Abū Rāfiʿ, related by Muḥammad b. ʿUmar.
 [^s8.461]: *Subul al-Hudā*, 8:461.
 [^s9.500]: *Subul al-Hudā*, 9:500, from al-Bayhaqī.
