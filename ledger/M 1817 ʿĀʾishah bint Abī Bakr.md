@@ -2,7 +2,7 @@
 
 - pages read: M 1817 (3:1449–1451).
 - taḥqīq: the editor's note on «كنا بالشجرة».
-- feeds: ʿĀʾishah bint Abī Bakr
+- feeds: ʿĀʾishah bint Abī Bakr, al-Baydāʾ
 - skipped: the isnād.
 - unsettled: none.
 
@@ -19,3 +19,7 @@ She said: then he went on, until, when "we" were at al-Shajarah, the man caught 
 ### M1817.03 · taḥqīq · khilāf
 > فيحتمل أن عائشة كانت مع المودعين فرأت ذلك. ويحتمل أنها أرادت بقولها: كنا، كان المسلمون
 It is possible that ʿĀʾishah was among those seeing them off and saw that; and it is possible that by "we were" she meant the Muslims.
+
+### M1817.04 · matn · via
+> ثم رجع فأدركه بالبيداء. فقال له كما قال أول مرة (تؤمن بالله ورسوله؟) قال: نعم. فقال له رسول الله صلى الله عليه وآله وسلم (فانطلق)
+(ʿĀʾishah:) then he came back and caught up with him at al-Baydāʾ; he said to him as he had said the first time, "Do you believe in Allāh and His Messenger?" He said: "Yes." The Messenger of Allāh ﷺ said to him: "Then go on."

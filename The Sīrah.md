@@ -796,7 +796,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ḥamrāʾ al-Asad]] — place eight miles from al-Madīnah[^s4.313] where the Prophet ﷺ camped after Uḥud[^s4.310]
 - [[Dhū al-Ḥulayfah]] — place the Prophet ﷺ fixed for the people of Madīnah to enter *iḥrām*[^bukh1524]
 - [[Qubāʾ]] — place in the upper part of al-Madīnah where the Prophet ﷺ stayed when he arrived on the Hijrah[^bukh3932]
-- [[al-Baydāʾ]] — entry in preparation
+- [[al-Baydāʾ]] — the rise before Dhū al-Ḥulayfah on the road to Makkah
 - [[al-Ghābah]] — entry in preparation
 
 ### Elsewhere
