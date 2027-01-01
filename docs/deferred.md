@@ -5077,3 +5077,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · fix · I 7:371 — neither "born after Badr" (al-Wāqidī's 68 at 75) nor "twelve at Badr" (died at 75) follows from the figures as printed; reading taken: the second report is left out, Abū Ḥassān's statement kept
 - 2027-01-01 · fix · S 8:159 n. 2 — ledger has no entry for the editors' reference of the Ibn Mājah report to Abū Qatādah; reading taken: stated in the note as the editors' (taḥqīq), beside the matn's Abū Wāqid
 - 2027-01-01 · rewrite · S 5:314 — the Dhāt Anwāṭ report is printed as from «أبي قتادة الحارث بن مالك», with wording close to the words *al-Iṣābah* 7:370 gives Abū Wāqid; reading taken: the report is not attributed to him, only the words *al-Iṣābah* quotes
+
+## al-Zibriqān b. Badr
+- 2027-01-01 · ledger · I2.454.03 — «التيمي» after a lineage running to Tamīm, perhaps for «التميمي»; reading taken: al-Taymī, as printed
+- 2027-01-01 · ledger · I2.455.05–07 — the sense of Qays b. ʿĀṣim's «تعرض» with the Messenger's camels and of the verses is not clear; reading taken: rendered literally, nothing said about what Qays did
+- 2027-01-01 · ledger · I2.455.10 — the kunyah «أبا عباس» is given nowhere else in the entry; reading taken: kept inside the quoted speech only, as printed
