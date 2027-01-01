@@ -1,6 +1,6 @@
 # Ḥafṣah bint ʿUmar — *Ṣaḥīḥ al-Bukhārī* nos. 2581, 4108, 4912, 4913, 4986, 4987, 5211 (coverage pass)
 
-- pages read: K 2581, 4108, 4912, 4913, 4986, 4987, 5211 (whole reports).
+- pages read: K 2581, 4108, 4912, 4913, 4986, 4987, 5211, 5267 (whole reports).
 - taḥqīq: none.
 - feeds: Ḥafṣah bint ʿUmar, Zaynab bint Jaḥsh, Ṣafiyyah bint Ḥuyayy, Abū Bakr al-Ṣiddīq, ʿAbdullāh b. ʿUmar, Zayd b. Thābit, Sawdah bint Zamʿah
 - skipped: isnāds, and the parts of each report that are not about Ḥafṣah.
@@ -31,6 +31,10 @@
 ### K4912.02 · matn · via
 > ولكني كنت أشرب عسلا عند زينب ابنة جحش، فلن أعود له، وقد حلفت، لا تخبري بذلك أحدا
 (Same.) He said: "No, but I was drinking honey at Zaynab bint Jaḥsh's; I will not take it again, and I have sworn; tell no one of it."
+
+### K5267.01 · matn · plain
+> فنزلت ﴿يا أيها النبي لم تحرم ما أحل الله لك﴾ إلى ﴿إن تتوبا إلى الله﴾ لعائشة وحفصة
+ʿĀʾishah (after the honey affair): then "O Prophet, why do you forbid what Allāh has made lawful to you" came down, up to "If you two repent to Allāh" — addressed to ʿĀʾishah and Ḥafṣah.
 
 ### K4913.01 · matn · via
 > من اللتان تظاهرتا على النبي صلى الله عليه وآله وسلم من أزواجه، فقال: تلك حفصة وعائشة

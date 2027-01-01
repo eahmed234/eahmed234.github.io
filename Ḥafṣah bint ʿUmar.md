@@ -53,7 +53,7 @@ He married her after [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂.[^i8.86] Ab�
 
 ʿĀʾishah described the Prophet's ﷺ wives as two parties: she, Ḥafṣah, [[Ṣafiyyah bint Ḥuyayy|Ṣafiyyah]] ﵂ and [[Sawdah bint Zamʿah|Sawdah]] ﵂ formed one, and [[Umm Salamah]] ﵂ and the rest of his wives the other.[^bukh2581] When the lot for accompanying him [[Safar al-Nabī|on a journey]] fell to ʿĀʾishah and Ḥafṣah, Ḥafṣah proposed that they exchange camels for the night so that each could look about. The Prophet ﷺ came to ʿĀʾishah's camel, found Ḥafṣah on it, greeted her and travelled on until they halted, and ʿĀʾishah missed him.[^bukh5211] On another occasion ʿĀʾishah and Ḥafṣah each prepared food for him. Ḥafṣah's was ready first, and ʿĀʾishah told a servant girl to upset Ḥafṣah's bowl; the girl overturned it as it was about to be set before him, the bowl broke, and the Prophet ﷺ gathered up the scattered food and ate it. ʿĀʾishah then sent her own bowl, which he passed to Ḥafṣah as a vessel in place of hers.[^s11.150]
 
-The Prophet ﷺ used to drink honey in the [[Bayt al-Nabī|apartment]] of [[Zaynab bint Jaḥsh]] ﵂. ʿĀʾishah and Ḥafṣah agreed that whichever of them he visited would ask him whether he had eaten *maghāfīr*. He answered that he had only drunk honey at Zaynab's, that he had sworn not to take it again, and that no one should be told.[^bukh4912] ʿUmar identified Ḥafṣah and ʿĀʾishah as the two wives who backed each other against the Prophet ﷺ,[^bukh4913] though in one chain of Ibn ʿAbbās's question he names them as Ḥafṣah and Umm Salamah.[^musl1479] ʿĀʾishah and Ḥafṣah used to back each other against the rest of his wives.[^musl1479]
+The Prophet ﷺ used to drink honey in the [[Bayt al-Nabī|apartment]] of [[Zaynab bint Jaḥsh]] ﵂. ʿĀʾishah and Ḥafṣah agreed that whichever of them he visited would ask him whether he had eaten *maghāfīr*. He answered that he had only drunk honey at Zaynab's, that he had sworn not to take it again, and that no one should be told.[^bukh4912] Then "O Prophet, why do you forbid what Allāh has made lawful to you?" (al-Taḥrīm 1) came down, as far as "If you two repent to Allāh" (al-Taḥrīm 4), which is addressed to ʿĀʾishah and Ḥafṣah.[^bukh5267][^musl1474] ʿUmar identified Ḥafṣah and ʿĀʾishah as the two wives whom the Qurʾān speaks of as backing each other against the Prophet ﷺ,[^bukh4913] though in one chain of Ibn ʿAbbās's question he names them as Ḥafṣah and Umm Salamah.[^musl1479] ʿĀʾishah and Ḥafṣah used to back each other against the rest of his wives.[^musl1479]
 
 Another report, from [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] on the Qurʾān's mention of a matter confided to one of the wives (al-Taḥrīm 3), relates that Ḥafṣah came into her house while the Prophet ﷺ was lying with [[Māriyah al-Qibṭiyyah|Māriyah]] ﵂. He asked her not to tell ʿĀʾishah and gave her the good tidings that her father would take charge of affairs after Abū Bakr. Ḥafṣah told ʿĀʾishah, who said that she would not look at him until he forbade Māriyah to himself. He did so, and the verse "O Prophet, why do you forbid…" (al-Taḥrīm 1) was sent down.[^s11.185][^s11.186]
 
@@ -112,6 +112,8 @@ Abū ʿUbayd Maʿmar b. al-Muthannā lists her third of the Prophet's ﷺ wives 
 [^bukh4987]: *Ṣaḥīḥ al-Bukhārī*, no. 4987.
 [^bukh5122]: *Ṣaḥīḥ al-Bukhārī*, no. 5122.
 [^bukh5211]: *Ṣaḥīḥ al-Bukhārī*, no. 5211.
+[^bukh5267]: *Ṣaḥīḥ al-Bukhārī*, no. 5267.
+[^musl1474]: *Ṣaḥīḥ Muslim*, no. 1474.
 [^musl1479]: *Ṣaḥīḥ Muslim*, no. 1479.
 [^musl2496]: *Ṣaḥīḥ Muslim*, no. 2496, from Umm Mubashshir.
 [^s5.135]: *Subul al-Hudā*, 5:135.
