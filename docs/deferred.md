@@ -5008,3 +5008,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I4.620.04 — «كان ممن شهد العقبة وبدرا وأحدا والمغازي» follows «قال ابن إسحاق» and it is not clear whether it is still Ibn Isḥāq's; reading taken: stated with no speaker named
 - 2027-01-01 · ledger · I4.620.09 — whose words «فأما عويم فهو الذي بلغنا» are (al-Zuhrī's or ʿUrwah's continuation, or Ibn Ḥajar's); reading taken: "it has reached us", no speaker named
 - 2027-01-01 · verify · B10.109.02–05 — after «وقد ذكر ابن إسحاق من توفي غير هؤلاء» the page does not show whether the details of ʿUwaym's notice are still Ibn Isḥāq's; reading taken: Ibn Isḥāq named only for the listing under year 20
+
+## Abū Burdah b. Niyār
+- 2027-01-01 · ledger · I7.32.09 — it is not clear whether «ثم قيل: إنه مات سنة إحدى…» is still Abū ʿUmar's after «قال أبو عمر»; reading taken: "it is said", no speaker named
