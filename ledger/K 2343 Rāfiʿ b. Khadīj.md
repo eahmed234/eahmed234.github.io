@@ -16,6 +16,19 @@ Ibn ʿUmar used to rent out his arable lands in the time of the Prophet ﷺ, Ab�
 > ثم حدث عن رافع بن خديج: أن النبي صلى الله عليه وآله وسلم نهى عن كراء المزارع، فذهب ابن عمر إلى رافع، فذهبت معه، فسأله، فقال: نهى النبي صلى الله عليه وآله وسلم عن كراء المزارع
 Then he was told, from Rāfiʿ b. Khadīj, that the Prophet ﷺ had forbidden the renting of arable lands; Ibn ʿUmar went to Rāfiʿ, and I (Nāfiʿ) went with him; he asked him, and Rāfiʿ said: "The Prophet ﷺ forbade the renting of arable lands."
 
+### K2344.02 · matn · plain
+> فقال ابن عمر: قد علمت أنا كنا نكري مزارعنا على عهد رسول الله صلى الله عليه وآله وسلم بما على الأربعاء، وبشيء من التبن
+Ibn ʿUmar said: "You know that we used to rent out our fields in the time of the Messenger of Allāh ﷺ for what was on the streams and for some straw."
+
+### M1547.04 · matn · plain
+> إنما كان الناس يؤاجرون على عهد النبي على الماذيانات. وأقبال الجداول. وأشياء من الزرع. فيهلك هذا ويسلم هذا. ويسلم هذا ويهلك هذا. فلم يكن الناس كراء إلا هذا. فلذلك زجر عنه. فأما شيء معلوم مضمون، فلا بأس به
+(Rāfiʿ, continuing his answer to Ḥanẓalah:) "In the time of the Prophet people only used to let land for what grew along the main channels and at the heads of the streams, and for certain parts of the crop; this would perish and that survive, and this survive and that perish. People had no rent but this, and so it was forbidden. As for something known and guaranteed, there is no harm in it."
+
+### M1968.03 · matn · plain
+> كنا مع رسول الله صلى الله عليه وآله وسلم
+> بذي الحليفة من تهامة
+(Rāfiʿ:) we were with the Messenger of Allāh ﷺ at Dhū al-Ḥulayfah of Tihāmah.
+
 ### M1547.01 · matn · plain
 > حتى بلغه في آخر خلافة معاوية؛ أن رافع بن خديج يحدث فيها بنهي عن النبي صلى الله عليه وآله وسلم
 Until it reached him (Ibn ʿUmar), at the end of the caliphate of Muʿāwiyah, that Rāfiʿ b. Khadīj was relating a prohibition of it from the Prophet ﷺ.
