@@ -2,7 +2,7 @@
 
 - pages read: K 240, K 520, K 2934, K 3185, K 3678, K 3854, K 3856, K 4815, M 1794 (with the editor's notes), each to its last line.
 - taḥqīq: the editor's notes printed under M 1794 (entries marked `taḥqīq`).
-- feeds: ʿUqbah b. Abī Muʿayṭ
+- feeds: ʿUqbah b. Abī Muʿayṭ, ʿUmārah b. al-Walīd
 - skipped: isnāds; the chapter headings and the matter printed after the reports of K 240 (spittle on a garment), K 520 (prayer times) and K 4815 (tafsīr of Ḥā Mīm al-Sajdah); the editor's notes on M 1794 that only explain wording or vocalisation.
 - unsettled: none. (K3854.02: the print's list of names in that report does not include ʿUqbah. M1794.05: «الوليد بن عقبة», which Abū Isḥāq calls an error, M1794.07.)
 
