@@ -3942,6 +3942,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S3.358.03 — it is unclear whether «وكان اللفظ الذي ينادي به بلال» is still al-Ḥāfiẓ's words or the author's; reading taken: not attributed to Ibn Ḥajar, given as Saʿīd b. al-Musayyab's *mursal* report
 - 2026-12-24 · verify · S3.360.09 — the judgement that al-Suhaylī's reconciliation is strained may be al-Ḥāfiẓ's or the author's (the quotation is not closed in the print); reading taken: "has been judged strained", no judge named
 
+## Shaybah b. Rabīʿah
+- 2027-01-01 · verify · S4.35.76 — «وضرب شيبة رجل عبيدة» although ʿUbaydah fought ʿUtbah and Ḥamzah had killed Shaybah without delay; reading taken: ʿUbaydah's leg cut off, no striker named
+- 2027-01-01 · fix · S 4:35 — the blind audit raised the same point (the page names Shaybah; «شيبة» may be a slip); reading taken: note unchanged, no striker named
+- 2027-01-01 · fix · I 8:272 — ledger has no entry for al-Wāqidī telling the Ḥunayn episode of Fāṭimah bint al-Walīd b. ʿUtbah; reading taken: the note reports it beside the other view on ʿAqīl's wife
+
 ## Qiyām al-Nabī
 
 - 2026-12-24 · ledger · S8.275.03 — «بتيه» and (S8.275.04) «أن شاء» look like misprints for «بيته», «إن شاء»; reading taken: "his house", "if He wills"
@@ -5206,3 +5211,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I6.164.02 — «لما قتل عامر قتيل من رهط مكرز» is ungrammatical, and the man is ʿĀmir b. al-Mulawwaḥ here but ʿĀmir b. Yazīd at *Subul* 5:74; reading taken: ʿĀmir had killed a man of Mikraz's kin; the two names not identified with each other
 - 2027-01-01 · ledger · I6.164.03 — «اجعلوا القيد في رجل مكان رجليه», perhaps a misprint for «رجلي»; reading taken: as printed, Mikraz not said to have taken Suhayl's place
 - 2027-01-01 · ledger · M1807.01 — the Mikraz of al-ʿAbalāt brought in by ʿĀmir b. al-Akwaʿ is given no father's name, and Mikraz b. Ḥafṣ is of Banū ʿĀmir b. Luʾayy; reading taken: not stated to be the same man
+## Shaybah b. Rabīʿah
+- 2027-01-01 · ledger · S4.35.76 — «وضرب شيبة رجل عبيدة فقطعها», though the same page has ʿUbaydah fighting ʿUtbah and Ḥamzah killing Shaybah without delay; reading taken: as printed, possibly a slip for «عتبة», not to be stated as Shaybah's act without the print being settled
+- 2027-01-01 · ledger · S2.437.71 — «الوليد بن عقبة» in the prayer in Makkah; reading taken: as printed, al-Bukhārī's al-Walīd b. ʿUtbah leads
