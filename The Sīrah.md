@@ -746,7 +746,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Banū Fazārah]] — tribe of Ghaṭafān that marched with the confederates under ʿUyaynah b. Ḥiṣn[^s5.107][^s4.364]
 - [[Banū Thaʿlabah]] — entry in preparation
 - [[Banū Muḥārib]] — entry in preparation
-- [[Banū Murrah]] — entry in preparation
+- [[Banū Murrah]] — tribe that marched with the confederates under al-Ḥārith b. ʿAwf[^s4.364]
 - [[Banū Kalb]] — people of Quḍāʿah whose idol before Islam was Wadd, at Dūmat al-Jandal[^s2.178][^bukh4920]
 - [[Banū Khuzāʿah]] — tribe that entered the covenant of the Prophet ﷺ at al-Ḥudaybiyah[^s5.200]
 - [[Muzaynah]] — tribe that marched with a thousand men at the Conquest of Makkah[^s6.411][^s5.220]
