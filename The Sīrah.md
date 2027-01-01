@@ -542,6 +542,8 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Saʿd b. Wahb]] ﵁ — one of two men of Banū al-Naḍīr who accepted Islam[^i7.146]
 - [[Ḥuyayy b. Akhṭab]] — chief of Banū al-Naḍīr[^s11.212] and father of Ṣafiyyah ﵂[^s11.213], who brought Banū Qurayẓah to break their covenant[^s4.373]
 - [[Kaʿb b. Asad]] — chief of Banū Qurayẓah who broke their covenant during al-Khandaq[^s4.373]
+- [[Sallām b. Mishkam]] — entry in preparation
+- [[Marḥab al-Yahūdī]] — entry in preparation
 
 ### Of other tribes and lands
 - [[Abū Dharr al-Ghifārī]] ﵁ — ascetic of Banū Ghifār[^i7.105], beaten for proclaiming his Islam openly in Makkah[^i7.106][^bukh3861]
@@ -618,7 +620,11 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[al-Zibriqān b. Badr]] ﵁ — entry in preparation
 - [[Hiraql]] — ruler of the Romans to whom the Prophet ﷺ wrote, calling him to Islam[^bukh2940]
 - [[Kisrā]] — title of the kings of Persia, one of whom tore up the Prophet's ﷺ letter[^s5.493][^s11.361]
+- [[Bādhān]] — entry in preparation
 - [[al-Muqawqis]] — ruler of Alexandria who answered the Prophet's ﷺ letter with gifts[^i6.296][^s11.348]
+- [[al-Ḥārith b. Abī Shamir]] — entry in preparation
+- [[Hawdhah b. ʿAlī]] — entry in preparation
+- [[ʿAmr b. Luḥayy]] — entry in preparation
 
 ### A Successor
 - [[Abū Salamah b. ʿAbd al-Raḥmān]] — senior Successor[^i8.235] who was appointed judge of Madīnah in 49 AH[^b11.180]
@@ -631,13 +637,24 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Abū Lahab]] — paternal uncle and fierce enemy of the Prophet ﷺ[^s2.452], named in Sūrat al-Masad[^bukh4971]
 - [[al-Walīd b. ʿUtbah]] — man of Quraysh[^bukh3966] killed by ʿAlī ﵁ in single combat at Badr[^s4.35]
 - [[ʿAbdullāh b. Ubayy b. Salūl]] — a chief of al-Khazraj who became the head of the hypocrites in Madīnah[^s3.418]
+- [[al-Jadd b. Qays]] — entry in preparation
 - [[Abū ʿĀmir al-Rāhib]] — monk of al-Aws whom the Prophet ﷺ named al-Fāsiq[^s4.191], and who urged Quraysh to war on him[^s4.183]
 - [[Iblīs]] — "the enemy of Allāh"[^musl542], who appeared to Quraysh as an old man of Najd[^s3.231]
 - [[al-Walīd b. al-Mughīrah]] — man of Banū Makhzūm[^s10.257] who told Quraysh to call the Prophet ﷺ a sorcerer[^s2.355]
 - [[al-Naḍr b. al-Ḥārith]] — man of Banū ʿAbd al-Dār[^i8.285] who set tales of the Persian kings against the Qurʾān[^s2.345] and was put to death after Badr[^s4.63]
 - [[ʿĀmir b. al-Ṭufayl]] — chief of the polytheists in the affair of Biʾr Maʿūnah, who died an unbeliever[^bukh4091][^s6.362]
 - [[Musaylimah al-Kadhdhāb]] — claimant to prophethood of al-Yamāmah[^s6.326], killed in the fighting there after the Prophet's ﷺ death[^bukh4072]
+- [[al-Aswad al-ʿAnsī]] — entry in preparation
 - [[ʿUqbah b. Abī Muʿayṭ]] — man of Quraysh who throttled the Prophet ﷺ as he prayed[^bukh3856] and was put to death after Badr[^i6.481]
+- [[al-ʿĀṣ b. Wāʾil]] — entry in preparation
+- [[Shaybah b. Rabīʿah]] — entry in preparation
+- [[Ṭuʿaymah b. ʿAdī]] — entry in preparation
+- [[Abū al-Bakhtarī b. Hishām]] — entry in preparation
+- [[ʿUmārah b. al-Walīd]] — entry in preparation
+- [[Mikraz b. Ḥafṣ]] — entry in preparation
+- [[ʿAmr b. ʿAbd Wudd]] — entry in preparation
+- [[ʿAmr b. al-Ḥaḍramī]] — entry in preparation
+- [[Durayd b. al-Ṣimmah]] — entry in preparation
 
 ### Others of his time in Makkah
 - [[ʿAbdullāh b. Judʿān]] — generous man[^i4.34] of Quraysh in whose house Ḥilf al-Fuḍūl was concluded[^s2.154]
@@ -704,6 +721,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Banū Ḥārithah]] — clan of al-Aws, one of the two parties that nearly lost heart at Uḥud[^s3.398][^bukh4558]
 - [[Banū ʿAmr b. ʿAwf]] — the clan of al-Aws at Qubāʾ among whom the Prophet ﷺ alighted on the Hijrah[^bukh3932][^s3.266]
 - [[Banū Sāʿidah]] — clan in whose *saqīfah* the Anṣār gathered after the Prophet's ﷺ death[^bukh3668]
+- [[Banū Zurayq]] — entry in preparation
 
 ### The Jewish tribes of Madīnah
 - [[Banū Qaynuqāʿ]] — Jewish tribe of Madīnah, the first of the Jews to break the covenant[^s4.179]
@@ -726,11 +744,17 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Daws]] — people of al-Azd[^i7.349] for whose guidance the Prophet ﷺ prayed[^bukh2937]
 - [[Ghaṭafān]] — Arab tribe that formed part of the confederate army at the Trench[^s4.364]
 - [[Banū Fazārah]] — tribe of Ghaṭafān that marched with the confederates under ʿUyaynah b. Ḥiṣn[^s5.107][^s4.364]
+- [[Banū Thaʿlabah]] — entry in preparation
+- [[Banū Muḥārib]] — entry in preparation
+- [[Banū Murrah]] — entry in preparation
 - [[Banū Kalb]] — people of Quḍāʿah whose idol before Islam was Wadd, at Dūmat al-Jandal[^s2.178][^bukh4920]
 - [[Banū Khuzāʿah]] — tribe that entered the covenant of the Prophet ﷺ at al-Ḥudaybiyah[^s5.200]
 - [[Muzaynah]] — tribe that marched with a thousand men at the Conquest of Makkah[^s6.411][^s5.220]
 - [[Juhaynah]] — tribe of Quḍāʿah[^s6.37] that the Prophet ﷺ named among his allies[^bukh3512]
 - [[Banū al-Muṣṭaliq]] — branch of Khuzāʿah, the people of Juwayriyah ﵂[^s4.355][^s4.346]
+- [[Banū ʿĀmir b. Ṣaʿṣaʿah]] — entry in preparation
+- [[Banū Ḍamrah]] — entry in preparation
+- [[Banū Mudlij]] — entry in preparation
 
 ## Places
 
@@ -748,6 +772,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Dār al-Arqam]] — house by al-Ṣafā[^s2.320] where the Prophet ﷺ worshipped Allāh in secret[^s2.319]
 - [[Dār al-Nadwah]] — house of Quṣayy in Makkah where Quraysh took counsel against the Prophet ﷺ[^s1.275][^s3.231]
 - [[ʿUkāẓ]] — the market of the Jāhiliyyah near Makkah where the Prophet ﷺ sought out the tribes[^bukh4519][^s2.451]
+- [[Dhū al-Majāz]] — entry in preparation
 - [[al-Baḥrayn]] — land whose people made peace with the Prophet ﷺ, with al-ʿAlāʾ ﵁ over them[^bukh3158]
 - [[Najrān]] — town of al-Yaman whose Christian leaders made peace with the Prophet ﷺ[^s2.422][^bukh4380]
 - [[Dhū Ṭuwā]] — valley at Makkah[^s1.211] where the Prophet ﷺ spent the night before entering[^bukh491]
@@ -755,6 +780,9 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[ʿArafāt]] — place outside the Ḥaram[^s8.474] where the Prophet ﷺ made his standing in pilgrimage[^musl1218]
 - [[al-Tanʿīm]] — place outside the sanctuary where Khubayb and Zayd ﵄ were taken to be killed[^s6.42][^s6.43]
 - [[Muzdalifah]] — station where the Prophet ﷺ joined the sunset and night prayers on pilgrimage[^musl1218]
+- [[al-Ḥajūn]] — entry in preparation
+- [[al-Muḥaṣṣab]] — entry in preparation
+- [[al-Khandamah]] — entry in preparation
 
 ### Madīnah and its surroundings
 - [[al-Madīnah al-Munawwarah]] — city to which the Prophet ﷺ emigrated[^bukh3905], formerly called Yathrib[^bukh1871]
@@ -768,10 +796,15 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Ḥamrāʾ al-Asad]] — place eight miles from al-Madīnah[^s4.313] where the Prophet ﷺ camped after Uḥud[^s4.310]
 - [[Dhū al-Ḥulayfah]] — place the Prophet ﷺ fixed for the people of Madīnah to enter *iḥrām*[^bukh1524]
 - [[Qubāʾ]] — place in the upper part of al-Madīnah where the Prophet ﷺ stayed when he arrived on the Hijrah[^bukh3932]
+- [[al-Baydāʾ]] — entry in preparation
+- [[al-Ghābah]] — entry in preparation
 
 ### Elsewhere
 - [[al-Rawḥāʾ]] — village[^s4.136] on the road the Prophet ﷺ took to Badr[^s4.25]
 - [[ʿUsfān]] — village on the way to Makkah where the Prayer of Fear was prayed[^s5.30][^s5.58]
+- [[Marr al-Ẓahrān]] — entry in preparation
+- [[Sarif]] — entry in preparation
+- [[al-Yamāmah]] — entry in preparation
 - [[al-Juḥfah]] — place the Prophet ﷺ fixed for the people of al-Shām to enter *iḥrām*[^bukh1524]
 - [[Badr]] — village where the Prophet ﷺ fought Quraysh in the second year of the Hijrah[^s4.79][^i4.156b]
 - [[al-ʿArīsh]] — shelter built for the Prophet ﷺ on a hill overlooking the battlefield of Badr[^s4.30]
