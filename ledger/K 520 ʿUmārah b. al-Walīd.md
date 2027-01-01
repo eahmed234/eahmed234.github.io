@@ -1,10 +1,10 @@
 # ʿUmārah b. al-Walīd — *Ṣaḥīḥ al-Bukhārī* no. 520
 
-- pages read: *Ṣaḥīḥ al-Bukhārī* no. 520 in full (1:110).
-- taḥqīq: none.
+- pages read: *Ṣaḥīḥ al-Bukhārī* no. 520 in full (1:110); at verify, K 240, K 2934, M 1794, *al-Iṣābah* 5:216; *Subul* 2:327, 2:389–395 (ledgered in `S 2.322b al-Daʿwah…` and `S 2.389a al-Hijrah al-Thāniyah…`).
+- taḥqīq: none used.
 - feeds: ʿUmārah b. al-Walīd
 - skipped: the isnād (down to ʿAbdullāh); the chapter heading printed after the report, which opens the next book.
-- unsettled: K520.06 — ʿAbdullāh says "them" of those named, whose list includes ʿUmārah b. al-Walīd; logged in `docs/deferred.md`.
+- unsettled: K520.06 — ʿAbdullāh says "them" of those named, whose list includes ʿUmārah b. al-Walīd; logged in `docs/deferred.md`; S 2.393 has him die in al-Ḥabashah in ʿUmar's time, and prints «ابن عمة» for his relation to ʿAbdullāh b. Abī Rabīʿah.
 
 ## Ṣaḥīḥayn
 
@@ -38,3 +38,35 @@ Then he named them: "O Allāh, deal with ʿAmr b. Hishām, ʿUtbah b. Rabīʿah,
 ### K520.07 · matn · plain
 > ثم قال رسول الله صلى الله عليه وآله وسلم: وأتبع أصحاب القليب لعنة
 Then the Messenger of Allāh ﷺ said, "And the people of the well have been followed by a curse."
+
+## Other reports of the prayer (added at verify)
+
+### K240.01 · matn · plain
+> وعد السابع، فلم يحفظه
+He counted the seventh, but (the narrator) did not retain him.
+
+### K2934.01 · matn · plain
+> قال أبو إسحاق: ونسيت السابع
+Abū Isḥāq said: "And I forgot the seventh."
+
+### M1794.01 · matn · plain
+> وذكر السابع ولم أحفظه
+"And he mentioned the seventh, but I did not retain him."
+
+## al-Iṣābah 5:216, no. 6833 (added at verify)
+
+### I5.216.01 · matn · plain
+> عمارة بن الوليد بن المغيرة بن عبد الله بن عمر بن مخزوم
+ʿUmārah b. al-Walīd b. al-Mughīrah b. ʿAbdullāh b. ʿUmar b. Makhzūm.
+
+### I5.216.02 · matn · via
+> فإنه قال في تفسيره في قوله تعالى: ذَرْنِي وَمَنْ خَلَقْتُ وَحِيدًا [المدثر- آية: «١١»] قال: نزلت في الوليد بن المغيرة، كان له من الولد سبعة، أسلم ثلاثة: خالد، وهشام، وعمارة، كذا قال
+Muqātil said in his Tafsīr on "Leave Me with him whom I created alone" [al-Muddaththir 11]: it came down about al-Walīd b. al-Mughīrah; he had seven sons, three of whom embraced Islam: Khālid, Hishām and ʿUmārah. So he said.
+
+### I5.216.03 · matn · verdict
+> والصواب خالد وهشام والوليد، فأما عمارة فإنه مات كافرا
+The correct view is Khālid, Hishām and al-Walīd; as for ʿUmārah, he died an unbeliever.
+
+### I5.216.04 · matn · plain
+> لأن قريشا بعثوه إلى النجاشي، فجرت له معه قصة، فأصيب بعقله، وهام مع الوحش
+For Quraysh sent him to the Najāshī, an affair befell him with him, he lost his reason and roamed with the wild beasts.

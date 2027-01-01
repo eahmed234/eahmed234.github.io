@@ -5052,6 +5052,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 
 ## ʿUmārah b. al-Walīd
 - 2027-01-01 · ledger · K520.06 — ʿAbdullāh says he saw "them" lying slain on the day of Badr, after a list of names that includes ʿUmārah b. al-Walīd; reading taken: rendered of "them" as a group, no separate statement that ʿUmārah was killed at Badr
+- 2027-01-01 · verify · K520.06 / S2.393.08 — ʿAbdullāh b. Masʿūd's "them" at Badr follows a list naming ʿUmārah, while S 2:393 has him die in al-Ḥabashah in ʿUmar's time; reading taken: both reported, the Ṣaḥīḥ's words as of the group, the death in al-Ḥabashah as "related"
+- 2027-01-01 · verify · S2.393.06 — *Subul* prints «ابن عمة» for ʿAbdullāh b. Abī Rabīʿah's relation to ʿUmārah; reading taken: "his cousin"
 
 ## Abū Burdah b. Niyār
 - 2027-01-01 · ledger · I7.32.09 — it is not clear whether «ثم قيل: إنه مات سنة إحدى…» is still Abū ʿUmar's after «قال أبو عمر»; reading taken: "it is said", no speaker named
