@@ -155,7 +155,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
   - [[Wafd Jarm]] — entry in preparation
   - [[Wafd Juʿfī]] — entry in preparation
   - [[Wafd al-Dāriyyīn]] — entry in preparation
-  - [[Wafd Banī Saʿd Hudhaym]] — entry in preparation
+  - [[Wafd Banī Saʿd Hudhaym]] — the delegation that accepted Islam and pledged allegiance in 9 AH
   - [[Wafd Banī ʿUdhrah]] — entry in preparation
   - [[Wafd Banī ʿUqayl]] — entry in preparation
   - [[Wifādat Qays b. ʿĀṣim]] — entry in preparation

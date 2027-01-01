@@ -5336,3 +5336,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · S6.315.05 — speaker of the request for the valley unnamed; reading taken: "He was then asked"
 - 2027-01-01 · rewrite · S6.315.08 — whether «والإسناد واه بمرة» grades this report's chain or that of the reports in the chapter on Āminah's death; reading taken: stated with the words «وأمي مع أمكما», without saying which chain
 - 2027-01-01 · fix · S 6:315 (S6.315.01) — «وابني مليكة بن حريم ومران» puts «بن» after a woman's name, though S 6:314 gives her as Mulaykah bint al-Ḥulw; the print looks wrong (perhaps «من»); reading taken: the quotation stops at "the two sons of Mulaykah …"
+
+## Wafd Banī Saʿd Hudhaym
+- 2027-01-01 · ledger · S6.343.13 — «ثم أمره … علينا: فكان يومنا», likely a slip for «يؤمنا»; reading taken: he was made commander over them, «فكان يومنا» left unrendered
+- 2027-01-01 · ledger · S6.344.04 — the page does not mark where the words quoted from *al-Nūr* end; reading taken: «ولا أعلمه صلى … إلا عليه» read as their continuation, and the later verdict on the Muslim ḥadīth left without a named speaker
+- 2027-01-01 · ledger · S6.344.06 — «حديث عبادة في مسلم», the print may intend another narrator's name; reading taken: "ʿUbādah", as printed
+- 2027-01-01 · rewrite · S6.344.06 — «حديث عبادة»; M 973 carries the reports naming Suhayl alone from ʿAbbād b. ʿAbdallāh b. al-Zubayr, from ʿĀʾishah; reading taken: the note names no narrator
