@@ -26,11 +26,11 @@ Al-Ghābah is described as a valley below Madīnah,[^s6.188] at the lowest part 
 
 ## The Prophet's ﷺ milch camels
 
-The Prophet ﷺ had twenty milch camels, which supplied his household; two skins of milk were brought to him every evening.[^s7.407] [[Umm Salamah]] ﵂ said that their living, or most of it, came from milch camels at al-Ghābah, which he had shared out among his wives.[^s7.407] His camels had been grazing at al-Bayḍāʾ and short of it as far as the mountain, on the road to [[Khaybar]], and when the land there became barren they were brought nearer, to al-Ghābah, to feed on its tamarisks and go among the trees. The herdsman came back with their milk every night at sunset.[^s5.95]
+The Prophet's ﷺ milch camels that were raided at al-Ghābah numbered twenty. His household lived by them, and two skins of milk were brought to him every evening.[^s7.407] [[Umm Salamah]] ﵂ said that their living, or most of it, came from milch camels at al-Ghābah, which he had shared out among his wives.[^s7.407] His camels had been grazing at al-Bayḍāʾ and short of it as far as the mountain, on the road to [[Khaybar]], and when the land there became barren they were brought nearer, to al-Ghābah, to feed on its tamarisks and go among the trees. The herdsman came back with their milk every night at sunset.[^s5.95]
 
 ## The raid and the expedition of Dhū Qarad
 
-[[ʿUyaynah b. Ḥiṣn]] raided the camels with horsemen of [[Ghaṭafān]].[^s5.95] The raiders killed the herdsman, Dharr, son of [[Abū Dharr al-Ghifārī|Abū Dharr]], and captured the herdsman's wife.[^i2.337] The head of the raiders is also named as ʿAbd al-Raḥmān b. ʿUyaynah; the two reports are reconciled by both men having been present as chiefs among them.[^s5.107]
+[[ʿUyaynah b. Ḥiṣn]] raided the camels with horsemen of [[Ghaṭafān]].[^s5.95] The raiders killed the herdsman and captured the herdsman's wife.[^i2.337] Al-Dimyāṭī identifies the herdsman as Dharr, son of [[Abū Dharr al-Ghifārī|Abū Dharr]]; Ibn Saʿd reports that Abū Dharr's son was martyred in the expedition of Dhū Qarad, so it seems that he was the herdsman.[^i2.337] The head of the raiders is also named as ʿAbd al-Raḥmān b. ʿUyaynah; the two reports are reconciled by both men having been present as chiefs among them.[^s5.107]
 
 [[Salamah b. al-Akwaʿ]] ﵁ had left Madīnah towards al-Ghābah, and at the pass of al-Ghābah a slave boy of [[ʿAbd al-Raḥmān b. ʿAwf]] ﵁ told him that the Prophet's ﷺ milch camels had been taken by Ghaṭafān and [[Banū Fazārah|Fazārah]]. Salamah raised the alarm, pursued the raiders and recovered the camels.[^bukh3041] In another report the camels were grazing at Dhū Qarad.[^bukh4194][^musl1806] [[Ibn Isḥāq]], [[Ibn Saʿd]] and others say that only ten of the milch camels were recovered, but Salamah's report is the one relied upon, its chain being sound.[^s5.107]
 
@@ -69,7 +69,7 @@ Abū Dhuʾayb al-Hudhalī related that news reached him that the Prophet ﷺ was
 [^bukh3129]: *Ṣaḥīḥ al-Bukhārī*, no. 3129.
 [^bukh4194]: *Ṣaḥīḥ al-Bukhārī*, no. 4194.
 [^musl1806]: *Ṣaḥīḥ Muslim*, no. 1806.
-[^i2.337]: *al-Iṣābah*, no. 2438 (2:336–337), from al-Dimyāṭī.
+[^i2.337]: *al-Iṣābah*, no. 2438 (2:336–337).
 [^i8.86]: *al-Iṣābah*, no. 11053 (8:86), from Abū ʿUmar.
 [^s5.95]: *Subul al-Hudā*, 5:95.
 [^s5.106]: *Subul al-Hudā*, 5:106.
