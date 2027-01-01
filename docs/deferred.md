@@ -4908,3 +4908,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S3.407.15 — the editors' takhrīj prints «مسلم (١٣٢٧)» where the report is no. 1700 in the numbering used here; reading taken: as printed, the report to be cited from Muslim 1700
 - 2027-01-01 · rewrite · M1700.01–05 — al-Barāʾ's report speaks of one flogged and blackened Jew only, not of a man and a woman, though *Subul* 3:406 names al-Barāʾ among the sources of its account; reading taken: given as al-Barāʾ's own report of one man, without saying it is or is not a separate occasion
 - 2027-01-01 · verify · S3.407.10 — «أما والله يا أبا القاسم إنهم ليعرفون…» follows a «وفي رواية» variant and it is not marked whether it continues the young man's speech; reading taken: given as words addressed to the Prophet ﷺ, no speaker named
+
+## Qudāmah b. Maẓʿūn
+- 2027-01-01 · ledger · I5.323.09 — *al-Iṣābah*'s quotation of al-Bukhārī has «عبيد الله بن عمر», al-Bukhārī 4011 has «عبد الله»; reading taken: each as printed, al-Bukhārī leads
+- 2027-01-01 · ledger · I5.324.11 — «فغاضب عمر قدامة وهجره»: which of the two shunned the other is not plain; reading taken: they were at odds and one shunned the other
+- 2027-01-01 · rewrite · B 10:110 — al-Jārūd's obituary says ʿUmar removed Qudāmah from «اليمن», apparently a slip for al-Baḥrayn; reading taken: the passage is not used
