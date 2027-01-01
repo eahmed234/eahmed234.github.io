@@ -94,13 +94,15 @@ Among his sayings was "Be in this world with your body and in the hereafter with
 
 He married often, was never without four free wives, divorced frequently and gave generous dowers. ʿAlī told the people of al-Kūfah not to marry their women to him, but they answered that they would, for the sake of kinship by marriage with the Messenger of Allāh ﷺ.[^s11.69] A wife of his is named as Khawlah bint Manẓūr al-Fazārī, or, it is said, Hind bint Suhayl.[^b11.196]
 
-The lists of his children differ. [[Ibn Saʿd]] named Muḥammad the younger, Jaʿfar, Ḥamzah, Fāṭimah, Muḥammad the elder, Zayd, al-Ḥasan, Umm al-Ḥasan, Umm al-Khayr, Ismāʿīl, Yaʿqūb, al-Qāsim, Abū Bakr and ʿAbdullāh, with al-Ḥusayn al-Athram, ʿAbd al-Raḥmān, Umm Salamah, ʿUmar, Umm ʿAbdillāh, Ṭalḥah and ʿAbdullāh the younger. Some of his sons were killed with al-Ḥusayn; it is said that those killed with him were al-Qāsim and Abū Bakr, or, in another view, Ṭalḥah and ʿAbdullāh. His descendants continued through Zayd and al-Ḥasan alone.[^s11.70] Muḥammad b. ʿUmar al-Aslamī counted fifteen sons and eight daughters, and other lists are shorter.[^s11.70]
+The lists of his children differ. [[Ibn Saʿd]] named Muḥammad the younger, Jaʿfar, Ḥamzah, Fāṭimah, Muḥammad the elder, Zayd, al-Ḥasan, Umm al-Ḥasan, Umm al-Khayr, Ismāʿīl, Yaʿqūb, al-Qāsim, Abū Bakr and ʿAbdullāh, with al-Ḥusayn al-Ashram, ʿAbd al-Raḥmān, Umm Salamah, ʿUmar, Umm ʿAbdillāh, Ṭalḥah and ʿAbdullāh the younger. Some of his sons were killed with al-Ḥusayn; it is said that those killed with him were al-Qāsim and Abū Bakr, or, in another view, Ṭalḥah and ʿAbdullāh. His descendants continued through Zayd and al-Ḥasan alone.[^s11.70] Muḥammad b. ʿUmar al-Aslamī counted fifteen sons and eight daughters, and other lists are shorter.[^s11.70]
 
 ## Testament and death
 
 Al-Ḥasan saw in a dream the words "Say: He is Allāh, One" written between his eyes and rejoiced. Saʿīd b. al-Musayyab said that if he had seen this, little remained of his life, and he died some days later.[^s11.70] He charged al-Ḥusayn not to seek the caliphate, to renounce the world, and to beware lest the people of al-Kūfah stir him into coming out, so that he would regret it when regret was of no use.[^s11.70] As death approached, in one report, he had his bed carried into the courtyard so that he could look at the heavens, and said, "O Allāh, I commit my soul to You, seeking its reward."[^s11.70]
 
-Jaʿdah bint al-Ashʿath b. Qays poisoned him.[^s11.64] He said that he had been given poison several times, but never like this, and when al-Ḥusayn asked who had given it, he refused to say.[^i2.66] Saʿīd b. al-ʿĀṣ prayed over him, and he was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.64] Such a crowd attended that a needle thrown into al-Baqīʿ would have fallen only on someone's head.[^i2.65]
+It is said that he died poisoned;[^i2.65] Jaʿdah bint al-Ashʿath b. Qays is named as having poisoned him.[^s11.64] He said that he had been given poison several times, but never like this, and when al-Ḥusayn asked who had given it, he refused to say.[^i2.66] Saʿīd b. al-ʿĀṣ prayed over him, and he was buried at [[Jannat al-Baqīʿ|al-Baqīʿ]].[^s11.64] Such a crowd attended that a needle thrown into al-Baqīʿ would have fallen only on someone's head.[^i2.65]
+
+Al-Ḥasan had charged al-Ḥusayn to bury him with the Messenger of Allāh ﷺ, or at al-Baqīʿ if fighting or evil was feared over that. Marwān b. al-Ḥakam refused to allow it, and strife nearly broke out between him and al-Ḥusayn.[^b11.210] In one report ʿĀʾishah ﵂ gave the permission al-Ḥasan had sought from her, but al-Ḥusayn and Banū Umayyah took up arms; [[Saʿd b. Abī Waqqāṣ]], Abū Hurayrah, Jābir and [[ʿAbdullāh b. ʿUmar|Ibn ʿUmar]] ﵃ advised al-Ḥusayn not to fight, and he buried his brother near his mother's grave at al-Baqīʿ.[^b11.211]
 
 The year of his death is disputed. Al-Ṣāliḥī considers it nearer the truth that he died on the night of Saturday, eight nights into al-Muḥarram of 45 AH. Others give Rabīʿ al-Awwal 49, or 50, 51 or 58.[^s11.64] Al-Wāqidī gave 49, al-Madāʾinī 50 and al-Haytham b. ʿAdī 44.[^i2.65] Another report has him living ten years after the peace.[^i2.65] A number of scholars preferred that he was forty-seven when he died.[^s11.64]
 
@@ -152,3 +154,5 @@ The year of his death is disputed. Al-Ṣāliḥī considers it nearer the truth
 [^b11.131]: *al-Bidāyah wa-l-Nihāyah*, 11:131.
 [^b11.132]: *al-Bidāyah wa-l-Nihāyah*, 11:132.
 [^b11.196]: *al-Bidāyah wa-l-Nihāyah*, 11:196.
+[^b11.210]: *al-Bidāyah wa-l-Nihāyah*, 11:210, from al-Wāqidī.
+[^b11.211]: *al-Bidāyah wa-l-Nihāyah*, 11:211.
