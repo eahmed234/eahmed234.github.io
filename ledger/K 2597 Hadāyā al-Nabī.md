@@ -1,12 +1,20 @@
 # Hadāyā al-Nabī — the Ṣaḥīḥayn reports of the chapter
 
-- pages read: K 2597 (3:159–160), 3161 (4:97–98), 3802 (5:35); M 1193 (2:850–851), 1832 (3:1463–1465), 2468 (4:1916), with their editors' notes.
+- pages read: K 2597 (3:159–160), 3161 (4:97–98), 3802 (5:35); M 1193 (2:850–851), 1832 (3:1463–1465), 2468 (4:1916), with their editors' notes; K 2577 (3:155), 2582 (3:157).
 - taḥqīq: Muslim's editors' notes are entered only where they define a place or a word a note may use.
 - feeds: Hadāyā al-Nabī
 - skipped: isnāds; in M 1193 and M 1832 the editors' notes on vocalisation, variant copies and the isnād.
 - unsettled: K3161.02 (who clothed whom).
 
 ## Ṣaḥīḥayn
+
+### K2577.01 · matn · plain
+> عن أنس بن مالك رضي الله عنه قال: «أتي النبي صلى الله عليه وآله وسلم بلحم، فقيل: تصدق على بريرة، قال هو لها صدقة، ولنا هدية.»
+Anas b. Mālik: meat was brought to the Prophet ﷺ and it was said, "It was given to Barīrah in charity." He said, "For her it is charity, and for us a gift."
+
+### K2582.01 · matn · plain
+> وزعم أنس: أن النبي صلى الله عليه وآله وسلم كان لا يرد الطيب.
+Anas said that the Prophet ﷺ used not to refuse perfume.
 
 ### K2597.01 · matn · plain
 > عن أبي حميد الساعدي رضي الله عنه قال: «استعمل النبي صلى الله عليه وآله وسلم رجلا من الأزد، يقال له ابن الأتبية، على الصدقة، فلما قدم قال: هذا لكم وهذا أهدي لي

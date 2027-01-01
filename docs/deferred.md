@@ -5,6 +5,8 @@
 - 2027-01-01 · rewrite · S9.28.01, S9.31.08 — «البدر» (also «البدر دومة») is not explained; reading taken: the giver is not named
 - 2027-01-01 · rewrite · K3161.02 — the pronouns do not say who clothed whom and who wrote; reading taken: left impersonal, with Muslim's wording (via S9.28.10) beside it
 - 2027-01-01 · rewrite · S9.31.14 — unclear whether the judgement "stronger than the former" is still al-Ḥāfiẓ's; reading taken: no speaker named
+- 2027-01-01 · fix · S9.34.04 — *Subul* prints «عمرو بن ثعلبة»; al-Bukhārī 923 has a like report from «عمرو بن تغلب»; reading taken: the narrator is not named
+- 2027-01-01 · fix · S9.26.12 — «وزود» does not read clearly (perhaps «وذودا», some camels); reading taken: only the valley is mentioned
 
 ## Banū Bakr b. ʿAbd Manāt
 - 2026-12-25 · rewrite · S5.201.83 — Suhayl b. ʿAmr's words are addressed to «نوفل بن الحرث» as printed, amid an account of Nawfal b. Muʿāwiyah; reading taken: the exchange is left out

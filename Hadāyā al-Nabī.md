@@ -9,7 +9,7 @@ tags:
   - topic
   - shamail
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (9:25–34); Ṣaḥīḥ al-Bukhārī, nos. 2568, 2572, 2576, 2585, 2597, 3161, 3802; Ṣaḥīḥ Muslim, nos. 1077, 1193, 1832, 2468"
+primary_source: "[[Subul al-Hudā war-Rashād]] (9:25–34); Ṣaḥīḥ al-Bukhārī, nos. 2568, 2572, 2576, 2577, 2582, 2585, 2597, 3161, 3802; Ṣaḥīḥ Muslim, nos. 1077, 1193, 1832, 2468"
 ---
 
 # Hadāyā al-Nabī (هدايا النبي ﷺ)
@@ -20,11 +20,11 @@ The Prophet ﷺ used to accept gifts and repay them.[^bukh2585] When food was br
 
 ## Accepting a gift, however small
 
-He said: "If I were invited to a foreleg or a trotter I would answer, and if a foreleg or a trotter were given to me I would accept."[^bukh2568] The word for a trotter, *kurāʿ*, has been said to be the name of a place, but this is not established, and the report of [[Anas b. Mālik|Anas]] ﵁, "If a trotter were given to me I would accept it", refutes it.[^s9.32][^s9.25] It is also reported that he said, "The gift takes away the rancour of the breast",[^s9.25] though the chain of that report has a weak narrator who alone transmits it.[^s9.25t]
+He said: "If I were invited to a foreleg or a trotter I would answer, and if a foreleg or a trotter were given to me I would accept."[^bukh2568] The word for a trotter, *kurāʿ*, has been said to be the name of a place, but this is not established, and the report of [[Anas b. Mālik|Anas]] ﵁, "If a trotter were given to me I would accept it", refutes it.[^s9.32][^s9.25] It is also reported that he said, "The gift takes away the rancour of the breast",[^s9.25] though the chain of that report has a weak narrator who alone transmits it.[^s9.25t] Anas ﵁ also reported that the Prophet ﷺ did not refuse perfume.[^bukh2582]
 
 ## Gift or charity
 
-[[Abū Hurayrah]] ﵁ described what he did when food was brought to him. He asked, "A gift or charity?" If it was said to be charity, he told his Companions to eat and did not eat; if it was said to be a gift, he put out his hand and ate with them.[^bukh2576] In another report the question was asked of food or anything else: charity he passed on to those entitled to it, or told others to eat it and did not eat, and a gift he had set down and then made a present of some of it to the people of charity.[^s9.29]
+[[Abū Hurayrah]] ﵁ described what the Prophet ﷺ did when food was brought to him. He asked, "A gift or charity?" If it was said to be charity, he told his Companions to eat and did not eat; if it was said to be a gift, he put out his hand and ate with them.[^bukh2576] In another report the question was asked of food or anything else: charity he passed on to those entitled to it, or told others to eat it and did not eat, and a gift he had set down and then made a present of some of it to the people of charity.[^s9.29] Anas ﵁ related that meat was brought to the Prophet ﷺ and he was told that it had been given to Barīrah in charity; he said, "For her it is charity, and for us a gift."[^bukh2577]
 
 ## What people brought him
 
@@ -36,7 +36,7 @@ A man nicknamed Ḥimār used to give him a skin of clarified butter or of honey
 
 A woman once sent him a ewe with her son. He milked it and told the boy to take it to his mother, who drank until she had had her fill; the boy brought another ewe, and he milked it and drank.[^s9.27] A man gave him a skin of honey and he accepted it; asked to reserve a ravine, he reserved it and wrote a document for it.[^s9.26]
 
-Umm Sunbulah ﵂ once brought him milk and did not find him, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ told her that he had forbidden them to eat the food of the bedouin. He came in with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, asked her to pour, and drank after ʿĀʾishah had drunk. When ʿĀʾishah mentioned the prohibition, he said, "They are not bedouin. They are the people of our countryside and we are the people of their town; when they are called they answer." In one report he gave Umm Sunbulah a valley and some camels.[^s9.26]
+Umm Sunbulah ﵂ once brought him milk and did not find him, and [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂ told her that he had forbidden them to eat the food of the bedouin. He came in with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, asked her to pour, and drank after ʿĀʾishah had drunk. When ʿĀʾishah mentioned the prohibition, he said, "They are not bedouin. They are the people of our countryside and we are the people of their town; when they are called they answer." In one report he gave Umm Sunbulah a valley.[^s9.26]
 
 He met a woman leaving ʿĀʾishah with something she had offered ʿĀʾishah as a gift and that ʿĀʾishah had declined, and asked ʿĀʾishah why she had not accepted it even once. She answered that the woman was needy and needed it more than she did. He said, "Why did you not accept it from her and give her something better?"[^s9.27]
 
@@ -88,7 +88,7 @@ He said to a man, "Give me this camel or sell it to me." The man replied, "It is
 
 ## His own gifts
 
-He gave to some people to win their hearts to faith and left others because he trusted in their faith. ʿAmr b. Thaʿlabah reported that something was brought to him and he shared it out, giving one man and leaving another.[^s9.34]
+He gave to some people to win their hearts to faith and left others because he trusted in their faith. In one report something was brought to him and he shared it out, giving one man and leaving another.[^s9.34]
 
 When he married [[Umm Salamah]] ﵂, he told her that he had sent the Negus a garment and some *ūqiyahs* of musk, that he thought the Negus had died and the gift would be returned, and that if it was, it would be hers. It happened as he said. He gave each of his wives an *ūqiyah* of musk, and gave Umm Salamah the rest of the musk and the garment.[^s9.34]
 
@@ -109,6 +109,8 @@ Three further views have been judged weak: that accepting was peculiar to him, b
 [^bukh2568]: *Ṣaḥīḥ al-Bukhārī*, no. 2568.
 [^bukh2572]: *Ṣaḥīḥ al-Bukhārī*, no. 2572.
 [^bukh2576]: *Ṣaḥīḥ al-Bukhārī*, no. 2576.
+[^bukh2577]: *Ṣaḥīḥ al-Bukhārī*, no. 2577.
+[^bukh2582]: *Ṣaḥīḥ al-Bukhārī*, no. 2582.
 [^bukh2585]: *Ṣaḥīḥ al-Bukhārī*, no. 2585.
 [^bukh2597]: *Ṣaḥīḥ al-Bukhārī*, no. 2597.
 [^bukh3161]: *Ṣaḥīḥ al-Bukhārī*, no. 3161.
