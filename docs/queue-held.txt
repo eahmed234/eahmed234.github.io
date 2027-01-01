@@ -1,1 +1,2 @@
 # note	date	reason — delete a line to let the queue try that note again
+Asmāʾ al-Nabī	2027-01-01 02:57	1 major after the re-audit: GAP · MAJOR · The name Muḥammad (review/Asmāʾ al-Nabī.blind.md, .blind.1.md, .fixes.md)
