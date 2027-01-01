@@ -5094,3 +5094,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · rewrite · I6.462.14 — the age 78 at death in 85 cannot be squared with his presence at Tabūk; reading taken: the note gives the year 85 without an age
 - 2027-01-01 · fix · I 6:462 — the blind audit asks for the remark on al-Bukhārī after the list of kunyahs; it reads two ways; reading taken: unchanged, the kunyahs other than al-Wāqidī's stay qualified and neither reading is reported
 - 2027-01-01 · fix · I6.462.15 — «وهو آخر من مات بدمشق من الصحابة» may be al-Wāqidī's or Ibn Ḥajar's; reading taken: the note attributes it to al-Wāqidī
+## ʿUqbah b. ʿĀmir al-Juhanī
+- 2027-01-01 · ledger · I4.429.07 — *al-Iṣābah* gives the report of his pledge on the hijrah from Ṣaḥīḥ Muslim, but a search for its words found it in neither Ṣaḥīḥ; reading taken: ledgered as *al-Iṣābah*'s, not to be cited to Muslim
+- 2027-01-01 · ledger · I4.430.02 — the page does not mark whether the year 47 is still Abū ʿUmar al-Kindī's; reading taken: the year given with the account, no speaker named for it
+- 2027-01-01 · verify · S11.420.03 — «صاحب بلغة رسول الله» is evidently a misprint of «بغلة»; reading taken: "in charge of the Prophet's ﷺ mule"
