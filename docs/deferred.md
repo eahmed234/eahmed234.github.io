@@ -3942,6 +3942,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-24 · verify · S3.358.03 — it is unclear whether «وكان اللفظ الذي ينادي به بلال» is still al-Ḥāfiẓ's words or the author's; reading taken: not attributed to Ibn Ḥajar, given as Saʿīd b. al-Musayyab's *mursal* report
 - 2026-12-24 · verify · S3.360.09 — the judgement that al-Suhaylī's reconciliation is strained may be al-Ḥāfiẓ's or the author's (the quotation is not closed in the print); reading taken: "has been judged strained", no judge named
 
+## Shaybah b. Rabīʿah
+- 2027-01-01 · verify · S4.35.76 — «وضرب شيبة رجل عبيدة» although ʿUbaydah fought ʿUtbah and Ḥamzah had killed Shaybah without delay; reading taken: ʿUbaydah's leg cut off, no striker named
+
 ## Qiyām al-Nabī
 
 - 2026-12-24 · ledger · S8.275.03 — «بتيه» and (S8.275.04) «أن شاء» look like misprints for «بيته», «إن شاء»; reading taken: "his house", "if He wills"
