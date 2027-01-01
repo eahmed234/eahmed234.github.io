@@ -923,3 +923,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2027-01-01 02:01	Zaynab bint Khuzaymah	1	42	0	0	-	-	-	clean
 2027-01-01 02:04	Umm Ḥabībah	1	115	0	1	0	0	1	fixed
 2027-01-01 02:04	Ibn Isḥāq	1	47	0	1	0	0	1	fixed
+2027-01-01 02:01	Ḥafṣah bint ʿUmar	1	112	1	0	1	0	0	fixed, re-audit
+2027-01-01 02:04	Ḥafṣah bint ʿUmar	2	112	0	2	2	0	0	passed, fixed
