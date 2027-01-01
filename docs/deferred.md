@@ -4978,3 +4978,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## ʿAbdullāh b. ʿAtīk
 - 2027-01-01 · ledger · I4.144.01 — «قيل: وفيه نظر … لكن قال البخاريّ» on whether he is Jābir's brother; reading taken: the objection and al-Bukhārī's placing both reported, no conclusion drawn
 - 2027-01-01 · ledger · I4.144.07 — «أنج النبي» is a garbled print; reading taken: only the prohibition reported from him
+- 2027-01-01 · verify · S 2:97 n. 4 (taḥqīq) — the editors identify the reporter of «مات حتف أنفه» as «عبد الله بن عتيك أو ابن عتيق», from ʿUbādah b. al-Ṣāmit, with Ibn Sīrīn from him, which may be another man; reading taken: the saying kept as ʿAbdullāh b. ʿAtīk's, as the matn prints
