@@ -4692,3 +4692,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S8.46.07 — the narrator is printed «ابن عامر الغسيل»; reading taken: the name kept as printed
 - 2027-01-01 · ledger · S8.50.08 — Ibn al-Samʿānī's «على من منع التعدد» may read the reverse of what the argument needs; reading taken: rendered as printed, so a note should omit that clause
 - 2027-01-01 · ledger · S8.52.13 — the gloss of «الناصية» is garbled; reading taken: "the front of the head"
+- 2027-01-01 · ledger · S8.63.01 — «فانتبه» (he woke) reads oddly in Umm Hāniʾ's report; reading taken: rendered as printed, so a note should omit the word
+- 2027-01-01 · ledger · S8.66.09 — «فأخذ أثر شعرة فبلها» is unclear; reading taken: rendered word for word, so a note should say no more than that he saw a spot the water had missed and wetted a hair's trace
+- 2027-01-01 · ledger · S8.67.10 — tanbīh 4 opens «لا يتيمم عند إرادة النوم», which sits oddly with what follows; reading taken: quoted as printed, so a note should draw no rule from it
