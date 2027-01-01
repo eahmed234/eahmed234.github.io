@@ -4855,3 +4855,8 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · S12.130.01 — «وهو ضعيف» may judge the report on sun-heated water or only ʿĀmir's route; reading taken: "a weak report"
 - 2027-01-01 · verify · S12.169.08 — al-Māzarī's words may end before «وليست هي المؤثرة»; reading taken: the sentence on the spirit names no one
 - 2027-01-01 · verify · S12.168.06 — ʿĀmir's account of the cure and that of Muḥammad and al-Zuhrī are run together on the page; reading taken: the rebuke and washing are given as "another version of the account", without saying where that version ends
+
+## al-Bishārāt bil-Nabī
+- 2027-01-01 · ledger · S1.91.04 — al-Subkī's sentence «وفي أخذ وهي في معنى الاستخلاف» is garbled (words seem to be missing); reading taken: the broken words are left out, the sense taken from what follows
+- 2027-01-01 · ledger · S1.96.02 — the print has ʿAbdullāh b. ʿUmar where al-Bukhārī (no. 2125) has ʿAbdullāh b. ʿAmr, and «أنه رأى» is garbled; reading taken: as printed in the ledger, the report to be cited from al-Bukhārī
+- 2027-01-01 · ledger · S1.99.05 — «فلم يعلمها» evidently for «يعملها»; reading taken: "does not do it", the print noted
