@@ -1,10 +1,16 @@
 # al-Adhān — the Ṣaḥīḥayn on the call at al-Muzdalifah
 
-- pages read: Ṣaḥīḥ al-Bukhārī nos. 139, 1673; Ṣaḥīḥ Muslim nos. 1280, 1288 (the reports of the two Shaykhs that *Subul* 8:90–91 quotes and that break off in the print).
+- pages read: Ṣaḥīḥ al-Bukhārī nos. 139, 628, 1673; Ṣaḥīḥ Muslim nos. 1280, 1288 (the reports of the two Shaykhs that *Subul* 8:90–91 quotes and that break off in the print).
 - taḥqīq: the editor's note on Muslim no. 1288.
 - feeds: al-Adhān
 - skipped: isnāds; in Muslim no. 1280 the narrations that mention no call to the prayer, except as entered.
 - unsettled: none.
+
+## Mālik b. al-Ḥuwayrith
+
+### K628.01 · matn · plain
+> ارجعوا فكونوا فيهم، وعلموهم، وصلوا، فإذا حضرت الصلاة فليؤذن لكم أحدكم، وليؤمكم أكبركم
+Mālik b. al-Ḥuwayrith, who came to the Prophet ﷺ with a party of his people and stayed twenty nights: seeing their longing for their families, he said: "Go back and be among them, teach them, and pray; when the prayer is due, let one of you give the call for you, and let the eldest of you lead you."
 
 ## Usāmah b. Zayd
 

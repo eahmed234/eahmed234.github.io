@@ -1,2 +1,3 @@
 # note	date	reason — delete a line to let the queue try that note again
 Hady al-Nabī fī al-Janāʾiz	2027-01-01 08:01	1 major after the re-audit: GAP · MAJOR · Grief and weeping (review/Hady al-Nabī fī al-Janāʾiz.blind.md, .blind.1.md, .fixes.md)
+al-Adhān	2027-01-01 08:06	1 major after the re-audit: GAP · MAJOR · The Prophet's practice (review/al-Adhān.blind.md, .blind.1.md, .fixes.md)

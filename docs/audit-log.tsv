@@ -1149,3 +1149,5 @@ date	note	pass	claims	major	minor	applied	rejected	deferred	outcome
 2027-01-01 08:04	Banū al-Muṭṭalib	1	66	0	0	-	-	-	clean
 2027-01-01 08:05	Ḥuyayy b. Akhṭab	1	90	0	0	-	-	-	clean
 2027-01-01 08:06	Ḥirāʾ	1	70	0	0	-	-	-	clean
+2027-01-01 08:04	al-Adhān	1	132	1	1	2	0	0	fixed, re-audit
+2027-01-01 08:06	al-Adhān	2	170	1	2	-	-	-	held
