@@ -24,7 +24,7 @@ The [[ʿĀm al-Wufūd|delegation]] of Banū ʿUdhrah, a tribe from al-Yaman,[^s6
 
 ## Arrival
 
-Among the twelve were Jamrah b. al-Nuʿmān al-ʿUdhrī, [[Banū Sulaym|Sulaym]] and Saʿd, the two sons of Mālik, and Mālik b. Abī Rabāḥ. They lodged at the house of Ramlah al-Najjāriyyah, then came to the Prophet ﷺ and greeted him with the greeting of the Jāhiliyyah. He asked who they were, and their spokesman answered that they were Banū ʿUdhrah, the brothers of [[Quṣayy b. Kilāb|Quṣayy]] through his mother.[^s6.382] Quṣayy was one of the Prophet's ﷺ forefathers.[^s6.383] The spokesman added that they were the ones who had supported Quṣayy and removed [[Banū Khuzāʿah|Khuzāʿah]] and Banū Bakr from the valley of [[Makkah al-Mukarramah|Makkah]], and that they had ties of kinship.[^s6.382]
+Among the twelve were Jamrah b. al-Nuʿmān al-ʿUdhrī, Sulaym and Saʿd, the two sons of Mālik, and Mālik b. Abī Rabāḥ. They lodged at the house of Ramlah al-Najjāriyyah, then came to the Prophet ﷺ and greeted him with the greeting of the Jāhiliyyah. He asked who they were, and their spokesman answered that they were Banū ʿUdhrah, the brothers of [[Quṣayy b. Kilāb|Quṣayy]] through his mother.[^s6.382] Quṣayy was one of the Prophet's ﷺ forefathers.[^s6.383] The spokesman added that they were the ones who had supported Quṣayy and removed [[Banū Khuzāʿah|Khuzāʿah]] and Banū Bakr from the valley of [[Makkah al-Mukarramah|Makkah]], and that they had ties of kinship.[^s6.382]
 
 The Prophet ﷺ welcomed them as family, said how well he knew them, and asked what kept them from the greeting of Islam. They replied that they had followed what their fathers followed, and had come seeking for themselves and their people.[^s6.382]
 
@@ -44,7 +44,7 @@ The delegates asked about matters of their religion, and the Prophet ﷺ answere
 
 ## Zaml b. ʿAmr
 
-Zaml b. ʿAmr al-ʿUdhrī also came to the Prophet ﷺ, who tied for him a banner over his people. On coming, Zaml recited verses telling the Messenger of Allāh that he had driven his mount to him over rough ground and high dunes, to give mighty help to the best of people and to bind himself to him. In them he also bore witness to Allāh, beside whom there is nothing, and pledged his submission to Him for as long as he lived.[^s6.382]
+Zaml b. ʿAmr al-ʿUdhrī came to the Prophet ﷺ, who tied for him a banner over his people. On coming, Zaml recited verses telling the Messenger of Allāh that he had driven his mount to him over rough ground and high dunes, to give mighty help to the best of people and to bind himself to him. In them he also bore witness to Allāh, beside whom there is nothing, and pledged his submission to Him for as long as he lived.[^s6.382]
 
 ## References
 
