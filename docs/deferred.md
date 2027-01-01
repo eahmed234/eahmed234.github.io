@@ -5012,3 +5012,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Abū Burdah b. Niyār
 - 2027-01-01 · ledger · I7.32.09 — it is not clear whether «ثم قيل: إنه مات سنة إحدى…» is still Abū ʿUmar's after «قال أبو عمر»; reading taken: "it is said", no speaker named
 - 2027-01-01 · rewrite · S6.79 — Abū Burdah is listed among the ten sent to Dhū al-Qaṣṣah, and the report says those who remained were killed and Muḥammad b. Maslamah lay wounded, against his death in Muʿāwiyah's caliphate (I7.32.08); reading taken: his being sent and the surrounding of the party, nothing on the outcome for the men
+- 2027-01-01 · verify · I7.31.03 — «كذا ذكر المزي عن ابن معين» may cover both reported names (Mālik b. Hubayrah, al-Ḥārith b. ʿAmr) or only the second; reading taken: al-Mizzī's report from Ibn Maʿīn is attached to al-Ḥārith b. ʿAmr only
