@@ -38,13 +38,13 @@ At the time of the [[al-Hijrah ilā al-Madīnah|Hijrah]], [[Ṭalḥah b. ʿUbay
 
 ## Islam and Badr
 
-Khubayb was a man of might and courage. He had not yet accepted Islam, but he set out to aid his people of [[al-Khazraj]], seeking booty. The Prophet ﷺ told him that only those who followed his religion would accompany them, so he became a Muslim, and he acquitted himself well.[^s4.23] According to [[al-Wāqidī]], he delayed accepting Islam until the Prophet ﷺ had set out for Badr, then caught up with him on the road and became a Muslim.[^i2.224]
+Khubayb was a man of might and courage. He had not yet accepted Islam, but he set out to aid his people of [[al-Khazraj]], seeking booty. The Prophet ﷺ told him that only those who followed his religion would accompany them, so he became a Muslim, and he acquitted himself well.[^s4.23] His acceptance of Islam had been delayed until the Prophet ﷺ set out for Badr; he caught up with him on the road and became a Muslim.[^i2.224]
 
 In his own account, he and a man of his people came to the Prophet ﷺ as he was intending a campaign. Neither was yet a Muslim, and they said they were ashamed that their people should attend an engagement without them. The Prophet ﷺ answered, «فإنّا لا نستعين بالمشركين على المشركين» ("We do not seek the help of polytheists against polytheists"), so they accepted Islam and took part with him.[^i2.225] The report is narrated with trustworthy transmitters.[^s9.121]
 
-He was struck at Badr, and the Prophet ﷺ spat on the injury, put it back and closed it up.[^i2.225b] According to al-Wāqidī, the man who struck him was [[Umayyah b. Khalaf]], and it is said that Khubayb was the one who killed Umayyah.[^i2.225b] Khubayb related that a polytheist struck him on the shoulder and that he killed him. He later married the man's daughter, who would say to him, "May you never be without a man who girded you with this sash," and he would reply, "May you never be without a man who hastened him to the Fire."[^i2.225b]
+He was struck at Badr, and the Prophet ﷺ spat on the injury, put it back and closed it up.[^i2.225b] According to [[al-Wāqidī]], the man who struck him was [[Umayyah b. Khalaf]], and it is said that Khubayb was the one who killed Umayyah.[^i2.225b] Khubayb related that a polytheist struck him on the shoulder and that he killed him. He later married the man's daughter, who would say to him, "May you never be without a man who girded you with this sash," and he would reply, "May you never be without a man who hastened him to the Fire."[^i2.225b]
 
-He was present at Badr and in what came after it,[^i2.224] including [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Khandaq]].[^s3.266n]
+He was present at Badr and in what came after it,[^i2.224] and at [[Ghazwat Uḥud|Uḥud]] and [[Ghazwat al-Khandaq|al-Khandaq]].[^s3.266n]
 
 ## Later life
 
@@ -52,7 +52,7 @@ He was present at Badr and in what came after it,[^i2.224] including [[Ghazwat U
 
 ## The killing of al-Ḥārith b. ʿĀmir
 
-A hadith in the *Ṣaḥīḥ* states that [[Khubayb b. ʿAdī]] ﵁ killed al-Ḥārith b. ʿĀmir at Badr. Al-Dimyāṭī objected that none of the authorities on the campaigns places Khubayb b. ʿAdī at Badr or names him as the killer, and that they give the killing to Khubayb b. Isāf, a different man, of al-Khazraj; the objection was taken up in *al-ʿUyūn*. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] answers that this would mean rejecting a sound hadith. He allows as possible that al-Ḥārith's family killed Khubayb b. ʿAdī for what Khubayb b. Isāf had done, following the pre-Islamic custom of killing one of a group for another, or that Khubayb b. ʿAdī had a share in the killing.[^s6.46]
+A hadith in the *Ṣaḥīḥ* states that [[Khubayb b. ʿAdī]] ﵁ killed al-Ḥārith b. ʿĀmir at Badr. [[al-Bukhārī]] relied on it in counting Khubayb b. ʿAdī among those present at Badr, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges that reliance well founded. Al-Dimyāṭī objected that none of the authorities on the campaigns places Khubayb b. ʿAdī at Badr or names him as the killer, and that they give the killing to Khubayb b. Isāf, a different man, of al-Khazraj; the objection was taken up in *al-ʿUyūn*. Ibn Ḥajar answers that this would mean rejecting a sound hadith. He allows as possible that al-Ḥārith's family killed Khubayb b. ʿAdī for what Khubayb b. Isāf had done, following the pre-Islamic custom of killing one of a group for another, or that Khubayb b. ʿAdī had a share in the killing.[^s6.46]
 
 ## References
 
