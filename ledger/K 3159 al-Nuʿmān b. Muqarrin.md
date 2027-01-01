@@ -14,7 +14,7 @@
 
 ### K3160.01 · matn · plain
 > فقال النعمان»: ربما أشهدك الله مثلها مع النبي صلى الله عليه وآله وسلم فلم يندمك ولم يخزك، ولكني شهدت القتال مع رسول الله صلى الله عليه وآله وسلم، كان إذا لم يقاتل في أول النهار، انتظر حتى تهب الأرواح، وتحضر الصلوات
-Al-Nuʿmān said (to al-Mughīrah): "Allāh may well have let you witness its like with the Prophet ﷺ, and He did not make you regret it or disgrace you; but I witnessed fighting with the Messenger of Allāh ﷺ: when he did not fight at the start of the day, he waited until the winds blew and the prayers came due."
+Al-Nuʿmān said (to al-Mughīrah): "Allāh let you witness («ربما»: many a time, or perhaps) its like with the Prophet ﷺ, and He did not make you regret it or disgrace you; but I witnessed fighting with the Messenger of Allāh ﷺ: when he did not fight at the start of the day, he waited until the winds blew and the prayers came due."
 
 ### M1731.01 · matn · plain
 > فقال: حدثني مسلم بن هيصم عن النعمان بن مقرن عن النبي صلى الله عليه وآله وسلم نحوه
