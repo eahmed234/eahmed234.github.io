@@ -104,7 +104,7 @@ She died in Madīnah in 44 AH. Other dates are also given.[^i8.142][^s11.196]
 
 **The dower.** Besides four hundred dinars, it is said to have been two hundred dinars or four thousand dirhams;[^s11.193] another report gives forty *ūqiyah*.[^s11.194]
 
-**The year.** Ibn Saʿd places the marriage in 7 AH, which is the better-known view; it is also said to have been in 6 AH,[^i8.141] the date given by Abū ʿUbaydah Maʿmar b. al-Muthannā.[^s11.194] The year 9 AH is also given for it, together with her being sent to the Prophet ﷺ.[^s11.193]
+**The year.** Ibn Saʿd places the marriage in 7 AH, which is the better-known view; it is also said to have been in 6 AH,[^i8.141] the date given by Abū ʿUbaydah Maʿmar b. al-Muthannā.[^s11.194]
 
 **The place.** The majority hold that he married her while she was in al-Ḥabashah; others that it was in Madīnah after her return.[^musl2501b] Ibn Ḥazm claimed a consensus for al-Ḥabashah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds that this is refuted by the report from Qatādah that ʿUthmān gave a wedding feast for the marriage in Madīnah, which was also related from al-Zuhrī.[^i8.141]
 
