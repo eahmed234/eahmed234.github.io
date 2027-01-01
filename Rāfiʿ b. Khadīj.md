@@ -85,7 +85,7 @@ Rāfiʿ settled in [[al-Madīnah al-Munawwarah|Madīnah]] and was the *ʿarīf* 
 
 He died after his old wound broke open, but the date is disputed. Al-Bukhārī held that he died in the time of Muʿāwiyah, and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judged this the relied-upon view and every other view weak.[^i2.364] A report likewise has the wound break open in Muʿāwiyah's caliphate and Rāfiʿ die after the afternoon prayer.[^b9.229] Another places the reopening of the wound and his death from it in the caliphate of ʿUthmān; Ibn Ḥajar holds that the correct view is the caliphate of Muʿāwiyah, and allows that some time may have passed between the reopening and the death.[^i2.364]
 
-[[al-Wāqidī]] placed his death at the beginning of the year 74, aged eighty-six.[^i2.363] It is also related from al-Wāqidī and others that he died in 73, or, as is also said, 74, although Muʿāwiyah had died in 60.[^b9.229] Yaḥyā b. Bukayr dated it to the beginning of 73, and Ibn Qāniʿ to 59.[^i2.364]
+[[al-Wāqidī]] placed his death at the beginning of the year 74, aged eighty-six.[^i2.363] Against the report that he died in Muʿāwiyah's rule stands the statement of al-Wāqidī and others that he died in 73, or, as is also said, 74, whereas Muʿāwiyah had died in 60.[^b9.229] Yaḥyā b. Bukayr dated it to the beginning of 73, and Ibn Qāniʿ to 59.[^i2.364]
 
 Ibn Ḥajar considers it established that Ibn ʿUmar prayed over him.[^i2.363] Abū Naḍrah related that when the funeral came out, with Ibn ʿUmar among the people, some women came out screaming, and Ibn ʿUmar told them to be quiet, for Rāfiʿ was an old man who had no strength to bear the punishment of Allāh.[^i2.363]
 
