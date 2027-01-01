@@ -43,7 +43,7 @@ The breach of his protection weighed heavily on Abū Barāʾ, and [[Ḥassān b.
 
 ʿĀmir asked the Prophet ﷺ to speak with him apart,[^s10.260] and asked for his friendship or for a private word. The Prophet ﷺ refused until he should believe in Allāh alone.[^s6.361][^s6.364] ʿĀmir asked what he would receive if he accepted Islam, and was told that he would have the rights and duties of the Muslims. He asked for the command after the Prophet ﷺ, who answered that it was not for him or his people, but that he might have the reins of the horses. ʿĀmir replied that he already held the reins of the horses of Najd, and asked for the people of the tents, leaving the people of the towns to the Prophet ﷺ, who refused.[^s6.361] Meanwhile Arbad did nothing;[^s6.361] in one report his hand stiffened on the sword and he could not draw it.[^s6.361]
 
-On leaving, ʿĀmir swore that he would fill the land against the Prophet ﷺ with horses and men. The Prophet ﷺ said that Allāh would prevent him,[^s6.361] and prayed: "O Allāh, suffice me against ʿĀmir b. al-Ṭufayl."[^s10.260] ʿĀmir reproached Arbad, who answered that each time he set about the deed, ʿĀmir came between him and the man, so that he saw no one else.[^s10.260][^s6.362] In the report of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Saʿd b. Muʿādh]] and [[Usayd b. al-Ḥuḍayr]] ﵄ came out to the two at the Ḥarrah of Wāqim and ordered them to be gone as enemies of Allāh.[^s6.362]
+On leaving, ʿĀmir swore that he would fill the land against the Prophet ﷺ with horses and men. The Prophet ﷺ said that Allāh would prevent him,[^s6.361] and prayed: "O Allāh, suffice me against ʿĀmir b. al-Ṭufayl."[^s10.260] ʿĀmir reproached Arbad, who answered that each time he set about the deed, ʿĀmir came between him and the man, so that he saw no one else.[^s10.260][^s6.362] In the report of [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], [[Saʿd b. Muʿādh]] and [[Usayd b. Ḥuḍayr|Usayd b. al-Ḥuḍayr]] ﵄ came out to the two at the Ḥarrah of Wāqim and ordered them to be gone as enemies of Allāh.[^s6.362]
 
 Ibn ʿAbbās and [[Ibn Isḥāq]] said that the words of Sūrat al-Raʿd beginning "Allāh knows what every female bears" (13:8) were revealed concerning ʿĀmir and Arbad.[^s6.362] The occasion of some of the verses that follow is disputed.[^s6.363]
 
@@ -59,7 +59,7 @@ In the report of the piece of gold that [[Sariyyat ʿAlī b. Abī Ṭālib ilā 
 
 ## Differing accounts
 
-Ibn Isḥāq and al-Bayhaqī place the story of ʿĀmir's visit after the [[Ghazwat Fatḥ Makkah|Conquest of Makkah]]. The author of *al-Bidāyah* holds that it was apparently earlier.[^s6.363]
+Ibn Isḥāq and al-Bayhaqī place the story of ʿĀmir's visit after the [[Fatḥ Makkah|Conquest of Makkah]]. The author of *al-Bidāyah* holds that it was apparently earlier.[^s6.363]
 
 Jaʿfar al-Mustaghfirī listed ʿĀmir among the Companions, which [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] calls a plain error, since ʿĀmir's death as an unbeliever is well known.[^i3.474][^i5.133] It is said in *al-Nūr* that the transmitters are agreed on this.[^s6.65] The error arose from a ḥadīth in which an ʿĀmir b. al-Ṭufayl asked the Prophet ﷺ for words to live by. That man was another, of Aslam, whose name and father's name matched.[^s6.363][^s6.364] Al-Mustaghfirī was also misled by a report that ʿĀmir b. al-Ṭufayl sent the Prophet ﷺ a horse and asked him for a remedy for an abscess. In Ibn Ḥajar's view the name there is an alteration of ʿĀmir b. Mālik, Abū Barāʾ.[^i5.133]
 

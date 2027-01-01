@@ -61,7 +61,7 @@ A man of the delegation of Muḥārib, which came in 10 AH, admitted to the Prop
 
 After [[Ghazwat Uḥud|Uḥud]], [[Abū Sufyān b. Ḥarb|Abū Sufyān]] sent a message to the Prophet ﷺ with a passing party, promising to load their camels with raisins at ʿUkāẓ for delivering it (see [[Ghazwat Ḥamrāʾ al-Asad]]).[^s4.311]
 
-At [[Ghazwat al-Ḥudaybiyah|al-Ḥudaybiyah]], [[ʿUrwah b. Masʿūd al-Thaqafī]] reminded Quraysh that he had once called the people of ʿUkāẓ to march out, and that when they held back he had come to them himself with his family and those who obeyed him.[^bukh2731] When he learned there that the man guarding the Prophet ﷺ was his nephew [[al-Mughīrah b. Shuʿbah]], he reproached him for his act of treachery at ʿUkāẓ.[^s5.44]
+At [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]], [[ʿUrwah b. Masʿūd al-Thaqafī]] reminded Quraysh that he had once called the people of ʿUkāẓ to march out, and that when they held back he had come to them himself with his family and those who obeyed him.[^bukh2731] When he learned there that the man guarding the Prophet ﷺ was his nephew [[al-Mughīrah b. Shuʿbah]], he reproached him for his act of treachery at ʿUkāẓ.[^s5.44]
 
 ## References
 

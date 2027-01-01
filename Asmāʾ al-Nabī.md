@@ -9,7 +9,7 @@ tags:
   - topic
   - shamail
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (1:400–412, 416–417, 536–537); Ṣaḥīḥ al-Bukhārī, nos. 110, 3532, 4896; Ṣaḥīḥ Muslim, nos. 2354, 2355"
+primary_source: "[[Subul al-Hudā war-Rashād]] (1:400–412, 416–417, 536–537); Ṣaḥīḥ al-Bukhārī, nos. 110, 3532, 3533, 4896; Ṣaḥīḥ Muslim, nos. 2354, 2355"
 ---
 
 # Asmāʾ al-Nabī (أسماء النبي ﷺ)
@@ -40,7 +40,9 @@ Scholars said that the abundance of names points to the greatness of the one nam
 
 *Muḥammad* is both a proper name and a description in his case ﷺ.[^s1.407] It is originally a passive participle from *ḥamd* (praise),[^s1.407] meaning the one who is praised time after time, or in whom the praiseworthy qualities are complete. It is the best known and greatest of his names.[^s1.408] Asked why he had given him this name rather than one of his forefathers' names, [[ʿAbd al-Muṭṭalib]] is reported to have said: "I wanted Allāh to praise him in heaven and people to praise him on earth."[^s1.411] [[Ḥassān b. Thābit]] ﵁ said in verse that Allāh derived it for him from His own name: the Lord of the Throne is Maḥmūd and this is Muḥammad.[^s1.408] A verse to this effect is also reported from [[Abū Ṭālib]].[^s1.408]
 
-Among the properties attributed to the name is that an unbeliever's entry into Islam requires the words "Muḥammad is the Messenger of Allāh", and "Aḥmad" does not suffice; al-Ḥalīmī allowed it if Abū al-Qāsim is joined to it. It is likewise this name that must be said in the *tashahhud* and the sermon. It has four letters, corresponding to the name of Allāh, who joined it with His own name. It is also said that the numerical values of its letters yield the number of the messengers, 313, and that Adam is given a *kunyah* from it in Paradise.[^s1.408] Further reports say that the devils were made subject to Sulaymān by mention of him ﷺ, and that Nūḥ's ship sailed by his name.[^s1.408][^s1.409] Various meanings have been proposed for its letters, and it is said that their shape matches the human form;[^s1.409] al-Ṣāliḥī found this contrived.[^s1.409] It is narrated from Wahb b. Munabbih that an Israelite who had disobeyed Allāh for a hundred years was forgiven because, whenever he opened the Torah and saw the name of Muḥammad ﷺ, he kissed it and put it to his eyes.[^s1.411][^s1.412]
+[[Abū Hurayrah]] ﵁ narrated that the Messenger of Allāh ﷺ said: "Are you not amazed at how Allāh turns away from me the abuse and curses of [[Quraysh]]? They abuse a Mudhammam (blameworthy one) and curse a Mudhammam, while I am Muḥammad."[^bukh3533]
+
+Among the properties attributed to the name is that an unbeliever's entry into Islam requires the words "Muḥammad is the Messenger of Allāh", and "Aḥmad" does not suffice; al-Ḥalīmī allowed it if Abū al-Qāsim is joined to it. It is likewise this name that must be said in the *tashahhud* and the sermon. It has four letters, corresponding to the name of Allāh, who joined it with His own name. It is also said that the numerical values of its letters yield the number of the messengers, 313, and that Adam is given a *kunyah* from it in Paradise.[^s1.408] Ibn al-ʿImād said in *Kashf al-Asrār* that the devils were made subject to Sulaymān by mention of him ﷺ, and that Nūḥ's ship sailed by his name.[^s1.408][^s1.409] Various meanings have been proposed for its letters, and it is said that their shape matches the human form;[^s1.409] al-Ṣāliḥī found this contrived.[^s1.409] It is narrated from Wahb b. Munabbih that an Israelite who had disobeyed Allāh for a hundred years was forgiven because, whenever he opened the Torah and saw the name of Muḥammad ﷺ, he kissed it and put it to his eyes.[^s1.411][^s1.412]
 
 ### Others named Muḥammad
 
@@ -81,6 +83,7 @@ Many scholars devoted works to the names, and some put them into verse, among th
 
 [^bukh110]: *Ṣaḥīḥ al-Bukhārī*, no. 110.
 [^bukh3532]: *Ṣaḥīḥ al-Bukhārī*, no. 3532.
+[^bukh3533]: *Ṣaḥīḥ al-Bukhārī*, no. 3533.
 [^bukh4896]: *Ṣaḥīḥ al-Bukhārī*, no. 4896.
 [^musl2354]: *Ṣaḥīḥ Muslim*, no. 2354.
 [^musl2354b]: *Ṣaḥīḥ Muslim*, no. 2354, editor's note (taḥqīq), from Ibn al-Aʿrābī.

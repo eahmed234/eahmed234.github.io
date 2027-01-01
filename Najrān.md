@@ -19,11 +19,11 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (6:232, 320, 415–422); Ṣaḥ
 
 *A town of al-Yaman, home of Christians and of Banū al-Ḥārith b. Kaʿb*
 
-Najrān is a town of al-Yaman that was a dwelling of Christians.[^s2.422][^s5.295] In the time of the Prophet ﷺ its Christian leaders came to him in [[Madīnah]] and made peace with him,[^bukh4380][^s6.416][^s6.420] and in the year 10 AH Banū al-Ḥārith b. Kaʿb of Najrān accepted Islam at the hands of [[Khālid b. al-Walīd]] ﵁.[^s6.232]
+Najrān is a town of al-Yaman that was a dwelling of Christians.[^s2.422][^s5.295] In the time of the Prophet ﷺ its Christian leaders came to him in [[al-Madīnah al-Munawwarah|Madīnah]] and made peace with him,[^bukh4380][^s6.416][^s6.420] and in the year 10 AH Banū al-Ḥārith b. Kaʿb of Najrān accepted Islam at the hands of [[Khālid b. al-Walīd]] ﵁.[^s6.232]
 
 ## Location
 
-Najrān lies between [[Makkah]] and al-Yaman, about seven stages from [[Makkah al-Mukarramah|Makkah]].[^s2.422] It was named after Najrān b. Zayd b. Sabaʾ and was conquered in the year 10 AH, and al-Madān was an idol there.[^s6.232] One report describes its valley as a day's journey long for a fast rider, with seventy-three villages and a hundred thousand fighting men.[^s6.416]
+Najrān lies between [[Makkah al-Mukarramah|Makkah]] and al-Yaman, about seven stages from [[Makkah al-Mukarramah|Makkah]].[^s2.422] It was named after Najrān b. Zayd b. Sabaʾ and was conquered in the year 10 AH, and al-Madān was an idol there.[^s6.232] One report describes its valley as a day's journey long for a fast rider, with seventy-three villages and a hundred thousand fighting men.[^s6.416]
 
 ## Before the hijrah
 

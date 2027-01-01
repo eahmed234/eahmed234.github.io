@@ -40,9 +40,13 @@ The [[Ghazwat Dhī Qarad|expedition]] that followed is placed by [[al-Bukhārī]
 
 [[Sahl b. Saʿd al-Sāʿidī|Sahl b. Saʿd]] ﵁ related that the Messenger of Allāh ﷺ asked a woman to have her slave, a carpenter, make him pieces of wood to sit on when he addressed the people, and the man made them from the tamarisk (*ṭarfāʾ*) of al-Ghābah.[^bukh917] In another report the pulpit was of the *athl* of al-Ghābah.[^bukh377]
 
+## At al-Khandaq
+
+When the polytheists arrived for [[Ghazwat al-Khandaq|al-Khandaq]], Ghaṭafān turned their camels out to al-Ghābah, among its *athl* and tamarisk (*ṭarfāʾ*). The people had reaped their crops a month before and brought in their harvest and straw, and Ghaṭafān's horses nearly perished.[^s4.372]
+
 ## The man of Jusham
 
-According to Ibn Isḥāq, a man of Banū Jusham came and settled with his people at al-Ghābah, intending to gather Qays for war on the Messenger of Allāh ﷺ. The Prophet ﷺ sent [[ʿAbdullāh b. Abī Ḥadrad]] ﵁ with two other Muslims to bring news of him.[^s6.185] Ibn Abī Ḥadrad lay in ambush by the encampment, shot its chief, Rifāʿah b. Qays, and with his two companions drove off many camels, sheep and goats.[^s6.186]
+According to Ibn Isḥāq, a man of Banū Jusham came and settled with his people at al-Ghābah, intending to gather Qays for war on the Messenger of Allāh ﷺ. The Prophet ﷺ sent [[ʿAbdullāh b. Abī Ḥadrad]] ﵁ with two other Muslims to bring news of him.[^s6.185] Ibn Abī Ḥadrad lay in ambush by the encampment, shot its chief, Rifāʿah, and with his two companions drove off many camels, sheep and goats.[^s6.186]
 
 Al-Wāqidī counts Ibn Abī Ḥadrad's expedition and that of [[Abū Qatādah al-Anṣārī|Abū Qatādah]] ﵁ to Khaḍirah as one, whereas *al-ʿUyūn* treats them as two.[^s6.187]
 
@@ -71,6 +75,7 @@ Abū Dhuʾayb al-Hudhalī related that news reached him that the Prophet ﷺ was
 [^musl1806]: *Ṣaḥīḥ Muslim*, no. 1806.
 [^i2.337]: *al-Iṣābah*, no. 2438 (2:336–337).
 [^i8.86]: *al-Iṣābah*, no. 11053 (8:86), from Abū ʿUmar.
+[^s4.372]: *Subul al-Hudā*, 4:372.
 [^s5.95]: *Subul al-Hudā*, 5:95.
 [^s5.106]: *Subul al-Hudā*, 5:106.
 [^s5.107]: *Subul al-Hudā*, 5:107.

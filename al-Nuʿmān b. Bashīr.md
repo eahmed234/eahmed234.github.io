@@ -64,7 +64,9 @@ He further related, in a letter to Umm ʿAbdullāh bint Abī Hāshim, that [[Zay
 
 ## Under ʿUthmān, ʿAlī and Muʿāwiyah
 
-Muʿāwiyah sent him with a letter to ʿĀʾishah.[^b10.295] In a report with a weak and broken chain, he went with [[Ḥassān b. Thābit]] and [[Kaʿb b. Mālik]] to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and debated with him about the matter of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁; they then went to Muʿāwiyah, who treated them with honour.[^i5.458]
+When [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ was killed, al-Nuʿmān took his blood-stained shirt, with the fingers Nāʾilah had lost in shielding him, to Muʿāwiyah in al-Shām, who displayed the shirt on the pulpit and called on the people to avenge him.[^b10.425]
+
+Muʿāwiyah sent him with a letter to ʿĀʾishah.[^b10.295] In a report with a weak and broken chain, he went with [[Ḥassān b. Thābit]] and [[Kaʿb b. Mālik]] to [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ and debated with him about the matter of ʿUthmān ﵁; they then went to Muʿāwiyah, who treated them with honour.[^i5.458]
 
 In 39 Muʿāwiyah sent him with two thousand horsemen to ʿAyn al-Tamr, where Mālik b. Kaʿb was posted with a thousand horsemen as a garrison for ʿAlī. When they heard of the Syrians' approach, Mālik's men scattered from him until only a hundred remained. These fought fiercely against al-Nuʿmān's force, and when fifty men arrived to reinforce them, the Syrians took them for a great army and fled.[^b10.674]
 
@@ -124,6 +126,7 @@ He was in al-Shām when Yazīd died.[^i6.347] After Muʿāwiyah b. Yazīd was ma
 [^b9.056]: *al-Bidāyah wa-l-Nihāyah*, 9:56.
 [^b9.057]: *al-Bidāyah wa-l-Nihāyah*, 9:57.
 [^b10.295]: *al-Bidāyah wa-l-Nihāyah*, 10:295, from Aḥmad.
+[^b10.425]: *al-Bidāyah wa-l-Nihāyah*, 10:425.
 [^b10.674]: *al-Bidāyah wa-l-Nihāyah*, 10:674–675.
 [^b11.344]: *al-Bidāyah wa-l-Nihāyah*, 11:344.
 [^b11.466]: *al-Bidāyah wa-l-Nihāyah*, 11:466.

@@ -22,7 +22,7 @@ Hawdhah b. ʿAlī al-Ḥanafī was the chief of [[al-Yamāmah]].[^i3.136] The Pr
 
 ## Before the letter
 
-Ḍubāʿah bint ʿĀmir, who was an early convert to Islām in [[Makkah]] and emigrated, had been the wife of Hawdhah.[^s11.234]
+Ḍubāʿah bint ʿĀmir, who was an early convert to Islām in [[Makkah al-Mukarramah|Makkah]] and emigrated, had been the wife of Hawdhah.[^s11.234]
 
 ʿĀmir b. Salamah al-Ḥanafī, who accepted Islām late in the Prophet's ﷺ life, related that the Prophet ﷺ had come to his people at the fairs three years running, asking them to protect him so that he could deliver his Lord's message. When ʿĀmir returned to Hajar after the first of these years, Hawdhah asked him whether there had been any news at the season. ʿĀmir told him of a man of [[Quraysh]], of Banū ʿAbd al-Muṭṭalib, who was going round the tribes calling them to Allāh alone. Hawdhah said that this man's cause would prevail over the place where they were, and beyond it. When ʿĀmir came to Hajar the second year, Hawdhah asked what the man had done, and ʿĀmir answered that he had seen him in the same state as the year before.[^s2.453]
 

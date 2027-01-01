@@ -10,7 +10,7 @@ tags:
   - topic
   - shamail
   - unverified
-primary_source: "[[Subul al-Hudā war-Rashād]] (12:95–99, 118–132, 146–148, 165–170); Ṣaḥīḥ al-Bukhārī, nos. 5678, 5680, 5684, 5688, 5707, 5723, 5728, 5735, 5737–5740, 6412; Ṣaḥīḥ Muslim, nos. 2186, 2188, 2195, 2197, 2198, 2204, 2215, 2216"
+primary_source: "[[Subul al-Hudā war-Rashād]] (12:95–99, 118–132, 146–148, 165–170); Ṣaḥīḥ al-Bukhārī, nos. 5678, 5680, 5684, 5688, 5707, 5708, 5723, 5728, 5735, 5737–5740, 5743, 5769, 6412; Ṣaḥīḥ Muslim, nos. 2186, 2188, 2195, 2197, 2198, 2204, 2215, 2216"
 ---
 
 # Ṭibb al-Nabī (طب النبي ﷺ)
@@ -85,6 +85,10 @@ He said that on the night of his [[al-Isrāʾ wal-Miʿrāj|Night Journey]], the 
 
 "Fever is from the raging heat of Hell," he said, "so put it out with water."[^bukh5723]
 
+### ʿAjwah dates and truffles
+
+He said: "Whoever takes seven *ʿajwah* dates in the morning, neither poison nor sorcery harms him that day."[^bukh5769] He also said: "Truffles are of the manna, and their water is a cure for the eye."[^bukh5708]
+
 ## The fly
 
 Abū Hurayrah reported: "When a fly falls into the vessel of one of you, let him dip it wholly and then throw it out, for in one of its wings is a cure and in the other a disease." In one wording, the fly guards itself with the wing that carries the disease.[^s12.130] None of the reports says which wing holds the cure; one scholar, having watched the fly guard itself with its left wing, concluded that it is in the right.[^s12.131] Another report, with a passable chain, says that a fly lives mostly forty nights and that all flies are in the Fire except the bee.[^s12.131]
@@ -96,6 +100,8 @@ Abū Hurayrah reported: "When a fly falls into the vessel of one of you, let him
 ### Incantation
 
 He commanded ʿĀʾishah to seek incantation against the evil eye.[^bukh5738][^musl2195] Seeing a girl with a discolouration (*safʿah*) on her face in Umm Salamah's house, he said: "Seek incantation for her, for she has the glance."[^bukh5739][^musl2197] He asked [[Asmāʾ bint ʿUmays]] ﵂ why his brother's sons were thin; she said that the evil eye was quick to affect them, and he told her to treat them with incantation.[^musl2198] [[ʿUbādah b. al-Ṣāmit|ʿUbādah]] ﵁ had treated the "sting of the evil eye" with an incantation before Islam; the Prophet ﷺ asked to hear it and said there was no harm in using it.[^s12.167] [[Jibrīl]] treated the Prophet ﷺ in illness with the words: "In the name of Allāh I treat you, from everything that harms you, from the evil of every soul or envious eye; may Allāh heal you."[^musl2186]
+
+The Prophet ﷺ used to seek refuge for some of his family, wiping with his right hand and saying: "O Allāh, Lord of people, remove the harm; heal him, for You are the Healer; there is no healing but Your healing, a healing that leaves no sickness."[^bukh5743]
 
 In the illness of which he died, the Prophet ﷺ used to blow over himself with *al-Muʿawwidhāt*; when he grew heavy, ʿĀʾishah blew over him with them and wiped him with his own hand for its blessing.[^bukh5735] One of his Companions recited *al-Fātiḥah*, for some sheep, over a man who had been stung, and the man recovered.[^bukh5737] When the others objected to taking a wage for the Book of Allāh, the Prophet ﷺ said: "The thing you have most right to take a wage for is the Book of Allāh."[^bukh5737]
 
@@ -124,6 +130,7 @@ Al-Māzarī said that the majority took the report on the reality of the evil ey
 [^bukh5684]: *Ṣaḥīḥ al-Bukhārī*, no. 5684.
 [^bukh5688]: *Ṣaḥīḥ al-Bukhārī*, no. 5688; the explanation of the two words is Ibn Shihāb's.
 [^bukh5707]: *Ṣaḥīḥ al-Bukhārī*, no. 5707.
+[^bukh5708]: *Ṣaḥīḥ al-Bukhārī*, no. 5708.
 [^bukh5723]: *Ṣaḥīḥ al-Bukhārī*, no. 5723.
 [^bukh5728]: *Ṣaḥīḥ al-Bukhārī*, no. 5728.
 [^bukh5735]: *Ṣaḥīḥ al-Bukhārī*, no. 5735.
@@ -131,6 +138,8 @@ Al-Māzarī said that the majority took the report on the reality of the evil ey
 [^bukh5738]: *Ṣaḥīḥ al-Bukhārī*, no. 5738.
 [^bukh5739]: *Ṣaḥīḥ al-Bukhārī*, no. 5739.
 [^bukh5740]: *Ṣaḥīḥ al-Bukhārī*, no. 5740.
+[^bukh5743]: *Ṣaḥīḥ al-Bukhārī*, no. 5743.
+[^bukh5769]: *Ṣaḥīḥ al-Bukhārī*, no. 5769.
 [^bukh6412]: *Ṣaḥīḥ al-Bukhārī*, no. 6412.
 [^musl2186]: *Ṣaḥīḥ Muslim*, no. 2186.
 [^musl2188]: *Ṣaḥīḥ Muslim*, no. 2188.

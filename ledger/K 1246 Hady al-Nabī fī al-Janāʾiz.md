@@ -1,6 +1,6 @@
 # Hady al-Nabī fī al-Janāʾiz — *Ṣaḥīḥ al-Bukhārī* and *Ṣaḥīḥ Muslim*
 
-- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315 (each number in full, with the editors' notes).
+- pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1343, 1344, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315 (each number in full, with the editors' notes).
 - taḥqīq: editors' notes in Muslim on 964, 968 and 974; other word glosses left out.
 - feeds: Hady al-Nabī fī al-Janāʾiz, Faḍālah b. ʿUbayd
 - skipped: isnāds; chapter headings printed under a number; K 4, 5, 6, 6511 and M 662, 666, 669 (not about this subject).
@@ -108,6 +108,18 @@ Samurah b. Jundab said: I prayed behind the Prophet ﷺ over a woman who had die
 ### K1335.01 · matn · plain
 > صليت خلف ابن عباس رضي الله عنهما على جنازة، فقرأ بفاتحة الكتاب. قال: ليعلموا أنها سنة
 Ṭalḥah b. ʿAbdillāh b. ʿAwf said: I prayed behind Ibn ʿAbbās over a dead person, and he recited the Opening of the Book; he said: "So that they may know that it is a sunnah."
+
+### K1343.01 · matn · plain
+> كان النبي صلى الله عليه وآله وسلم يجمع بين الرجلين من قتلى أحد في ثوب واحد، ثم يقول: أيهم أكثر أخذا للقرآن؟. فإذا أشير له إلى أحدهما قدمه في اللحد
+Jābir b. ʿAbdillāh said: the Prophet ﷺ used to put two of those killed at Uḥud together in one cloth and then ask, "Which of them took more of the Qurʾān?"; when one of the two was pointed out to him he put him first in the niche.
+
+### K1343.02 · matn · plain
+> وأمر بدفنهم في دمائهم، ولم يغسلوا، ولم يصل عليهم
+He ordered them buried in their blood; they were not washed, and no prayer was said over them.
+
+### K1344.01 · matn · plain
+> أن النبي صلى الله عليه وآله وسلم خرج يوما فصلى على أهل أحد صلاته على الميت، ثم انصرف إلى المنبر
+The Prophet ﷺ went out one day and prayed over the people of Uḥud his prayer over the dead, then went to the pulpit.
 
 ### K1362.01 · matn · plain
 > عن علي رضي الله عنه قال: «كنا في جنازة في بقيع الغرقد، فأتانا النبي صلى الله عليه وآله وسلم، فقعد وقعدنا حوله، ومعه مخصرة، فنكس، فجعل ينكت بمخصرته

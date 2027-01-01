@@ -18,11 +18,11 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (8:349–370, 375–383); Ṣa�
 
 *The Prophet's ﷺ way with the sick, the dying and the dead*
 
-The [[Muḥammad b. ʻAbdullah|Prophet Muḥammad]] ﷺ visited the sick and followed the funerals of his Companions.[^s8.349] He wept at deaths, and said that Allāh does not punish for the tears of the eye or the grief of the heart, but for what the tongue says, or else shows mercy.[^bukh1304] In the funeral prayer he said four *takbīr*s[^bukh1245] and asked Allāh to forgive the dead.[^musl963] After a burial he told those present to ask forgiveness for the dead man,[^s8.381] and when Jaʿfar was killed he told people to make food for the bereaved family.[^s8.383]
+The [[Muḥammad b. ʻAbdullah|Prophet Muḥammad]] ﷺ visited the sick and followed the funerals of his Companions.[^s8.349] He wept at deaths,[^bukh1303][^s8.357] and said that Allāh does not punish for the tears of the eye or the grief of the heart, but for what the tongue says, or else shows mercy.[^bukh1304] In the funeral prayer he asked Allāh to forgive the dead,[^musl963] and in the one over the Najāshī he said four *takbīr*s.[^bukh1245] After a burial he told those present to ask forgiveness for the dead man,[^s8.381] and when Jaʿfar was killed he told people to make food for the bereaved family.[^s8.383]
 
 ## Visiting the sick
 
-[[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ said in a sermon that they had kept the Prophet's ﷺ company at home and on journeys, and that he used to visit their sick, follow their funerals and share with them what was little and what was much.[^s8.349] If he missed one of his Companions for three days he asked after him: he prayed for him if he was away, visited him if he was at home, and paid him a sick visit if he was ill.[^s8.351] He also visited the poor and asked after them.[^s8.351] A report that he did not visit a sick person until after three days[^s8.351] has in its chain a narrator who is weak in ḥadīth.[^s8.351t]
+[[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ said in a sermon that they had kept the Prophet's ﷺ company at home and on journeys, and that he used to visit their sick, follow their funerals and share with them what was little and what was much.[^s8.349] If he missed one of his Companions for three days he asked after him: he prayed for him if he was away, visited him if he was at home, and paid him a sick visit if he was ill.[^s8.351] He also visited the poor and asked after them.[^s8.351] A report that he did not visit a sick person until after three days[^s8.351] has in its chain a narrator who is weak in ḥadīth and was abandoned (*matrūk*) for his heedlessness.[^s8.351t]
 
 [[Jābir b. ʿAbdillāh|Jābir]] ﵁ said that the Prophet ﷺ came to visit him riding neither a mule nor a workhorse,[^bukh5664] and in another wording that he came walking, with [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁, when Jābir was among [[Banū Salimah]].[^s8.351] When he asked which of those with him would visit [[Saʿd b. ʿUbādah]] ﵁, some ten and more rose with him and walked over the salt flats without sandals, leather socks, caps or shirts.[^musl925] Among others he visited were [[ʿUbādah b. al-Ṣāmit]],[^s8.349] Umm al-ʿAlāʾ,[^s8.350] and [[Zayd b. Arqam]] ﵁, who had an inflammation of the eyes.[^s8.351] It is also reported that he visited [[ʿAbdullāh b. Rawāḥah]] ﵁.[^s8.349] A report with a weak narrator names [[Salmān al-Fārisī|Salmān]] ﵁ too.[^s8.353][^s8.353t] Al-Sāʾib b. Yazīd ﵁ was carried to him with a complaint, and he spent the night treating him with *ruqyah* (healing recitation) from the Qurʾān, blowing on him with it.[^s8.352] Al-Ṭabarānī's transmission of this report has a weak narrator.[^s8.352t]
 
@@ -84,6 +84,8 @@ When a man who had killed himself with arrowheads was brought to him, he did not
 
 ## Burial
 
+Of those killed at Uḥud he put two men together in one cloth, asked which of them knew more of the Qurʾān and placed that one first in the niche. He ordered them buried in their blood; they were not washed, and no prayer was said over them.[^bukh1343] In another report he went out one day and prayed over the people of Uḥud as he prayed over the dead, then went to the pulpit.[^bukh1344]
+
 He ordered that graves be dug wide and well.[^s8.377] At the funeral of a man of the Anṣār he sat at the grave and told the digger to widen it at the head and at the feet.[^s8.377] [[al-Barāʾ b. ʿĀzib]] ﵄ told of a funeral of a man of the Anṣār where the niche had not yet been cut: he sat with his Companions around him as still as though birds were on their heads, scored the ground with a stick and said two or three times, "We seek refuge with Allāh from the punishment of the grave."[^s8.378] He said, "The niche (*laḥd*) is for us and the trench (*shaqq*) is for others."[^s8.378]
 
 When a dead person was placed in the grave he said, "In the name of Allāh, and by Allāh, and upon the religion of the Messenger of Allāh," or "the *sunnah* of the Messenger of Allāh".[^s8.379] When Umm Kulthūm was laid in her grave he recited, "From it We created you, into it We return you, and from it We shall bring you out another time," threw clods to those inside to fill the gaps between the bricks, and said that this was of no effect but comforted the living.[^s8.379] The chain of that report is weak.[^s8.379t]
@@ -125,6 +127,8 @@ When news came of Jaʿfar's death he said, "Make food for the family of Jaʿfar,
 [^bukh1335]: *Ṣaḥīḥ al-Bukhārī*, no. 1335.
 [^bukh1337]: *Ṣaḥīḥ al-Bukhārī*, no. 1337.
 [^bukh1342]: *Ṣaḥīḥ al-Bukhārī*, no. 1342.
+[^bukh1343]: *Ṣaḥīḥ al-Bukhārī*, no. 1343.
+[^bukh1344]: *Ṣaḥīḥ al-Bukhārī*, no. 1344.
 [^bukh1356]: *Ṣaḥīḥ al-Bukhārī*, no. 1356.
 [^bukh1362]: *Ṣaḥīḥ al-Bukhārī*, no. 1362.
 [^bukh5656]: *Ṣaḥīḥ al-Bukhārī*, no. 5656.

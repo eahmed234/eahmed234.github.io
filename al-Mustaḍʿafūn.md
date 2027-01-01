@@ -5,7 +5,7 @@ aliases:
   - "The Oppressed Believers of Makkah"
   - "al-Mustadafun"
 type: group
-territory: "[[Makkah]]"
+territory: "[[Makkah al-Mukarramah|Makkah]]"
 notable_members:
   - "[[Bilāl b. Rabāḥ]]"
   - "[[Khabbāb b. al-Aratt]]"
@@ -27,7 +27,7 @@ primary_source: "[[Subul al-Hudā war-Rashād]] (2:357–362); Ṣaḥīḥ al-B
 
 *The believers in Makkah who were counted weak and persecuted for their faith*
 
-**Al-Mustaḍʿafūn** ("those deemed weak") were Muslims in [[Makkah]] whom [[Quraysh]] found weak and tormented to turn them from their religion, by imprisonment, beating, hunger, thirst and exposure on the burning ground in the fierce heat. Some gave way under the severity of the trial, and others held firm and were preserved by Allāh.[^s2.357] Those named among them include [[Bilāl b. Rabāḥ|Bilāl]], [[Khabbāb b. al-Aratt|Khabbāb]], [[Ṣuhayb b. Sinān|Ṣuhayb]], [[ʿĀmir b. Fuhayrah]], [[Abū Fukayhah]], the family of [[ʿAmmār b. Yāsir|ʿAmmār]] and several women, and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ bought a number of them and set them free.[^s2.357][^s2.358][^s2.359][^s2.360][^s2.361]
+**Al-Mustaḍʿafūn** ("those deemed weak") were Muslims in [[Makkah al-Mukarramah|Makkah]] whom [[Quraysh]] found weak and tormented to turn them from their religion, by imprisonment, beating, hunger, thirst and exposure on the burning ground in the fierce heat. Some gave way under the severity of the trial, and others held firm and were preserved by Allāh.[^s2.357] Those named among them include [[Bilāl b. Rabāḥ|Bilāl]], [[Khabbāb b. al-Aratt|Khabbāb]], [[Ṣuhayb b. Sinān|Ṣuhayb]], [[ʿĀmir b. Fuhayrah]], [[Abū Fukayhah]], the family of [[ʿAmmār b. Yāsir|ʿAmmār]] and several women, and [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ bought a number of them and set them free.[^s2.357][^s2.358][^s2.359][^s2.360][^s2.361]
 
 ## The persecution
 

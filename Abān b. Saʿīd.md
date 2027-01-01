@@ -29,7 +29,7 @@ primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (1:16
 
 *The Umayyad Companion who gave ʿUthmān protection at al-Ḥudaybiyah*
 
-**Abān b. Saʿīd b. al-ʿĀṣ b. Umayyah b. ʿAbd Manāf al-Qurashī al-Umawī** ﵁ was a Companion of the Prophet ﷺ from [[Quraysh]] who, before accepting Islam, gave [[ʿUthmān b. ʿAffān]] ﵁ protection in [[Makkah]] at the time of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. He later commanded an expedition for the Prophet ﷺ and was over [[al-Baḥrayn]] when the Prophet ﷺ died.[^i1.168][^i1.169]
+**Abān b. Saʿīd b. al-ʿĀṣ b. Umayyah b. ʿAbd Manāf al-Qurashī al-Umawī** ﵁ was a Companion of the Prophet ﷺ from [[Quraysh]] who, before accepting Islam, gave [[ʿUthmān b. ʿAffān]] ﵁ protection in [[Makkah al-Mukarramah|Makkah]] at the time of [[Ṣulḥ al-Ḥudaybiyah|al-Ḥudaybiyah]]. He later commanded an expedition for the Prophet ﷺ and was over [[al-Baḥrayn]] when the Prophet ﷺ died.[^i1.168][^i1.169]
 
 ## Family
 

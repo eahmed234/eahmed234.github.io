@@ -31,7 +31,7 @@ He was Kulthūm b. al-Hidm b. Imriʾ al-Qays b. al-Ḥārith b. Zayd b. ʿUbayd 
 
 On reaching Madīnah at the [[al-Hijrah ilā al-Madīnah|Hijrah]], the Prophet ﷺ turned to the right with those who had come out to meet him, until he alighted with them at Qubāʾ, in the upper part of Madīnah, among [[Banū ʿAmr b. ʿAwf]], with Kulthūm. It is said that Kulthūm was still a polytheist at the time, a view that Muḥammad b. al-Ḥasan b. Zabālah asserts.[^s3.266] When the Prophet ﷺ had alighted with him, Kulthūm called to a *ghulām* (a boy or servant) of his, "O Najīḥ!" The Prophet ﷺ took the name as a good omen and said: "You have succeeded (*anjaḥta*), O [[Abū Bakr al-Ṣiddīq|Abū Bakr]]."[^s3.267][^i6.334]
 
-[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ stayed on in [[Makkah]] for some days to return the deposits that had been left with the Prophet ﷺ. He then joined him at Qubāʾ and also lodged with Kulthūm.[^s3.267]
+[[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ stayed on in [[Makkah al-Mukarramah|Makkah]] for some days to return the deposits that had been left with the Prophet ﷺ. He then joined him at Qubāʾ and also lodged with Kulthūm.[^s3.267]
 
 Kulthūm had a *mirbad*, a place where dates are spread to dry. The Prophet ﷺ took it from him, laid foundations there and built it as a mosque, the [[Qubāʾ|mosque of Qubāʾ]].[^s3.267]
 
