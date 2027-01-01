@@ -4744,3 +4744,12 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S12.121.01, S12.122.06 — Ṭāriq b. Suwayd on 12:121, Suwayd b. Ṭāriq on 12:122; reading taken: each as printed
 - 2027-01-01 · ledger · S12.128.10 — the gloss of «الصحة» is garbled; reading taken: health is the opposite of sickness
 - 2027-01-01 · ledger · S12.130.03 — «وروى العقيلي نحوه عن أنس» has an unclear referent; reading taken: the sun-heated water report
+- 2027-01-01 · ledger · S12.165.05 — «وروى ابن قانع عن أبيه» does not say whose father; reading taken: "from his father", unidentified
+- 2027-01-01 · ledger · S12.166.08 — «استرقوا لها» has no antecedent here and is printed twice; reading taken: "for her", unidentified
+- 2027-01-01 · ledger · S12.167.06 — «ابن معين» among the collectors and a missing name «[...]» in one chain; reading taken: as printed
+- 2027-01-01 · ledger · S12.168.02 — «غير رابح معك» looks like a misprint; reading taken: "is not going with you"
+- 2027-01-01 · ledger · S12.168.06 — «من حلقه» perhaps for «من خلفه»; reading taken: the phrase is not rendered
+- 2027-01-01 · ledger · S12.169.02 — «ينشاب» is garbled; reading taken: the example is left untranslated
+- 2027-01-01 · ledger · S12.169.07 — «يحتسمه» for «يحتشمه»; reading taken: "before whom he is bashful"
+- 2027-01-01 · ledger · S12.170.04 — the editors' note on the bracketed name, «في أشهر بن ربيع», is garbled; reading taken: Sahl b. Ḥunayf as bracketed in the matn
+- 2027-01-01 · ledger · S12.170.10 — Al-Māzarī's «مما يمكن تعليله» seems at odds with the argument; reading taken: as printed
