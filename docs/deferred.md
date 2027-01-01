@@ -5326,3 +5326,6 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · S6.314.11 — «ملكية» printed where the same page has «مليكة»; reading taken: Mulaykah
 - 2027-01-01 · ledger · S6.315.04 — «بقدح» may be an arrow-shaft or a cup; reading taken: arrow-shaft, since he taps the growth with it
 - 2027-01-01 · ledger · S6.315.05 — «وقال له» names no speaker for the request for the valley of Ḥardān; reading taken: "he said to him", no speaker named
+- 2027-01-01 · rewrite · S6.314.04 — mothers' tribe printed «جعفري»; reading taken: the note says "of Banū Ḥarīm" and omits the further affiliation
+- 2027-01-01 · rewrite · S6.315.05 — speaker of the request for the valley unnamed; reading taken: "He was then asked"
+- 2027-01-01 · rewrite · S6.315.08 — whether «والإسناد واه بمرة» grades this report's chain or that of the reports in the chapter on Āminah's death; reading taken: stated with the words «وأمي مع أمكما», without saying which chain
