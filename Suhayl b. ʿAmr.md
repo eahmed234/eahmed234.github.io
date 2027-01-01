@@ -81,7 +81,7 @@ At [[al-Ḥudaybiyah]] Quraysh sent Suhayl with [[Ḥuwayṭib b. ʿAbd al-ʿUzz
 
 Suhayl asked for a document to be written. He objected to "al-Raḥmān", which he said he did not know, and had "In Your name, O Allāh" written instead.[^bukh2731][^musl1784] He also refused "the Messenger of Allāh", saying that had Quraysh known him to be so they would not have barred him from the House or fought him, and had "Muḥammad b. ʿAbdillāh" written. He would not let the Muslims perform *ṭawāf* that year, lest the Arabs say Quraysh had been forced.[^bukh2731] He also required that any man of Quraysh who came to the Prophet ﷺ be returned, even if he followed his religion, and would make terms on no other condition.[^bukh2731][^bukh4180]
 
-While this was going on, Abū Jandal arrived hobbling in his fetters and threw himself among the Muslims.[^bukh2731] His father had bound him in iron and imprisoned him, and on seeing him struck his face with a thorn branch.[^s5.55] Suhayl declared that he would then make no settlement at all, and when the Prophet ﷺ asked him to let him have Abū Jandal, he refused. Mikraz said they had granted him.[^bukh2731] Mikraz and Ḥuwayṭib took Abū Jandal into a tent and protected him, and his father left off him.[^s5.55] ʿAbdullāh b. Suhayl was among the witnesses to the document.[^s5.56]
+While this was going on, Abū Jandal arrived hobbling in his fetters and threw himself among the Muslims.[^bukh2731] His father had bound him in iron and imprisoned him, and on seeing him struck his face with a thorn branch.[^s5.55] Suhayl declared that he would then make no settlement at all, and when the Prophet ﷺ asked him to let him have Abū Jandal, he refused. Mikraz said they had granted him.[^bukh2731] Mikraz and Ḥuwayṭib took Abū Jandal into a tent and protected him, and his father left off him.[^s5.55] The Prophet ﷺ returned Abū Jandal to his father that day.[^bukh4180] ʿAbdullāh b. Suhayl was among the witnesses to the document.[^s5.56]
 
 When the camel of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], which the Prophet ﷺ had brought for sacrifice, strayed to Makkah, some there refused to give it up until Suhayl ordered them to hand it over.[^s5.57] Abū Jandal later escaped and joined [[Abū Baṣīr (ʿUtbah b. Asīd)|Abū Baṣīr]] ﵁ on the coast.[^bukh2731] When Suhayl heard that Abū Baṣīr had killed a man of Banū ʿĀmir, it weighed heavily on him.[^s5.62]
 
@@ -90,6 +90,8 @@ When the camel of [[Abū Jahl (ʿAmr b. Hishām)|Abū Jahl]], which the Prophet 
 During [[ʿUmrat al-Qaḍāʾ]], Suhayl and men with him covered their faces when they heard [[Bilāl b. Rabāḥ|Bilāl]] ﵁ call from above the Kaʿbah.[^s5.193] At noon on the fourth day he came with Ḥuwayṭib to tell the Prophet ﷺ that his term had ended and he must leave. [[Saʿd b. ʿUbādah]] ﵁ answered them angrily; the Prophet ﷺ smiled and told Saʿd not to hurt people who had visited them in their camp.[^s5.194]
 
 ## The Conquest of Makkah and his Islam
+
+Al-Ḥārith b. Hishām and [[ʿAbdullāh b. Abī Rabīʿah]] reproached Suhayl, Ṣafwān and ʿIkrimah for having helped Banū Bakr against [[Banū Khuzāʿah|Khuzāʿah]], telling them that there was a term between them and Muḥammad ﷺ and that this was a breach of it.[^s5.201]
 
 In a report that ʿAṭāʾ thought he traced to [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]], the Prophet ﷺ said on the night he drew near Makkah that there were four of Quraysh whom he held too good for polytheism and for whom he desired Islam: [[ʿAttāb b. Asīd]], [[Jubayr b. Muṭʿim]], [[Ḥakīm b. Ḥizām]] and Suhayl.[^s5.219] Suhayl joined Ṣafwān and [[ʿIkrimah b. Abī Jahl|ʿIkrimah]] in calling for resistance and gathering people,[^s5.227] and was with them at al-Khandamah.[^s5.228]
 
@@ -119,7 +121,7 @@ He went to al-Shām with his household, accompanied by al-Ḥārith b. Hishām,[
 
 Suhayl died of the plague of ʿAmwās, in al-Shām, in the year 18; this is the more common view.[^i3.178] It is also said that he was killed at al-Yarmūk, and Khalīfah places his death at Marj al-Ṣuffar.[^i3.178] [[al-Wāqidī]] and al-Shāfiʿī held that he died in the plague,[^b9.670] while [[al-Dhahabī]] listed him among those who died in the year 15.[^b9.669]
 
-On the date of his Islam, another account has him accept it on the day of the Conquest itself, not at al-Jiʿrānah.[^b9.670] As for the son who obtained his safety that day, it was ʿAbdullāh;[^i4.107] another account gives this to Abū Jandal.[^i7.59]
+On the date of his Islam, another account has him accept it on the day of the Conquest itself, not at al-Jiʿrānah.[^b9.670] As for the son who obtained his safety that day, it was ʿAbdullāh;[^i4.107] it is also said to have been Abū Jandal, though Suhayl's own report, cited for this, names his son ʿAbdullāh.[^i7.59]
 
 A copy of the treaty of al-Ḥudaybiyah was held by Suhayl's family, written by [[Muḥammad b. Maslamah]] ﵁. This is reconciled with the report that [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ wrote it: the original was in ʿAlī's hand, and Muḥammad b. Maslamah made a copy for Suhayl.[^s5.76]
 
@@ -156,6 +158,7 @@ A copy of the treaty of al-Ḥudaybiyah was held by Suhayl's family, written by 
 [^s5.62]: *Subul al-Hudā*, 5:62.
 [^s5.64]: *Subul al-Hudā*, 5:64.
 [^s5.76]: *Subul al-Hudā*, 5:76, from ʿUmar b. Shabbah.
+[^s5.201]: *Subul al-Hudā*, 5:201.
 [^s5.193]: *Subul al-Hudā*, 5:193.
 [^s5.194]: *Subul al-Hudā*, 5:194, from al-Wāqidī.
 [^s5.219]: *Subul al-Hudā*, 5:219, from Ibn ʿAsākir.
