@@ -96,7 +96,7 @@ In the boy's seventh year his eyes became badly inflamed and treatment in Makkah
 
 ## Wives and children
 
-The number of his children is disputed: thirteen, twelve, ten or nine. Al-Ḥārith was the eldest, was with him at the digging of Zamzam and died in his lifetime.[^s11.82] Their mothers were:[^s11.87]
+The number of his sons is disputed: thirteen, twelve, ten or nine. Al-Ḥārith was the eldest, was with him at the digging of Zamzam and died in his lifetime.[^s11.82] His children, by their mothers, were:[^s11.87]
 
 - Fāṭimah bint ʿAmr b. ʿĀbid of [[Banū Makhzūm|Makhzūm]]: ʿAbdullāh, Abū Ṭālib, [[al-Zubayr b. ʿAbd al-Muṭṭalib|al-Zubayr]], ʿAbd al-Kaʿbah, [[ʿĀtikah bint ʿAbd al-Muṭṭalib|ʿĀtikah]], Barrah and al-Bayḍāʾ.
 - Hālah bint Wuhayb of Zuhrah: [[Ḥamzah b. ʿAbd al-Muṭṭalib|Ḥamzah]] ﵁, al-Muqawwam, Ḥajl and [[Ṣafiyyah bint ʿAbd al-Muṭṭalib|Ṣafiyyah]].
