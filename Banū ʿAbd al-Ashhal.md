@@ -50,7 +50,9 @@ At the time of their conversion the two chiefs of the clan were Saʿd b. Muʿād
 
 ## Acceptance of Islam
 
-After the [[Bayʿat al-ʿAqabah al-Ūlā|pledge of the twelve at al-ʿAqabah]], the Prophet ﷺ sent [[Muṣʿab b. ʿUmayr]] ﵁ to Madīnah with them.[^s3.197] [[Asʿad b. Zurārah]] ﵁ took Muṣʿab towards the quarters of Banū ʿAbd al-Ashhal and Banū Ẓafar, and they sat in a garden of Banū Ẓafar with men who had accepted Islam. Saʿd and Usayd were still polytheists, and Saʿd sent Usayd to drive the two visitors away.[^s3.198] Usayd came with his spear, but agreed to sit and listen; after hearing Muṣʿab and the Qurʾān he washed, purified his garments, testified to the truth and prayed.[^s3.198][^s3.199] He then sent Saʿd to them, and Saʿd too heard them and accepted Islam.[^s3.199]
+Abū al-Ḥaysar Anas b. Rāfiʿ came to [[Makkah al-Mukarramah|Makkah]] with young men of Banū ʿAbd al-Ashhal, among them Iyās b. Muʿādh, seeking an alliance with [[Quraysh]] against [[al-Khazraj]]. The Prophet ﷺ came and sat with them, spoke to them of Islam and recited the Qurʾān to them. Iyās said that this was better than what they had come for, and Abū al-Ḥaysar struck him in the face with a handful of earth. The battle of [[Yawm Buʿāth|Buʿāth]] followed, and Iyās died soon afterwards, before the [[al-Hijrah ilā al-Madīnah|Hijrah]]; his people said that he had died a Muslim.[^i1.313]
+
+After the [[Bayʿat al-ʿAqabah al-Ūlā|pledge of the twelve at al-ʿAqabah]], the Prophet ﷺ sent [[Muṣʿab b. ʿUmayr]] ﵁ to Madīnah with them.[^s3.197] In another report of [[Ibn Isḥāq]], the Prophet ﷺ sent Muṣʿab when the Anṣār wrote asking for him.[^s3.197] [[Asʿad b. Zurārah]] ﵁ took Muṣʿab towards the quarters of Banū ʿAbd al-Ashhal and Banū Ẓafar, and they sat in a garden of Banū Ẓafar with men who had accepted Islam. Saʿd and Usayd were still polytheists, and Saʿd sent Usayd to drive the two visitors away.[^s3.198] Usayd came with his spear, but agreed to sit and listen; after hearing Muṣʿab and the Qurʾān he washed, purified his garments, testified to the truth and prayed.[^s3.198][^s3.199] He then sent Saʿd to them, and Saʿd too heard them and accepted Islam.[^s3.199]
 
 Saʿd told his clan that the speech of their men and women was forbidden to him until they believed in Allāh and His Messenger. By evening every man and woman in the quarter of Banū ʿAbd al-Ashhal was Muslim, except [[al-Uṣayrim (ʿAmr b. Thābit)|al-Uṣayrim]] ʿAmr b. Thābit, who held back until the day of [[Ghazwat Uḥud|Uḥud]].[^s3.199]
 
@@ -102,6 +104,7 @@ When the Prophet ﷺ died, Usayd b. Ḥuḍayr, among Banū ʿAbd al-Ashhal, joi
 [^musl1392]: *Ṣaḥīḥ Muslim*, no. 1392.
 [^musl2511]: *Ṣaḥīḥ Muslim*, no. 2511, editor's note (taḥqīq).
 [^musl2512]: *Ṣaḥīḥ Muslim*, no. 2512.
+[^i1.313]: *al-Iṣābah*, no. 387 (1:313), from Ibn Isḥāq and Muṣʿab al-Zubayrī.
 [^i2.39]: *al-Iṣābah*, 2:39.
 [^i3.51]: *al-Iṣābah*, no. 3165 (3:51), from Mūsā b. ʿUqbah, Ibn Isḥāq and others.
 [^i3.70]: *al-Iṣābah*, no. 3212 (3:70).
