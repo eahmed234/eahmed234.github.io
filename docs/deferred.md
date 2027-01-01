@@ -3,6 +3,11 @@
 ## Marḥab al-Yahūdī
 - 2027-01-01 · rewrite · I6.36.03 — the print has «محمد بن مسلمة» as struck by Marḥab's stone, though the sequel and the entry point to Maḥmūd; reading taken: "the man it struck", no name
 
+## Bādhān
+- 2027-01-01 · ledger · I1.464.09 — «من الأبناء الذي بعثهم كسرى» (singular relative before a plural pronoun); reading taken: "of the Abnāʾ whom Kisrā sent to al-Yaman"
+- 2027-01-01 · ledger · I1.465.01 — *al-Iṣābah* prints «الثعلبي», *Subul* 11:338 «الثعالبي» for the same statement; reading taken: each kept as printed
+- 2027-01-01 · ledger · I1.465.03 — al-Shaʿbī's report has Bādhān killed by al-ʿAnsī, against «ثم مات» (I1.464.11) and *Subul* 11:339; reading taken: both recorded, neither preferred
+
 ## ʿUmar b. Abī Salamah
 - 2027-01-01 · ledger · I4.487.03 / I8.404.12 — born in al-Ḥabashah «في السنة الثانية» (of what is not said) or earlier, against Ibn Isḥāq's account placing his birth after the move to Madīnah; reading taken: both reported, "the second year" kept as printed, no year tag or birth year
 - 2027-01-01 · ledger · I4.487.10 — whether «ووهم من قال: إنه قتل فيها» is al-Zubayr b. Bakkār's or Ibn Ḥajar's; reading taken: stated as a mistake, no one named
@@ -4593,6 +4598,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I8.117.09 — the speaker of the clause on her widowhood is unclear; reading taken: the widowhood is stated without naming Ibn al-Kalbī, and his repeat of the offering report is left out of the body
 - 2026-12-25 · verify · I8.102.01, I8.196.05, S11.165.08 — the pages do not say how Ibn Saʿd's two exchanges fit with ʿĀʾishah's account; reading taken: given as separate reports, no order stated
 - 2026-12-25 · fix · I 8:116, M 2708 — *al-Iṣābah* prints «بشر بن سعيد», Muslim «بسر بن سعيد» (Busr); no ruling covers it; reading taken: Bishr, as printed on the cited page
+
+## Bādhān
+- 2027-01-01 · rewrite · I1.632.02 — Bādhān's steward is printed «أبا نوه» at *al-Iṣābah* 1:632 and Bābawayh at 1:463; reading taken: the note leads with Bābawayh and gives «أبا نوه» as another version, as printed
 
 ## al-Muqawqis
 - 2026-12-25 · ledger · I6.295.02, I6.295.03 — the vowels of «قرقب / قرقوب» are not printed; reading taken: Qarqab and Qarqūb
