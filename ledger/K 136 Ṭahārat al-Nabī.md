@@ -308,6 +308,10 @@ Al-Mughīrah was on the expedition of Tabūk with him; the Messenger of Allāh �
 > قد قدموا عبد الرحمن بن عوف فصلى لهم. فأدرك رسول الله صلى الله عليه وآله وسلم إحدى الركعتين. فصلى مع الناس الركعة الآخرة
 The people had put ʿAbd al-Raḥmān b. ʿAwf forward to lead; the Messenger of Allāh ﷺ caught one of the two rakʿahs and prayed the latter rakʿah with the people.
 
+### M274.05 · matn · plain
+> فلما سلم عبد الرحمن بن عوف قام رسول الله صلى الله عليه وآله وسلم يتم صلاته
+When ʿAbd al-Raḥmān b. ʿAwf gave the closing greeting, the Messenger of Allāh ﷺ rose to complete his prayer.
+
 ### K205.01 · matn · plain
 > رأيت النبي صلى الله عليه وآله وسلم يمسح على عمامته وخفيه
 Jaʿfar's father, ʿAmr: I saw the Prophet ﷺ wipe over his turban and his leather socks.

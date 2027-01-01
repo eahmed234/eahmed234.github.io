@@ -61,15 +61,15 @@ He used the siwāk on the last day of his life. [[ʿAbd al-Raḥmān b. Abī Bak
 
 ### Water and vessels
 
-He made wuḍūʾ with a *mudd* of water and ghusl with a *ṣāʿ*, up to five *mudds*.[^bukh201] The *mudd* is a measure variously given as two *raṭls* or one and a third.[^s8.52] Some reports have less: a vessel holding two thirds of a *mudd*.[^s8.35] He used a brass bowl,[^bukh197] and [[Zaynab bint Jaḥsh]] ﵂ had a brass tub in which he liked to make wuḍūʾ.[^s8.34] He disliked wastefulness: passing Saʿd at his wuḍūʾ, he told him that there was waste in it even at a flowing river.[^s8.51]
+He made wuḍūʾ with a *mudd* of water and ghusl with a *ṣāʿ*, up to five *mudds*.[^bukh201] The *mudd* is a measure variously given as two *raṭls*, one and a third, or a handful of a man of middling size.[^s8.52] Some reports have less: in one, a vessel was brought to him with water to the measure of two thirds of a *mudd*.[^s8.35] He used a brass bowl,[^bukh197] and [[Zaynab bint Jaḥsh]] ﵂ had a brass tub in which he liked to make wuḍūʾ.[^s8.34] He disliked wastefulness: passing Saʿd at his wuḍūʾ, he told him that there was waste in it even at a flowing river.[^s8.51]
 
-Once, when the prayer fell due, a stone basin was brought to him that was too small for him to spread his hand in, yet all the people made wuḍūʾ from it, eighty and more.[^bukh195] On another occasion, when the Companions could find no water, he put his hand into a vessel and told them to make wuḍūʾ in the name of Allāh; Anas saw [[Muʿjizāt al-Nabī|water gushing from between his fingers]] until the last of them had done so.[^s8.37]
+Once, when the prayer fell due, a stone basin was brought to him that was too small for him to spread his hand in, yet all the people made wuḍūʾ from it, eighty and more.[^bukh195] In another report of Anas, the Companions looked for wuḍūʾ water and found none. He asked whether there was water, and when it was brought he put his hand into the vessel and told them to make wuḍūʾ in the name of Allāh; Anas saw [[Muʿjizāt al-Nabī|water gushing from between his fingers]] until the last of them had done so.[^s8.37]
 
 ### How he performed it
 
 [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ showed the wuḍūʾ of the Prophet ﷺ. He poured water over his hands three times and washed them, rinsed his mouth and drew water into his nose, washed his face three times and his arms to the elbows three times, wiped his head, and washed his feet to the ankles three times. He then reported the Prophet's ﷺ words: "Whoever makes wuḍūʾ like this wuḍūʾ of mine, then prays two *rakʿahs* in which he does not talk to himself, his past sins are forgiven him."[^bukh159][^bukh164]
 
-ʿAbdullāh b. Zayd ﵁, asked for the same demonstration, rinsed mouth and nose together from a single handful, three times, washed his face three times and his arms to the elbows twice, and wiped his head once, drawing his hands forward and back.[^bukh192] He began at the front of the head, took his hands to the nape and brought them back.[^musl235]
+ʿAbdullāh b. Zayd ﵁, asked for the same demonstration, rinsed his mouth and nose three times with three handfuls of water, washed his face three times and his arms to the elbows twice, wiped his head once, drawing his hands forward and back, and washed his feet.[^bukh192] In Muslim he rinsed mouth and nose from a single palm, and did so three times.[^musl235] He began at the front of the head, took his hands to the nape and brought them back.[^musl235]
 
 He said the name of Allāh when he began.[^s8.37] He ran his fingers through his beard,[^s8.38] wiped his ears inside and out, and rubbed between his toes with his little finger.[^s8.41] A report that he moved his ring as he washed has a weak chain.[^s8.42][^s8.42n]
 
@@ -79,15 +79,15 @@ He said the name of Allāh when he began.[^s8.37] He ran his fingers through his
 
 ### Supplication and drying
 
-Abū Mūsā heard him say during wuḍūʾ: "O Allāh, forgive me my sin and widen my provision for me."[^s8.42][^s8.43] Reports that he kept a cloth to dry himself, or wiped his face with the edge of his garment, have weak chains, and al-Tirmidhī held that nothing on the subject is authentic.[^s8.45][^s8.45n]
+Abū Mūsā heard him say during wuḍūʾ: "O Allāh, forgive me my sin and widen my provision for me."[^s8.42][^s8.43] Reports that he kept a cloth to dry himself, or wiped his face with the edge of his garment, have weak chains, and al-Tirmidhī held that nothing on the subject is authentic.[^s8.45][^s8.45n] A report that he turned up a woollen cloak he was wearing and wiped his face with it has a chain which al-Būṣīrī called sound, though with a doubt about what one of its narrators, Maḥfūẓ b. Sulaymān, had actually heard.[^s8.46][^s8.46n]
 
 ### Helping him
 
-He often let others pour for him. [[al-Mughīrah b. Shuʿbah|Al-Mughīrah]] ﵁ did so on a journey,[^bukh363] as did [[Usāmah b. Zayd|Usāmah]] ﵁ on the way from [[ʿArafāt|ʿArafah]],[^bukh181] and Ṣafwān b. ʿAssāl said that he poured for him both on journeys and at home.[^s8.36] Yet ʿĀʾishah said that she did not see him leave the preparation of his wuḍūʾ water to anyone else,[^s8.36] and when [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ hurried to draw it for him, he told him that he disliked anyone sharing with him in his purification.[^s8.36]
+At times he accepted help with his wuḍūʾ and at times declined it.[^s8.35] [[al-Mughīrah b. Shuʿbah|Al-Mughīrah]] ﵁ did so on a journey,[^bukh363] as did [[Usāmah b. Zayd|Usāmah]] ﵁ on the way from [[ʿArafāt|ʿArafah]],[^bukh181] and Ṣafwān b. ʿAssāl said that he poured for him both on journeys and at home.[^s8.36] Yet ʿĀʾishah said that she did not see him leave the preparation of his wuḍūʾ water to anyone else,[^s8.36] and when [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ hurried to draw it for him, he told him that he disliked anyone sharing with him in his purification, though al-Haythamī faulted this report.[^s8.36][^s8.36n]
 
 ### Wiping over leather socks and turban
 
-On a journey al-Mughīrah poured for him. The sleeves of his Syrian *jubbah* were too tight, so he drew his arms out from beneath it, made wuḍūʾ and wiped over his leather socks.[^bukh363] When al-Mughīrah bent to remove them, he said: "Leave them, for I put them on when they were pure."[^musl274] He also wiped over his forelock, his turban and his socks.[^musl274] During the expedition of [[Ghazwat Tabūk|Tabūk]], after such a wuḍūʾ before dawn, he found that the people had put [[ʿAbd al-Raḥmān b. ʿAwf]] forward to lead them; he caught one *rakʿah* and prayed it with them.[^musl274]
+On a journey al-Mughīrah poured for him. The sleeves of his Syrian *jubbah* were too tight, so he drew his arms out from beneath it, made wuḍūʾ and wiped over his leather socks.[^bukh363] When al-Mughīrah bent to remove them, he said: "Leave them, for I put them on while my feet were pure."[^musl274] He also wiped over his forelock, his turban and his leather socks.[^musl274] During the expedition of [[Ghazwat Tabūk|Tabūk]], after such a wuḍūʾ before dawn, he found that the people had put [[ʿAbd al-Raḥmān b. ʿAwf]] forward to lead them; he caught one of the two *rakʿahs* with them, and after ʿAbd al-Raḥmān had given the closing greeting he rose and completed his prayer.[^musl274]
 
 ### When he renewed it
 
@@ -107,13 +107,13 @@ Hearing people discuss ghusl, he said: "As for me, I pour three handfuls over my
 
 ### With his wives
 
-He and his wives washed from a single vessel; this is reported of Maymūnah,[^bukh253] [[Umm Salamah]] ﵂[^bukh322] and ʿĀʾishah, who said that their hands took turns in it.[^s8.64] The vessel she described was a *faraq*, which Sufyān put at three *ṣāʿ*.[^musl319]
+He and his wives washed from a single vessel; this is reported of Maymūnah,[^bukh253] [[Umm Salamah]] ﵂[^bukh322] and ʿĀʾishah, who said that their hands took turns in it.[^s8.64] She also said that he made ghusl from a vessel called a *faraq*, which Sufyān put at three *ṣāʿ*.[^musl319]
 
-Anas said that he used to go round his wives with a single ghusl.[^musl309] [[Abū Rāfiʿ]] ﵁ reported that on one day he washed after visiting each, and when asked why he did not make it one ghusl, said: "This is purer and cleaner"; the chain is good.[^s8.62]
+Anas said that he used to go round his wives with a single ghusl.[^musl309] [[Abū Rāfiʿ]] ﵁ reported that he went round his wives in one day, making ghusl with this one and with that one, and when asked why he did not make it one ghusl, said: "This is purer and cleaner"; the chain is good.[^s8.62]
 
 ### In janābah
 
-When he wished to sleep or eat in a state of *janābah*, he washed his private part and made wuḍūʾ as for prayer.[^bukh288][^musl305] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that nothing kept him from reciting the Qurʾān except *janābah*.[^s8.67]
+When he wished to sleep in a state of *janābah*, he washed his private part and made wuḍūʾ as for prayer.[^bukh288] He made the same wuḍūʾ when he wished to eat.[^musl305] Yet another report of ʿĀʾishah has him go to his wives and return without touching water,[^s8.64] and one that when he felt too lazy to get up he made *tayammum* on the wall, in whose chain is a narrator who practised *tadlīs* (obscuring defects in a chain).[^s8.64][^s8.64n] [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁ said that nothing kept him from reciting the Qurʾān except *janābah*.[^s8.67]
 
 ### Other occasions
 
@@ -127,7 +127,7 @@ When he wished to sleep or eat in a state of *janābah*, he washed his private p
 
 **Wiping the head.** Ibn al-Qayyim held that the sound view is that he did not repeat it. This is answered with reports that he wiped it twice, and three times.[^s8.50] Ibn al-Samʿānī took the differing reports to reflect different occasions.[^s8.50]
 
-**Three washings.** No report has him exceed three. In a report with a good chain, after washing three times he said that whoever adds to this or falls short has done wrong.[^s8.50] Since washing once or twice is also reported of him, it has been answered that "falling short" means less than once, or that most narrators mention only the one who adds.[^s8.51]
+**Three washings.** No report has him exceed three. In a report with a good chain, after washing three times he said that whoever adds to this or falls short has done ill and done wrong.[^s8.50] [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] graded it good, while Muslim counted it among the reports he rejected from its transmitter ʿAmr b. Shuʿayb, from his father, from his grandfather.[^s8.50n] Its apparent sense blames washing fewer than three times. It has been answered that "doing ill" refers to falling short and "wrong" to adding; it is also said that falling short means less than once; and it has been answered that most narrators mention only the one who adds.[^s8.51]
 
 **The feet in ghusl.** Maymūnah's account has the feet washed at the end, which differs from the apparent sense of some of ʿĀʾishah's wording. The two have been reconciled by taking hers figuratively, or as another occasion; the majority of scholars recommended leaving the feet to the end.[^s8.67]
 
@@ -215,7 +215,8 @@ When he wished to sleep or eat in a state of *janābah*, he washed his private p
 [^s8.31]: *Subul al-Hudā*, 8:31, from Ibn ʿAdī and others.
 [^s8.34]: *Subul al-Hudā*, 8:34, from Aḥmad and Ibn Saʿd.
 [^s8.35]: *Subul al-Hudā*, 8:35, from Abū Dāwūd and al-Nasāʾī.
-[^s8.36]: *Subul al-Hudā*, 8:36, from Ibn Mājah, Abū Yaʿlā, al-Bazzār and Aḥmad b. Manīʿ; al-Haythamī faulted the report about ʿUmar (editors' note).
+[^s8.36]: *Subul al-Hudā*, 8:36, from Ibn Mājah, Abū Yaʿlā, al-Bazzār and Aḥmad b. Manīʿ.
+[^s8.36n]: *Subul al-Hudā*, 8:36 n. 1 (taḥqīq), from al-Haythamī.
 [^s8.37]: *Subul al-Hudā*, 8:37, from al-Dāraquṭnī, Abū Yaʿlā, Aḥmad and al-Nasāʾī.
 [^s8.38]: *Subul al-Hudā*, 8:38, from al-Tirmidhī, who graded ʿUthmān's report sound, Ibn Mājah and others.
 [^s8.41]: *Subul al-Hudā*, 8:41, from al-Tirmidhī, who has it with a sound chain for the ears, Abū Dāwūd and Ibn Mājah.
@@ -224,14 +225,17 @@ When he wished to sleep or eat in a state of *janābah*, he washed his private p
 [^s8.43]: *Subul al-Hudā*, 8:43.
 [^s8.45]: *Subul al-Hudā*, 8:45, from al-Tirmidhī.
 [^s8.45n]: *Subul al-Hudā*, 8:45 n. 4 (taḥqīq).
-[^s8.46]: *Subul al-Hudā*, 8:46, from Aḥmad and Abū Dāwūd.
+[^s8.46]: *Subul al-Hudā*, 8:46, from Aḥmad, Abū Dāwūd and Ibn Mājah.
+[^s8.46n]: *Subul al-Hudā*, 8:46 n. 1 (taḥqīq), from al-Būṣīrī.
 [^s8.47]: *Subul al-Hudā*, 8:47, from Aḥmad, Abū Dāwūd, al-Nasāʾī, al-Tirmidhī and al-Dāraquṭnī.
 [^s8.47n]: *Subul al-Hudā*, 8:47 n. 7 (taḥqīq), from al-Nawawī.
 [^s8.50]: *Subul al-Hudā*, 8:50, with the three-washings report from Abū Dāwūd.
+[^s8.50n]: *Subul al-Hudā*, 8:50 n. 6 (taḥqīq).
 [^s8.51]: *Subul al-Hudā*, 8:51, from Aḥmad, al-Ṭabarānī and others.
 [^s8.52]: *Subul al-Hudā*, 8:52.
 [^s8.62]: *Subul al-Hudā*, 8:62, from Aḥmad, Abū Dāwūd, al-Dāraquṭnī and others.
 [^s8.63]: *Subul al-Hudā*, 8:63, from Abū Dāwūd.
-[^s8.64]: *Subul al-Hudā*, 8:64, from al-Bukhārī and Muslim.
+[^s8.64]: *Subul al-Hudā*, 8:64, from al-Bukhārī, Muslim, Aḥmad and al-Ṭabarānī.
+[^s8.64n]: *Subul al-Hudā*, 8:64 n. 3 (taḥqīq).
 [^s8.66]: *Subul al-Hudā*, 8:66, from Aḥmad, al-Tirmidhī, who graded it good and sound, Abū Dāwūd and others.
 [^s8.67]: *Subul al-Hudā*, 8:67, from Aḥmad and the compilers of the four *Sunan*.
