@@ -21,9 +21,9 @@ The Prophet [[Muḥammad b. ʻAbdullah|Muḥammad b. ʿAbdullāh]] ﷺ drew out 
 
 ## His manner of reciting
 
-Asked how the Prophet ﷺ recited, [[Anas b. Mālik|Anas]] ﵁ said that it was drawn out (*madd*). He then recited *bi-smi Llāhi l-Raḥmāni l-Raḥīm*, drawing out *bi-smi Llāh*, *al-Raḥmān* and *al-Raḥīm*.[^bukh5046] Qatādah said that it had reached them that most of his recitation was drawn out in this way.[^s8.497]
+Asked how the Prophet ﷺ recited, [[Anas b. Mālik|Anas]] ﵁ said that it was drawn out (*madd*). He then recited *bi-smi Llāhi l-Raḥmāni l-Raḥīm*, drawing out *bi-smi Llāh*, *al-Raḥmān* and *al-Raḥīm*.[^bukh5046] Qatādah said that it had reached them that most of his recitation was drawn out.[^s8.497] Qatādah also reported that Allāh sent no prophet who was not fair of face and of voice, and that "your Prophet" ﷺ was the fairest of them in both.[^s8.501]
 
-[[Umm Salamah]] ﵂ said that he separated his recitation verse by verse, as in al-Fātiḥah,[^s8.498] and that he counted *bi-smi Llāhi l-Raḥmāni l-Raḥīm* as a verse, counting on his left hand.[^s8.498] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, asked about his recitation, said, "Are you able to do that?" and described it as measured (*tartīl*), verse by verse.[^s8.498] When Yaʿlā b. Mamlak asked Umm Salamah about his recitation in prayer, she described it letter by letter.[^s8.499] Muḥammad b. Kaʿb al-Quraẓī likewise called it distinct, letter by letter.[^s8.499] [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ said that he would recite a sūrah so measuredly that it became longer than one that was longer than it.[^s8.499] According to ʿĀʾishah, he did not recite the Qurʾān through in less than three.[^s8.499]
+[[Umm Salamah]] ﵂ said that he separated his recitation verse by verse: *bi-smi Llāhi l-Raḥmāni l-Raḥīm*, *al-ḥamdu li-Llāhi Rabbi l-ʿālamīn*, *al-Raḥmāni l-Raḥīm*, *māliki yawmi l-dīn*.[^s8.498] She also said that he counted *bi-smi Llāhi l-Raḥmāni l-Raḥīm* as a verse, counting on his left hand.[^s8.498] [[ʿĀʾishah bint Abī Bakr|ʿĀʾishah]] ﵂, asked about his recitation, said, "Are you able to do that?" and described it as measured (*tartīl*), verse by verse.[^s8.498] When Yaʿlā b. Mamlak asked Umm Salamah about his recitation in prayer, she described it letter by letter.[^s8.499] Muḥammad b. Kaʿb al-Quraẓī likewise called it distinct, letter by letter.[^s8.499] [[Ḥafṣah bint ʿUmar|Ḥafṣah]] ﵂ said that he would recite a sūrah so measuredly that it became longer than one that was longer than it.[^s8.499] According to ʿĀʾishah, he did not recite the Qurʾān through in less than three.[^s8.499]
 
 [[Ḥudhayfah b. al-Yamān|Ḥudhayfah]] ﵁ prayed with him one night. The Prophet ﷺ began al-Baqarah, and Ḥudhayfah thought that he would bow after a hundred verses, but he went on. He went on to al-Nisāʾ and then Āl ʿImrān, reciting unhurriedly. At a verse of glorification he glorified Allāh, at a verse of asking he asked, and at a verse of seeking refuge he sought refuge. His bowing afterwards was about as long as his standing.[^musl772] In another report Ḥudhayfah said that the recitation was neither low nor loud, that it was measured, and that the Prophet ﷺ let him hear it.[^s8.499]
 
@@ -43,18 +43,18 @@ In the year of the [[Fatḥ Makkah|conquest of Makkah]], ʿAbdullāh b. Mughaffa
 
 ## At particular verses
 
-ʿAwf b. Mālik ﵁ stood with him in night prayer. The Prophet ﷺ used the tooth-stick, made ablution and began al-Baqarah. He passed no verse of mercy without stopping and asking, and no verse of punishment without stopping to seek refuge.[^s8.501][^s8.502] ʿĀʾishah said the same of the warnings and glad tidings in al-Baqarah, Āl ʿImrān and al-Nisāʾ, when she stood with him on the night of the full moon.[^s8.502] Abū Laylā heard him, in a prayer that was not obligatory, pass a mention of the Garden and the Fire and say, "I seek refuge in Allāh from the Fire; woe to the people of the Fire."[^s8.502]
+ʿAwf b. Mālik ﵁ stood with him in night prayer. The Prophet ﷺ used the tooth-stick, made ablution and began al-Baqarah. He passed no verse of mercy without stopping and asking, and no verse of punishment without stopping to seek refuge.[^s8.501][^s8.502] ʿĀʾishah said the same of the warnings and glad tidings in al-Baqarah, Āl ʿImrān and al-Nisāʾ, when she stood with him on the night of *al-tamām*.[^s8.502] Abū Laylā heard him, in a prayer that was not obligatory, pass a mention of the Garden and the Fire and say, "I seek refuge in Allāh from the Fire; woe to the people of the Fire."[^s8.502]
 
 He also answered certain verses:
 
 - After "Glorify the name of your Lord the Most High" he said, "Glory to my Lord the Most High."[^s8.502]
-- After *wa-lā l-ḍāllīn*, the end of al-Fātiḥah, he said *āmīn*, drawing out his voice.[^s8.502] One wording adds that he said it three times. In another he said, "My Lord, forgive me, *āmīn*."[^s8.502] A narrator of the latter, Aḥmad b. ʿAbd al-Jabbār, was held trustworthy by al-Dāraquṭnī and weak by a group.[^s8.502b]
+- After *wa-lā l-ḍāllīn* he said *āmīn*, drawing out his voice.[^s8.502] One wording adds that he said it three times. In another he said, "My Lord, forgive me, *āmīn*."[^s8.502] A narrator of the latter, Aḥmad b. ʿAbd al-Jabbār, was held trustworthy by al-Dāraquṭnī and weak by a group.[^s8.502b]
 - After "Is He not able to give life to the dead?" he said, "Glory to You, and yes indeed."[^s8.503] A Companion who used to pray on top of his house said the same, and when asked about it he referred to what he had heard from the Messenger of Allāh ﷺ.[^s8.502]
 - After "Is not Allāh the most just of judges?" he said, "Yes indeed, and I am of those who bear witness to that."[^s8.502]
 
 ## What he recited at night
 
-Aws b. Ḥudhayfah came to the Prophet ﷺ in the [[Wafd Thaqīf|delegation of Thaqīf]]. The Prophet ﷺ lodged Banū Mālik in a tent and came to them every night after *ʿishāʾ*, talking with them on his feet. One night he was late, and he explained that his portion of the Qurʾān had come upon him and he had not wished to come before completing it. [[al-Aws|Aws]] asked the Companions how he divided the Qurʾān. They said that he divided it into three, five, seven, nine, eleven and thirteen, and then the portion of the *Mufaṣṣal*, from Qāf to the end.[^s8.503]
+Aws b. Ḥudhayfah came to the Prophet ﷺ in the [[Wafd Thaqīf|delegation of Thaqīf]]. The Prophet ﷺ lodged Banū Mālik in a tent and came to them every night after *ʿishāʾ*, talking with them on his feet. One night he was late, and he explained that his portion of the Qurʾān had come upon him and he had not wished to come before completing it. Aws asked the Companions how he divided the Qurʾān. They said that he divided it into three, five, seven, nine, eleven and thirteen, and then the portion of the *Mufaṣṣal*, from Qāf to the end.[^s8.503]
 
 Abū Hurayrah reported that he recited ten verses from the end of Āl ʿImrān every night.[^s8.503] One narrator of this report, Muẓāhir b. Aslam, was held trustworthy by Ibn Ḥibbān and weak by Ibn Maʿīn and others.[^s8.503b] ʿĀʾishah reported, through trustworthy narrators, that he recited Banī Isrāʾīl and al-Zumar every night.[^s8.503]
 
@@ -74,7 +74,7 @@ The Prophet ﷺ told [[Ubayy b. Kaʿb]] ﵁, "Allāh has commanded me to recite 
 
 A report that al-Tirmidhī graded *ḥasan ṣaḥīḥ* says that he recited *Lam yakun* to him, together with these words: "the religion with Allāh is the *ḥanīfiyyah* that submits, not the polytheist, nor the Jewish, nor the Christian; and whoever does good, it will not be denied him." It adds: "If the son of Ādam had a valley of wealth he would seek a second, and if he had a second he would seek a third; nothing fills the belly of the son of Ādam but dust; and Allāh turns to whoever repents."[^s8.506]
 
-According to another report, the Prophet ﷺ addressed him by his *kunyah*, Abū al-Mundhir, and said that he had been commanded to go through the Qurʾān with him. Ubayy replied that he had believed in Allāh, accepted Islam at the Prophet's hands and learned from him. When the Prophet ﷺ repeated his words, Ubayy asked whether he had been mentioned there. He said, "Yes, by your name and your lineage, in the highest assembly."[^s8.506]
+According to another report, the Prophet ﷺ addressed him by his *kunyah*, Abū al-Mundhir, and said that he had been commanded to go through the Qurʾān with him. Ubayy replied that he had believed in Allāh, accepted Islam at the Prophet's hands and learned from him. When the Prophet ﷺ repeated his words, Ubayy asked whether he had been mentioned there. He said, "Yes, by your name and your lineage, in the highest assembly."[^s8.506] Ubayy also said that he went through the Qurʾān with the Prophet ﷺ, who told him that Jibrīl had commanded him to go through it with him.[^s8.506]
 
 ## With Jibrīl in Ramaḍān
 
@@ -86,7 +86,7 @@ Al-Nuʿmān b. Bashīr narrated that he recited "so do not weaken and call for *
 
 ## Disputes
 
-The reports differ on *tarjīʿ*. [[Abū Bakrah al-Thaqafī|Abū Bakrah]] ﵁ is reported to have said that his recitation was drawn out, with no *tarjīʿ*, but this comes through ʿAmr b. Mūsā, who is abandoned.[^s8.501] Qatādah is also reported to have said that earlier prophets did *tarjīʿ* without drawing out, while the Prophet ﷺ drew out without *tarjīʿ*.[^s8.501]
+The reports differ on *tarjīʿ*. [[Abū Bakrah al-Thaqafī|Abū Bakrah]] ﵁ is reported to have said that his recitation was drawn out, with no *tarjīʿ*, but this comes through ʿAmr b. Mūsā, who is abandoned.[^s8.501] Qatādah is also reported to have said that earlier prophets did *tarjīʿ* without drawing out, while the Prophet ﷺ drew out without *tarjīʿ*.[^s8.501] Another wording of this report says that he did not draw out fully.[^s8.501]
 
 Abū al-Ḥasan b. al-Ḍaḥḥāk held that the soundest reports on the description of his recitation are those of Anas and Ibn Mughaffal. In reconciliation it is said that drawing out and measured recitation do not exclude *tarjīʿ*, since he might draw out his voice while doing it. The report of Ibn Mughaffal is held to be better established than the denial of *tarjīʿ*, and the two can be reconciled in that each narrator reported what he heard, for the Prophet ﷺ did not recite in one single way: he was sometimes aloud and sometimes not.[^s8.504]
 
