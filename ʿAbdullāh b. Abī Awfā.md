@@ -37,7 +37,7 @@ Both he and his father were Companions.[^i4.16] Abū Awfā, who is known by this
 
 ʿAbdullāh said: "I went on six campaigns with the Prophet ﷺ, eating locusts."[^i4.17] He is also reported as saying "seven campaigns, or six", and in other transmissions simply seven.[^bukh5495]
 
-He was one of the people of the tree at [[al-Ḥudaybiyah]].[^bukh4166] He put their number at one thousand three hundred and said that the tribe of Aslam made up an eighth of the [[al-Muhājirūn|Muhājirūn]].[^bukh4155][^musl1857]
+He was one of the people of the tree at [[al-Ḥudaybiyah]].[^i4.16][^bukh4166] He put their number at one thousand three hundred and said that the tribe of Aslam made up an eighth of the [[al-Muhājirūn|Muhājirūn]].[^bukh4155][^musl1857]
 
 ʿAbdullāh related that hunger struck them during the nights of [[Ghazwat Khaybar|Khaybar]], and that on the day of Khaybar they fell upon the domestic donkeys and slaughtered them.[^s5.130] He and [[al-Barāʾ b. ʿĀzib|al-Barāʾ]] ﵁ related that they had cooked the meat when the Prophet's ﷺ caller cried out, "Overturn the pots."[^bukh4221]
 
