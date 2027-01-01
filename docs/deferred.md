@@ -5020,3 +5020,9 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · ledger · I1.559.08 — the print has «وفي المغازي لابنه إسحاق», apparently a misprint for Ibn Isḥāq; reading taken: "in the *Maghāzī* of Ibn Isḥāq"
 - 2027-01-01 · verify · S5.139.02 — «وفروة بن عمرو بن جبار … بن صخر» may be a print of «وفروة بن عمرو، وجبار بن صخر», which would put Jabbār among those ʿUmar sent to value the land of Khaybar; reading taken: not used, the note says only that he went out with ʿUmar (I 1:559)
 - 2027-01-01 · verify · M 3010 — the section before it (no. 3009) names the expedition of Baṭn Buwāṭ, no. 3010 names none; reading taken: "a military expedition"
+## Faḍālah b. ʿUbayd
+- 2027-01-01 · ledger · I5.283.02 — the mother's name is printed «عقبة», possibly a misprint; reading taken: ʿUqbah, as printed
+- 2027-01-01 · ledger · I5.283.08 — «حبيش بن عبد الله الصنعاني», where Muslim no. 1591 has «حنش الصنعاني»; reading taken: Ḥubaysh as printed; a note should not name this transmitter from the entry
+- 2027-01-01 · ledger · I5.284.06 — whether «والأول أصح» is Abū ʿUmar's or Ibn Ḥajar's; reading taken: "the first is sounder", no one named
+- 2027-01-01 · ledger · I5.284.07 — «بالرحلة» in Ibn al-Kalbī's account of the father is unclear; reading taken: left untranslated
+- 2027-01-01 · rewrite · S9.208.01 — the narrator of the report on the thief's severed hand is printed «فضالة بن عبيد الله», not «ابن عبيد»; reading taken: the report is left out of the note

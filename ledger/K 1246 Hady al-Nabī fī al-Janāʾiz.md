@@ -2,7 +2,7 @@
 
 - pages read: K 1246, 1253, 1270, 1285, 1304, 1305, 1311, 1312, 1332, 1335, 1342, 1362, 5656, 5664; M 950, 951, 962, 963, 964, 968, 969, 971, 972, 974, 2315 (each number in full, with the editors' notes).
 - taḥqīq: editors' notes in Muslim on 964, 968 and 974; other word glosses left out.
-- feeds: Hady al-Nabī fī al-Janāʾiz
+- feeds: Hady al-Nabī fī al-Janāʾiz, Faḍālah b. ʿUbayd
 - skipped: isnāds; chapter headings printed under a number; K 4, 5, 6, 6511 and M 662, 666, 669 (not about this subject).
 - unsettled: K1342.01 («لم يقارف»).
 
