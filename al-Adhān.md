@@ -80,7 +80,7 @@ At al-Muzdalifah on the Ḥajj he joined the sunset and night prayers. [[Usāmah
 
 Reports with weak chains say that when the idolaters had kept him from four prayers until part of the night had passed, he had Bilāl give the adhān and the *iqāmah* for each as he made them up.[^s8.90] On the way to [[Ghazwat Tabūk|Tabūk]], after the company had slept until the sun was well up, he likewise told Bilāl to give both before they prayed.[^s8.90]
 
-On Friday, in the time of the Prophet ﷺ and of Abū Bakr and ʿUmar ﵄, the first call was given when the imam sat on the minbar.[^bukh912][^bukh916] When ʿUthmān ﵁ was caliph and the people had grown many, he added the "third" call, which was given at al-Zawrāʾ, and the matter stayed so.[^bukh912][^bukh916]
+On Friday, in the time of the Prophet ﷺ and of Abū Bakr and ʿUmar ﵄, the first call was given when the imam sat on the minbar.[^bukh912][^bukh916] When [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁ was caliph and the people had grown many, he added the "third" call, which was given at al-Zawrāʾ, and the matter stayed so.[^bukh912][^bukh916]
 
 ## On hearing the adhān
 
