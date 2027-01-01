@@ -9,20 +9,22 @@ tribe: "[[Juhaynah]]"
 role:
   - "Reciter of the Qurʾān and jurist"
   - "Governor of Egypt under Muʿāwiyah"
-death: "In the caliphate of Muʿāwiyah; Khalīfah b. Khayyāṭ dates it to 58 AH"
+death: "In the caliphate of Muʿāwiyah, according to the sound view; Khalīfah b. Khayyāṭ dates it to 58 AH"
+death_place: "Egypt"
+burial: "al-Qarāfah, Egypt"
 tags:
   - person
   - sahabi
   - muhajir
   - unverified
-primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:429–430, no. 5617); al-Bidāyah wa-l-Nihāyah (8:313–314; 9:587; 11:179); [[Subul al-Hudā war-Rashād]] (9:103–104); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
+primary_source: "[[al-Iṣābah fī Tamyīz al-Ṣaḥābah|al-Iṣābah]] (4:429–430, no. 5617); al-Bidāyah wa-l-Nihāyah (8:313–314; 9:587; 11:179); [[Subul al-Hudā war-Rashād]] (9:103–104; 11:420); Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim"
 ---
 
 # ʿUqbah b. ʿĀmir al-Juhanī (عقبة بن عامر الجهني)
 
-*The Companion of Juhaynah, reciter and jurist, who governed Egypt*
+*A Companion of Juhaynah, reciter and jurist, who governed Egypt*
 
-ʿUqbah b. ʿĀmir al-Juhanī ﵁ was a well-known Companion who narrated much from the Prophet ﷺ.[^i4.429] He is counted among those who served him.[^b8.313] A reciter learned in *fiqh* and one of those who collected the Qurʾān, he later governed Egypt for [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁.[^i4.429]
+ʿUqbah b. ʿĀmir al-Juhanī ﵁ was a well-known Companion who narrated much from the Prophet ﷺ.[^i4.429] He served him,[^b8.313] leading his mule on journeys.[^s11.420] A reciter learned in *fiqh* and one of those who collected the Qurʾān, he later governed Egypt for [[Muʿāwiyah b. Abī Sufyān|Muʿāwiyah]] ﵁,[^i4.429] and died there.[^s11.420]
 
 ## Lineage
 
@@ -34,7 +36,7 @@ When the Messenger of Allāh ﷺ came to [[al-Madīnah al-Munawwarah|Madīnah]],
 
 ## With the Prophet ﷺ
 
-ʿUqbah was once leading the Prophet's ﷺ mount through a mountain pass when the Prophet ﷺ asked him whether he would not ride. Out of reverence ʿUqbah would not mount what the Prophet ﷺ rode. Asked again, he feared that refusing would be disobedience, so the Prophet ﷺ dismounted, ʿUqbah rode for a little while, and then the Prophet ﷺ mounted again. He then offered to teach ʿUqbah two of the best sūrahs that people had recited, al-Falaq and al-Nās. When the prayer began, he recited both in it, and afterwards said to him, "What did you think, little ʿUqbah? Recite them whenever you sleep and whenever you rise."[^b8.314] In another report the Prophet ﷺ told him that verses had been sent down that night the like of which had never been seen, and named these two.[^musl814]
+ʿUqbah was in charge of the Prophet's ﷺ mule and led it on journeys.[^s11.420] He was once leading the Prophet's ﷺ mount through a mountain pass when the Prophet ﷺ asked him whether he would not ride. Out of reverence ʿUqbah would not mount what the Prophet ﷺ rode. Asked again, he feared that refusing would be disobedience, so the Prophet ﷺ dismounted, ʿUqbah rode for a little while, and then the Prophet ﷺ mounted again. He then offered to teach ʿUqbah two of the best sūrahs that people had recited, al-Falaq and al-Nās. When the prayer began, he recited both in it, and afterwards said to him, "What did you think, little ʿUqbah? Recite them whenever you sleep and whenever you rise."[^b8.314] In another report the Prophet ﷺ told him that verses had been sent down that night the like of which had never been seen, and named these two.[^musl814]
 
 ʿUqbah was among those in [[Ahl al-Ṣuffah|al-Ṣuffah]] when the Messenger of Allāh ﷺ came out and told them that for one of them to go to the mosque in the morning and learn or recite two verses of the Book of Allāh was better for him than two she-camels.[^musl803] Al-Ṣuffah was a shaded place in the mosque where the poor among the Muhājirīn took shelter.[^musl803b] On another occasion, when it was his turn to herd the camels, he drove them back in the evening and found the Prophet ﷺ standing and speaking to the people. He heard him say that every Muslim who performs *wuḍūʾ* well and then prays two *rakʿahs* with his heart and face turned to them is due Paradise.[^musl234]
 
@@ -42,23 +44,19 @@ The Prophet ﷺ gave him sheep to divide among his Companions as sacrifices. A y
 
 His sister vowed to walk to the House of Allāh and told him to ask the Prophet ﷺ for a ruling. The answer was, "Let her walk and ride."[^bukh1866] In other reports she had vowed to walk barefoot[^musl1644] and unveiled,[^s9.103] and the Prophet ﷺ said that she should also cover her head and fast three days, that Allāh had no need of her tormenting herself, and that she should ride and offer a camel.[^s9.104]
 
-He saw the Messenger of Allāh ﷺ pray over the slain of [[Ghazwat Uḥud|Uḥud]] after eight years, like one bidding farewell to the living and the dead, and then go up the pulpit. That was the last ʿUqbah saw of him.[^bukh4042] [^musl2296]
+He saw the Messenger of Allāh ﷺ pray over the slain of [[Ghazwat Uḥud|Uḥud]] after eight years, like one bidding farewell to the living and the dead, and then go up the pulpit. That was the last ʿUqbah saw of him.[^bukh4042][^musl2296]
 
 ## What he narrated
 
-Among the reports he transmitted are these:
+A number of Companions and Successors narrated from ʿUqbah, among them [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, Abū Umāmah, Jubayr b. Nufayr, Baʿjah b. ʿAbdillāh al-Juhanī, Abū Idrīs al-Khawlānī and many of the people of Egypt.[^i4.429] Abū al-Khayr would not part from him.[^bukh1866]
 
-- A silk *farrūj* was given to the Prophet ﷺ. He put it on and prayed in it, then pulled it off violently, as one who disliked it, and said, "This is not fitting for the God-fearing."[^bukh375]
-- The conditions most deserving to be fulfilled are those by which intimacy has been made lawful.[^bukh2721]
-- The Prophet ﷺ warned against entering where women are. Asked by a man of the [[al-Anṣār|Anṣār]] about the husband's kinsman (*al-ḥamw*), he said, "The *ḥamw* is death."[^bukh5232]
-- There were three times at which the Messenger of Allāh ﷺ forbade them to pray or to bury their dead: from sunrise until the sun is high, at midday until it declines, and as it inclines to setting until it has set.[^musl831]
-- When ʿUqbah and others told the Prophet ﷺ that he would send them out and they would stop with people who gave them no hospitality, he told them to accept what was ordered for them as befits a guest, and, if their hosts did not do so, to take from them the guest's due.[^bukh2461]
+He related that a silk *farrūj* was given to the Prophet ﷺ, who put it on and prayed in it, then pulled it off violently, as one who disliked it, and said, "This is not fitting for the God-fearing."[^bukh375] He also reported the Prophet's ﷺ words that the conditions most deserving to be fulfilled are those by which intimacy has been made lawful,[^bukh2721] and his warning against entering where women are: asked by a man of the [[al-Anṣār|Anṣār]] about the husband's kinsman (*al-ḥamw*), he said, "The *ḥamw* is death."[^bukh5232]
 
-A number of Companions and Successors narrated from him, among them [[ʿAbdullāh b. ʿAbbās|Ibn ʿAbbās]] ﵄, Abū Umāmah, Jubayr b. Nufayr, Baʿjah b. ʿAbdillāh al-Juhanī, Abū Idrīs al-Khawlānī and many of the people of Egypt.[^i4.429] Abū al-Khayr would not part from him.[^bukh1866]
+There were, ʿUqbah said, three times at which the Messenger of Allāh ﷺ forbade them to pray or to bury their dead: from sunrise until the sun is high, at midday until it declines, and as it inclines to setting until it has set.[^musl831] When he and others told the Prophet ﷺ that he would send them out and they would stop with people who gave them no hospitality, he told them to accept what was ordered for them as befits a guest, and, if their hosts did not do so, to take from them the guest's due.[^bukh2461]
 
 ## Learning and archery
 
-He was a reciter, learned in *fiqh* and in the shares of inheritance, eloquent, a poet and a writer, and one of those who collected the Qurʾān.[^i4.429] Abū Saʿīd b. Yūnus saw in Egypt his copy of the Qurʾān, arranged differently from the copy of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, with the words at its end: "ʿUqbah b. ʿĀmir wrote it with his own hand."[^i4.429] In one narration he is described as one of the eminent Companions of Muḥammad ﷺ.[^musl814]
+ʿUqbah was a reciter, learned in *fiqh* and in the shares of inheritance, eloquent, a poet and a writer, and one of those who collected the Qurʾān.[^i4.429] Abū Saʿīd b. Yūnus saw in Egypt his copy of the Qurʾān, arranged differently from the copy of [[ʿUthmān b. ʿAffān|ʿUthmān]] ﵁, with the words at its end: "ʿUqbah b. ʿĀmir wrote it with his own hand."[^i4.429] In one narration he is described as one of the eminent Companions of Muḥammad ﷺ.[^musl814]
 
 He heard the Prophet ﷺ say that lands would be opened to them and Allāh would suffice them, so none of them should be too weak to amuse himself with his arrows.[^musl1918] In old age ʿUqbah was still going back and forth between two archery targets. When Fuqaym al-Lakhmī remarked that this was hard on him, he answered that he would not take the trouble were it not for words he had heard from the Messenger of Allāh ﷺ: whoever learns archery and then abandons it "is not one of us", or "has disobeyed".[^musl1919]
 
@@ -66,17 +64,15 @@ He heard the Prophet ﷺ say that lands would be opened to them and Allāh would
 
 ʿUqbah was present at the conquests. [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]] sent him as courier to [[ʿUmar b. al-Khaṭṭāb|ʿUmar]] ﵁ with the news of the conquest of Damascus, and he reached him on a Friday.[^i4.429][^b9.587]
 
-He was with Muʿāwiyah at [[Waqʿat Ṣiffīn|Ṣiffīn]], and Muʿāwiyah later made him governor of Egypt,[^i4.429] giving him charge of both the land-tax and the prayer. When Muʿāwiyah wished to dismiss him, he wrote to him to campaign against Rhodes. ʿUqbah had set off when Maslamah took over, and on hearing of it he said, "Sent far from home and dismissed as well?" That was in the year 47.[^i4.430] In 48 he led the people of Egypt on a campaign by sea.[^b11.179]
+He was with Muʿāwiyah at [[Waqʿat Ṣiffīn|Ṣiffīn]], and Muʿāwiyah later made him governor of Egypt,[^i4.429] after ʿUtbah b. Abī Sufyān,[^s11.420] giving him charge of both the land-tax and the prayer. When Muʿāwiyah wished to dismiss him, he wrote to him to campaign against Rhodes. ʿUqbah had set off when [[Maslamah b. Mukhallad|Maslamah]] took over, and on hearing of it he said, "Sent far from home and dismissed as well?" That was in the year 47.[^i4.430] In 48 he led the people of Egypt on a campaign by sea.[^b11.179]
 
 ## Death
 
-He died in the caliphate of Muʿāwiyah.[^i4.430] Al-Wāqidī and others added that it was at the end of that caliphate, and Khalīfah b. Khayyāṭ dates his death to 58.[^i4.430]
+ʿUqbah died in Egypt and was buried in its Qarāfah, where his grave is known.[^s11.420] He died in the caliphate of Muʿāwiyah, according to the sound view;[^i4.430] [[al-Wāqidī]] and others added that it was at the end of that caliphate, and Khalīfah b. Khayyāṭ dates his death to 58.[^i4.430]
 
-## Disputed points
+Abū Zurʿah related from ʿUbādah b. Nusayy that he saw a man narrating in the caliphate of ʿAbd al-Malik and was told that he was ʿUqbah b. ʿĀmir al-Juhanī. Aḥmad b. Ṣāliḥ called this a mistake, since ʿUqbah died in the caliphate of Muʿāwiyah.[^i4.430]
 
-Abū Zurʿah related from ʿUbādah b. Nusayy that he saw a man narrating in the caliphate of ʿAbd al-Malik and was told that he was ʿUqbah b. ʿĀmir al-Juhanī. Aḥmad b. Ṣāliḥ called this a mistake, since ʿUqbah died in the caliphate of Muʿāwiyah,[^i4.430] and [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] holds the latter to be the sound view.[^i4.430]
-
-Khalīfah also mentions an ʿĀmir b. ʿUqbah b. ʿĀmir al-Juhanī, one of the companions of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who was killed at al-Nahrawān. Ibn Ḥajar judges him another man, since Khalīfah himself dates the death of ʿUqbah b. ʿĀmir to 58.[^i4.430]
+Khalīfah also mentions an ʿĀmir b. ʿUqbah b. ʿĀmir al-Juhanī, one of the companions of [[ʿAlī b. Abī Ṭālib|ʿAlī]] ﵁, who was killed at al-Nahrawān. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] judges him another man, since Khalīfah himself dates the death of ʿUqbah b. ʿĀmir to 58.[^i4.430]
 
 ## References
 
@@ -94,6 +90,7 @@ Khalīfah also mentions an ʿĀmir b. ʿUqbah b. ʿĀmir al-Juhanī, one of the 
 [^b11.179]: *al-Bidāyah*, 11:179.
 [^s9.103]: *Subul al-Hudā*, 9:103.
 [^s9.104]: *Subul al-Hudā*, 9:104.
+[^s11.420]: *Subul al-Hudā*, 11:420.
 [^bukh375]: *Ṣaḥīḥ al-Bukhārī*, no. 375.
 [^bukh1866]: *Ṣaḥīḥ al-Bukhārī*, no. 1866.
 [^bukh2300]: *Ṣaḥīḥ al-Bukhārī*, no. 2300.
