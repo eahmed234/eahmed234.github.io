@@ -5050,6 +5050,11 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · B10.680.01 — the year 39 comes from where the notice stands (deaths of 39), not from its text; reading taken: "records his death among those of the year 39"
 - 2027-01-01 · fix · S 11:11 — print «أبي جعفر بن محمد بن علي بن الحسين», probably a stray «بن», no ruling; reading taken: "a saying of Abū Jaʿfar", no nasab
 
+## ʿUmārah b. al-Walīd
+- 2027-01-01 · ledger · K520.06 — ʿAbdullāh says he saw "them" lying slain on the day of Badr, after a list of names that includes ʿUmārah b. al-Walīd; reading taken: rendered of "them" as a group, no separate statement that ʿUmārah was killed at Badr
+- 2027-01-01 · verify · K520.06 / S2.393.08 — ʿAbdullāh b. Masʿūd's "them" at Badr follows a list naming ʿUmārah, while S 2:393 has him die in al-Ḥabashah in ʿUmar's time; reading taken: both reported, the Ṣaḥīḥ's words as of the group, the death in al-Ḥabashah as "related"
+- 2027-01-01 · verify · S2.393.06 — *Subul* prints «ابن عمة» for ʿAbdullāh b. Abī Rabīʿah's relation to ʿUmārah; reading taken: "his cousin"
+
 ## Abū Burdah b. Niyār
 - 2027-01-01 · ledger · I7.32.09 — it is not clear whether «ثم قيل: إنه مات سنة إحدى…» is still Abū ʿUmar's after «قال أبو عمر»; reading taken: "it is said", no speaker named
 - 2027-01-01 · rewrite · S6.79 — Abū Burdah is listed among the ten sent to Dhū al-Qaṣṣah, and the report says those who remained were killed and Muḥammad b. Maslamah lay wounded, against his death in Muʿāwiyah's caliphate (I7.32.08); reading taken: his being sent and the surrounding of the party, nothing on the outcome for the men
