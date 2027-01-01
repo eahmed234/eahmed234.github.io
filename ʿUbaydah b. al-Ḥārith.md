@@ -34,7 +34,7 @@ primary_source: "*al-Iṣābah*, 4:352–353 (no. 5391); *Subul al-Hudā*, 4:35�
 
 ## Islam and life in Makkah
 
-He accepted Islam early and was at that time the head of Banū ʿAbd Manāf.[^i4.353] According to one report, he became Muslim in the same hour as [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿUthmān b. Maẓʿūn]], [[ʿAbd al-Raḥmān b. ʿAwf]] and [[Abū Salamah b. ʿAbd al-Asad]] ﵃, before the Prophet ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
+He accepted Islam early and was at that time the head of Banū ʿAbd Manāf.[^i4.353] According to one report, he became Muslim in the same hour as [[Abū ʿUbaydah b. al-Jarrāḥ]], [[ʿUthmān b. Maẓʿūn]], [[ʿAbd al-Raḥmān b. ʿAwf]] and [[Abū Salamah b. ʿAbd al-Asad]] ﵃, before the Prophet ﷺ entered [[Dār al-Arqam]].[^i3.475]
 
 He was with the Prophet ﷺ in [[Makkah al-Mukarramah|Makkah]] and then emigrated.[^i4.353] In the brotherhood made among the [[al-Muhājirūn|Muhājirūn]] before the [[al-Hijrah ilā al-Madīnah|hijrah]], the Prophet ﷺ is reported to have paired him with [[Bilāl b. Rabāḥ|Bilāl]] ﵁.[^s3.363] In the second brotherhood, made after the hijrah,[^s3.363] he was paired with [[ʿUmayr b. al-Ḥumām]] ﵁.[^s3.366]
 
@@ -64,7 +64,7 @@ His son al-Ḥārith was born in the time of the Prophet ﷺ and saw him; al-Bal
 
 **His opponent at Badr.** In the account above ʿUbaydah faces ʿUtbah, although the stroke that cut off his leg is there given to Shaybah.[^s4.35] In Ibn Isḥāq's report ʿAlī killed al-Walīd, Ḥamzah killed ʿUtbah and Shaybah struck ʿUbaydah on the shank; Ḥamzah and ʿAlī then killed Shaybah and carried ʿUbaydah off.[^i4.353]
 
-**The first banner.** Ibn Isḥāq and others mention that the Prophet ﷺ tied a banner (*rāyah*) for ʿUbaydah and sent him out before Badr, and that it was the first *rāyah* tied in Islam. Al-Wāqidī says that the first banner (*liwāʾ*) was tied for Ḥamzah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers that the two can be reconciled if *rāyah* and *liwāʾ* are distinguished.[^i4.353] ʿUrwah, [[Mūsā b. ʿUqbah|Ibn ʿUqbah]], [[Ibn Saʿd]] and others also hold that the first *liwāʾ* in Islam was Ḥamzah's, and Abū ʿUmar judged this sound.[^s6.11] Ibn Isḥāq is also reported as saying that the first *liwāʾ* was ʿUbaydah's, and that people differed over which of the two came first, since the Prophet ﷺ saw both men off together.[^s6.11]
+**The first banner.** Ibn Isḥāq and others mention that the Prophet ﷺ tied a banner (*rāyah*) for ʿUbaydah and sent him out before Badr, and that it was the first *rāyah* tied in Islam. [[al-Wāqidī|Al-Wāqidī]] says that the first banner (*liwāʾ*) was tied for Ḥamzah. [[Ibn Ḥajar al-ʿAsqalānī|Ibn Ḥajar]] considers that the two can be reconciled if *rāyah* and *liwāʾ* are distinguished.[^i4.353] ʿUrwah, [[Mūsā b. ʿUqbah|Ibn ʿUqbah]], [[Ibn Saʿd]] and others also hold that the first *liwāʾ* in Islam was Ḥamzah's, and Abū ʿUmar judged this sound.[^s6.11] Ibn Isḥāq is also reported as saying that the first *liwāʾ* was ʿUbaydah's, and that people differed over which of the two came first, since the Prophet ﷺ saw both men off together.[^s6.11]
 
 ## References
 

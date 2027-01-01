@@ -1910,6 +1910,7 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-23 · rewrite · S4.35.03 — «وضرب شيبة رجل عبيدة» after Shaybah is said to be already killed and ʿUbaydah to be facing ʿUtbah; reading taken: the note says his leg was cut off without naming who struck, and gives both accounts under Disputes
 - 2026-12-23 · rewrite · S11.205.01 — «تحب عبد الله بن جحش» for «تحت»; reading taken: al-Zuhrī names ʿAbdullāh b. Jaḥsh as the earlier husband
 - 2026-12-23 · ledger · I5.56.01 — ʿAwn's nasab prints «بن عبد المطلب», 2:130 and 4:352 «بن المطلب»; reading taken: ʿUbaydah is b. al-Ḥārith b. al-Muṭṭalib
+- 2027-01-01 · fix · I 3:475 (I3.475.04) — «وأنكر الواقدي ذلك، وزعم أن أباه مات قبل الإسلام»: the ground given (Abū ʿUbaydah's father's death) does not bear on the conversion report, so what al-Wāqidī denied is not secure; reading taken: the note gives the report as "According to one report" and leaves the denial out
 
 ## Mālik b. al-Naḍr
 - 2026-12-24 · rewrite · S1.284.03 — «عرابة» is not vowelled; reading taken: "ʿArābah"
