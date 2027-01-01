@@ -4683,3 +4683,13 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2026-12-25 · verify · I4.94.04 — «أمة أشعرية» is printed where «أمه» (his mother) is expected; reading taken: his mother was an Ashʿarī woman
 - 2026-12-25 · verify · B10.649.52, B10.226.52 — al-Andalus is credited to ʿAbdullāh in his obituary, but 10:226 has ʿUthmān send two other commanders there; reading taken: both stated, the first as "counted among his deeds"
 - 2026-12-25 · fix · B 10:225, B10.225.51 — the print does not mark where al-Wāqidī's and Abū Maʿshar's words end, before or after «وكان أخا عثمان لأمه»; reading taken: the kinship through the mother is stated with no speaker named
+
+## Tilāwat al-Nabī
+- 2027-01-01 · ledger · S8.497.07 — the second half runs «ابن مردويه والخطيب عنه … وقرأ كل شيء في القرآن» without «روى», and «عنه» is unclear; reading taken: ʿAlī's reading entered alone, the next verse given to Ibn Mardawayh and al-Khaṭīb «from him», the last clause left out
+- 2027-01-01 · ledger · S8.498.08 — «آية سبع» is probably "seven verses"; reading taken: left as printed, no count stated
+- 2027-01-01 · ledger · S8.499.04 — the sūrahs are listed al-Nisāʾ, al-Baqarah, Āl ʿImrān; reading taken: the order as printed
+- 2027-01-01 · ledger · S8.502.03 — «ابن داود» narrates the report from Muslim b. Mikhrāq; reading taken: the name as printed, not identified
+- 2027-01-01 · ledger · S8.502.08 — the companion's answer breaks off at «سمعت رسول الله»; reading taken: he said he had heard it from the Messenger ﷺ
+- 2027-01-01 · ledger · S8.504.05 — unclear whether Abū al-Ḥasan's words continue into the reconciliation; reading taken: no speaker named
+- 2027-01-01 · ledger · S8.505.04 — «وروى أيضا» names no collector in the text; reading taken: none named
+- 2027-01-01 · ledger · S8.506.02, S8.506.05 — «أن قرأ» and «ذات الدين» as printed; reading taken: "to recite", and "the religion"
