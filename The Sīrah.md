@@ -491,7 +491,7 @@ Names are written in the IJMES system of transliteration. The search box also fi
 - [[Thābit b. Aqram]] ﵁ — ally of the Anṣār who took up the banner at Muʾtah after Ibn Rawāḥah[^i1.500]
 - [[Zayd b. Arqam]] ﵁ — Companion whose report of Ibn Ubayy's words was confirmed by revelation[^i2.488]
 - [[Abū Qatādah al-Anṣārī]] ﵁ — Companion of the Khazraj known as the horseman of the Messenger of Allāh ﷺ[^i7.272]
-- [[Abū al-Yasar]] ﵁ — entry in preparation
+- [[Abū al-Yasar]] ﵁ — the Anṣārī of Badr who took al-ʿAbbās captive
 - [[ʿAbbād b. Bishr]] ﵁ — Companion of the Anṣār[^i3.496] who was over the guard of the Prophet ﷺ[^s11.398]
 - [[Masʿūd b. Sinān al-Sulamī]] ﵁ — ally of Banū Salimah[^i6.79] who carried a banner on ʿAlī's ﵁ Yemen expedition[^s6.238]
 - [[Farwah b. ʿAmr al-Bayāḍī]] ﵁ — Companion whom the Prophet ﷺ sent to estimate the date harvest of Madīnah[^i5.278]
