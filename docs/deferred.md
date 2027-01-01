@@ -5248,3 +5248,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 ## Hawdhah b. ʿAlī
 - 2027-01-01 · ledger · S11.358.13 — «وقرأ كتابه» does not say who read Hawdhah's letter; reading taken: "his letter was read", no reader named
 - 2027-01-01 · ledger · S11.358.15 — «فلما انصرف من عام الفتح … قد مات» names no one; reading taken: the Prophet ﷺ returned and Jibrīl told him that Hawdhah had died
+- 2027-01-01 · rewrite · S11.234.02 / S11.358.15 — 11:234 has Ḍubāʿah's husband Hawdhah die and ʿAbdullāh b. Judʿān, then Hishām b. al-Mughīrah, marry her after him, which is hard to square with news of Hawdhah's death in the year of the Conquest (11:358); reading taken: only that she had been his wife, without his death or her later marriages
