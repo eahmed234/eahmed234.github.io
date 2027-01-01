@@ -47,7 +47,7 @@ At [[al-Ḥudaybiyah]] the Muslims pledged themselves to the Prophet ﷺ under a
 
 ## Tabūk
 
-As the Muslims prepared for [[Tabūk]], al-Jadd came to the Prophet ﷺ, who was in the mosque with a group, and asked leave to stay, saying that he was a man of property and had an ailment that excused him. The Prophet ﷺ told him to get ready, since he was well off, and asked whether he might not take some of the daughters of Banū al-Aṣfar. al-Jadd asked to be excused and not put to trial: his people knew that no man was more taken with women than he, and he feared that he would not be able to restrain himself if he saw theirs. The Prophet ﷺ turned away from him and said: "We have permitted you."[^s5.437]
+As the Muslims prepared for [[Tabūk]], al-Jadd came to the Prophet ﷺ, who was in the mosque with a group, and asked leave to stay, saying that he had an ailment that excused him. The Prophet ﷺ told him to get ready, since he was well off, and asked whether he might not take some of the daughters of Banū al-Aṣfar. al-Jadd asked to be excused and not put to trial: his people knew that no man was more taken with women than he, and he feared that he would not be able to restrain himself if he saw theirs. The Prophet ﷺ turned away from him and said: "We have permitted you."[^s5.437]
 
 His son ʿAbdullāh reproached him, saying that no one in Banū Salimah had more wealth, yet he would neither go out nor provide a mount. al-Jadd answered that he would not go out in the wind, heat and hardship against Banū al-Aṣfar, whom he feared even while at home. His son told him that this was hypocrisy and that a Qurʾān would be sent down about him. al-Jadd struck him in the face with his sandal, and ʿAbdullāh left without speaking to him.[^s5.437]
 
