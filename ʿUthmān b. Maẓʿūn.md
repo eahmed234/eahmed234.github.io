@@ -44,7 +44,7 @@ He was ʿUthmān b. Maẓʿūn b. Ḥabīb b. Wahb b. Ḥudhāfah b. Jumaḥ al-
 
 ## Islam
 
-He accepted Islam after thirteen men.[^i4.381] In one account [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought him, with [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], [[ʿAbd al-Raḥmān b. ʿAwf]], [[Abū Salamah b. ʿAbd al-Asad]] and [[al-Arqam b. Abī al-Arqam|al-Arqam]] ﵃, and they accepted Islam.[^b10.350] According to another report, he, Abū ʿUbaydah, [[ʿUbaydah b. al-Ḥārith]] ﵁, ʿAbd al-Raḥmān b. ʿAwf and Abū Salamah became Muslims in a single hour, before the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ entered [[Dār al-Arqam]]; [[al-Wāqidī]] rejected this.[^i3.475]
+He accepted Islam after thirteen men.[^i4.381] In one account [[Abū Bakr al-Ṣiddīq|Abū Bakr]] ﵁ brought him, with [[Abū ʿUbaydah b. al-Jarrāḥ|Abū ʿUbaydah]], [[ʿAbd al-Raḥmān b. ʿAwf]], [[Abū Salamah b. ʿAbd al-Asad]] and [[al-Arqam b. Abī al-Arqam|al-Arqam]] ﵃, and they accepted Islam.[^b10.350] According to another report, he, Abū ʿUbaydah, [[ʿUbaydah b. al-Ḥārith]] ﵁, ʿAbd al-Raḥmān b. ʿAwf and Abū Salamah became Muslims in a single hour, before the [[Muḥammad b. ʻAbdullah|Prophet]] ﷺ entered [[Dār al-Arqam]].[^i3.475]
 
 ## Al-Ḥabashah and Makkah
 
