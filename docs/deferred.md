@@ -4864,3 +4864,4 @@ The `backlog` lines are the open questions of `ledger/QUESTIONS.md` that were mo
 - 2027-01-01 · verify · M997.01 — «بني عزرة» as printed; reading taken: "Banū ʿUzrah"
 - 2027-01-01 · verify · S9.9.08 — «فشوبوه بالصدقة» may belong to all the wordings or only the last; reading taken: attached to the last
 - 2027-01-01 · verify · S9.11.01 — which chains «برجال الصحيح» covers, and «أبي سعيد» named twice; reading taken: "some of these reports have the narrators of the *Ṣaḥīḥ*"
+- 2027-01-01 · fix · S9.11.06 — «ولكن أسأل الله تعالى من فضله» is first person as printed, but may be a plural imperative with its ending dropped; reading taken: "but that he asked Allāh of His bounty"

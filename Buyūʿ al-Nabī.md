@@ -44,7 +44,7 @@ At [[Ghazwat Khaybar|Khaybar]], [[Ṣafiyyah bint Ḥuyayy]] ﵂ fell to the sha
 
 The Prophet ﷺ bought food from a Jew on deferred payment and pledged him an iron coat of mail,[^bukh2068] one of his own.[^musl1603]
 
-He bought from a caravan that had arrived, made an *ūqiyyah* of profit, and gave it in charity to the widows of Banū ʿAbd al-Muṭṭalib, saying, "I do not buy a thing whose price I do not have." Al-Ṭabarānī's narrators of this report are trustworthy.[^s9.6][^s9.7]
+He bought a caravan that had arrived, made an *ūqiyyah* of profit on it, and gave that in charity to the widows of Banū ʿAbd al-Muṭṭalib, saying, "I do not buy a thing whose price I do not have." Al-Ṭabarānī's narrators of this report are trustworthy.[^s9.6][^s9.7]
 
 Suwayd b. Qays ﵁ and Makhramah al-ʿAbdī had brought goods from Hajar when the Prophet ﷺ came and bargained with them for trousers (*sarāwīl*). They had a man who weighed for a fee, and the Prophet ﷺ told him, "Weigh, and let the scale tip." Al-Tirmidhī graded this report sound. Abū Ṣafwān Mālik b. ʿUmayrah ﵁, who came to him before the hijrah, had trousers bought from him and was given more than the weight.[^s9.6]
 
@@ -86,7 +86,7 @@ Anas reported, through trustworthy narrators, a similar incident in which the ow
 
 ## Prices
 
-Prices rose in al-Madīnah in his time, and people asked him to fix them. He answered that Allāh is the one who sets prices, who withholds and who gives abundantly, and that he wished to meet Allāh with none of them claiming from him a wrong done to his honour, or, in another wording, to life or property. In one report a man asked him to fix prices and he replied that he would rather pray to Allāh. In another he said that he did not want Allāh to question him about a practice he had introduced without His command, and told them to ask Allāh of His bounty. The request is reported from several Companions, among them [[Abū Saʿīd al-Khudrī]], Abū Hurayrah, Ibn ʿAbbās and ʿAlī ﵃; some of these reports have the narrators of the *Ṣaḥīḥ*.[^s9.11]
+Prices rose in al-Madīnah in his time, and people asked him to fix them. He answered that Allāh is the one who sets prices, who withholds and who gives abundantly, and that he wished to meet Allāh with none of them claiming from him a wrong done to his honour, or, in another wording, to life or property. In one report a man asked him to fix prices and he replied that he would rather pray to Allāh. In another he said that he did not want Allāh to question him about a practice he had introduced without His command, but that he asked Allāh of His bounty. The request is reported from several Companions, among them [[Abū Saʿīd al-Khudrī]], Abū Hurayrah, Ibn ʿAbbās and ʿAlī ﵃; some of these reports have the narrators of the *Ṣaḥīḥ*.[^s9.11]
 
 ## Differences in the reports
 
