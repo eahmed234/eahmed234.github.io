@@ -33,7 +33,7 @@ He was born and grew up in al-Baṣrah[^s1.145] and lived in Egypt. When al-Shā
 ## The *Sīrah*
 The book is ascribed to Ibn Hishām because he revised Ibn Isḥāq's work, adding to it and taking from it, setting parts of it right and supplying things that had been missed.[^b14.236] It is titled *al-Sīrah al-Nabawiyyah* and is the best known of his books.[^s1.145]
 
-His additions include reports taken from people he trusted. One is about [[Abū ʿĀmir al-Ashʿarī]] ﵁ meeting ten brothers at [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|Awṭās]], which is not in al-Bakkāʾī's transmission of Ibn Isḥāq. In Ibn Hishām's account the tenth brother does not kill Abū ʿĀmir, who dies when two brothers, al-ʿAlāʾ and Awfā, sons of al-Ḥārith, shoot him; Muḥammad b. ʿUmar and Ibn Saʿd, however, held firmly that the tenth brother did not embrace Islam and that he killed Abū ʿĀmir.[^s6.208]
+One of his additions, taken from someone he trusted, is about [[Abū ʿĀmir al-Ashʿarī]] ﵁ meeting ten brothers at [[Sariyyat Abī ʿĀmir al-Ashʿarī ilā Awṭās|Awṭās]], which is not in al-Bakkāʾī's transmission of Ibn Isḥāq. In Ibn Hishām's account the tenth brother does not kill Abū ʿĀmir, who dies when two brothers, al-ʿAlāʾ and Awfā, sons of al-Ḥārith, shoot him; Muḥammad b. ʿUmar and Ibn Saʿd, however, held firmly that the tenth brother did not embrace Islam and that he killed Abū ʿĀmir.[^s6.208]
 
 He also records that most of those who know poetry deny that certain verses are al-Zibriqān b. Badr's.[^s6.289] He explains words as well, such as *humazah*, one who reviles a man openly, and *lumazah*, one who finds fault with people secretly.[^s2.465]
 
@@ -60,6 +60,7 @@ In *al-Tījān* he relates, for example, that the house of [[Abū Ayyūb al-An�
 [^s5.175]: *Subul al-Hudā*, 5:175.
 [^s6.208]: *Subul al-Hudā*, 6:208.
 [^s6.289]: *Subul al-Hudā*, 6:289.
+[^b14.188]: *al-Bidāyah wa-l-Nihāyah*, 14:188.
 [^b14.189]: *al-Bidāyah wa-l-Nihāyah*, 14:189–190.
 [^b14.235]: *al-Bidāyah wa-l-Nihāyah*, 14:235.
 [^b14.236]: *al-Bidāyah wa-l-Nihāyah*, 14:236.
